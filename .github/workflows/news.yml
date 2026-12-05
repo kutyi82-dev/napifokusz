@@ -3,7 +3,8 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '17 5 * * *'
+    - cron: '0 6,12,18 * * *'
+      timezone: 'Europe/Budapest'
   workflow_dispatch:
 permissions:
   contents: read
