@@ -1,7 +1,7 @@
 """NapiFókusz: read public news pages, generate factual paraphrases, publish JSON."""
 from __future__ import annotations
 import datetime as dt
-import json, os, re, time, logging
+import argparse, json, os, re, time, logging
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, urlunsplit, parse_qs
 from urllib.request import Request, urlopen
@@ -19,6 +19,10 @@ DATA = ROOT / "site/data"
 TZ = ZoneInfo("Europe/Budapest")
 AGENT = "NapiFokuszBot/1.0"
 MODEL = os.getenv("OLLAMA_MODEL", "qwen3:4b-instruct")
+TARGET = 5
+MAX_AGE_HOURS = 168
+WORKER_SECONDS = 18 * 60
+FALLBACK = dict(id="formula", name="Formula.hu", category="Forma–1", home="https://formula.hu/f1", hosts=["formula.hu"], feeds=[], pattern=r"/f1/\d{4}/\d{2}/\d{2}/", extra_pages=["https://formula.hu/tovabbi-hirek/f1"])
 SOURCES = [
     dict(id="boxutca", name="M4 Sport · Boxutca", category="Forma–1", home="https://m4sport.hu/boxutca/", hosts=["m4sport.hu"], feeds=[], pattern=r"/(?:forma-1/|boxutca/)?cikk/\d{4}/\d{2}/\d{2}/"),
     dict(id="index", name="Index", category="Közélet", home="https://index.hu/", hosts=["index.hu","dex.hu"], feeds=["https://index.hu/24ora/rss/"], pattern=r"/(?:belfold|kulfold|gazdasag|kultur|techtud|sport|fomo|velemeny|tudomany|tech|kult)/.*?\d{4}/\d{2}/\d{2}/"),
@@ -85,8 +89,9 @@ def norm(text):
 def discover(src):
     """Homepage editorial order first, then public feeds; no external domains."""
     urls={}; feeds=list(src["feeds"]); errors=[]
-    try:
-        raw,base=get(src["home"],src); soup=BeautifulSoup(raw,"html.parser")
+    for page in [src["home"], *src.get("extra_pages", [])]:
+      try:
+        raw,base=get(page,src); soup=BeautifulSoup(raw,"html.parser")
         for tag in soup.select('link[rel="alternate"][type*="rss"], link[rel="alternate"][type*="atom"]'):
             if tag.get("href"): feeds.append(urljoin(base,tag["href"]))
         # Editorial headings are better signals than navigation links.
@@ -102,15 +107,15 @@ def discover(src):
             url=clean_url(urljoin(base,anchor["href"])); title=norm(anchor.get_text(" ",strip=True))
             if allowed_host(url,src) and len(title)>18 and len(title)<240 and re.search(src["pattern"],urlsplit(url).path,re.I):
                 urls.setdefault(url,dict(url=url,title=title,date=None,rank=len(urls)))
-    except Exception as e: errors.append("Címlap: "+type(e).__name__); LOG.warning("%s címlap: %s",src["id"],e)
+      except Exception as e: errors.append("Címlap: "+type(e).__name__); LOG.warning("%s címlap: %s",src["id"],e)
     for feed in dict.fromkeys(feeds):
         if not allowed_host(feed,src): continue
         try:
             raw,_=get(feed,src); parsed=feedparser.parse(raw)
-            for entry in parsed.entries[:35]:
+            for entry in parsed.entries[:60]:
                 url=clean_url(urljoin(feed,entry.get("link","")))
                 if not allowed_host(url,src): continue
-                if src["id"]=="boxutca" and not re.search(r"/(?:boxutca|forma-1)/",urlsplit(url).path): continue
+                if src["id"] in ("boxutca","formula") and not re.search(src["pattern"],urlsplit(url).path): continue
                 pub=date(entry.get("published") or entry.get("updated"))
                 title=norm(BeautifulSoup(entry.get("title",""),"html.parser").get_text(" ",strip=True))
                 if url in urls: urls[url]["date"]=pub or urls[url]["date"]
@@ -147,18 +152,25 @@ def retrieve(candidate,src,now):
         t=soup.select_one("article time[datetime], main time[datetime], time[datetime]")
         if t: pub=date(t.get("datetime"))
     pub=pub or candidate["date"]
+    if pub is None and src["id"]=="formula":
+        # Formula.hu shows a Hungarian publication timestamp near the headline.
+        m=re.search(r"(20\d{2})\.\s*(január|február|március|április|május|június|július|augusztus|szeptember|október|november|december)\s+(\d{1,2})\.\s*[^,]{0,20},\s*(\d{1,2}):(\d{2})",soup.get_text(" ",strip=True),re.I)
+        if m:
+            y,month,d,h,minute=m.groups(); months="január február március április május június július augusztus szeptember október november december".split()
+            try: pub=dt.datetime(int(y),months.index(month.lower())+1,int(d),int(h),int(minute),tzinfo=TZ)
+            except ValueError: pass
     if pub is None:
         # Date from a permalink only identifies a day, not the time. Never invent a time.
         m=re.search(r"/(\d{4})/(\d{2})/(\d{2})/",urlsplit(final).path)
         if m:
             try:
                 day=dt.date(*map(int,m.groups()))
-                if day!=now.date(): return None
+                if not now.date()-dt.timedelta(days=7)<=day<=now.date(): return None
             except ValueError: return None
             pub=dt.datetime.combine(day,dt.time.min,TZ); precision="day"
         else: return None
     else: precision="time"
-    if pub < now-dt.timedelta(hours=24) or pub > now+dt.timedelta(minutes=10): return None
+    if pub < now-dt.timedelta(hours=MAX_AGE_HOURS) or pub > now+dt.timedelta(minutes=10): return None
     title=norm(meta(soup,"og:title","twitter:title") or structured.get("headline") or candidate["title"])
     text=trafilatura.extract(raw,include_comments=False,include_tables=False,favor_precision=True,url=final) or ""
     text=norm(text)
@@ -169,8 +181,8 @@ def retrieve(candidate,src,now):
     canonical=soup.find("link",rel="canonical")
     url=clean_url(urljoin(final,canonical.get("href",""))) if canonical and canonical.get("href") else clean_url(final)
     if not allowed_host(url,src): url=clean_url(final)
-    if src["id"]=="boxutca" and not re.search(r"/(?:boxutca|forma-1)/",urlsplit(url).path): return None
-    return dict(url=url,title=title,published=pub.isoformat(),datePrecision=precision,text=text[:11000],rank=candidate["rank"])
+    if src["id"] in ("boxutca","formula") and not re.search(src["pattern"],urlsplit(url).path): return None
+    return dict(url=url,title=title,published=pub.isoformat(),datePrecision=precision,text=text[:8500],rank=candidate["rank"])
 
 def sentences(summary):
     return [s.strip() for s in re.split(r"(?<=[.!?])\s+(?=[A-ZÁÉÍÓÖŐÚÜŰ„])",summary) if s.strip()]
@@ -190,7 +202,7 @@ def summarize(article):
             +json.dumps({"cím":article["title"],"cikk":article["text"]},ensure_ascii=False))
     for attempt in range(2):
         payload=json.dumps({"model":MODEL,"prompt":prompt+("\nKifejezetten 6 teljes mondatot írj, saját szavakkal." if attempt else ""),
-                            "stream":False,"options":{"temperature":0.2,"num_ctx":8192,"num_predict":600}}).encode()
+                            "stream":False,"keep_alive":"20m","options":{"temperature":0.2,"num_ctx":6144,"num_predict":420}}).encode()
         req=Request("http://127.0.0.1:11434/api/generate",data=payload,headers={"Content-Type":"application/json"})
         try:
             with urlopen(req,timeout=100) as r: response=json.load(r)
@@ -207,39 +219,88 @@ def write_json(path,obj):
     tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     tmp.replace(path)
 
-def main():
-    logging.basicConfig(level=logging.INFO,format="%(levelname)s %(message)s")
-    now=dt.datetime.now(TZ); DATA.mkdir(parents=True,exist_ok=True)
-    try: old=json.loads((DATA/"latest.json").read_text(encoding="utf-8"))
-    except (OSError,ValueError): old={}
-    cached={a["url"]:a for a in old.get("articles",[]) if a.get("summary")}
+def load_cache():
+    cached={}
+    for path in [*sorted((DATA/"archive").glob("*.json")), DATA/"latest.json"]:
+        try:
+            old=json.loads(path.read_text(encoding="utf-8"))
+            cached.update({a["url"]:a for a in old.get("articles",[]) if a.get("summary")})
+        except (OSError,ValueError): pass
+    return cached
+
+def source_status(src,selected,errors=False):
+    return dict(id=src["id"],name=src["name"],category=src["category"],home=src["home"],
+                count=len(selected),status="ok" if selected else ("error" if errors else "quiet"),
+                detail=("Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk." if len(selected)<TARGET else ""))
+
+def collect_source(src,now,cached,checkpoint=None):
+    deadline=time.monotonic()+WORKER_SECONDS
+    selected=[]; seen=set(); failures=0; attempts=0
+    pool=[]
+    def emit(final=False):
+        result={"articles":list(selected),"status":source_status(src,selected,failures>0 or not final)}
+        if checkpoint: write_json(checkpoint,result)
+        return result
+    emit()
+    def collect_candidates(publisher):
+        nonlocal failures
+        candidates,errors=discover(publisher); failures+=len(errors)
+        LOG.info("%s: %d jelölt",publisher["name"],len(candidates))
+        # Known fresh dates and editorial order first. Unknown dates are checked by retrieval.
+        candidates=sorted(candidates,key=lambda c:(bool(c["date"] and c["date"]<now-dt.timedelta(hours=24)),c["rank"]))
+        fresh_count=0
+        discovery_deadline=min(deadline-350,time.monotonic()+150)
+        for candidate in candidates[:55]:
+            if time.monotonic()>discovery_deadline: break
+            if candidate["date"] and not now-dt.timedelta(hours=MAX_AGE_HOURS)<=candidate["date"]<=now+dt.timedelta(minutes=10): continue
+            try: article=retrieve(candidate,publisher,now)
+            except Exception as e:
+                failures+=1; LOG.warning("%s cikk: %s",publisher["id"],type(e).__name__); continue
+            if not article or article["url"] in seen: continue
+            seen.add(article["url"])
+            article["publisher"]=publisher["name"]
+            article["publisherHome"]=publisher["home"]
+            pool.append(article)
+            if date(article["published"])>=now-dt.timedelta(hours=24): fresh_count+=1
+            if fresh_count>=TARGET+2: break
+            if len(pool)>=TARGET+5 and fresh_count>=TARGET: break
+            if len(pool)>=TARGET+8: break
+    collect_candidates(src)
+    # F1: use the specialized backup if the primary cannot supply five fresh articles.
+    if src["id"]=="boxutca" and sum(date(a["published"])>=now-dt.timedelta(hours=24) for a in pool)<TARGET:
+        LOG.info("Boxutca tartalékforrás: Formula.hu")
+        collect_candidates(FALLBACK)
+    # Prefer the latest 24 hours. Older articles only fill empty places, newest first.
+    pool.sort(key=lambda a:(0 if date(a["published"])>=now-dt.timedelta(hours=24) else 1,
+                            a["rank"] if date(a["published"])>=now-dt.timedelta(hours=24) else -date(a["published"]).timestamp()))
+    for article in pool:
+        if len(selected)>=TARGET or time.monotonic()>deadline-120: break
+        summary=cached.get(article["url"],{}).get("summary")
+        if not summary:
+            if attempts>=TARGET+3: continue
+            attempts+=1
+            LOG.info("%s összefoglalás %d/%d: %s",src["id"],len(selected)+1,TARGET,article["title"][:100])
+            summary=summarize(article)
+        if not summary: failures+=1; continue
+        public={k:v for k,v in article.items() if k not in ("text","rank")}
+        public.update(source=src["id"],summary=summary,older=date(article["published"])<now-dt.timedelta(hours=24))
+        selected.append(public); emit()
+    LOG.info("%s: %d/%d összefoglaló, %d hiba",src["id"],len(selected),TARGET,failures)
+    return emit(final=True)
+
+def publish(results,now):
     articles=[]; statuses=[]
     for src in SOURCES:
-        candidates,errors=discover(src); selected=[]; failures=0; fetched=0; generation_attempts=0
-        for candidate in candidates[:28]:
-            if candidate["date"] and not (now-dt.timedelta(hours=24)<=candidate["date"]<=now+dt.timedelta(minutes=10)): continue
-            try: article=retrieve(candidate,src,now); fetched+=1
-            except Exception as e: failures+=1; LOG.warning("%s cikk: %s",src["id"],type(e).__name__); continue
-            if not article or any(x["url"]==article["url"] for x in selected): continue
-            summary=cached.get(article["url"],{}).get("summary")
-            if not summary:
-                if generation_attempts>=4: break
-                generation_attempts+=1
-                summary=summarize(article)
-            if not summary: failures+=1; continue
-            public={k:v for k,v in article.items() if k not in ("text","rank")}
-            public.update(source=src["id"],summary=summary)
-            selected.append(public)
-            if len(selected)>=3: break
-        articles.extend(selected)
-        statuses.append(dict(id=src["id"],name=src["name"],category=src["category"],home=src["home"],count=len(selected),
-                             status="ok" if selected else ("error" if not candidates or failures else "quiet"),
-                             detail="Részleges eredmény." if selected and (errors or failures) else ""))
-        LOG.info("%s: %s cikk, %s jelölt, %s megnyitás, %s hiba",src["id"],len(selected),len(candidates),fetched,failures)
+        part=results.get(src["id"])
+        if part:
+            articles.extend(part["articles"])
+            statuses.append(part["status"])
+        else: statuses.append(source_status(src,[],True))
     if not articles:
         LOG.error("Egyetlen ellenőrzött kivonat sem készült; a korábbi kiadást megőrizzük.")
         return 1
-    edition=dict(generatedAt=now.isoformat(),windowHours=24,articles=articles,sources=statuses)
+    edition=dict(generatedAt=now.isoformat(),windowHours=24,backfillHours=MAX_AGE_HOURS,articles=articles,sources=statuses)
+    DATA.mkdir(parents=True,exist_ok=True)
     write_json(DATA/"latest.json",edition)
     day=now.date().isoformat(); history=DATA/"archive"; history.mkdir(exist_ok=True)
     write_json(history/f"{day}.json",edition)
@@ -247,5 +308,33 @@ def main():
     for item in files[14:]: item.unlink()
     write_json(DATA/"archive.json",[p.stem for p in files[:14]])
     return 0
+
+def main():
+    logging.basicConfig(level=logging.INFO,format="%(asctime)s %(levelname)s %(message)s")
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--source",choices=[s["id"] for s in SOURCES])
+    parser.add_argument("--output",type=Path)
+    parser.add_argument("--merge",type=Path)
+    parser.add_argument("--at",help="Közös időpont ISO-formátumban")
+    args=parser.parse_args()
+    now=date(args.at) if args.at else dt.datetime.now(TZ)
+    if now is None: parser.error("Érvénytelen időpont")
+    if args.merge:
+        results={}
+        for src in SOURCES:
+            path=args.merge/f'{src["id"]}.json'
+            try:
+                part=json.loads(path.read_text(encoding="utf-8"))
+                if part["status"]["id"]==src["id"] and isinstance(part["articles"],list): results[src["id"]]=part
+            except (OSError,ValueError,KeyError,TypeError): LOG.warning("Hiányzó eredmény: %s",src["id"])
+        return publish(results,now)
+    cached=load_cache()
+    if args.source:
+        if not args.output: parser.error("--source esetén --output szükséges")
+        args.output.parent.mkdir(parents=True,exist_ok=True)
+        src=next(s for s in SOURCES if s["id"]==args.source)
+        collect_source(src,now,cached,args.output)
+        return 0
+    return publish({s["id"]:collect_source(s,now,cached) for s in SOURCES},now)
 
 if __name__=="__main__": raise SystemExit(main())

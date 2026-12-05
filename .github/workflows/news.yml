@@ -6,16 +6,15 @@ on:
     - cron: '17 5 * * *'
   workflow_dispatch:
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 concurrency:
   group: napifokusz-pages
   cancel-in-progress: false
 jobs:
-  refresh:
+  prepare:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    outputs:
+      at: ${{ steps.clock.outputs.at }}
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-python@v6
@@ -24,21 +23,67 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python -m unittest discover -s tests
+      - id: clock
+        run: echo "at=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_OUTPUT"
+  collect:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [boxutca, index, telex, gsplus, vox, fk]
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
       - name: Helyi AI telepítése
-        id: ai
-        continue-on-error: true
+        timeout-minutes: 7
         run: |
           curl -fsSL https://ollama.com/install.sh | sh
           ollama serve > /tmp/ollama.log 2>&1 &
           for i in {1..30}; do curl -fsS http://127.0.0.1:11434/api/tags >/dev/null && break; sleep 2; done
           ollama pull qwen3:4b-instruct
       - name: Hírek összegyűjtése
-        id: collect
-        if: steps.ai.outcome == 'success'
+        timeout-minutes: 22
+        run: python scripts/update.py --source "${{ matrix.source }}" --at "${{ needs.prepare.outputs.at }}" --output "parts/${{ matrix.source }}.json"
+      - name: Részleges vagy teljes eredmény mentése
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: news-${{ matrix.source }}
+          path: parts/${{ matrix.source }}.json
+          if-no-files-found: ignore
+          retention-days: 2
+  refresh:
+    needs: [prepare, collect]
+    if: ${{ always() && !cancelled() && needs.prepare.result == 'success' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v5
         continue-on-error: true
-        run: python scripts/update.py
+        with:
+          pattern: news-*
+          merge-multiple: true
+          path: parts
+      - name: Kiadás összeállítása
+        run: python scripts/update.py --merge parts --at "${{ needs.prepare.outputs.at }}"
       - name: Archívum mentése
-        if: steps.collect.outcome == 'success'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -54,6 +99,9 @@ jobs:
   deploy:
     needs: refresh
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

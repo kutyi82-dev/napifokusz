@@ -1,6 +1,6 @@
-# NapiFókusz
+# NapiFókusz 1.1
 
-Magyar nyelvű, mobilbarát hírgyűjtő GitHub Pagesre. Hat forrás: M4 Sport Boxutca, Index, Telex, GS Plus, VOX, Fűzővel kifelé!. Forrásonként legfeljebb 3, az elmúlt 24 órában megjelent cikk, a címlap sorrendjét előnyben részesítve. A cikkekhez 5–10 mondatos, önálló magyar AI-kivonatok készülnek. A 14 utolsó kiadás visszanézhető.
+Magyar nyelvű, mobilbarát hírgyűjtő GitHub Pagesre. Hat forrás: M4 Sport Boxutca, Index, Telex, GS Plus, VOX, Fűzővel kifelé!. Forrásonként 5 ellenőrzött cikk a cél. Az elmúlt 24 óra az elsődleges; szükség esetén legfeljebb 7 napos cikkekkel egészül ki a válogatás, a felületen külön jelölve. Ha nincs öt ellenőrzött cikk, kevesebb jelenik meg. A Boxutca tartalékforrása a Formula.hu F1 rovata; a tényleges kiadó minden kártyán szerepel. A cikkekhez 5–10 mondatos, önálló magyar AI-kivonatok készülnek. A 14 utolsó kiadás visszanézhető.
 
 ## Telepítés
 
@@ -14,7 +14,7 @@ Az automatikus futás naponta 05:17 UTC körül, magyar idő szerint télen 06:1
 
 ## AI és költségek
 
-A GitHub Actions standard Linux futtatóján az Ollama futtatja a Qwen3 4B Instruct modellt. Nem használ API-kulcsot, előfizetést vagy fizetős AI-végpontot. A standard nyilvános GitHub Actions futtatás ingyenes. A gép minden futáskor újra letöltheti a modellt; az első és további futások percekig, esetenként hosszabb ideig tarthatnak. Az AI nyelvi minősége és a tényszerűség nem garantálható. Hibás hosszúságú vagy hosszú szó szerinti egyezést tartalmazó kivonat elutasításra kerül.
+A GitHub Actions standard Linux futtatóján az Ollama futtatja a Qwen3 4B Instruct modellt. Nem használ API-kulcsot, előfizetést vagy fizetős AI-végpontot. A standard nyilvános GitHub Actions futtatás ingyenes. A hat forrást külön GitHub Actions matrix-futtatók dolgozzák fel párhuzamosan; az archívumba mentés és a közzététel egyetlen külön feladatban történik. Minden gép letöltheti a modellt, de az elmúlt 14 kiadás érvényes összefoglalóit újrahasznosítjuk. A tényleges futásidő a futtatóktól és az elérhető cikkektől függ. Az AI nyelvi minősége és a tényszerűség nem garantálható. Hibás hosszúságú vagy hosszú szó szerinti egyezést tartalmazó kivonat elutasításra kerül.
 
 ## Adatgyűjtés
 
@@ -41,4 +41,4 @@ A `site/data/latest.json` kezdetben üres; nincsenek kitalált hírek. A GitHub 
 
 ### Első ellenőrzés
 
-A 2026. december 5-i próbán az Index, Telex, GS Plus, VOX és Fűzővel kifelé! címlapjáról sikerült cikkjelölteket gyűjteni és egy-egy friss cikk szövegét kinyerni. Az M4 Sport lekérése 403-as hibával meghiúsult, ezért a rendszer jelzi a hozzáférési hibát. A GitHub Actions és a tényleges helyi AI-generálás az új repository első futásakor ellenőrizhető. A JavaScript szintaktikája és a Python egységtesztek ellenőrzöttek; az interaktív böngészős teszt a hiányzó helyi böngésző miatt nem futott le.
+A 2026. december 5-i próbán az Index, Telex, GS Plus, VOX és Fűzővel kifelé! címlapjáról sikerült cikkjelölteket gyűjteni és egy-egy friss cikk szövegét kinyerni. Az M4 Sport lekérése 403-as hibával meghiúsult, ezért a rendszer jelzi a hozzáférési hibát. Az első GitHub Actions futás sikeresen elkészített 12 összefoglalót. A Formula.hu elérhetőségét és F1-cikkszerkezetét a következő fejlesztés során ellenőriztük. A JavaScript szintaktikája és a Python egységtesztek ellenőrzöttek; az interaktív böngészős teszt a hiányzó helyi böngésző miatt nem futott le.

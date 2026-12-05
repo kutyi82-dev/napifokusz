@@ -33,6 +33,35 @@ class TestUpdate(unittest.TestCase):
         c={"url":url,"date":None,"title":"Test","rank":0}
         get.return_value=(b'<script type="application/ld+json">{"@type":"NewsArticle","isAccessibleForFree":false}</script>',url)
         self.assertIsNone(u.retrieve(c,s,now))
-        get.return_value=(b'<meta property="article:published_time" content="2026-12-01T10:00:00+01:00">',url)
+        get.return_value=(b'<meta property="article:published_time" content="2026-11-25T10:00:00+01:00">',url)
         self.assertIsNone(u.retrieve(c,s,now))
+
+    @patch.object(u,"summarize",return_value="Érvényes tesztkivonat.")
+    @patch.object(u,"retrieve")
+    @patch.object(u,"discover")
+    def test_five_and_backfill(self,discover,retrieve,summarize):
+        now=dt.datetime(2026,12,5,12,tzinfo=u.TZ)
+        src=u.SOURCES[2]
+        candidates=[dict(url=f"https://telex.hu/x/{i}",title=str(i),date=None,rank=i) for i in range(7)]
+        discover.return_value=(candidates,[])
+        def article(c,s,n):
+            age=48 if c["rank"]<4 else 1
+            return dict(url=c["url"],title=c["title"],published=(now-dt.timedelta(hours=age)).isoformat(),datePrecision="time",text="adat",rank=c["rank"])
+        retrieve.side_effect=article
+        result=u.collect_source(src,now,{})
+        self.assertEqual(len(result["articles"]),5)
+        self.assertEqual([a["older"] for a in result["articles"]],[False,False,False,True,True])
+    @patch.object(u,"summarize",return_value="Érvényes tesztkivonat.")
+    @patch.object(u,"retrieve")
+    @patch.object(u,"discover")
+    def test_formula_fallback(self,discover,retrieve,summarize):
+        now=dt.datetime(2026,12,5,12,tzinfo=u.TZ)
+        candidates=[dict(url=f"https://formula.hu/f1/2026/12/05/test-{i}",title=str(i),date=now,rank=i) for i in range(5)]
+        discover.side_effect=[([],["403"]),(candidates,[])]
+        retrieve.side_effect=lambda c,s,n:dict(url=c["url"],title=c["title"],published=now.isoformat(),datePrecision="time",text="adat",rank=c["rank"])
+        result=u.collect_source(u.SOURCES[0],now,{})
+        self.assertEqual(len(result["articles"]),5)
+        self.assertEqual({a["publisher"] for a in result["articles"]},{"Formula.hu"})
+        self.assertEqual({a["source"] for a in result["articles"]},{"boxutca"})
 if __name__=="__main__":unittest.main()
+
