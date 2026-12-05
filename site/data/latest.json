@@ -1,8 +1,30 @@
 {
-  "generatedAt": "2026-12-05T17:11:32+01:00",
+  "generatedAt": "2026-12-05T17:54:25+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
+    {
+      "url": "https://formula.hu/f1/2026/12/05/hamilton-ugy-erezte-pole-koroket-futott",
+      "title": "Hamilton úgy érezte, pole-köröket futott",
+      "published": "2026-12-05T17:54:27+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Isack Hadjar az Abu Dhabi Nagydíján szerezte meg a pole-pozícióját. A Red Bull franciája első pole-körjét érte el a szezonzárón. A csapat egy másik célt is elérte, mivel a McLarenek elé kvalifikáltak. Lewis Hamilton pozitívan értékelte az időmérőt, bár csak hatodik helyen zárta azt. Hamilton szerint az autóval egyensúlyt talált, amit korábban nem sikerült elérni. A hétszeres világbajnok szerint az autó most úgy érződik, mint a Mercedesnél.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/05/verstappen-egy-cel-van-a-mclarenek-elott-maradni",
+      "title": "Verstappen: Egy cél van, a McLarenek előtt maradni",
+      "published": "2026-12-05T17:14:22+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Max Verstappen az Abu Dhabi Nagydíj után elégedetten nyilatkozott, mivel a Red Bull csapata a McLarenek előtt marad. Isack Hadjar élete első pole-ját szerezte, de Verstappen maga nem érte el a legjobb eredményt. A négyszeres világbajnok szerint a cél az volt, hogy a McLarenek előtt legyenek. A McLarenek csak az 5. és a 7. helyen végeztek, ami a Red Bull számára kedvező eredményt jelent. Verstappen szerint az egész hétvége nem érződött túl jónak, mivel az autó kanyar közepén alulkormányzott. A javítás során új problémák jelentek meg, és az autó egyensúlya még mindig nem teljes. Abu Dhabiban az utolsó szektorban az autó nem jött jól, ezért maradt le a pole-ról. Verstappen szerint a versenyre mindig javul a helyzet, de sajnálja, hogy a dolgok nem összeállnak. A vasárnap után bizakodóan fogalmazta meg, hogy a McLarenek előtt kell maradniuk, és több pontot kell szerezniük, mint ők.",
+      "older": false
+    },
     {
       "url": "https://formula.hu/f1/2026/12/05/mekies-elarulta-miert-kuszkodott-verstappen-abu-dhabiban",
       "title": "Mekies elárulta, miért küszködött Verstappen Abu Dhabiban",
@@ -37,25 +59,25 @@
       "older": false
     },
     {
-      "url": "https://formula.hu/f1/2026/12/05/az-f1-es-abu-dhabi-nagydij-idomerojenek-vegeredmenye-1",
-      "title": "Az F1-es Abu Dhabi Nagydíj időmérőjének végeredménye",
-      "published": "2026-12-05T16:20:24+01:00",
+      "url": "https://index.hu/gazdasag/2026/12/05/vizhiany-valsag-vizgazdalkodas-vizmegtartas-fenntarthatosag-balaton-velencei-to-koltsegvetes/",
+      "title": "Hatalmas baj van a vízzel, az eső önmagában már nem menti meg Magyarországot",
+      "published": "2026-12-05T16:56:00+01:00",
       "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "Isack Hadjar első pole-ját szerezte az F1 2026-os Abu Dhabi Nagydíj kvalifikációján. A Red Bull csapattal kapcsolatos várakozások nem valósultak meg. McLaren és Red Bull között szabadedzési csata alakult ki. Az energiaitalosok a teljes időmérő alatt a mezőny elején voltak. Kimi Antonelli utolsó pillanatban követte Isack Hadjart. Max Verstappen a negyedik helyen végzett. A McLarenek messze elmaradtak az éltől.",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Magyarországon a vízhiány egyre gyakoribb és szélesebb körben észrevehető. A vízgazdálkodás egyre nehezebb helyzetbe kerül, amit az elmúlt években szakemberek is figyelmeztettek. A 2026-os száraz nyár sokak számára érzékelhetővé tette a vízhiányt a kertekben és a földön. A kutatások szerint a vízhiányt és a vízbiztonságot már több mint 5 millió ember gondolja problémának. A katasztrofális vízhiány érzése háromszorosára nőtt, 800 ezerből 2,4 millióra. A vízben gazdag ország véleménye egyre kevesebb, a márciusi 3,6 millió helyett augusztusban csak 2,2 millióan osztják ezt a véleményt.",
       "older": false
     },
     {
-      "url": "https://formula.hu/f1/2026/12/05/hadjare-az-f1-es-szezon-utolso-pole-ja",
-      "title": "Hadjaré az F1-es szezon utolsó pole-ja",
-      "published": "2026-12-05T16:10:00+01:00",
+      "url": "https://index.hu/gazdasag/2026/12/05/nyugdijrendszer-javaslat-kozgazdasz-reform/",
+      "title": "Elfogyhat a pénz a nyugdíjakra, radikális megoldást javasolnak a kutatók",
+      "published": "2026-12-05T14:28:00+01:00",
       "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "A 2026-os szezon utolsó időmérőjén a Red Bull pilótái értek el együttesen a leggyorsabb köröket. A McLaren és a Red Bull egyaránt erősnek tűnt a szabadedzéseken. A Q1-ben Hadjar és Verstappen csak 91 ezred választotta el egymást. A legjobb tízben a Ferrari, a Mercedes és a McLaren sorozata volt a legfontosabb. A Q2-ben Hamiltont Lando Norris, majd George Russell és Oscar Piastri váltotta az élen. A Q3-ban Hadjar az első körök után állt az élen, Russell két tizedre volt tőle. A végén a Red Bull pilótája szerezte meg az első pole-ját. A Q3-ban az utolsó próbálkozások során senki nem tudott elég gyorsan javítani. A végeredményben a Red Bull szerezte meg az első helyet.",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Az Európai Unióban a 2025-2050-es időszakban a 20–64 évesek száma 10 százalékkal csökken, a 65 éves felettiek száma pedig 31 százalékkal nő. Közép- és Kelet-Európában az aktív korú népesség átlagosan 17 százalékkal fogyhat. Néhány ország, mint Dánia vagy Svédország, hatalmas megtakarítást halmozott fel a nyugdíjra, így a dolgozók befizetéseiből kisebb arányban kell fedezni a nyugdíjakat. Az európai tőkepiacok fejlődése korlátozott, mivel kevés a hosszú távra befektethető megtakarítás, és az EU-ban 2024-ben 5 ezer milliárd euró nyugdíjvagyon volt. A kutatók három érvet hoznak fel a radikális átalakításra: fenntarthatóság, időskori szegénység és tőkepiacok fejlődése. A Bruegel-javaslat szerint az államok a GDP 25 százalékának megfelelő adósságot bocsátanának ki, amit az aktív korúak egyéni számlájukra jóváírnának.",
       "older": false
     },
     {
@@ -92,14 +114,47 @@
       "older": false
     },
     {
-      "url": "https://index.hu/kultur/2026/12/05/orosz-istvan-bukta-imre-yes-gallery-posters-market-kiallitas/",
-      "title": "A Tovarisi, konyec! után cumis poszterrel jelentkezik Orosz István – plakátparádé a Képíró utcában",
-      "published": "2026-12-05T16:57:00+01:00",
+      "url": "https://telex.hu/belfold/2026/12/05/azbesztszennyezes-ausztria-burgenland-baka-andras-alexander-van-der-bellen",
+      "title": "Több mint 250 magyar településen van azbesztet tartalmazó zúzalék a burgenlandi kőbányákból",
+      "published": "2026-12-05T17:43:43+01:00",
       "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "A Képíró utcai yes! gallery 2026. december 3-án nyitotta meg a Posters Market című kiállítást. A tárlat 28 művész plakátját mutatja be, legalább karácsonyig, de a nagy érdeklődés esetén 2027-re is tartani lehet. A kiállításban szerepel Orosz István, aki a Tovarisi, konyec! című poszterrel ismert. Weiler Péter hangsúlyozza, hogy a cumi ábrázolása szimbolizálja a megnyugvást. A plakát a kisbabák megnyugtatására is utal, mint azzal, hogy a zavart kizárják. Orosz István a magyar plakátművészet legismertebb képviselője szerint szerepel. Bukta Imre is részt vett, egy almákat ábrázoló alkotásával. A galériatulajdonos maga is kiállít. A plakátok 50x70 centis méretűek, karácthan előtt ajándékozásra alkalmasak. A kiállítás be is költöztethet a kortárs képzőművészetet az ember lakásába.",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Magyarországon 265 településen található azbesztet tartalmazó zúzalék, amely a burgenlandi kőbányákból származik. A köztársasági elnök szerint a két ország közös kötelezettsége van a probléma megoldásában. Az emberek védelmét és az egészségügyi kockázatok megelőzését az államfő alapvető érdeknek tekinti. A kártérítési igények finanszírozásának kérdése később kerül napirendre. Az elnökök bejelentették, hogy január végén közös kormányülést tartanak Budapesten. A Greenpeace interaktív térképet hozott létre, ahol a lakosok jelezhetik szennyezésre gyanakodásukat. Gajdos László és Magyar Péter jelentették ki, hogy kiemelten foglalkoznak a problémával. Az azbesztszennyezési botrányról már több alkalommal beszámoltak az elmúlt hónapokban.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/belfold/2026/12/05/szombathely-nemeny-andras-azbeszt-palyazat-kormany-magyar-peter",
+      "title": "Magyar Pétert félretájékoztatta a Vidék- és Településfejlesztési Minisztérium Szombathely polgármestere szerint",
+      "published": "2026-12-05T17:28:15+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Szombathely polgármestere azt állítja, hogy a kormány tévesen tájékoztatta Magyar Pétert az azbesztszennyezési pályázatokról. A pályázatban az önkormányzatok legfeljebb 30 százalékos önrészt vállalhattak, nem legalább. Szombathely 10 százalékot vállalt, ami szabályosan teljesül. A polgármester szerint ezért a város pályázatát nem érdemes elutasítani. A minisztérium a módosított szabályozás szerint ezt a szabályt alkalmazta. A kormány a pályázatot újra kiírhatja, de a szabályozásban szükséges a tudományos szakértők és önkormányzatok közreműködése. Az azbesztes kőzúzalék elszállítása és ártalmatlanítása több hónapig is eltarthat, és magas költséggel jár.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/belfold/2026/12/05/karacsony-ajandekozas-kutatas-21-kutatokozpont-koltsegek",
+      "title": "A legnépszerűbbnek gondolt karácsonyi ajándékokra szinte senki sem vágyik",
+      "published": "2026-12-05T17:15:11+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "A legnépszerűbb karácsonyi ajándékokra sokan nem vágyik. Kollégák szerint rossz ajándékok lehetnek büdös kozmetikumok vagy vacak italok. A kutatás szerint több mint negyedük már kapott olyan ajándékot, amire nem örült. A legtöbb ilyen ajándék új gazdára kerül, de sokan nem adták el, hanem megtartották. A fiatalok kevésbé elégedettek az ajándékokkal, mint az idősebbek. A legnehezebb ajándékot a szülőknek és a nagyszülőknek tartják, nem pedig a közeli ismerősöknek.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/sport/2026/12/05/manchester-united-szurkolok-tuntetes-edzokozpont",
+      "title": "A Manchester United szurkolói egy ideig megakadályozták, hogy a csapat busza elinduljon a délutáni meccsre, csúszott a kezdés",
+      "published": "2026-12-05T14:45:28+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "A Manchester United szurkolói szombat délután az edzőpályán gyülekezve megakadályozták a csapat busza elindulását az Old Traffordra. A meccs eredetileg 16 órakor kellett volna kezdődnie, de három óra múlva a klub közölte, hogy a kezdés csúszik, mivel előre nem látható körülmények vannak. A csapat végül megérkezett a stadionba, és hivatalosan 17:35-ös kezdést írtak ki. A manchesteri rendőrség a helyszín védelmét biztosította, és a tüntetőkkel békés kapcsolatot kívánt megteremteni. Videók mutatják, hogy a menedzsere, Pochettino, is megjelent a helyszínén, de nem sikerült hatással lennie a helyzetre. A csapat 13 mérkőzés után a 19. helyen áll a bajnokságban, csak egy győzelmet értek el, és öt döntetlennel és hét vereséggel 8 pontot értek el.",
       "older": false
     },
     {
@@ -114,47 +169,14 @@
       "older": false
     },
     {
-      "url": "https://telex.hu/kulfold/2026/12/05/vietnam-motoros-utolso-pillanat-baleset",
-      "title": "Egy másodpercen múlt az eszméletlen motoros élete a síneken, a régi barátja húzta el a száguldó vonat elől Vietnámban",
-      "published": "2026-12-05T16:39:45+01:00",
+      "url": "https://www.gsplus.hu/pcw/teszt-incomedia-website-x5-20263-ez-jobb-mint-a-vibekodolas-391217.html",
+      "title": "TESZT: Incomedia WebSite X5 2026.3 – ez jobb, mint a vibekódolás",
+      "published": "2026-12-05T17:30:00+01:00",
       "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Vietnámban egy motoros eszméletlenül feküdt a síneken, miközben egy személyvonat átrobogott a kereszteződésen. Egy másik motoros, Than Nhon, húzta el a férfit a sínekről az utolsó másodpercben. A férfinak a szemébe tűzött a nap, utána csak emlékszik az ütközésre és a vérrel teli fejére. A testi sérüléseit a fejvágás és a lábbedagadás jelenti, az állapota stabil maradt. Nhon azt mondja, nem félt az esetben, csak utána látta be a veszélyt, amikor visszanézett a videóra. A két férfi egész életükben ismerték egymást, gyerekként játszott, felnőttkorban is egymás mellett dolgozott.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/sport/2026/12/05/forma-1-f1-abu-dzabi-nagydij-idomero-1",
-      "title": "Hadjar megszerezte élete első pole pozícióját az F1-szezon utolsó időmérőjén",
-      "published": "2026-12-05T16:22:16+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Hadjar első pole pozícióját az F1 szezon utolsó időmérőjén szerezte meg. A Red Bull csapata dominált az első szakaszban, ahol Hadjar a leggyorsabb időt futotta. Verstappen 91 ezredmásodperccel maradt el Hadjar mögött, George Russell pedig már 4 századdal lemaradt. A McLaren csapata az időmérőben nem indult jól, Piastri a 6., Norris pedig a 9. helyen végzett. A második szakasz félbeszakadt, mivel Bortoleto alatt megállt az Audi a pályán. A harmadik szakaszban Hadjar erős köröket futott, ezzel megszerezte a pole pozícióját. Az utolsó pillanatban Kimi Antonelli erős kört rakott össze, és behúzta Russell előtt a második helyet.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/eletmod/2026/12/05/ai-chatgpt-kamasz-bizalmas-gyerek",
-      "title": "Amikor az MI lesz a gyerek bizalmasa",
-      "published": "2026-12-05T15:18:23+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "A gyerekek egyre gyakrabban használják a mesterséges intelligenciát személyes kérdésekre. Sok kamasz számos érzelmi vagy életkori problémát is megoszt a csetbottal. A beszélgetésekben gyakran felmerülnek olyan témák, amelyeket korábban csak családi vagy barátos környezetben beszéltek volna meg. A gép nem ítélkezik, ezért a gyerekek kevésbé féltékenyek, amikor elmondják, amit érzésekben érzékelnek. A válaszok személyes hangon történnek, ami segít abban, hogy a gyerek érezze, valaki figyel rá. A gyerekek többnyire azonnal elérhető segítséget kérnek, amikor érzések vagy gondok felmerülnek.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/sport/2026/12/05/manchester-united-szurkolok-tuntetes-edzokozpont",
-      "title": "A Manchester United szurkolói megakadályozták, hogy a csapat busza elinduljon a délutáni meccsre, csúszik a kezdés",
-      "published": "2026-12-05T14:45:28+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "A Manchester United szurkolói szombat délután az edzőpályán gyülekezve megakadályozták a csapat busza elindulását az Old Traffordra. A meccs eredetileg 16 órakor kellett volna kezdődnie, de három óra múlva a klub közölte, hogy a kezdés csúszik, mivel előre nem látható körülmények vannak. A csapat végül megérkezett a stadionba, és hivatalosan 17:35-ös kezdést írtak ki. A manchesteri rendőrség a helyszín védelmét biztosította, és a tüntetőkkel békés kapcsolatot kívánt megteremteni. Videók mutatják, hogy a menedzsere, Pochettino, is megjelent a helyszínén, de nem sikerült hatással lennie a helyzetre. A csapat 13 mérkőzés után a 19. helyen áll a bajnokságban, csak egy győzelmet értek el, és öt döntetlennel és hét vereséggel 8 pontot értek el.",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Az Incomedia WebSite X5 2026.3 verziója egy laikusok számára is elérhető, modern weboldalalkotó szoftver. A szoftver több mint 2 millió felhasználóval rendelkezik és különleges európai megoldásként szerepel a webes jelenlét megteremtésében. A program egy varázslóval segít megalkotni egyedi, tetszetős weboldalt, amelyet bármilyen szinten is tudsz átalakítani. A 2026.3-es verzióban a lokálisan futó AI modul a MagicSite néven érhető el, amely segít a weboldal kialakításában, de az eredmények nem garantáltan tökéletesek. A készült oldalakat offline módon kezelheted, így az adatok védve maradnak a felhasználó számára.",
       "older": false
     },
     {
@@ -191,25 +213,14 @@
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/cw/digitalis-szuverenitassal-segiti-a-vallalati-ai-bevezeteset-a-cloudera-391628.html",
-      "title": "Digitális szuverenitással segíti a vállalati AI bevezetését a Cloudera",
-      "published": "2026-12-05T15:10:19+01:00",
+      "url": "https://www.gsplus.hu/gs/the-game-awards-2026-the-witcher-4-fromsoftware-ghostlights-gta-6-grand-theft-auto-vi-391622.html",
+      "title": "A The Witcher 4, a FromSoftware titkos játéka és a GTA 6 tarolása – erre számítunk a The Game Awards 2026-on",
+      "published": "2026-12-05T07:28:00+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A Cloudera egy új digitális szuverenitási megoldást hozott, amely a vállalatok adat- és AI-használatát támogatja. A megoldás a hibrid és privát környezetekben is működik, különösen szuverén felhőkben és hálózattól elszigetelt infrastruktúrákban. A vállalatok 72 százaléka szerint jelenlegi adatarchitektúrájukat jelentősen át kell alakítani az AI követelmények teljesítéséhez. A hagyományos infrastruktúra nem alkalmas az AI teljes életciklusának biztosítására, ezért a vállalatok tömegesen átmennek hibrid környezetekre. A Cloudera for Digital Sovereignty egy egységes, zero-trust irányítással és házirendekkel rendelkező rendszer, amely a szervezetek adat- és AI-ügyeit egységesen vezeti. A Maui kezelőfelülettel a felhasználók természetes nyelven utasítanak az AI ügynökökkel, és a folyamatokat az adatmérnököktől az üzleti elemzőkig egyszerűen vezetik.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/gstv/retteghet-a-gta-6-jon-varga-iren-itt-az-uj-gs-hype-391631.html",
-      "title": "Retteghet a GTA 6, jön Varga Irén - Itt az új GS Hype!",
-      "published": "2026-12-05T08:00:22+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Varga Irén perelni kívánja a Take-Two-t, mert a GTA 6-ban engedély nélkül szerepel. A játék frissítése helyreállítja az időjárást és megszünteti az FPS glitch-t. A The Elder Scrolls 6 fejlesztése folyamatban van, Bethesda munkatársai mindennap játszanak vele. Steam megszüntette a jövő februári Next Festet, mert az AI szemét miatt. Az új Star Wars-film előzetese készül. Sir Michael Caine halála fájdalmas esemény volt.",
+      "summary": "A The Game Awards 2026 december 11-én kerül megrendezésre, amikor a játékok legnagyobb fejlesztői és kiadói előzeteseket mutatnak be. A The Witcher 4 ismét felbukkan a műsorban, ahol Ciri ébrezését ábrázoló animáció segíti a szereplők érzelmi kapcsolatának megértését. A CD Projekt RED valószínűleg a játékmenet részleteit bemutatja, de konkrét megjelenési dátumot nem ad meg. A Nexon bemutatja a NAKWON: LAST PARADISE-t, amely egy posztapokaliptikus Szöulban történő játékot ígér. A FromSoftware egy új, egyjátékos játékát, a Ghostlights címűt, pletykaként említi, amely a Soulslike műfajra jellemző elemeket tartalmazna. A rendezvényen élőben bemutatnak egy új technológiát, a Soul-t, amelyet értesülések szerint az AI vagy Ken Levine új játékának valamelyik megoldására lehet hivatkozni. A Spyro: A Realm Reborn is szerepelhet a bemutatások között, ami a Microsoft számára fontos újabb franchise-ai újjáélesztését jelenti.",
       "older": false
     },
     {
@@ -338,9 +349,9 @@
       "name": "Index",
       "category": "Közélet",
       "home": "https://index.hu/",
-      "count": 4,
+      "count": 5,
       "status": "ok",
-      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+      "detail": ""
     },
     {
       "id": "telex",
