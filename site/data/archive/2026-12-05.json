@@ -1,102 +1,326 @@
 {
-  "generatedAt": "2026-12-05T16:24:06.394218+01:00",
+  "generatedAt": "2026-12-05T17:11:32+01:00",
   "windowHours": 24,
+  "backfillHours": 168,
   "articles": [
     {
-      "url": "https://index.hu/kulfold/2026/12/05/szarov-oroszorszag-robbanas-nuklearis-intezet/",
-      "title": "Kiderült, mi okozta a robbanást az orosz nukleáris kutatóintézetben",
-      "published": "2026-12-05T06:29:00+01:00",
+      "url": "https://formula.hu/f1/2026/12/05/mekies-elarulta-miert-kuszkodott-verstappen-abu-dhabiban",
+      "title": "Mekies elárulta, miért küszködött Verstappen Abu Dhabiban",
+      "published": "2026-12-05T17:00:11+01:00",
       "datePrecision": "time",
-      "source": "index",
-      "summary": "Szarovban egy orosz nukleáris kutatóintézetben történt baleset, amelynek okára egy lőportöltet önmagától felrobbantása vezet. A robbanás egy hagyományos lőszerek gyártásával foglalkozó üzemben történt, és a vállalat kísérleti összeszerelő részlegében. A baleset következtében öt munkatárs életét vesztette, de a lakosság és a környezet nem volt veszélyeztetve. A kutatóintézet állítja, hogy a baleset nem ismétlődik, és az üzemei rendes üzemmódban működnek. A Roszatom vezérigazgatója és szakértői reggel a helyszínre érkeztek, és folyik a kár felmérése."
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Hadjar mindhárom szakaszt az élen zárta és fejlődése már az előző versenyeken is látható volt. A Red Bull csapatfőnöke hangsúlyozta, hogy a csapat több műszaki és megbízhatósági problémával szembesült az előző versenyeken. A csapat szerint Hadjar tempója egyre jobb, bár az eredmények nem mindig tükrözték ezt. Abu Dhabiban Hadjar nemcsak a Q3-ban, hanem a Q1- és Q2-ben is az első helyen teljesített. A csapatfőnöke kifejezte, hogy a másik Red Bull autó nem érhetett el Hadjaréhoz hasonló teljesítményt. Verstappen autójának egyensúlyának megtalálása nehézséget okozott, de a csapat nem gondolja, hogy ez kizárja őt a vasárnapi versenyből.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/05/russell-tul-izgatott-voltam-es-elfekeztem",
+      "title": "Russell: Túl izgatott voltam, és elfékeztem",
+      "published": "2026-12-05T16:49:51+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Tegnap és ma reggel a Red Bull – McLaren csatában az energiaitalosokon kívül a Mercedes és a Ferrari emelkedett ki. Az Ezüst Nyilak zártak a legközelebb az Isack Hadjarhoz, Kimi Antonelli pedig második lett. George Russell harmadik helyen végzett a rajtelsők között. Russell szerint saját hibája az, hogy nem az övé lett a pole. A csapat szerint az elmúlt napokban elképesztő munkát végeztek, és megfordították a helyzetet. Russell úgy véli, hogy a riválisok formáját látva mindenképpen elégedettnek kell lenniük. A Red Bull és a Ferrari nagyot lépett előre, és a holnap eredménye még meg nem dől.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/05/antonelli-elegedett-de-tobbre-vagyik",
+      "title": "Antonelli elégedett, de többre vágyik",
+      "published": "2026-12-05T16:36:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Antonelli elégedett volt a második helyen elért eredményével. A pole-pozíciót Hadjar nyerte, ő azonban nem maradhatott az első helyen. Antonelli megemlítette, hogy a hétvégén sokat próbáltak a gépen. A második helyet elégedetten fogalmazta meg, de holnap többet szeretne elérni. A harmadik edzés és a kvalifikáció között jelentősen eltérő a hőmérséklet. A gumi tapadása jobb volt az edzésnél. A pálya idővel javult, így az időmérő folyamatosan hosszabbított. Az ilyen időmérők mindig izgalmasak.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/05/az-f1-es-abu-dhabi-nagydij-idomerojenek-vegeredmenye-1",
+      "title": "Az F1-es Abu Dhabi Nagydíj időmérőjének végeredménye",
+      "published": "2026-12-05T16:20:24+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Isack Hadjar első pole-ját szerezte az F1 2026-os Abu Dhabi Nagydíj kvalifikációján. A Red Bull csapattal kapcsolatos várakozások nem valósultak meg. McLaren és Red Bull között szabadedzési csata alakult ki. Az energiaitalosok a teljes időmérő alatt a mezőny elején voltak. Kimi Antonelli utolsó pillanatban követte Isack Hadjart. Max Verstappen a negyedik helyen végzett. A McLarenek messze elmaradtak az éltől.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/05/hadjare-az-f1-es-szezon-utolso-pole-ja",
+      "title": "Hadjaré az F1-es szezon utolsó pole-ja",
+      "published": "2026-12-05T16:10:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "A 2026-os szezon utolsó időmérőjén a Red Bull pilótái értek el együttesen a leggyorsabb köröket. A McLaren és a Red Bull egyaránt erősnek tűnt a szabadedzéseken. A Q1-ben Hadjar és Verstappen csak 91 ezred választotta el egymást. A legjobb tízben a Ferrari, a Mercedes és a McLaren sorozata volt a legfontosabb. A Q2-ben Hamiltont Lando Norris, majd George Russell és Oscar Piastri váltotta az élen. A Q3-ban Hadjar az első körök után állt az élen, Russell két tizedre volt tőle. A végén a Red Bull pilótája szerezte meg az első pole-ját. A Q3-ban az utolsó próbálkozások során senki nem tudott elég gyorsan javítani. A végeredményben a Red Bull szerezte meg az első helyet.",
+      "older": false
     },
     {
       "url": "https://index.hu/belfold/2026/12/05/ujraelesztes-kamionsofor-kislany-lazgorcs-81-es-fout/",
       "title": "„Nem vagyok hős” – mondta a kamionsofőr, aki megmentette egy kislány életét a 81-es úton",
       "published": "2026-12-05T13:20:00+01:00",
       "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Mia és édesanyja november 28-án hajnalban indultak el otthonról, mert a kislány rosszul lett. Az 81-es úton az autó defektet kapott és mozgásképtelenné vált. A gyermek állapota tovább romlott, majd összeesett és elvesztette az eszméletét. Ekkor egy kamionsofőr érkezett a helyszínre és megkezdte a kislány újraélesztését. A sofőr a mentők megérkezéséig a családdal maradt és folyamatosan kapcsolatban volt a diszpécserrel. A kislány édesanyja levélben köszönte meg a fuvarozó cégnek, amelynek emblémáját a tartálykocsin látta. A sofőr nevét akkor még nem ismerték, ezért a vállalat vezetősége kérte, hogy juttassák el a háláját az alkalmazotthoz."
+      "summary": "Mia és édesanyja november 28-án hajnalban indultak el otthonról, mert a kislány rosszul lett. Az 81-es úton az autó defektet kapott és mozgásképtelenné vált. A gyermek állapota tovább romlott, majd összeesett és elvesztette az eszméletét. Ekkor egy kamionsofőr érkezett a helyszínre és megkezdte a kislány újraélesztését. A sofőr a mentők megérkezéséig a családdal maradt és folyamatosan kapcsolatban volt a diszpécserrel. A kislány édesanyja levélben köszönte meg a fuvarozó cégnek, amelynek emblémáját a tartálykocsin látta. A sofőr nevét akkor még nem ismerték, ezért a vállalat vezetősége kérte, hogy juttassák el a háláját az alkalmazotthoz.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/sport/futball/2026/12/05/szoboszlai-dominik-kerkez-milos-liverpool-chelsea-premier-league-rangado/",
+      "title": "A Chelsea kiütötte a Liverpooolt, a nyári sztárigazolás lett a negatív hős",
+      "published": "2026-12-05T15:27:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "A Chelsea kiütötte a Liverpoolt az idegenbeli mérkőzésen. A játék első felében a két csapat között nem volt jelentős előny, de a második félidőben a Chelsea dominált. A VAR vizsgálta a Wirtz elleni lövését és a Kerkez kézzel való érintkezését, mindkét esetben a minimálisnak ítélte. A 17. percben Pedro Neto szögletét Caicedo végzett el, ezzel a csapat első gólját szerezte. A 29. percben Szoboszlai szabadrúgását a Liverpool kapusa elvégzette, a lövés a sorfalról pattant el. A 82. percben Emegha betalált, a gól után Palmer szabadrúgását a kapus szájába vágta. A végeredmény 3–0 volt, a csapatok között a Chelsea nyert.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/belfold/2026/12/05/ruszin-szendi-romulusz-csad-misszio-szalay-bobrovniczky-kristof-magyar-peter/",
+      "title": "Új megvilágításba került a csádi vita, Ruszin-Szendi Romulusz két éve még a tapasztalat megszerzéséről beszélt",
+      "published": "2026-12-05T16:16:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "A csádi katonai misszió irányításával kapcsolatos vitában Ruszin-Szendi Romulusz és Szalay-Bobrovniczky Kristóf között komoly ellentések jelentek meg. A volt honvédelmi miniszter szerint a misszió vezetője volt Ruszin-Szendi Romulusz, aki az Afrika-misszió kezdeményezésére hivatkozott. A kormányfő bejelentette, hogy a nemzetbiztonsági információkat nem használják belpolitikai célokra, és a parlament bizottság elé kerülhetnek az Alkotmányvédelmi Hivatal jelentései. Magyar Péter azt állítja, hogy Orbán Gáspár nem rendelkezett a szükséges tapasztalattal és végzettséggel a misszió irányításához. A kormányfő szerint a projekt vezetői nem ismerték fel a túlhatalmat, ami erőforrásokat kockáztatott és pazarolt el. Ruszin-Szendi Romulusz cáfolta, hogy ő vezette volna a missziót, és kérdezte, hogyan lehetett, hogy egy százados irodában dolgozott és parancsot adott főtiszteknek.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/kultur/2026/12/05/orosz-istvan-bukta-imre-yes-gallery-posters-market-kiallitas/",
+      "title": "A Tovarisi, konyec! után cumis poszterrel jelentkezik Orosz István – plakátparádé a Képíró utcában",
+      "published": "2026-12-05T16:57:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "A Képíró utcai yes! gallery 2026. december 3-án nyitotta meg a Posters Market című kiállítást. A tárlat 28 művész plakátját mutatja be, legalább karácsonyig, de a nagy érdeklődés esetén 2027-re is tartani lehet. A kiállításban szerepel Orosz István, aki a Tovarisi, konyec! című poszterrel ismert. Weiler Péter hangsúlyozza, hogy a cumi ábrázolása szimbolizálja a megnyugvást. A plakát a kisbabák megnyugtatására is utal, mint azzal, hogy a zavart kizárják. Orosz István a magyar plakátművészet legismertebb képviselője szerint szerepel. Bukta Imre is részt vett, egy almákat ábrázoló alkotásával. A galériatulajdonos maga is kiállít. A plakátok 50x70 centis méretűek, karácthan előtt ajándékozásra alkalmasak. A kiállítás be is költöztethet a kortárs képzőművészetet az ember lakásába.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/g7/penz/2026/12/05/forint-euro-arfolyam-alapkamat-mnb-eurocsatlakozas-cib",
+      "title": "Nem kell félni jelentős forintgyengüléstől, de a kamatcsökkentési mozgástér eltűnt",
+      "published": "2026-12-05T17:06:51+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "A forint jelentős gyengülésére nincs indok, bár rövid távú ingadozások fennállnak. Az euró/forint keresztárfolyam 2026-ban 360–365 közötti sávban hullámzott, majd november után felfele mozgott. A választás után az új kormány és az MNB együttes hatása segített a forint stabilizációjában. A globális kockázati hangulat romlása és a dollár erősödése nyomás alá hozták a forintot, de a piac nem értékelte le a kockázati megítélést. Az MNB novemberi ülésén nem csökkentette a kamatot, de engedékeny kommunikációt használt, ami a kamatcsökkentési várakozásokat csökkentette. A forint árfolyamának stabilitása a kormány és az MNB együttes elköteleződése alapján történik, a hosszú távú leértékelődési trend nem újraindul.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/kulfold/2026/12/05/vietnam-motoros-utolso-pillanat-baleset",
+      "title": "Egy másodpercen múlt az eszméletlen motoros élete a síneken, a régi barátja húzta el a száguldó vonat elől Vietnámban",
+      "published": "2026-12-05T16:39:45+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Vietnámban egy motoros eszméletlenül feküdt a síneken, miközben egy személyvonat átrobogott a kereszteződésen. Egy másik motoros, Than Nhon, húzta el a férfit a sínekről az utolsó másodpercben. A férfinak a szemébe tűzött a nap, utána csak emlékszik az ütközésre és a vérrel teli fejére. A testi sérüléseit a fejvágás és a lábbedagadás jelenti, az állapota stabil maradt. Nhon azt mondja, nem félt az esetben, csak utána látta be a veszélyt, amikor visszanézett a videóra. A két férfi egész életükben ismerték egymást, gyerekként játszott, felnőttkorban is egymás mellett dolgozott.",
+      "older": false
     },
     {
       "url": "https://telex.hu/sport/2026/12/05/forma-1-f1-abu-dzabi-nagydij-idomero-1",
       "title": "Hadjar megszerezte élete első pole pozícióját az F1-szezon utolsó időmérőjén",
       "published": "2026-12-05T16:22:16+01:00",
       "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Hadjar első pole pozícióját az F1 szezon utolsó időmérőjén szerezte meg. A Red Bull csapata dominált az első szakaszban, ahol Hadjar a leggyorsabb időt futotta. Verstappen 91 ezredmásodperccel maradt el Hadjar mögött, George Russell pedig már 4 századdal lemaradt. A McLaren csapata az időmérőben nem indult jól, Piastri a 6., Norris pedig a 9. helyen végzett. A második szakasz félbeszakadt, mivel Bortoleto alatt megállt az Audi a pályán. A harmadik szakaszban Hadjar erős köröket futott, ezzel megszerezte a pole pozícióját. Az utolsó pillanatban Kimi Antonelli erős kört rakott össze, és behúzta Russell előtt a második helyet."
+      "summary": "Hadjar első pole pozícióját az F1 szezon utolsó időmérőjén szerezte meg. A Red Bull csapata dominált az első szakaszban, ahol Hadjar a leggyorsabb időt futotta. Verstappen 91 ezredmásodperccel maradt el Hadjar mögött, George Russell pedig már 4 századdal lemaradt. A McLaren csapata az időmérőben nem indult jól, Piastri a 6., Norris pedig a 9. helyen végzett. A második szakasz félbeszakadt, mivel Bortoleto alatt megállt az Audi a pályán. A harmadik szakaszban Hadjar erős köröket futott, ezzel megszerezte a pole pozícióját. Az utolsó pillanatban Kimi Antonelli erős kört rakott össze, és behúzta Russell előtt a második helyet.",
+      "older": false
     },
     {
-      "url": "https://telex.hu/kulfold/2026/12/05/nagy-britannia-mi6-oroszorszag-veszely-eszkalacio-doha-katar",
-      "title": "Szabotázsakciókkal, merényletekkel és kibertámadásokkal vádolja Oroszországot az MI6 vezetője",
-      "published": "2026-12-05T15:53:17+01:00",
+      "url": "https://telex.hu/eletmod/2026/12/05/ai-chatgpt-kamasz-bizalmas-gyerek",
+      "title": "Amikor az MI lesz a gyerek bizalmasa",
+      "published": "2026-12-05T15:18:23+01:00",
       "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Oroszország szabotázsakciókkal, merényletekkel és kibertámadásokkal vádolja az MI6 vezetője. A brit titkosszolgálati szerv igazgatója kijelenti, hogy ezekkel akarják elriasztani a Nyugatot az Ukrajna támogatásától. A vezető szerint a kibertámadások és dezinformációk kiterjesztése mesterséges intelligenciával történik. A következő időszakban a világ számára széles körű, összetett kibertámadásokat várhatunk. Oroszország nem sikerült befolyásolnia Moldovában, Örményországban vagy Szerbiában folyó választásokat, illetve a Montenegró uniós csatlakozását. Az MI6 vezetője hangsúlyozza, hogy Oroszország nemcsak a háborúban, hanem a világ más területein is káros hatásokat okoz."
+      "summary": "A gyerekek egyre gyakrabban használják a mesterséges intelligenciát személyes kérdésekre. Sok kamasz számos érzelmi vagy életkori problémát is megoszt a csetbottal. A beszélgetésekben gyakran felmerülnek olyan témák, amelyeket korábban csak családi vagy barátos környezetben beszéltek volna meg. A gép nem ítélkezik, ezért a gyerekek kevésbé féltékenyek, amikor elmondják, amit érzésekben érzékelnek. A válaszok személyes hangon történnek, ami segít abban, hogy a gyerek érezze, valaki figyel rá. A gyerekek többnyire azonnal elérhető segítséget kérnek, amikor érzések vagy gondok felmerülnek.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/sport/2026/12/05/manchester-united-szurkolok-tuntetes-edzokozpont",
+      "title": "A Manchester United szurkolói megakadályozták, hogy a csapat busza elinduljon a délutáni meccsre, csúszik a kezdés",
+      "published": "2026-12-05T14:45:28+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "A Manchester United szurkolói szombat délután az edzőpályán gyülekezve megakadályozták a csapat busza elindulását az Old Traffordra. A meccs eredetileg 16 órakor kellett volna kezdődnie, de három óra múlva a klub közölte, hogy a kezdés csúszik, mivel előre nem látható körülmények vannak. A csapat végül megérkezett a stadionba, és hivatalosan 17:35-ös kezdést írtak ki. A manchesteri rendőrség a helyszín védelmét biztosította, és a tüntetőkkel békés kapcsolatot kívánt megteremteni. Videók mutatják, hogy a menedzsere, Pochettino, is megjelent a helyszínén, de nem sikerült hatással lennie a helyzetre. A csapat 13 mérkőzés után a 19. helyen áll a bajnokságban, csak egy győzelmet értek el, és öt döntetlennel és hét vereséggel 8 pontot értek el.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/pcw/trust-gxt-835-azor-teljes-meretu-billentyuzet-kulon-jatekmoddal-391290.html",
+      "title": "Most ingyen kapsz egy Trust GXT 835 Azor billentyűzetet a GS Max előfizetésed mellé",
+      "published": "2026-12-05T17:01:00+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Trust Azor GXT 835 Illuminated Gaming billentyűzet kínálja a napközbi táblázatokkal való munkát és esti játszás közötti átmenetet. Full-size kialakítású, így a számbillentyűk a kevésbé mókás feladatokhoz is használhatók. A billentyűzet egy GAMERMÓD funkciót kínál, amely letiltja a Windows gombot és nyolc egyidejű leütést is feldolgozhat. A világítás több színből és három üzemmódból választható, valamint a fényerejét beállítható. Tizenkét multimédiás funkcióval lehet közvetlenül lejátszani alkalmazásokat, nincs szükség átutalásra. A billentyűzet a 17 990 forintos Trust Azor GS Max Prémium csomagban érhető el az előfizetés mellett. A csomag tartalmazza a digitális magazin elérését, a prémium tartalmakat és a billentyűzeti kiszállítást. Az előfizetői akcióban több csomag közül választható.",
+      "older": false
     },
     {
       "url": "https://www.gsplus.hu/puli/magyar-spotify-toplista-hungary-top-10-kkevin-vini-hot-topicc-carson-coma-bohocauto-cia-marics-peti-desh-young-fly-391621.html",
       "title": "Magyar Spotify toplista: KKevin és VINI dalát közel egymilliószor hallgatták meg, Desh és Young Fly lecsúszott a dobogóról",
       "published": "2026-12-05T16:20:12+01:00",
       "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "KKevin és VINI dalának 935 812 lejátszása volt a héten, ami a toplistán első helyre emelte. ByeAlex és Spacc dala 353 553 lejátszást ért el a második helyen. Marics Peti, DZSINDZSER és KKevin közös dala 351 205 lejátszást produkált. Desh és Young Fly dalának 333 245 lejátszása volt, még mindig figyelemre méltó. T.Danny új dala a Padka 306 981 lejátszást hozott, és az ötödik helyre emelte. A Flower In A Hurricane dalának lejátszása 218 615-re csökkent, és a tizenharmadik helyre zuhant. A Spotify Hungary Top 10 első öt helyén főként KKevin és VINI, valamint más duók számok szerepelnek. A top 10 első részében a legtöbb lejátszás a KKevin és VINI számaiban jelent meg. A top 10 végén a lejátszások száma gyorsan csökken."
+      "summary": "KKevin és VINI dalának 935 812 lejátszása volt a héten, ami a toplistán első helyre emelte. ByeAlex és Spacc dala 353 553 lejátszást ért el a második helyen. Marics Peti, DZSINDZSER és KKevin közös dala 351 205 lejátszást produkált. Desh és Young Fly dalának 333 245 lejátszása volt, még mindig figyelemre méltó. T.Danny új dala a Padka 306 981 lejátszást hozott, és az ötödik helyre emelte. A Flower In A Hurricane dalának lejátszása 218 615-re csökkent, és a tizenharmadik helyre zuhant. A Spotify Hungary Top 10 első öt helyén főként KKevin és VINI, valamint más duók számok szerepelnek. A top 10 első részében a legtöbb lejátszás a KKevin és VINI számaiban jelent meg. A top 10 végén a lejátszások száma gyorsan csökken.",
+      "older": false
     },
     {
       "url": "https://www.gsplus.hu/masvilag/senki-sem-ismert-fel-sebastian-stan-meselt-egy-kicsit-a-batman-2ben-viselt-maszkjarol-amivel-lehet-hogy-lelotte-kit-alakit-a-filmben-391649.html",
       "title": "\"Senki sem ismert fel\" - Sebastian Stan mesélt egy kicsit a Batman 2-ben viselt maszkjáról, amivel lehet, hogy lelőtte kit alakít a filmben",
       "published": "2026-12-05T15:47:03+01:00",
       "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Sebastian Stan Pittsburgh egyik negyedén sétált a The Batman: Part II-ben szereplő maszkjában. A maszkot Mike Marino mester készítette, aki korábban munkát végezett Colin Farrell és Robert Pattinson színészeivel is. A maszk kamera előtt való hatását az utcán próbálták ki, de senki sem ismerte fel a színészt. Marino munkájában korábban felbukkant a Victor Zsasz karakterének egyik jelzése, amit Heidi Klum halloweeni jelmeze alatt is látható. A maszk szája körüli sérülése a Kétarcot idézi, ami a Harvey Dent szerepét sokáig Stannak tulajdonították. Egy francia interjúban egyenesen hivatkozták Stan szavára, de a lap később törölte ezt a mondatot. A Polygon szerint a színész beszámolója támogatja a Zsasz-elméletet."
+      "summary": "Sebastian Stan Pittsburgh egyik negyedén sétált a The Batman: Part II-ben szereplő maszkjában. A maszkot Mike Marino mester készítette, aki korábban munkát végezett Colin Farrell és Robert Pattinson színészeivel is. A maszk kamera előtt való hatását az utcán próbálták ki, de senki sem ismerte fel a színészt. Marino munkájában korábban felbukkant a Victor Zsasz karakterének egyik jelzése, amit Heidi Klum halloweeni jelmeze alatt is látható. A maszk szája körüli sérülése a Kétarcot idézi, ami a Harvey Dent szerepét sokáig Stannak tulajdonították. Egy francia interjúban egyenesen hivatkozták Stan szavára, de a lap később törölte ezt a mondatot. A Polygon szerint a színész beszámolója támogatja a Zsasz-elméletet.",
+      "older": false
     },
     {
       "url": "https://www.gsplus.hu/cw/digitalis-szuverenitassal-segiti-a-vallalati-ai-bevezeteset-a-cloudera-391628.html",
       "title": "Digitális szuverenitással segíti a vállalati AI bevezetését a Cloudera",
       "published": "2026-12-05T15:10:19+01:00",
       "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A Cloudera egy új digitális szuverenitási megoldást hozott, amely a vállalatok adat- és AI-használatát támogatja. A megoldás a hibrid és privát környezetekben is működik, különösen szuverén felhőkben és hálózattól elszigetelt infrastruktúrákban. A vállalatok 72 százaléka szerint jelenlegi adatarchitektúrájukat jelentősen át kell alakítani az AI követelmények teljesítéséhez. A hagyományos infrastruktúra nem alkalmas az AI teljes életciklusának biztosítására, ezért a vállalatok tömegesen átmennek hibrid környezetekre. A Cloudera for Digital Sovereignty egy egységes, zero-trust irányítással és házirendekkel rendelkező rendszer, amely a szervezetek adat- és AI-ügyeit egységesen vezeti. A Maui kezelőfelülettel a felhasználók természetes nyelven utasítanak az AI ügynökökkel, és a folyamatokat az adatmérnököktől az üzleti elemzőkig egyszerűen vezetik."
+      "summary": "A Cloudera egy új digitális szuverenitási megoldást hozott, amely a vállalatok adat- és AI-használatát támogatja. A megoldás a hibrid és privát környezetekben is működik, különösen szuverén felhőkben és hálózattól elszigetelt infrastruktúrákban. A vállalatok 72 százaléka szerint jelenlegi adatarchitektúrájukat jelentősen át kell alakítani az AI követelmények teljesítéséhez. A hagyományos infrastruktúra nem alkalmas az AI teljes életciklusának biztosítására, ezért a vállalatok tömegesen átmennek hibrid környezetekre. A Cloudera for Digital Sovereignty egy egységes, zero-trust irányítással és házirendekkel rendelkező rendszer, amely a szervezetek adat- és AI-ügyeit egységesen vezeti. A Maui kezelőfelülettel a felhasználók természetes nyelven utasítanak az AI ügynökökkel, és a folyamatokat az adatmérnököktől az üzleti elemzőkig egyszerűen vezetik.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gstv/retteghet-a-gta-6-jon-varga-iren-itt-az-uj-gs-hype-391631.html",
+      "title": "Retteghet a GTA 6, jön Varga Irén - Itt az új GS Hype!",
+      "published": "2026-12-05T08:00:22+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Varga Irén perelni kívánja a Take-Two-t, mert a GTA 6-ban engedély nélkül szerepel. A játék frissítése helyreállítja az időjárást és megszünteti az FPS glitch-t. A The Elder Scrolls 6 fejlesztése folyamatban van, Bethesda munkatársai mindennap játszanak vele. Steam megszüntette a jövő februári Next Festet, mert az AI szemét miatt. Az új Star Wars-film előzetese készül. Sir Michael Caine halála fájdalmas esemény volt.",
+      "older": false
     },
     {
       "url": "https://vox.hu/mar-keresik-a-star-wars-x-resz-foszereploit-ok-a-jeloltek/",
       "title": "Már keresik a Star Wars X. rész főszereplőit: ők a jelöltek - VOX.hu",
       "published": "2026-12-05T09:48:23+01:00",
       "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
       "source": "vox",
-      "summary": "A Lucasfilm San Francisco közelében tartott próbafelvételekkel kezdte el a Star Wars X. rész főszereplőinek keresését. A projekt egy új trilógia első része, amely a Skywalker-sagát folytatja. A válogatás két huszonéves karakterre összpontosít, egy férfi és egy női szereplő. A férfi szereplő Jace néven emlegetik a próbafelvételekben. A stúdió a brit színészek között keresi a legképszerűbb szereplőket, többnyire a feltörekvő tehetségek közül. A szereplőválogatás a 2027-es jubileumhoz illeszkedik, amikor a Star Wars Celebration Los Angelesben lesz rendezve."
+      "summary": "A Lucasfilm San Francisco közelében tartott próbafelvételekkel kezdte el a Star Wars X. rész főszereplőinek keresését. A projekt egy új trilógia első része, amely a Skywalker-sagát folytatja. A válogatás két huszonéves karakterre összpontosít, egy férfi és egy női szereplő. A férfi szereplő Jace néven emlegetik a próbafelvételekben. A stúdió a brit színészek között keresi a legképszerűbb szereplőket, többnyire a feltörekvő tehetségek közül. A szereplőválogatás a 2027-es jubileumhoz illeszkedik, amikor a Star Wars Celebration Los Angelesben lesz rendezve.",
+      "older": false
     },
     {
       "url": "https://vox.hu/kritikak/karacsonyra-megjovok-anyat-akarom/",
       "title": "Karácsonyra megjövök - Anyát akarom! - VOX.hu",
       "published": "2026-12-04T17:02:03+01:00",
       "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
       "source": "vox",
-      "summary": "Herendi Gábor új vígjátéka a nemi szerepek egyenlőtlenségeit vizsgálja, de a gondolatmenetet nem viszi végig. A film egy külföldi mű átdolgozása, amely több nyelvben is készült és folytatásokkal is rendelkezik. Divinyi Réka felelős az átírásért, és az ízvilág garantálja a magyar színvonalat, de felveti a kérdést, hogy mi szükség van az alapokra. A történet hétköznapibb alaphelyzetet választ, de szélsőségesebb humorral működik, ami gyengeségeit is okozza. A film hangsúlyozza, hogy a gyereknevelés és a háztartási munka is munka, és a férfiaknak is ki kellene venni a részüket. A film féloldalas, mert a végeredményben az anya szerepét nem érdemli meg, és a történet végén a változások is elviccelik."
+      "summary": "Herendi Gábor új vígjátéka a nemi szerepek egyenlőtlenségeit vizsgálja, de a gondolatmenetet nem viszi végig. A film egy külföldi mű átdolgozása, amely több nyelvben is készült és folytatásokkal is rendelkezik. Divinyi Réka felelős az átírásért, és az ízvilág garantálja a magyar színvonalat, de felveti a kérdést, hogy mi szükség van az alapokra. A történet hétköznapibb alaphelyzetet választ, de szélsőségesebb humorral működik, ami gyengeségeit is okozza. A film hangsúlyozza, hogy a gyereknevelés és a háztartási munka is munka, és a férfiaknak is ki kellene venni a részüket. A film féloldalas, mert a végeredményben az anya szerepét nem érdemli meg, és a történet végén a változások is elviccelik.",
+      "older": true
+    },
+    {
+      "url": "https://vox.hu/hajnoczy-soma-az-emberek-szeretnek-hinni-a-csodakban/",
+      "title": "Hajnóczy Soma: Az emberek szeretnek hinni a csodákban - VOX.hu",
+      "published": "2026-12-04T10:34:46+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Hajnóczy Soma a Hexe – A varázslat birodalma című Disney-filmben egy beszélő városi plakát hangját szinkronizálta. A szerep csak nyúlfarknyi volt, de neki a munka izgalmas volt. A bűvész szerint a gyermekkorában már szerette az animációs meséket és filmeket. A szinkronizálás számára a csoda és az illúzió a legfontosabb élmények. Az emberek szeretnek hinni a csodákban, és ezért élvezik a bűvészetet. Hajnóczy Soma szerint a közönség élményét meg tudja adni, mert a csodák ellentmondanak a józan észnek. A bűvész szerint nem tudja egyet sem kiemelni kedvenc trükkjéből. A film a Fórum Hungary forgalmazásában már a mozikban érhető el.",
+      "older": true
+    },
+    {
+      "url": "https://vox.hu/kritikak/behemoth-kolosszalis-katarzis/",
+      "title": "Behemoth! - Kolosszális katarzis - VOX.hu",
+      "published": "2026-12-03T17:08:31+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Tony Gilroy rendezésében készült film a Behemoth! című művészi dráma, amely humanizmus és érzelmek központjában áll. A főszereplő, Alex Serian, egy csellóművész, aki színészi tehetséggel rendelkezik, de érzelmi képességei nem felelnek meg a különleges életkörülményeknek. A film elején már látható, hogy a szeretet és a következmények közötti viszony komolyan érinti az életét. A főszereplő életének folyamata egyre mélyebb érzelmekbe vezeti, amelyek a közösségi normákat és a társadalmi kíváncsiságokat is érintik. A film nem hoz egy szép, boldog végét, hanem felnőtt érzelmi állapotokat mutat be, ahol az ember nem önsajnálatba esik, hanem megérzi a saját életének értékét. Pedro Pascal alakítása érzékeny és súlyos, ami a színészi teljesítményt és az alakítás súlyát is megmutatja. A film a 30. Tallinni Filmfesztiválon került bemutatásra. A nézők számára érdemes önvizsgálatot végezni, mivel a film érzelmileg hatásos és értékes élményt kínál.",
+      "older": true
+    },
+    {
+      "url": "https://vox.hu/marton-andras-tele-voltam-szorongassal-hogy-reviczky-utan-tudom-e-csinalni/",
+      "title": "Márton András: Tele voltam szorongással, hogy Reviczky után tudom-e csinálni - VOX.hu",
+      "published": "2026-12-03T08:00:00+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Márton András szinkronizálta Robert De Niro hangját a *Megfojtott virágok* filmben, amikor Reviczky Gábor egészségügyi problémái miatt nem tudta végrehajtani a szerepet. A munka első alkalommal volt De Niroval, és András szorongásban volt, hogy a Reviczky után tud-e megcsinálni. A szinkronmunka nehéz, ha az ember nem kapja el a karakter hangját, de András szerint, ha megtalálja a karakter lélekhangját, akkor könnyedén lovagolhat a fonalon. A világsztár karaktere számára Andrásnak nem teljesen az övé, de a munka élvezetes volt, és számos pozitív visszajelzést kapott. András szereti De Niro színészként és politikai életében is, és a tengerentúli életet nagyon szimpatikusnak találja, mivel az emberek ott könnyebben érintkeznek egymással. A *Menyemre ütök* film egyik amerikai filmje, amelyet András szeretett, mert igazán amerikai volt. A film már a mozikban is elérhető.",
+      "older": true
     },
     {
       "url": "https://fuzovelkifele.com/2026/12/a-konferenciadontok-college-checkdown-14/",
       "title": "A konferenciadöntők – College Checkdown #14 – Fűzővel kifelé!",
       "published": "2026-12-05T06:00:09+01:00",
       "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Vasárnap este a playoff bizottság hivatalos ranglistát adta ki. A rájátszás menetrendje teljesen meghatározott lett. Tíz konferenciadöntő még folytatódik, amelyek hatással lehetnek a végső rangsorra. A szombati P4 finálé legfontosabb párharcait elemzi a cikk. Oregon Ducks (8-4) csapat a playofftól elbúcsúzott az előző fordulóban. Az Oregon szezonja kezdetén erős volt, de a támadókoordinátor, Drew Mehringer kirúgásával jelentős csökkenés történt a támadásban. A csapat az utolsó kört megelőzően 12. helyen állt, és a Washingtontól való meccsét követően kipöckölték a rájátszásból. A csapat az Indiana elleni vereséggel érte el a kifutást. Lanning vezetőedzőnek egyre nehezebb lesz a „choker” jelzőt tisztázni, mivel a meccseken 2-5 a mérlege."
+      "summary": "Vasárnap este a playoff bizottság hivatalos ranglistát adta ki. A rájátszás menetrendje teljesen meghatározott lett. Tíz konferenciadöntő még folytatódik, amelyek hatással lehetnek a végső rangsorra. A szombati P4 finálé legfontosabb párharcait elemzi a cikk. Oregon Ducks (8-4) csapat a playofftól elbúcsúzott az előző fordulóban. Az Oregon szezonja kezdetén erős volt, de a támadókoordinátor, Drew Mehringer kirúgásával jelentős csökkenés történt a támadásban. A csapat az utolsó kört megelőzően 12. helyen állt, és a Washingtontól való meccsét követően kipöckölték a rájátszásból. A csapat az Indiana elleni vereséggel érte el a kifutást. Lanning vezetőedzőnek egyre nehezebb lesz a „choker” jelzőt tisztázni, mivel a meccseken 2-5 a mérlege.",
+      "older": false
     },
     {
       "url": "https://fuzovelkifele.com/2026/12/58-iranyito-13-het-alatt-soha-nem-latott-szamok-az-nfl-ben/",
       "title": "58 irányító 13 hét alatt: soha nem látott számok az NFL-ben – Fűzővel kifelé!",
       "published": "2026-12-05T08:47:31+01:00",
       "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Az NFL 2026-os szezonjában 58 különböző irányító kezdett mérkőzést a 13. hét végéig. Ez a szám az 1987-es sztrájkszezon kivételével a legnagyobb a történelemben. A Cardinals színeiben Kedon Slovis, a Saints csapatában pedig Spencer Rattler is felkerülhet a kezdőként pályára lépők listájára. Spencer Rattler a 57. kezdő irányító lesz a szezonban, ami 1999-es idényt követően elsőként egyenlő a legnagyobb számmal. A szám tovább nőhet, ha Michael Penix Jr. hátsérülése miatt Andy Dalton veszi át a Falconsban a helyét. Ebben az esetben már 59 különböző irányító kezdene a szezonban. A teljes idény rekordját a 2022-es szezon tartja, amikor 68 különböző irányító kezdett mérkőzést. Ez a szint már most 19 csapatnál fordul elő, hogy egynél több irányító kapjon kezdőszerepet."
+      "summary": "Az NFL 2026-os szezonjában 58 különböző irányító kezdett mérkőzést a 13. hét végéig. Ez a szám az 1987-es sztrájkszezon kivételével a legnagyobb a történelemben. A Cardinals színeiben Kedon Slovis, a Saints csapatában pedig Spencer Rattler is felkerülhet a kezdőként pályára lépők listájára. Spencer Rattler a 57. kezdő irányító lesz a szezonban, ami 1999-es idényt követően elsőként egyenlő a legnagyobb számmal. A szám tovább nőhet, ha Michael Penix Jr. hátsérülése miatt Andy Dalton veszi át a Falconsban a helyét. Ebben az esetben már 59 különböző irányító kezdene a szezonban. A teljes idény rekordját a 2022-es szezon tartja, amikor 68 különböző irányító kezdett mérkőzést. Ez a szint már most 19 csapatnál fordul elő, hogy egynél több irányító kapjon kezdőszerepet.",
+      "older": false
     },
     {
       "url": "https://fuzovelkifele.com/2026/12/vizsgalat-indul-jalen-hurts-verrogdiagnozisa-ugyeben/",
       "title": "Vizsgálat indul Jalen Hurts vérrögdiagnózisa ügyében – Fűzővel kifelé!",
       "published": "2026-12-05T08:38:52+01:00",
       "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Az NFL és az NFLPA közös vizsgálatot indított Jalen Hurts egészségügyi állapota kapcsán. Három független orvosszakértő vizsgálja a diagnózis eljárását és döntéseit. A játékosnak a mérkőzés előtt felületi vérrögje volt, de továbbra is játszott. A következő nap esti kontroll-ultrahangban a vérrög elmozdult. A további vizsgálatok mélyvénás trombózist és tüdőembóliát állapítottak meg. Hurts 28 éves, október 17-én sérültlistára került és a 2026-os idény hátralévő részét kihagyta. Az NFLPA októberben már felhívta a figyelmet az esetre, és a vizsgálat eredményeit nyilvánosságra akarja hozni."
+      "summary": "Az NFL és az NFLPA közös vizsgálatot indított Jalen Hurts egészségügyi állapota kapcsán. Három független orvosszakértő vizsgálja a diagnózis eljárását és döntéseit. A játékosnak a mérkőzés előtt felületi vérrögje volt, de továbbra is játszott. A következő nap esti kontroll-ultrahangban a vérrög elmozdult. A további vizsgálatok mélyvénás trombózist és tüdőembóliát állapítottak meg. Hurts 28 éves, október 17-én sérültlistára került és a 2026-os idény hátralévő részét kihagyta. Az NFLPA októberben már felhívta a figyelmet az esetre, és a vizsgálat eredményeit nyilvánosságra akarja hozni.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/purdy-ugyan-felepult-csaladi-okok-miatt-megis-kerdeses-a-jateka/",
+      "title": "Purdy ugyan felépült, családi okok miatt mégis kérdéses a játéka – Fűzővel kifelé!",
+      "published": "2026-12-05T08:32:05+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "Brock Purdy felépült, de családi okok miatt kérdéses, hogy játszhatna a 49ers ellen a Giants elleni mérkőzésén. Felesége hamarosan szülésre kerül, ami a játékkal való kapcsolatot érinti. A csapat irányítója pénteken nem utazott el, mivel a szülés közel van. Kyle Shanahan korábban azt mondta, hogy Purdy visszatér a kezdőcsapatba, de az új fejlemény felülírta ezt a tervet. Purdy játékos teljesítménye 2624 passzolt yard, 23 touchdown, öt interception és 71 százalékos pontossággal. Az MVP-verseny miatt fontos, hogy ne hagyjon ki mérkőzést. Ha Purdy nem jön, akkor Kurtis Rourke-nek kellene kezdenie a játékot.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/michael-penix-osszeszedett-egy-serulest-kerdeses-a-jateka/",
+      "title": "Michael Penix összeszedett egy sérülést, kérdéses a játéka – Fűzővel kifelé!",
+      "published": "2026-12-05T08:26:44+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "Michael Penix Jr. pénteki edzésén nem tett átmeneti dobást, bár a hátterén volt. A vezetőedző szerint csütörtökön teljesen részt vett az edzésen. Péntek reggel fájdalmat érzett, ezért a csapat nem erőlteti tovább a játékot. MRI-vizsgálatra küldték, amely eredménye alapján döntöttek az állapotról. Ha Penix nem tudja vállalni a játékot, akkor Andy Dalton kezdhet a mérkőzésen. Jack Strand lehet a helyettese, Daniel Jones pedig a gyakorlócsapatban van, de nem az elsődleges váltás. Penix utóbbi négy kezdőmérkőzésén egy touchdownpasszt adott, kilenc interceptiont dobott. A Falcons szezonja az elmúlt hét mérkőzéséből hatot vesztett, novemberben egyetlen győzelmet sem nyert.",
+      "older": false
     }
   ],
   "sources": [
@@ -105,8 +329,8 @@
       "name": "M4 Sport · Boxutca",
       "category": "Forma–1",
       "home": "https://m4sport.hu/boxutca/",
-      "count": 0,
-      "status": "error",
+      "count": 5,
+      "status": "ok",
       "detail": ""
     },
     {
@@ -114,25 +338,25 @@
       "name": "Index",
       "category": "Közélet",
       "home": "https://index.hu/",
-      "count": 2,
+      "count": 4,
       "status": "ok",
-      "detail": "Részleges eredmény."
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "telex",
       "name": "Telex",
       "category": "Közélet",
       "home": "https://telex.hu/",
-      "count": 2,
+      "count": 5,
       "status": "ok",
-      "detail": "Részleges eredmény."
+      "detail": ""
     },
     {
       "id": "gsplus",
       "name": "GS Plus",
       "category": "Gaming és tech",
       "home": "https://www.gsplus.hu/",
-      "count": 3,
+      "count": 5,
       "status": "ok",
       "detail": ""
     },
@@ -141,7 +365,7 @@
       "name": "VOX",
       "category": "Film és sorozat",
       "home": "https://vox.hu/",
-      "count": 2,
+      "count": 5,
       "status": "ok",
       "detail": ""
     },
@@ -150,7 +374,7 @@
       "name": "Fűzővel kifelé!",
       "category": "NFL",
       "home": "https://fuzovelkifele.com/",
-      "count": 3,
+      "count": 5,
       "status": "ok",
       "detail": ""
     }
