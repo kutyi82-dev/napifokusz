@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T18:41:31+01:00",
+  "generatedAt": "2026-12-05T19:14:07+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
@@ -81,6 +81,17 @@
       "older": false
     },
     {
+      "url": "https://index.hu/belfold/2026/12/05/atv-mediapiac-puzser-robert-boros-tamas-magyar-peter-nagy-ervin-kulturalis-tamogatasok/",
+      "title": "Puzsér Róbert: Magyar Péter azt mondta, kitörölhetem a seggem az aláírt szerződéssel",
+      "published": "2026-12-05T18:44:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Magyar Péter az utolsó pillanatban mondta le a Kongresszusi Központban történő rendezvényt. Puzsér Róbert szerint Magyar Péter nem vette figyelembe az aláírt szerződést, amelyet közös rendezvényükről szóló megállapodásnak tekint. Magyar ügyvédként azt mondta, hogy a papír semmit nem ér, és „kitörölheti vele a seggét”. Puzsér azonban hangsúlyozta, hogy az anyagi követelését jogilag továbbra is fenntartja. A publicista szerint Magyar Péter a kormányfő eltávolításának eszköze, nem a cél, és a két politikai tábor identitása egymás tagadására épül. Puzsér szerint a közösségi oldalakon a Tisza-párti kommenttömeg a korábbi miniszterelnöki kabinetiroda szerepét tölti be.",
+      "older": false
+    },
+    {
       "url": "https://index.hu/belfold/2026/12/05/ujraelesztes-kamionsofor-kislany-lazgorcs-81-es-fout/",
       "title": "„Nem vagyok hős” – mondta a kamionsofőr, aki megmentette egy kislány életét a 81-es úton",
       "published": "2026-12-05T13:20:00+01:00",
@@ -103,14 +114,14 @@
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/05/ruszin-szendi-romulusz-csad-misszio-szalay-bobrovniczky-kristof-magyar-peter/",
-      "title": "Új megvilágításba került a csádi vita, Ruszin-Szendi Romulusz két éve még a tapasztalat megszerzéséről beszélt",
-      "published": "2026-12-05T16:16:00+01:00",
+      "url": "https://telex.hu/kulfold/2026/12/05/mar-dnyipro-fele-tart-az-ot-busz-amit-magyarorszag-felajanlott-ukrajnanak",
+      "title": "Már Dnyipro felé tart az öt busz, amit Magyarország felajánlott Ukrajnának",
+      "published": "2026-12-05T19:07:03+01:00",
       "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "A csádi katonai misszió irányításával kapcsolatos vitában Ruszin-Szendi Romulusz és Szalay-Bobrovniczky Kristóf között komoly ellentések jelentek meg. A volt honvédelmi miniszter szerint a misszió vezetője volt Ruszin-Szendi Romulusz, aki az Afrika-misszió kezdeményezésére hivatkozott. A kormányfő bejelentette, hogy a nemzetbiztonsági információkat nem használják belpolitikai célokra, és a parlament bizottság elé kerülhetnek az Alkotmányvédelmi Hivatal jelentései. Magyar Péter azt állítja, hogy Orbán Gáspár nem rendelkezett a szükséges tapasztalattal és végzettséggel a misszió irányításához. A kormányfő szerint a projekt vezetői nem ismerték fel a túlhatalmat, ami erőforrásokat kockáztatott és pazarolt el. Ruszin-Szendi Romulusz cáfolta, hogy ő vezette volna a missziót, és kérdezte, hogyan lehetett, hogy egy százados irodában dolgozott és parancsot adott főtiszteknek.",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Magyarország öt buszát ajánlotta fel Ukrajnának Dnyipróba. A buszokat Ungvárról továbbindulták és az ungvári főkonzulátus és a MÁV-csoport képviselői átadták nekik. A buszok jó műszaki állapotban vannak és az ukrán közlekedési rendszer hiányában fontosak. A Dnyipróban több mint 200 elektromos jármű leállt, így a dízelüzemű buszok segítenek a helyzetben. A kárpátaljai intézmények eredetileg ezeket a buszokat szánták, de a katonai közigazgatás úgy döntött, hogy elsősorban a front közelében lévő régiókat kell segíteni. A többi busz kiválasztása folyamatban van, hogy a legjobb állapotú járműveket küldjék Ukrajnára.",
       "older": false
     },
     {
@@ -147,17 +158,6 @@
       "older": false
     },
     {
-      "url": "https://telex.hu/nevertek/2026/12/05/eladosodas-eladok-lakashitel-ingatlan-bankmonitor",
-      "title": "Lakáspiac: egyre hosszabb időre adósodunk el, és ezzel az eladók járnak jól",
-      "published": "2026-12-05T17:52:29+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Az új lakáshitelek átlagos futamideje Magyarországon 2026 első felében 22,8 évre nőtt. Ez a hosszabb futamidő az Otthon Start indulása után jelent meg, és azóta folyamatosan emelkedett. A hitel aránya a vételáron belül nőtt, az átlagos hitelfedezeti mutató (LTV) 2025 augusztusában 28 százalék volt, 2026 első felében már 45 százalék. A kedvezőbb hitelfeltételek nagyjából 10,4 millió forintot jelentenek, de ez az összeg már 52 százaléka az árakba épült. A lakásárak 2025 és 2026 első negyedévében 13,4 százalékkal nőttek, ami a használt lakások árát érinti. A futamidő nem csökkenhet, mert a bankok korlátozzák az adós életkort, és a lejárati idő már közel van a támogatott hitelek felső határához.",
-      "older": false
-    },
-    {
       "url": "https://telex.hu/belfold/2026/12/05/karacsony-ajandekozas-kutatas-21-kutatokozpont-koltsegek",
       "title": "A legnépszerűbbnek gondolt karácsonyi ajándékokra szinte senki sem vágyik",
       "published": "2026-12-05T17:15:11+01:00",
@@ -166,6 +166,17 @@
       "publisherHome": "https://telex.hu/",
       "source": "telex",
       "summary": "A legnépszerűbb karácsonyi ajándékokra sokan nem vágyik. Kollégák szerint rossz ajándékok lehetnek büdös kozmetikumok vagy vacak italok. A kutatás szerint több mint negyedük már kapott olyan ajándékot, amire nem örült. A legtöbb ilyen ajándék új gazdára kerül, de sokan nem adták el, hanem megtartották. A fiatalok kevésbé elégedettek az ajándékokkal, mint az idősebbek. A legnehezebb ajándékot a szülőknek és a nagyszülőknek tartják, nem pedig a közeli ismerősöknek.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/masvilag/kiderult-hogy-a-pokember-vadonatuj-nap-stablistas-jelenete-nem-is-peter-parkerre-utalt-391648.html",
+      "title": "Kiderült, hogy a Pókember: Vadonatúj nap stáblistás jelenete nem is Peter Parkerre utalt",
+      "published": "2026-12-05T18:40:02+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Sony a Pókember: Vadonatúj nap egyik stáblistás jelenetét használta az előzetes videók előkészítéséhez. A videóban Ned Leeds nyomkövetője Miles Morales egyik változatára talál. A jelenet végén a világűrben megjelenik egy találat, amely a Pókverzum-trilógia végét jelzi. A találat az eredeti filmben New Yorkban kezdődik, majd a térkép egyre távolabb zoomol. A jelenetben a 42-es Föld Miles Moralesét mutatja be, aki a saját világában Prowlerként élt. A nyomkövetés része az eredeti moziban is megtalálható volt, de a Doctor Strange és Wong jelenete újabb, bővített kiadásban jelenik meg. A Miles Morales és Tom Holland Pókembere közötti találkozás továbbra is nyitott kérdés.",
       "older": false
     },
     {
@@ -188,17 +199,6 @@
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
       "summary": "Az Incomedia WebSite X5 2026.3 verziója egy laikusok számára is elérhető, modern weboldalalkotó szoftver. A szoftver több mint 2 millió felhasználóval rendelkezik és különleges európai megoldásként szerepel a webes jelenlét megteremtésében. A program egy varázslóval segít megalkotni egyedi, tetszetős weboldalt, amelyet bármilyen szinten is tudsz átalakítani. A 2026.3-es verzióban a lokálisan futó AI modul a MagicSite néven érhető el, amely segít a weboldal kialakításában, de az eredmények nem garantáltan tökéletesek. A készült oldalakat offline módon kezelheted, így az adatok védve maradnak a felhasználó számára.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/pcw/trust-gxt-835-azor-teljes-meretu-billentyuzet-kulon-jatekmoddal-391290.html",
-      "title": "Most ingyen kapsz egy Trust GXT 835 Azor billentyűzetet a GS Max előfizetésed mellé",
-      "published": "2026-12-05T17:01:00+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "A Trust Azor GXT 835 Illuminated Gaming billentyűzet kínálja a napközbi táblázatokkal való munkát és esti játszás közötti átmenetet. Full-size kialakítású, így a számbillentyűk a kevésbé mókás feladatokhoz is használhatók. A billentyűzet egy GAMERMÓD funkciót kínál, amely letiltja a Windows gombot és nyolc egyidejű leütést is feldolgozhat. A világítás több színből és három üzemmódból választható, valamint a fényerejét beállítható. Tizenkét multimédiás funkcióval lehet közvetlenül lejátszani alkalmazásokat, nincs szükség átutalásra. A billentyűzet a 17 990 forintos Trust Azor GS Max Prémium csomagban érhető el az előfizetés mellett. A csomag tartalmazza a digitális magazin elérését, a prémium tartalmakat és a billentyűzeti kiszállítást. Az előfizetői akcióban több csomag közül választható.",
       "older": false
     },
     {
