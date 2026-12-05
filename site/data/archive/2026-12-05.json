@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T18:17:56+01:00",
+  "generatedAt": "2026-12-05T18:32:02+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
     {
       "url": "https://formula.hu/f1/2026/12/05/hamilton-ugy-erezte-pole-koroket-futott",
       "title": "Hamilton úgy érezte, pole-köröket futott",
-      "published": "2026-12-05T17:54:27+01:00",
+      "published": "2026-12-05T17:54:00+01:00",
       "datePrecision": "time",
       "publisher": "Formula.hu",
       "publisherHome": "https://formula.hu/f1",
@@ -17,12 +17,23 @@
     {
       "url": "https://formula.hu/f1/2026/12/05/verstappen-egy-cel-van-a-mclarenek-elott-maradni",
       "title": "Verstappen: Egy cél van, a McLarenek előtt maradni",
-      "published": "2026-12-05T17:14:22+01:00",
+      "published": "2026-12-05T17:14:00+01:00",
       "datePrecision": "time",
       "publisher": "Formula.hu",
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "Max Verstappen az Abu Dhabi Nagydíj után elégedetten nyilatkozott, mivel a Red Bull csapata a McLarenek előtt marad. Isack Hadjar élete első pole-ját szerezte, de Verstappen maga nem érte el a legjobb eredményt. A négyszeres világbajnok szerint a cél az volt, hogy a McLarenek előtt legyenek. A McLarenek csak az 5. és a 7. helyen végeztek, ami a Red Bull számára kedvező eredményt jelent. Verstappen szerint az egész hétvége nem érződött túl jónak, mivel az autó kanyar közepén alulkormányzott. A javítás során új problémák jelentek meg, és az autó egyensúlya még mindig nem teljes. Abu Dhabiban az utolsó szektorban az autó nem jött jól, ezért maradt le a pole-ról. Verstappen szerint a versenyre mindig javul a helyzet, de sajnálja, hogy a dolgok nem összeállnak. A vasárnap után bizakodóan fogalmazta meg, hogy a McLarenek előtt kell maradniuk, és több pontot kell szerezniük, mint ők.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/05/nem-talalta-a-tempot-a-mclaren-az-idomeron",
+      "title": "Nem találta a tempót a McLaren az időmérőn",
+      "published": "2026-12-05T17:10:45+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "A McLaren az Abu Dhabi Nagydíj kvalifikációján csalódottan zárta az időmérőt. Oscar Piastri az ötödik helyen végzett, bár a szabadedzéseken még biztató tempót mutatott. A csapat az első rajtkockáért folyó küzdelemben nem tudott beleszólni. A Sky Sports F1 szerint sokkal többet vártak az edzéstől, és nem volt meg bennük a megfelelő tempó. A Q3-ban különböző megoldásokat próbáltak, de nem biztosak abban, hogy jól csinálták. Piastri szerint a második gyorskörön mindenki nehéz volt javítani, Kimi Raikkonen volt az egyetlen, aki sikerrel végzett.",
       "older": false
     },
     {
@@ -45,17 +56,6 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "Tegnap és ma reggel a Red Bull – McLaren csatában az energiaitalosokon kívül a Mercedes és a Ferrari emelkedett ki. Az Ezüst Nyilak zártak a legközelebb az Isack Hadjarhoz, Kimi Antonelli pedig második lett. George Russell harmadik helyen végzett a rajtelsők között. Russell szerint saját hibája az, hogy nem az övé lett a pole. A csapat szerint az elmúlt napokban elképesztő munkát végeztek, és megfordították a helyzetet. Russell úgy véli, hogy a riválisok formáját látva mindenképpen elégedettnek kell lenniük. A Red Bull és a Ferrari nagyot lépett előre, és a holnap eredménye még meg nem dől.",
-      "older": false
-    },
-    {
-      "url": "https://formula.hu/f1/2026/12/05/antonelli-elegedett-de-tobbre-vagyik",
-      "title": "Antonelli elégedett, de többre vágyik",
-      "published": "2026-12-05T16:36:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "Antonelli elégedett volt a második helyen elért eredményével. A pole-pozíciót Hadjar nyerte, ő azonban nem maradhatott az első helyen. Antonelli megemlítette, hogy a hétvégén sokat próbáltak a gépen. A második helyet elégedetten fogalmazta meg, de holnap többet szeretne elérni. A harmadik edzés és a kvalifikáció között jelentősen eltérő a hőmérséklet. A gumi tapadása jobb volt az edzésnél. A pálya idővel javult, így az időmérő folyamatosan hosszabbított. Az ilyen időmérők mindig izgalmasak.",
       "older": false
     },
     {
