@@ -1,8 +1,52 @@
 {
-  "generatedAt": "2026-12-07T07:35:43+01:00",
+  "generatedAt": "2026-12-07T13:50:45+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
+    {
+      "url": "https://formula.hu/f1/2026/12/07/igy-zart-2026-ban-az-f1-gobodics-grid-30",
+      "title": "Így zárt 2026-ban az F1: Gobodics Grid #30",
+      "published": "2026-12-07T12:53:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "A 2026-os F1-es szezon végén az F1-es versenyállományban a Gobodics Grid #30 szerepel. A friss Gobodics Grid megtekinthető a YouTube-on. A cikk az F1-es szezon hajrájából vonatkozó trendeket és következtetéseket vizsgálja. A cikkben szereplő információk alapján az agyunkban raktározhatók az 2027-re vonatkozó előrejelzések. A Gobodics Grid #30 részletesen bemutatja a 2026-os versenyállományt. A cikk nem tartalmaz személyes véleményt, hanem csak a közölt tényeket és állításokat foglalja össze. A forrás a 2026-os F1-es szezon hajrájából vonatkozó adatokat és érdekes pontokat közli. A cikk a Gobod-Grid #30 szerepét és elérhetőségét is megjelöli.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/07/egy-korrel-korabbi-kiallas-sokat-segitett-volna-piastri",
+      "title": "„Egy körrel korábbi kiállás sokat segített volna…” – Piastri",
+      "published": "2026-12-07T12:31:31+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Oscar Piastri szerint a McLaren az Abu Dhabi Nagydíjon egykiállásos taktikával próbálkozott, de ez a döntés nem teljesen hatékony volt. A csapat az első kiállással kezdte a futamot, miközben a riválisok kétszer látogatták meg a bokszutcát. Piastri szerint a taktika végig a két kiállás között billent, és az első etapban erős tempóval haladtak. A csapat azonban nem hajtotta végre a taktikát tökéletesen, mivel a másik csapatok is használták az egykiállásos stratégiát. Piastri megemlítette, hogy a kerékcseréjét korábban kellett volna megejteni, és ezzel hamarabb váltanak közepes keverékű gumikra. A taktikai döntés értékelése szerint egy körrel korábbi kiállás sokat segített volna, de a közepes gumik gyorsan elfogytak, így pontos értékelés nem lehetséges.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/07/bejelentes-mike-krack-elkoszon-az-aston-martintol",
+      "title": "Bejelentés: Mike Krack elköszön az Aston Martintól",
+      "published": "2026-12-07T12:30:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Mike Krack bejelentette a közösségi médiában, hogy távozik az Aston Martintól. Pályaszéli műveleti igazgatóként dolgozott az utóbbi években. Lawrence Stroll több alkalommal hagyta neki a csapatvezetői feladatokat. Az idei szezonban Krack a legtöbb sajtóeseményt és nyilvános szerepeltetést vállalta. A hétvége kezdetén már voltak hírek a paddockban a távozásról. Krack azt mondta, hogy ő döntött a távozás mellett. Mostantól csak szurkolóként figyeli az Aston fejlődését. A csapat köszönetet mondott neki.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/07/zak-brown-a-mclaren-hatarozottan-nem-ert-egyet-az-fia-dontesevel",
+      "title": "Zak Brown: A McLaren határozottan nem ért egyet az FIA döntésével",
+      "published": "2026-12-07T09:58:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "A McLaren vezérigazgatója, Zak Brown, határozottan vitatja az FIA stewardjainak döntését. Lando Norris öt másodperces büntetést kapott az Abu Dhabi Nagydíj után. A csapat az eredmények alapján a harmadik helyen zárta a konstruktőri bajnokságot. A büntetés után Norris az ötödik helyre csúszott, és a McLaren 484 ponttal a negyedik helyre esett vissza. A Red Bull 485 ponttal zárt a bajnokságot, így egy ponttal elválasztották a brit csapatot. A stewardok szerint Norris a 57. körben elhagyta a pályát, és nem adta vissza Russell előtt a pozíciót. A McLaren 96 órát kapott a döntés felülvizsgálatának elindítására.",
+      "older": false
+    },
     {
       "url": "https://formula.hu/f1/2026/12/06/helyszini-verstappen-megalapozta-2027-et",
       "title": "Helyszíni: Verstappen megalapozta 2027-et?",
@@ -15,80 +59,14 @@
       "older": false
     },
     {
-      "url": "https://formula.hu/f1/2026/12/06/felulvizsgalati-kerelmet-fontolgat-a-mclaren",
-      "title": "Felülvizsgálati kérelmet fontolgat a McLaren",
-      "published": "2026-12-06T21:27:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "A McLaren fontolgatja a felülvizsgálati kérelem lehetőségét. A csapat az Abu Dhabi Nagydíjon egy pontos előnyt ért el a Red Bull ellen, de ezt öt másodperces büntetés érte. A büntetés miatt Lando Norris a végeredményben egy pozíciót vesztett. A Red Bull a csapatértékelésben harmadik helyre került. A McLaren nem ért egyet a stewardok esti döntésével. A csapat mérlegeli a felülvizsgálati kérelem lehetőségét. A kérelem benyújtására 96 óra áll rendelkezésére. A csapat saját megítélése alapján kiderül, talál-e új, releváns és jelentős bizonyítékot Norris ügyében. A kérelem előrehaladásának sikeressége nem garantált.",
-      "older": false
-    },
-    {
-      "url": "https://formula.hu/f1/2026/12/06/norrist-buntettek-a-red-bulle-a-konstruktori-bronz",
-      "title": "Norrist büntették, a Red Bullé a konstruktőri bronz!",
-      "published": "2026-12-06T18:40:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "Lando Norris öt másodperces büntetéssel lett büntetve az Abu Dhabi Nagydíjon. A büntetés azért született, mert Norris a George Russell elleni manőver során a pályát levágta. A stewardok az utólagos felvételek alapján megállapították, hogy Russell a kanyarban előrébb volt a McLaren visszapillantó tükrénél. A manőver a pályán belül teljesült, így az előzés érvényesnek számított. Norris azt állította, hogy a konstruktőri világbajnoki eredményt figyelembe véve, a pályalevágás egy ütközés elkerülésére volt szolgáltatva. A felügyelők az enyhítő körülmények miatt, különösen Norris időelőnyének visszatérítéséért, öt másodperces büntetést hoztak ki. A büntetés után Norris visszavette a pozícióját, de az eredménye az ötödik helyre csökkent. A McLaren így elveszítette a konstruktőri világbajnoki bronzérmet a Red Bull-lal szemben.",
-      "older": false
-    },
-    {
-      "url": "https://formula.hu/f1/2026/12/06/hamilton-nem-csalodott-hisz-a-jovo-evi-elorelepesben",
-      "title": "Hamilton nem csalódott, hisz a jövő évi előrelépésben",
-      "published": "2026-12-06T18:23:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "Hamilton nem csalódott a szezon végén, bár a Ferrari egyeneseken jelentős hátrányt mutatott. A szezon végén a csapat hatodik és hetedik helyen futott be, ami egyértelműen mutatja a negyedik erőként való helyzetüket. A brit pilóta elismerte, hogy a legutóbbi versenyek nagyon nehéz voltak, és a gyengeségük az egyenesekben megmutatkozott. A következő hetekben a gyárban lesz, hogy együttműködve megnézze a lehetőségeket a javításokra. Hamilton bízik abban, hogy a következő szezonban erősebb lesz a csapat, és az alapokat már jól kialakították.",
-      "older": false
-    },
-    {
-      "url": "https://formula.hu/f1/2026/12/06/a-veszelyesseg-hataran-mozogtunk-iden-alonso",
-      "title": "„A veszélyesség határán mozogtunk idén” – Alonso",
-      "published": "2026-12-06T17:42:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "Az Aston Martin autója idén a Honda gyenge hajtásláncának köszönhetően nagyobb lemaradást mutatott az egyeneseken. Alonso szerint az egyenesekben 50-60 km/h-os különbség volt a riválisokkal. A 45 éves pilóta az év végén úgy érezte, hogy a szezon a veszélyesség határán mozogtak. Alonso a Williamsekkel és a Haasnál vívott nagy csatát, amelyben 16. lett. A pilóta azt mondta, hogy az ilyen versenyeket nem tekinti tisztességes helytállásnak. Az egyeneseken lassú volt az Aston Martin, a kanyarokban pedig gyorsabb. A szezon az egyik legkeményebb volt Alonso számára.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/belfold/2026/12/06/pillangokes-kisfiu-ferfi-budapest-villamos-garazdasag/",
-      "title": "Pillangókéssel kergetett két férfi egy kisfiút Budapesten",
-      "published": "2026-12-06T21:13:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/07/lannert-judit-oktatasi-miniszter-iskolak-szabadsag-rendszer-kossuth-radio/",
+      "title": "Új időpontban kezdődhet a tanítás, fontos változást jelentett be az oktatási miniszter",
+      "published": "2026-12-07T09:53:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Budapesten két férfi egy kisfiút pillangókéssel fenyegetett meg. Az eset a Városmajor park környékén történt péntek este. A kisfiút a Városmajor parktól a Nyúl utcai villamosmegállóig kergettek. A fiú a megállónál segítséget kértek egy helyi nőtől. A két férfi észlelte, hogy a fiú eljutott a megállóig, és fel akartak szállni az érkező villamosra. A sofőr azonban nem nyitott ajtót. A helyiek felháborítottak az eset miatt. A rendőrség ellenőrizte a két férfi ellen garázdaság miatt indított eljárást.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/kulfold/2026/12/06/drontamadas-rijad-felhokarcolo-jemen-huszik/",
-      "title": "Dróntámadás érte Rijád egyik legismertebb felhőkarcolóját",
-      "published": "2026-12-06T20:07:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Rijád egyik legismertebb felhőkarcolójának keleti homlokzata drón által érte. A támadás egy nappal a húszik által kiáltott, hogy a szaúdi koalíció ellen támadnak után következett. A drón alacsonyan repült, majd az épület keleti oldalán ütközött és felrobbant. Az első információk szerint senki sem sérült meg. A húszik a támadást úgy indokolták, hogy válaszlépést vesznek a szaúdi koalíció jemeni támadásaira. Néhány nappal ezelőtt egy másik rijádi épület is megrongálódott az Al-Faisaliah-toronytól néhány utcányira.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/belfold/2026/12/07/tisza-part-kulaba-south-park-borics-mihaly-mikulas/",
-      "title": "Kula bá barátjával köszöntötte a gyerekeket Mikulás napján a Tisza Párt egyik képviselője",
-      "published": "2026-12-07T07:06:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Mikulás napján egy Tisza Párt képviselő Facebookon köszöntötte a gyerekeket. A köszöntésben említette, hogy a Mikulás hosszú útja lesz, és reméli, hogy minden ablakba odatalál. A bejegyzéshez egy fotót csatolt, amelyen a South Park sorozatból származik a Mikulás. A képviselő nem ellenőrizte, hogy a fotó forrása milyen. A South Parkos Mikulás karaktere a sorozatban nem hagyományos, hanem trágár, és számos szereplőt segít vagy tanácsot ad. A képviselő hozzászólásának kommentelői felhívták a figyelmét a kép forrásának eltéréseire. A fideszes politikus egy másik hozzászólásban kifejezett témát, amelyben a Mikulás kokait szállít, és ezzel egy pletykát terjesztett. A cikk hangsúlyozza, hogy a témában nem etikus reklámok elhelyezése.",
+      "summary": "Az oktatási miniszter hétfőn közölte, hogy a tanítás új időpontban kezdődhet. Az oktatási rendszer átalakításának lényege a szabadság fokozatos emelése és a stressz csökkentése. A változások hatásai az iskolaszerkezetre, például az óraszámok csökkentésére és a tankötelezettség korhatárának 18 évre történő emelésére vonatkoznak. Az iskolák önállóságának visszaállítása során az igazgatók nem biztosak abban, hogy szeretnék az egész rendszert maguknak. A szabad tankönyvválasztás korlátozva lesz, mivel az oktatás közszolgáltatás, és az adófizetők pénzével kell támogatni. A költségvetésben figyelembe vették a bérelmaradásokat, és jelentősen emelték az asszisztensek bérét.",
       "older": false
     },
     {
@@ -103,80 +81,124 @@
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/06/borzsony-turazok-eltuntek-megtalaltak-hidegkuti-luca-gregus-balazs/",
-      "title": "„Apukám reggel már egy kicsit eltemetett engem” – megszólalt a Börzsönyben éjszakázó fiatal pár",
-      "published": "2026-12-06T19:03:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/07/tisza-part-kulaba-south-park-borics-mihaly-mikulas/",
+      "title": "Kula bá barátjával köszöntötte a gyerekeket Mikulás napján a Tisza Párt egyik képviselője",
+      "published": "2026-12-07T07:06:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Egy pár szombaton tűnt el a Börzsönyben, és vasárnap került elő. Az út kezdetén egy kétórás túrázásra terveztek, de sötétedés után továbbmentek, mivel az ismerős útjukat követették. A térkép telefonjukban eltűnt, és csak akkor érték meg, hogy Nagybörzsöny felé tartanak. Visszafordultak, és a menedékházban megálltak, ahol egy kulcsot találtak, és ott éjszakáztak, mert nélkülöztek lámpát. A pár nem tudott életjelet adni a családjuknak, mivel nem ismerték meg a pontos helyüket. A későbbi értesítések szerint a mentőcsapatok és a rendőrség keresették őket, és a menedékház nyitva volt, ami a szerencséjük volt. A párok szerint az eseményekből tanultak, hogy a túrázás során fontos a pontos helymeghatározás, a navigációs eszközök és a készlet.",
+      "summary": "Mikulás napján egy Tisza Párt képviselő Facebookon köszöntötte a gyerekeket. A köszöntésben említette, hogy a Mikulás hosszú útja lesz, és reméli, hogy minden ablakba odatalál. A bejegyzéshez egy fotót csatolt, amelyen a South Park sorozatból származik a Mikulás. A képviselő nem ellenőrizte, hogy a fotó forrása milyen. A South Parkos Mikulás karaktere a sorozatban nem hagyományos, hanem trágár, és számos szereplőt segít vagy tanácsot ad. A képviselő hozzászólásának kommentelői felhívták a figyelmét a kép forrásának eltéréseire. A fideszes politikus egy másik hozzászólásban kifejezett témát, amelyben a Mikulás kokait szállít, és ezzel egy pletykát terjesztett. A cikk hangsúlyozza, hogy a témában nem etikus reklámok elhelyezése.",
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/07/robbanas-kispest-csaladi-haz",
-      "title": "Robbanás történt egy kispesti családi házban",
-      "published": "2026-12-07T07:24:51+01:00",
+      "url": "https://index.hu/sport/futball/2026/12/07/magyar-valogatott-eb-2028-selejtezo-program/",
+      "title": "Kazahsztánban kezdenek Marco Rossiék, bejelentették az Eb-selejtezők menetrendjét",
+      "published": "2026-12-07T12:40:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Kazahsztánban kezdi a magyar válogatott a 2028-as Európa-bajnokság selejtezőjét. A mérkőzések június 11-én indulnak, Kazahsztán ellen. Három nappal később a Puskás Arénában játszik Görögország ellen. Szeptember 23-án Ukrajna ellen, majd 26-án Liechtenstein ellen. A szeptember 30-án Görögország ellen, október 3-án pedig Ukrajna ellen játszik. A selejtezők november 12-én Kazahsztán ellen, 15-én pedig Liechtenstein ellen zárulnak. A házigazdák számára nem biztos a kijutás, de két védelmi kvóta biztosan érhető el.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/kulfold/2026/12/07/hormuzi-szoros-f-16-vadaszgep-lezuhant/",
+      "title": "Saját vadászgépét lőtte le az amerikai légierő a Hormuzi-szoros felett",
+      "published": "2026-12-07T10:09:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Az amerikai légierő a Hormuzi-szoros felett lőtte le saját vadászgépét. Az iráni Forradalmi Gárda több alkalommal fenyegette a szorosban közlekedő kereskedelmi hajókat. Az eset előzménye az iráni erők drónok és rakéták használata volt. Az amerikai tisztviselő megerősítette, hogy a vadászgép találat után zuhant le. Omán partjainál egy személyzet nélküli vízi jármű részt vett a pilóta mentésében. Ez a második eset, amikor az amerikai hadsereg ilyen eszközt használ lezuhant repülőgép mentésére. Sean Parnell a Pentagon szakértője a „baráti tűz” kifejezést helyettesítette a „téves célzás” fogalmával.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/gazdasag/2026/12/07/akkumulatoripar-vizfogyasztas-gajdos-laszlo-debrecenben-ivancsa-nyiregyhaza",
+      "title": "Gajdos László szerint megengedhetetlen, hogy egy akkugyár annyi vizet használ, mint egy megyeszékhely",
+      "published": "2026-12-07T13:51:57+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Budapest XIX. kerületében, a Kisviola utcában történt robbanás egy földszintes családi házban. Egy embert emeltek ki a romok alól, amit a katasztrófavédelem közölte hétfő reggel. A helyszínt több tűzoltóegység érkezése után lezárta. A Fővárosi Katasztrófavédelmi Igazgatóság mentőkutyás szolgálatának keresőkutyájával is átvizsgálták a helyszínt. A gáz- és áramszolgáltató szakembereit is kihívták az eset vizsgálatához. A katasztrófavédelem hétfőre virradó éjjel egy Tóalmásnál leégett faházról is beszámolt. Az eset körülményeit hatósági vizsgálat tisztázza.",
+      "summary": "Egy akkugyár vízigénye eléri a nagyobb megyeszékhelyek vízfogyasztását. Debrecen, Iváncsán és Nyíregyházán a gyárak napi vízigénye több tízezer köbmétert ér. Bizonyos gyárakban hiányzik az ipari betonpadló, ami növeli a vegyi anyagok talajvízbe való szivárgásának kockázatát. Több helyen nem tartják be a vízszállításra vonatkozó biztonsági előírásokat. A gyárakban a munkavégzés során a hatóságok gépi fordítóval kommunikálnak, mivel a munkások nem beszélnek magyarul vagy angolul. Az akkumulátoripari gyárak vízigénye aszályos időszakban kritikus helyzetet okozhat a lakossági vízszolgáltatásban. A kormányváltás óta háromszor volt hatósági intézkedés a debreceni gyárban, több esetben felfüggesztették a munkát.",
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/07/felzarkoztatasi-program-roma-eselyegyenloseg-hid-a-munka-vilagaba-parlamenti-bizottsag-gyongyosi-istvan-tisza",
-      "title": "22 évre visszamenőleg, összesen 1351 milliárd forintnyi uniós forrás felhasználását vizsgálná a parlamenti vizsgálóbizottság tiszás elnöke",
-      "published": "2026-12-07T07:09:45+01:00",
+      "url": "https://telex.hu/belfold/2026/12/07/fovarosi-pedagogiai-szakszolgalat-kozep-pesti-tankeruleti-kozpont-vezetovaltas-felulvizsgalat",
+      "title": "Mégsem távozik a Fővárosi Pedagógiai Szakszolgálat két főigazgató-helyettese, rengeteg az elmaradt felülvizsgálat",
+      "published": "2026-12-07T13:42:42+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "22 évre visszamenőleg vizsgálják a magyarországi uniós források felhasználását, összesen 1351 milliárd forintnyi összegre. A vizsgálat fő célja a hátrányos helyzetű és roma közösségek életkörülményeinek feltérképezése. A Híd a munka világába program a vizsgálat legfontosabb része lesz, de más ORÖ projektjeit is átvilágítják. A Fidesz politikusok számára a romákra vonatkozó támogatás a szavazatként, nem állampolgárként értelmezhető. Az Elios-ügy és a Híd a munka világába program kapcsolatban új bizonyítékok merültek fel. A NAV hétévnyi nyomozás után megszüntette az eljárást, az OLAF pedig jelentős hiányosságokat tett fel a projektben.",
+      "summary": "A Fővárosi Pedagógiai Szakszolgálat két főigazgató-helyettese nem távozik, a jogviszonyuk megszüntetésére vonatkozó kérelmük visszavonását kértek. A vezetők távozásának okai nem ismertek, a dolgozók sokan nem értik, hogy miért maradnak hivatalban. Az elmúlt évben több mint háromezer felülvizsgálat elmaradt, amelyek a gyerekek szakértői kategóriájának meghatározására szólnak. A BTMN és az SNI státuszok különböző szintű ellátást jelentenek, az SNI-gyanú esetén a gyereket megyei szakszolgálatokhoz továbbküldik. A felülvizsgálatok száma megyénként eltér, és a fővárosi szinten is folyamatban van a rendezés. A szakértői vélemények utólagos módosítása és a felülvizsgálatok elmaradása között nincs összefüggés a főigazgató távozásával.",
       "older": false
     },
     {
-      "url": "https://telex.hu/kulfold/2026/12/07/washington-diadaliv-tiktok-megallapodas-amerikai-igazsagugyi-miniszterium",
-      "title": "A TikToktól kapott 300 millió dolláros kártérítést is beleforgatná Trump gigantikus diadalívébe az amerikai kormány",
-      "published": "2026-12-07T07:09:22+01:00",
+      "url": "https://telex.hu/belfold/2026/12/07/nemzetbiztonsagi-bizottsag-ules-csadi-misszio-titkosszolgalatok-apati-istvan-mi-hazank",
+      "title": "Már csütörtökön tárgyal a Nemzetbiztonsági Bizottság a csádi misszió és az Alkotmányvédelmi Hivatal átvilágításáról",
+      "published": "2026-12-07T13:37:51+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A TikToktól származó 300 millió dolláros kártérítés részét a Trump-kormány washingtoni projektjeinek, különösen a 76 méter magas diadalívének, finanszírozására fogja használni. A pénzfelhasználásról az igazságügyi minisztérium nem adott egyértelmű választ, de szóvivője megjegyezte, hogy ilyen típusú egyezségek már korábban is történtek. A minisztérium nem közölte a peren kívüli egyezségek részleteit a nyilvánossággal. A Fehér Ház tisztviselője állította, hogy a pénzfelhasználás törvényes és megfelelő. A belügyminisztérium hangsúlyozta, hogy a közterületek felelősségteljes gondoskodására törekszik. A demokratikus törvényhozók januárban átvesztek irányítást és bejelentették, hogy vizsgálatot indítanak a washingtoni munkálatok ügyében.",
+      "summary": "A Nemzetbiztonsági Bizottság csütörtökön, kilenckor kezdi ülésezni. Az ülés témái a Csádi misszió és az Alkotmányvédelmi Hivatal működésének átvilágítása. Apáti István, a bizottság elnöke, tájékoztatta, hogy a két pont érinti a KNBSZ és az AH főigazgatóit. Magyar Péter miniszterelnök megemlítette, hogy a titkosszolgálatok jelentései teljes egészében nem kerülnek nyilvánosságra. A bizottság csak részletes adatokat oszthat meg, amelyek a titokgazdák szerint feloldhatók. A döntés, hogy milyen adatokat oszthatnak meg, valószínűleg későbbi szinten lesz elhatározva. A közérdekű érdekkörben lehet beszélni a feloldott adatokról, más esetben nem, mert nemzetbiztonsági kockázatot jelentene.",
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/07/magyar-peter-napirend-elotti-felszolalas-koltsegvetes-kozszolgalat-media-finanszirozas-pocs-janos-kitiltas-szavazas",
-      "title": "Magyar Péter napirend előtti felszólalásával indul a hétfői rendkívüli ülés, Pócs János kitiltásáról is szavaznak",
-      "published": "2026-12-07T05:36:56+01:00",
+      "url": "https://telex.hu/belfold/2026/12/07/heidl-gyorgy-allamtitkar-egyhaz-hataron-tuli-magyarok",
+      "title": "Heidl György: Sajnálom, ha a források igazságosabb elosztását és az egyház és az állam szétválasztását egyesek üldöztetésnek fogják fel",
+      "published": "2026-12-07T13:26:29+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Hétfőn rendkívüli ülés kerül sorra az országgyűlésen. Magyar Péter miniszterelnök napirend előtti felszólalásával indítja a vitát. Grexa Liliána szószóló is szót kap a kérdésekben. A Gazdasági Versenyhivatal átalakításáról szóló törvényjavaslat kerül megvitatásra. Pócs János képviselő kitiltásáról szavaznak a parlamentben. A 2027-es központi költségvetési javaslatokban növekszik az általános tartalék, 210 milliárd forintból 400 milliárd forintba nő. Az MVM 2027-es osztalékának összege 250 millióból 350 millió forintba nő.",
+      "summary": "Heidl György szerint az egyházi vezetők többsége már enyhítette az előítéleteit a kormány iránt. Sajnálja, ha a források igazságos elosztását és az egyház-állam szétválasztását egyesek üldöztetésnek fogják fel. A 2026-os költségvetés nem alkalmas összehasonlításra, mivel választási év volt és sok korábbi támogatás lezárult. A múltban az egyházak támogatásai politikai szándékot tükröztek, és a közösségek nem fejlődtek megfelelően. A támogatásoknak egyensúlyban kell lenniük, és világos jogi alapokkal kell szabályozniuk a közfeladatot ellátó egyházakat. A történelmi egyházak szerepe a magyar kultúra és szellemi örökség kialakításában kiemelkedően fontos.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/007-james-bond-florence-pugh-denis-villeneuve-robert-pattinson-391678.html",
-      "title": "Florence Pugh szívesen lenne az új James Bond-film főgonosza, a film rendezője",
-      "published": "2026-12-07T07:34:58+01:00",
+      "url": "https://telex.hu/video/2026/12/07/parlament-napirend-elott-lajkbajnoksag-alkotmanyozas-elszamoltatas",
+      "title": "Ez bizonyosan a legnagyobb titkosszolgálati visszaélés – Magyar Péter a parlamentben",
+      "published": "2026-12-07T10:18:55+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "A kormány belevág az alkotmányozásba. Orbán Gáspár csádi szerepvállalását a miniszterelnök firtatja. A fideszes új generáció határozza meg a Facebookon. A 2026 hétindító adásában átbeszélték az elmúlt napok történéseit. A Lájkbajnokság című cikksorozat állandó szerzője Hanula Zsolt. Vorák Anita vezeti a Telex Belföld rovatot. 11 órától élőben közvetítették a hétfői parlament első részét.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/egy-moddernek-sikerult-elocsalogatni-a-havazast-a-gta-6ban-ami-pazarul-fest-391696.html",
+      "title": "Egy moddernek sikerült előcsalogatni a havazást a GTA 6-ban, ami pazarul fest",
+      "published": "2026-12-07T13:14:00+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Florence Pugh kifejezte, hogy szívesen játszana Robert Pattinson ellenfelét a James Bond-filmben. A rendező, Denis Villeneuve, értesült a színésznő érdeklődéséről, de nem tett ígéretet. Pugh személyesen is megkereste Villeneuve-t, és kérdezte, létezik-e olyan főgonoszszerep, amelyet egy 163 centiméter magas nőre szabtak. A rendező megerősítette, hogy nem felejtette el a megkeresést. Pugh egyértelműen kifejezte, hogy szeretné a titkosszolgálat tagjának lenni. Villene- neuve a Bond-filmjének története és szereplői még nem ismertek. A címeket Robert Pattinson játszhatja a címszerepet. A két alkotó már korábban együtt dolgozott a Dűne: Második részében.",
+      "summary": "A GTA 6-ban a havazás egy modder által előcsalogatott funkció. A játék első verziójában a hó és a havazás nem működött helyesen. A Rockstar az időjárás szimulációját komplexen tervezte, de a valóságban a hó mértéke vékony, nem vastag. A havazás egy Nima nevű modder által aktivált fájlokból származik. A mod menü segítségével a funkció működésre került. A felvétel alapján a havazás éjszakai körülmények között tűnik fel. A stúdió előrejelzése szerint a GTA Online-ban lesz lehetőség a havazás szimulációjára. A játékban a hó hatásai a járművek vezetésére is hatnak. A hóval kapcsolatos játékelemek nem szerepelnek a játék első verziójában.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/pcw/gaia-tejutrendszer-ketmilliard-csillag-terkep-391655.html",
-      "title": "400 terabájtnyi univerzum: elkészült a Tejútrendszer eddigi legrészletesebb térképe",
-      "published": "2026-12-07T07:03:56+01:00",
+      "url": "https://www.gsplus.hu/pcw/nem-fersz-hozza-a-revoluton-a-penzedhez-nem-te-vagy-az-egyetlen-sulyos-hiba-allt-be-a-szolgaltatasba-391689.html",
+      "title": "Nem férsz hozzá a Revoluton a pénzedhez? Nem te vagy az egyetlen, súlyos hiba állt be a szolgáltatásba",
+      "published": "2026-12-07T11:11:45+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A Európai Űrügynökség december 2-án több mint 400 terabájtnyi adatot közölt, amelyek 2,8 milliárd égitestről származnak. A Gaia űrtávcső 2013-ban indította el a csillagok térképezését, amelyet 2025-ig tartott. A DR4 adatközlés az 2014 és 2020 közötti megfigyelésekből áll, és a Földtől másfél millió kilométerre működött. A csillagok mozgásának és távolságának mérésének pontossága a korábbihoz képest jelentősen nőtt. A kutatók a fekete lyukak hatását követve azonosítottak 23 új szunnyadó fekete lyukat, amelyek tömege a Nap tömegének ötszörösének felett van. A Gaia adatokban több száz exobolygó létezését is kimutatták, egyikük kettőscsillag körül kering, és Tatuinhoz hasonlóan ragyoghat.",
+      "summary": "A Revolut szolgáltatása hibában van, mivel az ügyfelek nem tudnak kivenni pénzüket a megtakarítási számláikról vagy széfeikből. Ez a technikai hiba a szolgáltatásban észleltetett fennakadás. A hiba hétfő reggel 8:45-kor jelent meg a hivatalos hibajelző oldalon. A cég már elkezdte az elhárítást, de az álláspontra való visszatérés időpontja ismert nem. A Revolut korábban is eltávolított bankkártyáit, így azoknak az ügyfeleknek is új kártyát kellett igényelniük. A cég Magyarországon a nemesfémekkel kapcsolatos befektetési szolgáltatásokat is kivezette.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/riot-games-project-g-rocket-league-rematch-foci-391683.html",
+      "title": "Kiszivárgott a Riot új játéka, ami egy nagyon fura projekt a League of Legends fejlesztőitől",
+      "published": "2026-12-07T10:54:00+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Riot Games fejleszt egy új focijátékot, amit Project FLX-nak neveznek. A játék neve Project G vagy Project Griffin lehet, de a címek között még nem érkezett egyegyezés. A fejlesztés egy rövidke felvételben mutatja be a jelenlegi állapotát. A játék 3 ellen 3 pályán játszódik, ahol karakterek és képességek segítségével próbálnak gólot rúgni. A focipályák eltérő felépítéssel készen állnak a játékosok számára. A játék könnyen elérhető lesz, mind PC-re, mind konzolokra. A megjelenési dátuma még ismeretlen. A játék egy Rocket League és Rematch keveréke.",
       "older": false
     },
     {
@@ -191,25 +213,25 @@
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/ne-legyel-olyan-hulye-mint-a-gorillaz-frontembere-ha-meg-akarod-tartani-a-jogsidat-391668.html",
-      "title": "Ne legyél olyan hülye, mint a Gorillaz frontembere, ha meg akarod tartani a jogsidat",
-      "published": "2026-12-07T06:01:48+01:00",
+      "url": "https://www.gsplus.hu/masvilag/pokverzum-beyond-the-spider-verse-spider-verse-miles-morales-pokember-391684.html",
+      "title": "BREAKING: Berobbant A pókverzumon túl első előzetese, amely elképesztő animációs élményt ígér",
+      "published": "2026-12-07T09:00:00+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Damon Albarn a Gorillaz és Blur frontembere gyorshajtással érte el a rendőr elleni szabálysértést. Az esetet az A30-as úton történt, amikor egy jelöletlen rendőrautó mellett elhagyta a BMW-t. A rendőr a Mercedes sebességét mérte, és 95 mérföldes átlagot rögzített. Az exeteri repülőtér lehajtójánál a kék villogó felkapcsolása után Albarn félreállított. Albarn beismerte a gyorshajtást és írásban is bocsánatot kért. A jogosítványára vonatkozó hatályos szabályok szerint a büntetőpontokat az új szabálysértés napjától számítják vissza.",
+      "summary": "A Pókverzum-trilógia harmadik része első előzetese megjelent. A film egy olyan univerzumba vezeti át Miles Morales-t, ahol Prowler, aki Miles bácsikája, a testesítése, bűnöző lett. Miles megpróbál visszajutni a saját univerzumába és megakadályozni apja halálát. Miguel O'Hara is a nyomában van. Gwen is saját csapatot szervez, hogy megmentse Milest. A film minden képkockája IMAX-mozikra forgott. Az alkotók nem kellett IMAX-kamerákkal rohangászniuk, csak megfelelő képarányt választottak az animáció során. A film elképesztő munkával történő készítése miatt többször is elhalasztották az eredetileg 2. évben tervezett bemutatót.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/heti-streamajanlo-cb-strike-hompolygo-sir-gyilkos-a-hazban-a-barikad-masik-oldalan-jonbenet-ramsey-meggyilkolasa-orok-fagy-audrey-gyermekei-garfield-hullamtores-rossz-napom-van-timberlake-boyzone-one-for-the-road-391578.html",
-      "title": "HETI STREAMAJÁNLÓ: Cameron Diazt bankrablással gyanúsítják, Agyagpofa felkavarja a gyomrunkat, a Harry Potter írója meg krimiben csavargatja a szálakat",
-      "published": "2026-12-06T11:27:14+01:00",
+      "url": "https://vox.hu/kritikak/az-utolso-merkozes-a-haboru-rossz-ertem/",
+      "title": "Az utolsó mérkőzés - A háború rossz, értem? - VOX.hu",
+      "published": "2026-12-07T10:21:27+01:00",
       "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Cameron Diaz és Ed O'Neill egy Netflix vígjátékban szerepel, ahol a páros színészi pályán ismét felbukkan. A DC-univerzum egyik legismertebb gonosztevője egy vérbeli testhorrorban jelenik meg, ahol egy színész arcát eltorzítja egy bűnöző. A film egy kísérleti kezelés után visszafordítja az arcát, de a test és az elméje egyaránt megváltozik. A J. K. Rowling álnéven írt regényeket feldolgozó krimisorozat új évadában egy veszélyes vallási szektával foglalkozik. A Prérifarkas és az ACME közötti háború egy jogi perbe fullad, ahol egy ügyvéd ellenáll a vállalat személyes sérelmei ellen. A lengyel börtönlázadás története egy közösségi kalandot hoz létre, ahol rabok vezérelik a börtönt.",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Netflix-en elérhető film, 127 perc, címe The Mosquito Bowl. A film egy igaz történetet alapoz, ahol amerikai futballmérkőzés zajlik a tengerészgyalogság köreiben. A mérkőzés az 1940-es években történik, amikor a II. világháború még csak hírek formájában érhető el. A japánok bombázták Pearl Harbor, és a háború következményei megváltoztatják az életet. Négy profi futballista szemszögéből látható a történet, és a háború borzalmait a kezdeti lelkesedéstől a sokkig való átmenetéig. Peter Berg rendezésében a háború borzalmait húsbavágóan naturalista módon mutatják be. A színészek jól teljesítik, de az arányok nem megfelelőek, a háborús képsorok túl sok, az utolsó mérkőzésrőt kevés információval fedik. Berg hatékonyan bemutatja a lelkesedés átmenetét a valós háborús tapasztalatokra. A film hatásos, de nem teljesen összerakott, és bár korábbi verziók jobban működhetnek, egy nézést érdemes.",
       "older": false
     },
     {
@@ -221,7 +243,7 @@
       "publisherHome": "https://vox.hu/",
       "source": "vox",
       "summary": "A Pajti című mozi egy gyerekműsoros, jópofa színvonalat követő történetet mutat be, amely első részében a plüssállatos gyerekekkel való közös életet ábrázol. A szereplők énekelnek, mosolyognak és ölelik egymást, mintha egy valós gyerekműsor lenne. A történet fokozatosan válik izgalmasabbá, mikor egy kisfiú nem akar csatlakozni a mókához. Pajti nem hagyja, hogy valaki felrúgja a szabályt, és egyre inkább megkérdőjelezhetővé válik a jókedvét. A film egyre rémíti a nézőt, bár a színes, fényes stúdiókörnyezet és a plüssfigurák szintén a horror színvonalát nem támogatnák. A műsor egyik szála a gyerekek és felnőttek, akik körbeveszik Pajtit, forrását is magyarázza. Cristin Milioti szerepe fontos a történetben. A film egyre izgalmasabbá válik, és logikus mitológiát épít fel Pajti körül. A film végén nem érzi el az eredeti jópofa színvonalat, hanem egyre mélyebb, izgalmasabb irányba halad.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://vox.hu/mar-keresik-a-star-wars-x-resz-foszereploit-ok-a-jeloltek/",
@@ -257,17 +279,6 @@
       "older": true
     },
     {
-      "url": "https://vox.hu/kritikak/behemoth-kolosszalis-katarzis/",
-      "title": "Behemoth! - Kolosszális katarzis - VOX.hu",
-      "published": "2026-12-03T17:08:31+01:00",
-      "datePrecision": "time",
-      "publisher": "VOX",
-      "publisherHome": "https://vox.hu/",
-      "source": "vox",
-      "summary": "Tony Gilroy rendezésében készült film a Behemoth! című művészi dráma, amely humanizmus és érzelmek központjában áll. A főszereplő, Alex Serian, egy csellóművész, aki színészi tehetséggel rendelkezik, de érzelmi képességei nem felelnek meg a különleges életkörülményeknek. A film elején már látható, hogy a szeretet és a következmények közötti viszony komolyan érinti az életét. A főszereplő életének folyamata egyre mélyebb érzelmekbe vezeti, amelyek a közösségi normákat és a társadalmi kíváncsiságokat is érintik. A film nem hoz egy szép, boldog végét, hanem felnőtt érzelmi állapotokat mutat be, ahol az ember nem önsajnálatba esik, hanem megérzi a saját életének értékét. Pedro Pascal alakítása érzékeny és súlyos, ami a színészi teljesítményt és az alakítás súlyát is megmutatja. A film a 30. Tallinni Filmfesztiválon került bemutatásra. A nézők számára érdemes önvizsgálatot végezni, mivel a film érzelmileg hatásos és értékes élményt kínál.",
-      "older": true
-    },
-    {
       "url": "https://fuzovelkifele.com/2026/12/bears-gyozelem-az-esoben-ujabb-49ers-siker-es-packers-legibombazas/",
       "title": "Bears-győzelem az esőben, újabb 49ers-siker és Packers-légibombázás – Fűzővel kifelé!",
       "published": "2026-12-07T07:08:48+01:00",
@@ -290,36 +301,36 @@
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/fk-coin-toss-a-legjobb-fogadasok-a-13-fordulora-3/",
-      "title": "FK! Coin Toss – A legjobb fogadások a 13. fordulóra – Fűzővel kifelé!",
-      "published": "2026-12-06T08:32:47+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/kialakult-a-rajatszas-mezonye-az-egyetemi-fociban/",
+      "title": "Kialakult a rájátszás mezőnye az egyetemi fociban! – Fűzővel kifelé!",
+      "published": "2026-12-07T07:54:25+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "A Falcons ellenfelei több futott yardot engednek, mint a várható. Jahmyr Gibbs több mint félszáz yardot futott idén, és az utóbbi négy meccsén mindig volt legalább 20 yardos futása. Bucky Irving több meccsén is elérte a 130 yardot, és a Chargers elleni meccsén jó matchup van. A Titans védelme gyengébb, így többet passzolnak, és Cam Ward játékának javulása segít ebben. Keenan Allen többet lesz pályán, mivel Deebo hiányzik, és a Giants elleni meccsén jó esély van a 29,5 yard felett. A Lions elleni meccsén a Falcons védelme szétesett, és a passzolás és a futás terén nagy explozívokat engednek.",
+      "summary": "A 2026-os egyetemi focibajnokság rájátszásának mezőnyét vasárnap hirdették meg. A Georgia Bulldogs a ranglistán első helyen áll, a Texas Longhorns elleni győzelmével erősítette meg pozícióját. Az Utah Utes a Big 12 döntőjében győztek a Texas Tech ellen, és bejutottak a top 4 közé. A Notre Dame és a Wake Forest is a legjobb négy csapata közé került, a második a Miami elleni döntőben nyert. A Texas, Tennessee, Miami, BYU, Texas Tech, Iowa, Indiana és Boise State is bejutott a rájátszásba. Indiana nem kapott pihenőt vagy hazai mérkőzést, ami az elemzők között sokat ért el. A rájátszás első fordulója december 18–19-én, a nagydöntő pedig 2027. január 25-én lesz Las Vegasban. A 2026-os szezon lesz az utolsó, amikor 12 csapata küzöd a bajnoki címért.",
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/serules-miatti-idohuzasert-kapott-50-ezer-dollaros-buntetest-pedig-tenyleg-megserult/",
-      "title": "Sérülés miatti időhúzásért kapott 50 ezer dolláros büntetést, pedig tényleg megsérült – Fűzővel kifelé!",
-      "published": "2026-12-06T09:03:14+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/brutalis-serules-miatt-veget-ert-carson-schwesinger-szezonja/",
+      "title": "Brutális sérülés miatt véget ért Carson Schwesinger szezonja – Fűzővel kifelé!",
+      "published": "2026-12-07T07:54:09+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Az NFL 50 ezer dolláros büntetést szabott ki Tyler Shough-ra, aki a Cincinnati Bengals elleni mérkőzésen megsérült. A liga szerint Shough szándékosan a földre ereszkedett, hogy időt nyerjen Spencer Rattlernek a pályára lépéséhez. Shough tényleg sérült volt, és idén már nem léphet pályára. Az orvosi stáb vizsgálta meg az irányítót, és a játékvezetők megállították az órát. A játékosok szakszervezete értelmezi a büntetést értelmetlennek. A történet legfontosabb pontja, hogy az edzői stáb utasította a feküdést, de a játékosnak nem kellene viselnie ezt a következményt. A Saints klub további 350 ezer dollárt fizet, az összeg eléri az 550 ezer dollárt. Az NFL büntetése értelmetlennek tűnik egy valódi sérülés esetén.",
+      "summary": "Carson Schwesinger a Cleveland Browns linebackerja sérülése miatt véget ért szezonja. A Cincinnati Bengals elleni mérkőzésen a harmadik negyed végén eltörte a jobb lábában a sípcsontját és a szárkapocscsontját. Vasárnap meg kellett műteni. A sérülés súlyos volt, a CBS nem mutatott visszajátszást az esetről. A felépülési időtartam egyelőre ismert nem. A csapat egy héten belül második súlyos sérülését veszítette el, miután korábban Deshaun Watson szezonja is véget ért. A Browns a Bengals elleni győzelmével továbbra is versenyben van a PO-helyek egyikéért.",
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/doubs-es-harvey-visszater-ket-linebacker-kidolt/",
-      "title": "Doubs és Harvey visszatér, két linebacker kidőlt – Fűzővel kifelé!",
-      "published": "2026-12-06T08:50:56+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/ujabb-serulest-szenvedett-jayden-daniels/",
+      "title": "Újabb sérülést szenvedett Jayden Daniels – Fűzővel kifelé!",
+      "published": "2026-12-07T07:54:04+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Romeo Doubs visszatér a New England Patriotsba, az óta sérült vállsérüléséből. Doubs első szezonjában hat mérkőzésen 14 elkapást és 162 yardot ért el. Jalen McMillan visszatér a Tampa Bay Buccaneersba, a térd- és vádlisérüléséből. McMillan az idényben csak két mérkőzésen szerepelt, egyetlen elkapását érte el. RJ Harvey visszatér a Denver Broncosba, a nyolcadik hét előtti edzési sérüléséből. Harvey az idényben 304 yardot és két touchdownt szerzett, átlagosan 6,2 yardot produkált. Divine Deablo sérültlistára került az Atlanta Falconsnál, ezért legalább négy mérkőzést kihagy. A védő irányítását várhatóan Kendall Daniels veszi át, Harold Perkins Jr. és Josh Woods is több lehetőséget kapnak. Malcolm Rodriguez bokasérüléséből a Detroit Lionsnál sérültlistára került, az idényben 45 szerelést és egy labdaszerzést ért el.",
+      "summary": "Jayden Daniels újabb sérülést szenvedett a Washington Commanders elleni mérkőzés során. A sérülés a játék első támadásánál történt, amikor Brandon Coleman a bal bokájára lépett. Az irányító kihagyta a csapata második drive-ját, visszatért a harmadik támadósorozatra, de már három játék után újra az öltözőbe vonult. Sántikálva, bal lábán rögzítőcsizmával hagyta el a stadiont. Az irányító nem adott pontos információt a sérülés súlyosságáról vagy a következő heti szerepléséről. Cameron Wolfe szerint Daniels sántikálva távozott a stadionból. Marcus Mariota helyettesítette Danielset, 24 passzkísérletéből 14-et teljesített, 240 yardot passzolt, és egy 20 yardos futott touchdownt is szerzett. Ha Daniels nem tudja vállalni a játékot, akkor Mariota fog kezdeni.",
       "older": false
     }
   ],
@@ -347,9 +358,9 @@
       "name": "Telex",
       "category": "Közélet",
       "home": "https://telex.hu/",
-      "count": 4,
+      "count": 5,
       "status": "ok",
-      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+      "detail": ""
     },
     {
       "id": "gsplus",
