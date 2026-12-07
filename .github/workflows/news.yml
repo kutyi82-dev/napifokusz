@@ -26,6 +26,8 @@ jobs:
           ref: main
       - id: clock
         name: Kiadási időablak ellenőrzése
+        env:
+          EXTERNAL_SCHEDULE: ${{ github.event_name == 'push' && github.event.head_commit.message == 'NapiFokusz external schedule' }}
         run: |
           python3 - <<'PY'
           import json
@@ -52,7 +54,8 @@ jobs:
               latest = json.loads(Path("site/data/latest.json").read_text(encoding="utf-8"))
           except (OSError, ValueError):
               latest = {}
-          refresh = needs_refresh(latest, now, os.environ.get("GITHUB_EVENT_NAME"))
+          event = "schedule" if os.environ.get("EXTERNAL_SCHEDULE") == "true" else os.environ.get("GITHUB_EVENT_NAME")
+          refresh = needs_refresh(latest, now, event)
           print("Új kiadás szükséges." if refresh else "Az aktuális kiadás már elkészült; a tartalék futás kihagyva.")
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
               output.write(f"at={now.strftime('%Y-%m-%dT%H:%M:%SZ')}\n")
