@@ -5,11 +5,9 @@ on:
   schedule:
     - cron: '0 6,12,18 * * *'
       timezone: 'Europe/Budapest'
-    # Tartalék indítások a GitHub egész órás terhelése és az esetleges kimaradások miatt.
-    - cron: '17 6,12,18 * * *'
-      timezone: 'Europe/Budapest'
-    - cron: '47 6,12,18 * * *'
-      timezone: 'Europe/Budapest'
+    # Független, UTC-alapú ellenőrzés félóránként, nem egész órakor.
+    # A prepare csak akkor indít hírgyűjtést, ha az aktuális magyar idő szerinti kiadás hiányzik.
+    - cron: '7,37 * * * *'
   workflow_dispatch:
 permissions:
   contents: read
