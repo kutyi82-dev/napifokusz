@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:05:27+01:00",
+  "generatedAt": "2026-12-08T06:00:23+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
@@ -59,17 +59,6 @@
       "older": false
     },
     {
-      "url": "https://index.hu/sport/uszas/2026/12/07/szabo-almos-interju-milak-kristof-parizs-szurkezona/",
-      "title": "Egy könyvből kihúzták, most megjelent: Szabó Álmos kitálal Milák Kristófról, Virth Balázsról és a szürkezónáról",
-      "published": "2026-12-07T17:21:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Szabó Álmos Milák Kristóffal együttműködött a párizsi olimpia előtt, és ezt az időszakot hivatalosan 2025 januárjának tekintik. A két személy között együttműködés volt, amelynek során Milák nem csökkent az edzési tevékenységében, bár az olimpia előtt két héttel megszakadt a kapcsolat. Szabó Álmos szerint Milák nem csupán a versenyeket, hanem a kihívásokat is motiválja, és az úszásban szakértelme, amelyet a világ másik részében is felismernek. A szürkezóna időszaka olyan volt, amelyben Milák edzés nélkül is olimpiai aranyérmellett, de a sportág jellegéből következően ez nem lehet igaz. Szabó Álmos szerint a száz gyors versenyének elérésére még mindig célokat is van, de ezeket nem közölni.",
-      "older": false
-    },
-    {
       "url": "https://index.hu/belfold/2026/12/07/lannert-judit-oktatasi-miniszter-iskolak-szabadsag-rendszer-kossuth-radio/",
       "title": "Új időpontban kezdődhet a tanítás, fontos változást jelentett be az oktatási miniszter",
       "published": "2026-12-07T09:53:00+01:00",
@@ -81,80 +70,146 @@
       "older": false
     },
     {
-      "url": "https://telex.hu/gazdasag/2026/12/07/olaj-dizel-benzin-hormuzi-szoros-trump",
-      "title": "Végre olcsóbb a benzin, de nem csak az autósok járhatnak jól",
-      "published": "2026-12-07T17:56:20+01:00",
+      "url": "https://index.hu/belfold/2026/12/07/termekvisszahivas-jysk-azbeszt-karacsonyi-mano/",
+      "title": "Azbeszttel szennyezett karácsonyi manót hívott vissza a JYSK",
+      "published": "2026-12-07T19:13:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "A JYSK visszahívta a Larvikit nevű karácsonyi manót, mert benne találtak természetes azbesztet. Az azbeszt a manó homokkal töltött részében volt jelen. A visszahívás a 6112251 cikkszámú manót érinti, amelyet 2024. szeptember 1-től 2026. november 30-ig értékesítettek. A manó belsejében egy műanyag zacskóban található homok volt, amelyben az azbeszt szerepelt. A vásárlók azonnal szabadulnak meg a terméktől, és visszavinniük a terméket egy JYSK áruházba. A visszatérítés nélkülöz blokkot, a vételárat bármilyen esetben visszatérítik. A 6112322 cikkszámú 2026-os változat nem érintett, mert más gyárban készült és biztonságosnak tűnik.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/gazdasag/2026/12/07/ipar-ipari-termeles-gdp-novekedes-kormany-novekedes/",
+      "title": "Váratlan fordulat körvonalazódik, Kapitány István azonnal reagált",
+      "published": "2026-12-07T09:51:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "A magyar ipari termelés októberben tovább nőtt, 12,2 százalékkal, munkanaphatástól megtisztítva. Ez a növekedés már negyedik hónapja folytatódik, amikor havi összevetésben nőtt a kibocsátás. Az év első tíz hónapjában a kibocsátás az egy évvel korábbi szintjét 4,6 százalékkal meghaladta. A rendelésállomány szeptember végén 35 százalékkal nőtt az előző évhez képest. A járműgyártás és az elektronikai ipar nagyberuházásai hozzátették a növekedéshez. Az élelmiszeripar továbbra is csökken, az akkumulátoripari kapacitások kihasználtsága pedig messze elmarad a maximális szintjétől. A német ipar rendelésállománya októberben csökkent, ami a külső kereslet bizonytalan alakulását mutatja. Az ipari növekedés továbbra is hozzájárulhat a GDP-növekedés gyorsulásához az év végére.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/belfold/2026/12/07/matolcsy-adam-oroszorszag-mnb-ugy-menekules-toth-ildiko/",
+      "title": "Egyedül menekülhetett Matolcsy Ádám Oroszországba, a felesége nem tartott vele",
+      "published": "2026-12-07T12:19:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Matolcsy Ádám egyedül menekült Oroszországba, felesége nem tartott vele. A felesége nem akart részt venni a menekülésben, ezért elhagyta a férjét. A beszélgetésből nem derült ki, hogy a szakítás a távozás előtt vagy közben történt. Tóth Ildikó szerint Dubajból mehetett tovább, mert ott kiadták volna. Oroszország politikai üldöztetésre vagy menedékjgra hivatkozva megtagadhatja a kiadatást. A Rubljovka nevű luxusnegyedben lehet a volt jegybankelnök fia. Tóth szerint ott nem kap menedéket, hanem az orosz alvilág foglya lesz. Aki a kiadásáért menne bele, az nem lenne Magyar Péter. A választások után néhány hónappal Dubajba vitte a Porsche-gyűjteményét, a többi autóját és a bútorait. Szerinte akkor még nem gondolta, hogy börtönbe kerülhet.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/sport/kezilabda/2026/12/07/magyar-noi-kezilabda-valogatott-europa-bajnoksag-csoportkor-harmadik-fordulo-magyarorszag-izland-tovabbjutas-kozepdonto/",
+      "title": "Feltámadt a magyar válogatott, kiütéses győzelemmel harcolta ki az Eb-továbbjutást",
+      "published": "2026-12-07T21:28:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Magyarország a női kézilabda-Európa-bajnokság csoportjának harmadik fordulóján Izland ellen 35–24-re győzött. A mérkőzés előtt a Montenegró és Szlovénia mérkőzése után a magyar válogatott már csak a saját eredményétől függött továbbjutására. A magyar csapat hat perc múlva 4–2-es előnyt ért el, majd tíz perccel később 10–5-ös vezetést ért el. A félidő végén a magyar csapat tízgólos vezetést tartott, amit az izlandiak több alkalommal is megszakítottak, de a magyarak végül 33–23-ra húzták el a játékot. A mérkőzés végén a magyar csapat 35–24-re győzött, így a középdöntőbe jutott. A magyar válogatott a középdöntőbe jutásához a Montenegró elleni eredményét és nulla pontot visz magával.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/kulfold/2026/12/08/amerika-kormanyzati-leallas-europai-csapatok-ukrajna-tamogatas-tervezet",
+      "title": "Trumpék európai csapatkivonást és az ukrajnai segélyek blokkolását ígérik, ha leáll az amerikai kormányzat",
+      "published": "2026-12-08T05:51:16+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Az elmúlt hónapban csökkent az olajpiaci ár, különösen a brent és a WTI olaj ára. Ez a csökkenés a választások eredményére utal, mivel Trump és a republikánusok veresége csökkentette az irán és az amerikai piacok közötti energiaárakat. A Hormuzi-szoroson átmenő olajforgalom most már a háború előtti szint 80 százaléka, de az iráni importok és árak még mindig korlátozottak maradnak. A világ olajtartalékokának növekedése és az országok új tartalékok felállítása a jövőben is stabilizálhatja az árakat. A fosszilis energiahordozók jelentősége hosszú távra csökken, mivel a megújuló energiaforrások növekednek a GDP előállításában.",
+      "summary": "Trump és kormánya ígéretet tett arra, hogy európai csapatokat kivon, és Ukrajnának a segélyeket blokkolja, ha az amerikai kormányzat leáll. A védelmi miniszter egy tervezetet fogalmazott meg, amely leállítaná az Ukrajnának nyújtott támogatásokat. A lépés fő célja a nyomásgyakorlás, és a kormányzati finanszírozás megállapításának elősegítése. Trump fenyegetőzött, hogy ha a demokraták kikényszerítik a leállást, akkor kivonja az ország csapatait az egész világ számos részéről. A tervezet szerint a csapatok átcsoportosítása kezdődne, de nem szerepel, hogy mely országok érintettek lennének. Az Egyesült Államok Európában 80 és 100 ezer közötti katonai személyzetet állomásoztat.",
       "older": false
     },
     {
-      "url": "https://telex.hu/gazdasag/2026/12/07/azbeszttartalmu-karacsonyi-manot-hiv-vissza-a-jysk-butoraruhaz-larvikit-homok-krizotil",
-      "title": "Azbeszttartalmú karácsonyi manót hív vissza a Jysk",
-      "published": "2026-12-07T17:49:41+01:00",
+      "url": "https://telex.hu/eszkombajn/2026/12/08/sztalin-muzeum-gori-szulovaros-gruzia",
+      "title": "A város, ami nagy becsben őrzi híres szülöttét: Sztálint",
+      "published": "2026-12-08T05:02:21+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Azbeszttartalmú karácsonyi manót hív vissza a Jysk. A Larvikit nevű manófigura homoktöltelékében azonosították a krizotilt. A homok egy műanyag zacskóban van, amely megsérülés esetén kitettséggel jár. A 6112251 cikkszámú manó 2024. szeptember 1-től 2026. november 30-ig értékesült. A Jysk felszólította a vevőket, hogy azonnal hagyják abba az érintett termék használatát. A manót dupla műanyag zac- skóba kell csomagolni, és mindkét zacskót csomóval kell lezárni. A lezárt terméket vissza kell vinni egy Jysk áruházba, vásárlás ellenőrzése nélkül. A vásárlók mindig kapnak visszatérítést, akár a cikkszám nem ismert is. A 2026-os változat (6112322) már más gyárban készült és biztonságos.",
+      "summary": "Gori városa Sztálin szülőhelyének emlékével él, ahol a múzeum előtt és benne szobrok és emléktárgyak állnak. A múzeum bejáratánál angol nyelvű idézetek szerepelnek, amelyek a hatalom és a történelem értekezését vizsgálják. A teremekben a Sztálin arcának lenyomata és a Lenin-mauzóleum makettje látható, ahol a hatalom és a csaták szimbólumai jelennek meg. A múzeum a pozitív értékeket hangsúlyozza, a hibákat és a halálhíreket pedig elrejti vagy elmosolja. A fia Jakov életének részletei, valamint a híres csizmája és ajándéka is bemutatkoznak a teremben. A városban a vonatokat csak úgy lehet használni, ha a név és az útlevélszám is megvan a papíron, és a vasútállomás működése számos szabályt követ.",
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/07/eu-europai-parlament-hetedik-cikk-szocialistak",
-      "title": "Euronews: A szocialisták vonakodnak, hogy támogassák a magyar jogállamisági eljárás befejezését",
-      "published": "2026-12-07T17:36:10+01:00",
+      "url": "https://telex.hu/after/2026/12/08/a-balaton-kiralyanak-eltuneserol-keszult-true-crime-dokusorozat-az-rtl-premiumon-a-netflixen-es-spektrumon-is-lathato-lesz",
+      "title": "A Balaton királyának eltűnéséről készült true crime dokusorozat az RTL+ Premiumon, a Netflixen és Spektrumon is látható lesz",
+      "published": "2026-12-08T05:01:54+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A szocialisták vonakodnak a magyar jogállamisági eljárás befejezésének támogatásában. Az egyik uniós alapszerződés 7. cikkében leírt eljárás még 2018-ban kezdeményezett, de azóta nem haladt előre. A megszüntetéséhez egyhangú döntés szükséges a miniszterek testületéből, amit az eljárás eddig nem ért el. Lengyelországnál már megtörtént az eljárás megszüntetése, Magyarországon az európai parlament lenne az elindító. A képviselő-testület december 15-én szavazhat egy határozatról, amely a magyar helyzetről szól. A szocialisták álláspontját a reformok nem elegendőeknek tekintésével magyarázzák, és a középpárti platformról való tárgyalásokat is említik.",
+      "summary": "A Balaton királyának eltűnéséről készült true crime dokumentumsorozat az RTL+ Premiumon, a Netflixen és a Spektrot is bemutatja. A sorozat A magyar tenger kalózai – Alvilág és felvilág a Balaton partján című könyv alapján alakult. Három részű, a rendszerváltás utáni Balaton hírhedt figurájának történetét ábrázolja. Szlávy Bulcsúnak 1997 nyarán veszett nyoma, ami egyik legismertebb magyar rejtélye lett. A mű nem keresi a választ a „ki tette?” kérdésre, hanem a történet bizonytalanságát vizsgálja. Egykori nyomozók, barátok és üzlettársak száján keresztül bemutatják Szlávy felemelkedését és politikai ambícióját. A sorozat kreatív vezetője szerint Szlávy története egy olyan korszak lenyomata, amikor a Balaton partján igazi birodalmat építhetett. A produkció Paprika Studios, RTL+ Premium és AMC Global Media Central Europe együttműködésében valósul meg. A Netflix szerezte meg a licencjogokat. A sorozat 2025 elején debütál az RTL+ Premiumen, majd áprilistól a Netflixen és a Spektrum csatornán is elérhető lesz.",
       "older": false
     },
     {
-      "url": "https://telex.hu/video/2026/12/07/hanula-zsolt-vorak-anita-lajkbajnoksag-elemzes-parlament",
-      "title": "A Borkai-jachtozás óta nem volt a Fideszre annyira káros semmi, mint az erdőben elásott milliárdok",
-      "published": "2026-12-07T17:35:45+01:00",
+      "url": "https://telex.hu/belfold/2026/12/07/orban-viktor-havasi-bertalan-pecs-fidesz",
+      "title": "A Fidesz állapotáról kérdeztük Orbánt Pécsen, Havasi válaszolt, hogy „kiváló állapotban van”",
+      "published": "2026-12-07T19:17:37+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A Borkai-jachtozás után nem történt a Fideszre olyan káros esemény, mint az erdőben elásott milliárdok. A tiszások közül kevesen kifejezik saját hangjukat. A kormánypárt bátrabban lép be megosztó témákba. A Fidesz új generációja egyre inkább jelen van a Facebookon. A posztolás után nem látszik jól más irányt. Hanula Zsolt, a Lájkbajnokság állandó szerzője, és Vorák Anita, a Belföld rovat vezetője, elemezték az aktuális közéleti témákat. A hétfői parlamentről készült teljes adás megnézhető.",
+      "summary": "Pécsen Orbán Viktor baranyai fideszesekkel találkozott a Littke Pezsgőházban. Havasi Bertalan, Orbán sajtófőnöke, azt mondta, hogy a Fidesz kiváló állapotban van. A pártot 10-es skálán tízes állapotban értékelte. A közvélemény-kutatások szerint a Fidesz a teljes népességben 16–23 százalékos támogatottságban van. A Medián és a 21 Kutatóközpont mérései más eredményeket mutatnak. A pécsi képviselő-testületben a fideszes frakció felére zsugorodott a tavaszi választás óta. Nagy János, az előző kormány munkatársa, Orbán kíséretében jelent meg a videón. A cikk a vidéki hírlevelének együttműködési keretében készült.",
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/07/sandor-palota-baka-andras-alaposan-merlegeli-az-obt-birok-kereset-varga-zs-andras-levaltasarol",
-      "title": "Sándor-palota: Baka András alaposan mérlegeli az OBT-bírók kérését, hogy leváltsa-e a Kúria elnökét",
-      "published": "2026-12-07T17:20:10+01:00",
+      "url": "https://telex.hu/szepkilatas/2026/12/07/normafa-vandalok-tuz",
+      "title": "Ismeretlenek a tölgyfa padokból raktak tüzet a Normafán",
+      "published": "2026-12-07T23:16:30+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Az Országos Bírói Tanács hat tagja közös kérelemmel kérte Baka András köztársasági elnökét, hogy leváltsa a Kúria elnökét, Varga Zs. Andrását. A bírók állítása szerint Varga Zs. korábban törvénysértő módon nevezett ki bírósági vezetőket és saját befolyását erősítette a legfelsőbb bíróságon. A Kúria elnökének elmozdítását csak a köztársasági elnök kezdeményezheti, majd az Országgyűlés dönt a sorsáról, kétharmados többséggel. Magyar Péter miniszterelnök januárban vagy februárban távozik az elnöki tisztségéből, és alkalmatlannak nevezte Varga Zs. Andrást. A Kúria elnöke soha nem kommentálta a miniszterelnök szavait. A három tanácselnök lemondása a kinevezések jogértelmezésével kapcsolatos eltérésre utal, a Kúria azonban állítja, hogy a kinevezések mindig törvényesek voltak.",
+      "summary": "A Normafa Park Facebook-oldalán írja, hogy az Anna-réti játszótér közelében ismeretlen tettesek megrongálták az erdei bútorokat. A tölgyfából készült padokban százezres nagyságrendű kárt okoztak. A tűzrakónál elégtelen volt a szükséges ellenőrzés. A bútorok átmenetileg használhatatlanná váltak. A Hegyvidéki Rendészet munkatársait kérik, hogy információkat visszaküldjenek a rongálásról. A történetet nem ismerik fel a személyek, akik a helyszínen voltak. A raktak tüzet a padokból a Normafán nem volt dokumentált.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/kevin-feige-vazolta-milyen-iranyba-szeretne-terelni-az-mcut-a-kovetkezo-tiz-evben-391694.html",
-      "title": "Kevin Feige vázolta, milyen irányba szeretné terelni az MCU-t a következő tíz évben",
-      "published": "2026-12-07T18:02:45+01:00",
+      "url": "https://www.gsplus.hu/pcw/youtube-ai-zene-music-mesterseges-intelligencia-premium-elofizetes-391682.html",
+      "title": "Kiszárítja a pénzfolyamot a YouTube, be fog zuhanni az AI zenék utáni fizetség",
+      "published": "2026-12-07T22:13:35+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Kevin Feige arra törekszik, hogy az MCU-t fiatalabb közönséggel is kapcsolja. A váltás a következő két Bosszúállók-film között kezdődik. A Doctor Doom ébredése során visszatérnek a Fox-féle X-Men-filmek szereplői. Feige példaként említi Stan Lee-t és Jack Kirby-t, akik hosszú évekig tartották a kapcsolatot a közönséggel. A Disney Fox-felvásárlása után Feige úgy tervezi, hogy a korábbi filmek szereplői is kapjanak emlékfilmeket. A 2027 végére tervezett Avengers: Secret Wars a következő filmek megágyazásának pontjává válik. Az új X-Men-film 2028 májusában lesz bemutatva amerikai szinten.",
+      "summary": "A YouTube Music és Prémium előfizetésekből nem profitálhatnak olyan AI generált zenei anyagok, amelyek teljes egészében algoritmusokkal készültek. A korlátozás csak a Prémium előfizetésre vonatkozik, nem érinti a reklámbevételeket. A platform új hangfelismerő rendszerét indította be, amely az énekhangok hasonlóságát ellenőrzi. Ha az AI generált zene hasonlít valamelyik valódi énekéhez, akkor az anyag megjelöli és a feltöltője korlátozásokkal fennhagyhatja vagy törli a csatornájáról. A YouTube ezzel a módszerrel együttműködik a Deezer, Spotify és Apple Music szolgáltatásokkal, amelyek is bevezetették az AI tartalmakkal kapcsolatos szabályozásokat. Az ilyen intézkedések valószínűleg nem akadályozzák teljesen az AI generált anyagok áradatát, de az előállítóikat nem fogják jutalmazni.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/zoldpalya/elektromos-auto-ev-benzines-auto-eladasok-europai-unio-391695.html",
-      "title": "Történelmi fordulat az autópiacon: Először történt meg, hogy egy teljes éven át több elektromos autó fogyott az EU-ban, mint benzines",
-      "published": "2026-12-07T17:31:21+01:00",
+      "url": "https://www.gsplus.hu/gs/sony-ps-plus-dynasty-warriors-origins-ratchet-and-clank-391705.html",
+      "title": "A PS Plus két decemberi játékát a lehető legkacifántosabban jelentette be a Sony",
+      "published": "2026-12-07T21:50:40+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Az Európai Unióban először egy teljes éven át több elektromos autót regisztráltak, mint benzineset. 2025 novemberében és 2026 októberében összesen 2,6 millió elektromos autó került forgalomba. A benzines autók regisztrációja ezen időszakban 23 százalékkal csökkent, és a piaci részesedésük 22 százalékra esett. A villanyautók értékesítése 49 százalékkal nőtt, miközben a hagyományos motoros autók kereslete két számjegyű csökkenést mutatott. Októberben a villanyautók 29,6 százalékát tették ki az új autók között, ami csak kicsit alacsonyabb, mint a korábbi rekord. Európában már 2025-ben is több elektromos autót értékesítettek, mint benzineset, de az előny mostanra tartóssá vált egy teljes éven át.",
+      "summary": "A Sony hamarosan bejelenti a PS Plus 2026 decemberében érkező játékait. A szeptemberi State of Playban már megjelent pár cím, amelyek csatlakoznak a szolgáltatáshoz. A Ratchet & Clank szinte biztosan bekerül a Classics Catalogba. A PS Plus Premium tagságra lesz szükség a hozzáféréssel. A Dynasty Warriors: Origins is decemberben kerül a PS Plus felhozatalába. A Sony egy új PS Portal variánst bejelentett Dél-Koreában és Japánban. A játékok közvetlen előrejelzése, nem erősített meg. A PS Plus Premium tagok számára már lehet, hogy nem kell kinyitni a tárcát.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/masvilag/gta-6-grand-theft-auto-vi-inde-navarrette-obsession-megszallottsag-golden-globe-arany-globusz-391711.html",
+      "title": "GTA 6-ozással próbálta lecsillapítani idegeit Inde Navarrette, a Megszállottság Golden Globe-ra jelölt sztárja",
+      "published": "2026-12-07T21:26:16+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Inde Navarrette a Golden Globe-díjra jelöltsége miatt ideges volt, ezért Grand Theft Auto VI-t játszott, hogy megnyugodjon. A játszma segített elterelni a figyelmet a díjbejelentésről. A színésznő a szerepét már szerette, de nem gondolt arra, hogy díjra is jelölhetik. A jelölés bejelentésekor a szomszédjai azt hitték, valakit meggyilkolnak, és a reakció hangos volt. A 2027-es Golden Globe-gála házigazdája Nikki Glaser lesz, az ünnepséget január 10-én rendezik meg. Navarrette a Marvel Vadóc szerepét kapta az MCU első önálló X-Men-filmjében.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/masvilag/harry-potter-es-a-bolcsek-kove-harry-potter-and-the-philosophers-stone-hbo-hbo-max-391706.html",
+      "title": "J. K. Rowling semmi ilyet nem írt, Dumbledore mégis nyomozást folytat a Harry Potter és a bölcsek köve sorozatváltozatában",
+      "published": "2026-12-07T19:35:04+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Roxfort Boszorkány- és Varázslóképző Szakiskola kapuja karácsonykor megnyílik. Az HBO új Harry Potter-sorozata az első nyolc epizódjában új részleteket mutat be, amelyek a mozifilmekben nem jöttek elő. Ezeket a részleteket az új történetszálak segítik megfejteni, így a rajongók új élményeket is szerezhetnek. Albus Dumbledore egy új nyomozásba bonyolódik, amely a Gringottsban történt betörés rejtélyét vizsgálja. A színészek hangsúlyozzák, hogy az eredeti filmek továbbra is elérhetők, az új sorozat pedig egy másik lehetőséget kínál a világ ismételt élvezetére.",
       "older": false
     },
     {
@@ -169,25 +224,14 @@
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/van-akit-a-gta-6-vett-ra-hogy-visszamenjen-az-edzoterembe-391701.html",
-      "title": "Van, akit a GTA 6 vett rá, hogy visszamenjen az edzőterembe",
-      "published": "2026-12-07T16:35:53+01:00",
+      "url": "https://vox.hu/golden-globe-jelolesek-2027/",
+      "title": "Golden Globe-jelölések 2027 - VOX.hu",
+      "published": "2026-12-07T18:20:13+01:00",
       "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Egy hétig a GTA 6 töltötte ki a szabadságát, majd reggel hatkor már edzésre ment. A játék premierjén az amerikai edzőteremláncok látogatottsága csökkent. A játékban a konditerembe való belépés egy életmódváltozásnak tűnik. A játékosok az edzés során érzékelhetik a fejlődést, és a karakterükön keresztül látható a teljesítményük. A játékban az edzés és a pihenés is szerepet kap, és a napok száma számít a fejlődéshez. A játék hatása az életmódra kiterjed, és az emberek több időt töltöttek a mozgásban.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/masvilag/golden-globe-golden-globe-2027-arany-globusz-arany-globusz-2027-odusszeia-hail-mary-kuldetes-391693.html",
-      "title": "Íme, a 2027-es Golden Globe jelöltjei: Tarolhat az Odüsszeia, A Hail Mary-küldetés, sorozatos fronton meg a Widow's Bay, mi más!",
-      "published": "2026-12-07T14:44:46+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "A Golden Globe-díjak 2027. januárjában 84. alkalommal kerülnek átadásra. A kategóriák száma nem változott, de az AI használata színészek alakításában új szabályt vezet be. A digitális fiatalítás továbbra is engedélyezett, de a színész hozzájárulását és az AI használatát fel kell tüntetni. Független produkciók és nem angol nyelvű filmek közreműködőit is lehet jelölni, anélkül, hogy a film magát is nominálná. A jelöltek között az Odüsszeia, A Hail Mary-küldetés és a Widow's Bay szerepelnek a legfontosabb sorozatok között.",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "A 2027-es Golden Globe-jelölésekben a dráma kategóriában a film „Odüsszeia” és a színészek között Matt Damon és Pedro Pascal szerepel. A vígjáték és musical kategóriában a leginkább jelentős művek a „The Debut” és „A Hail Mary-küldetés” voltak. A rendezők között Javier Calvo és Javier Ambrossi, valamint Christopher Nolan és Martin McDonagh szerepeltek. A legjobb zenekarok között a „Behemoth!” és „Odüsszeia” dalai kerültek előtérbe. A legjobb minisorozatok között „Balhé” és „Fivérség” szerepeltek, ahol a színészek között Christopher Abbott és Jamie Bell szerepeltek. A stand-up alakítások között Jamie Foxx, Trevor Noah és Wanda Sykes szerepelt, aki a legtöbbet szerepelt a jelölésekből.",
       "older": false
     },
     {
@@ -235,17 +279,6 @@
       "older": true
     },
     {
-      "url": "https://vox.hu/kritikak/karacsonyra-megjovok-anyat-akarom/",
-      "title": "Karácsonyra megjövök - Anyát akarom! - VOX.hu",
-      "published": "2026-12-04T17:02:03+01:00",
-      "datePrecision": "time",
-      "publisher": "VOX",
-      "publisherHome": "https://vox.hu/",
-      "source": "vox",
-      "summary": "Herendi Gábor új vígjátéka a nemi szerepek egyenlőtlenségeit vizsgálja, de a gondolatmenetet nem viszi végig. A film egy külföldi mű átdolgozása, amely több nyelvben is készült és folytatásokkal is rendelkezik. Divinyi Réka felelős az átírásért, és az ízvilág garantálja a magyar színvonalat, de felveti a kérdést, hogy mi szükség van az alapokra. A történet hétköznapibb alaphelyzetet választ, de szélsőségesebb humorral működik, ami gyengeségeit is okozza. A film hangsúlyozza, hogy a gyereknevelés és a háztartási munka is munka, és a férfiaknak is ki kellene venni a részüket. A film féloldalas, mert a végeredményben az anya szerepét nem érdemli meg, és a történet végén a változások is elviccelik.",
-      "older": true
-    },
-    {
       "url": "https://fuzovelkifele.com/2026/12/masodik-olvasas-13-semmit-nem-lehet-keszpenznek-venni/",
       "title": "Második olvasás #13 – Semmit nem lehet készpénznek venni – Fűzővel kifelé!",
       "published": "2026-12-07T14:09:51+01:00",
@@ -254,6 +287,17 @@
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
       "summary": "A világ egy hét alatt megváltozott. Az AFC-ből a Bills, Chiefs, Jaguars, Bengals, Broncos, Steelers és Texans, az NFC-ből a 49ers, Lions, Giants, Panthers, Vikings, Bears és Rams szerepeltek a rájátszásba. A 7. helyért van igazi verseny. A Texans kikapta a Steelerstől, így kizárt, hogy több győzelmük legyen, mint a 7-5-es Browns vagy a 8-4-es Steelers/Bengals. A Browns győzött a Bengalstől, ezzel a Steelerst élére lökve. A Billst a 7-5-es Patriotsszal oda-vissza verő párharc lehet az első kiemelésért. A Broncos visszavette a csoportelsőségét a Cheifstől, a Jaguars pedig ismét kikapott.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/burrow-ek-kikaptak-a-brownstol-oriasi-meccset-hozott-a-cardinals-eagles-nyert-a-titans/",
+      "title": "Burrow-ék kikaptak a Brownstól, óriási meccset hozott a Cardinals-Eagles, nyert a Titans – Fűzővel kifelé!",
+      "published": "2026-12-07T07:38:50+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "Joe Burrow sérülés nélkül játszott, de a Cleveland elleni meccsben nem sikerült pontot szereznie. A Bengals első játékában már megszereztek vezetést, majd a második negyedben is több lehetőséget is felhasználtak. A Browns védelem hatékonyan működött, többször sakkolt a Bengals támadóit, és sokszor elvitték a labdát. A Cardinals és az Eagles meccsén szórakoztatóan játszottak, több száz yardos futásokkal és passzokkal. A Philadelphia az első negyedben győzött, majd a második fele is megtalálta a vezetést, de a harmadik negyedben már csak pár perc volt hátra. A végső fordításban a Cardinals nem tudtak elérni a célzó pontokat, és a meccs végén a Philadelphia nyert.",
       "older": false
     },
     {
@@ -279,25 +323,14 @@
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/kialakult-a-rajatszas-mezonye-az-egyetemi-fociban/",
-      "title": "Kialakult a rájátszás mezőnye az egyetemi fociban! – Fűzővel kifelé!",
-      "published": "2026-12-07T07:54:25+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/a-chargers-kivagta-mike-mcdanielt/",
+      "title": "A Chargers kivágta Mike McDanielt! – Fűzővel kifelé!",
+      "published": "2026-12-07T18:45:42+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "A 2026-os egyetemi focibajnokság rájátszásának mezőnyét vasárnap hirdették meg. A Georgia Bulldogs a ranglistán első helyen áll, a Texas Longhorns elleni győzelmével erősítette meg pozícióját. Az Utah Utes a Big 12 döntőjében győztek a Texas Tech ellen, és bejutottak a top 4 közé. A Notre Dame és a Wake Forest is a legjobb négy csapata közé került, a második a Miami elleni döntőben nyert. A Texas, Tennessee, Miami, BYU, Texas Tech, Iowa, Indiana és Boise State is bejutott a rájátszásba. Indiana nem kapott pihenőt vagy hazai mérkőzést, ami az elemzők között sokat ért el. A rájátszás első fordulója december 18–19-én, a nagydöntő pedig 2027. január 25-én lesz Las Vegasban. A 2026-os szezon lesz az utolsó, amikor 12 csapata küzöd a bajnoki címért.",
-      "older": false
-    },
-    {
-      "url": "https://fuzovelkifele.com/2026/12/meguszhatta-a-sulyos-serulest-a-lions-ket-legnagyobb-sztarja/",
-      "title": "Megúszhatta a súlyos sérülést a Lions két legnagyobb sztárja – Fűzővel kifelé!",
-      "published": "2026-12-07T07:54:12+01:00",
-      "datePrecision": "time",
-      "publisher": "Fűzővel kifelé!",
-      "publisherHome": "https://fuzovelkifele.com/",
-      "source": "fk",
-      "summary": "A Detroit Lions két legfontosabb támadójátékosa sérült az Atlanta Falcons elleni mérkőzés során. Jahmyr Gibbs bokasérülést, Penei Sewell pedig belső oldalszalag-rándulást szenvedett. A sérülések első értékelése szerint nem olyan súlyosak, mint elsőre tűntek. Gibbs a negyedik negyedben sántikálva hagyta el a pályát, majd vizsgálat után hordágyas kocsival vitték az öltözőbe. Dan Campbell elmondta, hogy Gibbs visszatérési engedélyt kapott, de azonban Sione Vakit játszotta a mérkőzés hátralévő részében. A Lions hétfőn újabb vizsgálatot végez Gibbst. Sewell esetében az első vizsgálatok belső oldalszalog-rándulást mutattak ki, a pontos súlyosságáról csak a hétfői vizsgálatok után lesz több információ. Gibbs eddigi NFL-pályafutása során csak két mérkőzést hagyott ki. Az ilyen sérülések gyógyulási ideje 1–12 hét között változhat, attól függően, hogy milyen súlyos a sérülés.",
+      "summary": "A Chargers kiírták Mike McDaniel támadókoordinátorát. A csapat a legrosszabb támadósorral rendelkezik, amit a DVOA és EPA mutat. A vereség a Buccaneers ellen után történt a kinevezés után. A kivágásról források közvetítik, de a döntés értelemszerűen korábban is meg kellett volna történni. A házasság McDaniel és Justin Herbert között nem működött. A helyét Shane Day veszi át, aki korábban nem hívott játékokat az NFL-ben. A váltás hatása a támadósorra még nem ismert. A Raiders elleni első mérkőzésen a védelem gyenge lesz.",
       "older": false
     }
   ],
@@ -316,9 +349,9 @@
       "name": "Index",
       "category": "Közélet",
       "home": "https://index.hu/",
-      "count": 2,
+      "count": 5,
       "status": "ok",
-      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+      "detail": ""
     },
     {
       "id": "telex",
