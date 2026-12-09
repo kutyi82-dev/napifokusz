@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-08T18:01:30+01:00",
+  "generatedAt": "2026-12-09T06:00:25+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
+    {
+      "url": "https://formula.hu/f1/2026/12/08/rossz-teruletre-helyezte-a-hangsulyt-a-ferrari",
+      "title": "Rossz területre helyezte eleinte a hangsúlyt a Ferrari?",
+      "published": "2026-12-08T18:08:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "A Ferrari csapatfőnöke, Frederic Vasseur, elismerte, hogy a projekt kezdetén túlságosan a karosszériára helyezték a hangsúlyt. A hajtáslánc volt a csapat egyik fő gyengesége 2026-ban. Az FIA ADUO-mérések megerősítették ezt a megállapítást. A csapat az elején olyan döntéseket hozott, amelyekkel a karosszériát helyezték előtérbe a motorral szemben. Vasseur megjegyezte, hogy nem volt egyszerű megjósolni a motorok és a karosszériák hatását. A projekt végére érve csak akkor érték el, hogy a korábbi értékelések helytelenek lehetnek. A Formula-1-ben tavaly teljesen új volt a helyzet az akkumulátorral, a motorral, a gumikkal és a karosszériával. A Ferrari most már újra visszatért a normál helyzetbe, és világosan látja a fő gyengeségeit. Vasseur megjegyezte, hogy a Red Bull volt a legjobb ezen a téren, de ők eleve túlsúlyosan kezdték a szezont.",
+      "older": false
+    },
     {
       "url": "https://formula.hu/f1/2026/12/08/tavozik-posztjarol-a-pirelli-f1-es-fomernoke",
       "title": "Távozik posztjáról a Pirelli F1-es főmérnöke",
@@ -48,14 +59,14 @@
       "older": false
     },
     {
-      "url": "https://formula.hu/f1/2026/12/08/elbucsuzott-a-red-bulltol-gianpiero-lambiase",
-      "title": "Elbúcsúzott a Red Bulltól Gianpiero Lambiase",
-      "published": "2026-12-08T11:20:00+01:00",
+      "url": "https://index.hu/kulfold/2026/12/08/oroszorszag-ukrajna-orosz-ukran-haboru-esztorszag-nagy-britannia-katona-loveszarok-martin-herem/",
+      "title": "Brit katonák lövészárkokat ásnak az orosz határnál, már a NATO és Moszkva háborújára készülnek",
+      "published": "2026-12-08T21:07:00+01:00",
       "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "Gianpiero Lambiase elbúcsúzott a Red Bulltól. A két szakember együttműködését a 2016-os Spanyol Nagydíj után kezdték, és ebben az időszakban négy világbajnoki cím került elérésre. A 2026-os Abu Dhabi Nagydíj az elmúlt évek közös történetének végét jelentette. Lambiase szerint Verstappen hétvégi teljesítménye hatékonyan összefoglalta a közös időszakot. A mérnök a verseny utáni rádióbeszélgetésben összefoglalta a legfontosabb érzéseit és emlékezeteit. Tavaly számára nehéz év volt, de a Red Bull akkor is erős támogatást nyújtott neki.",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Brit katonák Észtország és Oroszország határán ásnak lövészárkokat. A Sky News szerint ez a lépés a NATO és Oroszország közötti háborúra készülésre utal. Martin Herem, az észt védelmi miniszter szerint a háború valószínűbbé válik, ha a szövetségesek nem fejlesztenek újra védelmi képességeiket. A miniszter észrevette, hogy Oroszország naponta több ezer támadó eszközt használ az Ukrániában. A határlezárási döntés Észtország részéről a növekvő orosz szabotázs ellen való reakcióként értékelődik. A kormány fél év múlva újra vizsgálja a határvédelmi lépéseket.",
       "older": false
     },
     {
@@ -70,6 +81,17 @@
       "older": false
     },
     {
+      "url": "https://index.hu/gazdasag/2026/12/08/mvm-rendszeratallas-informatika-korlatozas/",
+      "title": "Fontos figyelmeztetést adott ki az MVM, napokig több szolgáltatás sem lesz elérhető",
+      "published": "2026-12-08T21:30:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Az MVM december 10-én 15 órától december 14-én 8 óráig informatikai átállítást végez az áramfelhasználók szolgáltatásán. Egyes szolgáltatások, köztük az online ügyfélszolgálat és az MVM Next mobilapp, korlátozottan vagy teljesen elérhetetlenek lesznek ezen időszak alatt. A villanyóraállás online diktálása, az előre fizetős villanyórák feltöltése, a számlák bankkártyás befizetése és megtekintése is szünetel. Az előre fizetős mérő feltöltése a Lapker és a Posta hálózatában is nem érhető el. Az e-számlák egyedi utalással, a papírszámlák pedig átutalással lehet kiegyenlíteni. A december 11-én egyedi csekket, szerződéskötést, szerződés módosítását vagy műszaki munka megrendelését nem lehet elvégezni. Az átállás időszakában az ügyfélek előre kell gondoskodni a mérő feltöltéséről. Az MVM az ügyfélkiszolgálás egyszerűségét és könnyedességét fejleszti, és ezen időszak során az online és mobil szolgáltatások szünetelnek.",
+      "older": false
+    },
+    {
       "url": "https://index.hu/kulfold/2026/12/08/gyilkossag-emberoles-brooklyn-fiatalkoru-elkoveto-new-york-metro-szakacs-halal/",
       "title": "Halálra taposott egy apát New Yorkban egy 12 éves támadó, elképesztő, milyen büntetés vár rá",
       "published": "2026-12-08T17:30:00+01:00",
@@ -78,17 +100,6 @@
       "publisherHome": "https://index.hu/",
       "source": "index",
       "summary": "New Yorkban egy 12 éves fiú vert és taposott meg egy 42 éves szakácsot a metróban. Az áldozat kilenc nappal később halott a sérüléseibe. A támadók között három kiskorú van, különféle bűncselekményekkel vádolják. A fiú néhány nappal a tett után lett 13 éves, ezért családjogi bíróságra került az eljárás. A New York-i szabályok szerint legfeljebb 18 hónapra helyezhetik el egy 13 éves gyermeket gyilkosságért. Magyarországon egy 12 éves gyerek is büntethető emberölésért, ha megvolt a belátási képessége. A büntetés legfeljebb négy év javítóintézeti nevelés lehet, nem börtön.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/belfold/2026/12/08/magyar-allando-ertekezlet-kapocs-tarr-zoltan-magyarsagpolitika-hataron-tuli-magyarok/",
-      "title": "Átalakítja a határon túli magyarok támogatását a Tisza-kormány",
-      "published": "2026-12-08T17:19:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "A Tisza-kormány átalakítja a határon túli magyar közösségek támogatását. A támogatás célja a magyar nyelv, kultúra és identitás megőrzése, nem pedig a közösségek helyett történő irányítás. A minisztérium bejelentette, hogy a támogatások elosztásában létező politikai függőségek és egyenlőtlenségek megszüntetésére törekszik. A támogatás alapja a közösségek munkája, helyi igényei és elértei eredményei lesznek. A 2027-es évektől kiszámíthatóbb intézményfinanszírozás, nyilvános pályázatok és helyben meghatározott célok kerülnek bevezetésre. A határon túli magyar közösségek önálló érdekképviseletét és szomszédságpolitikáját is támogatják.",
       "older": false
     },
     {
@@ -103,80 +114,102 @@
       "older": false
     },
     {
-      "url": "https://index.hu/kultur/degusztator/2026/12/08/macaron-heaven-buda-margit-korut-bezar/",
-      "title": "Szomorú hírrel érkeztek, végleg bezár Buda kedvelt cukrászdája",
-      "published": "2026-12-08T11:18:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Buda kedvelt cukrászdája, a Margit körúti Macaron Heaven, végleg bezárja kapuit 2026. december 23-án 16 órakor. A pesti Jókai téri üzletük továbbra is működik. Sütis dobozokat december 13-ig lehet Budán is rendelni. A megálmodók hangsúlyozzák, hogy a döntés nehéz volt és sok emlékkel búcsúzunk tőle. A különleges cukrászda első üzletében sok-sok háttérmunka történt, ami elvett egy részét az alkotás és a kreativitás időtől. A megálmodók úgy döntöttek, hogy bezárják az első üzletüket, hogy visszakaphatják az időt, amit a legjobban szeretnek. A döntés az együtt nőtt üzlettel kapcsolatos, ahol számos emlék és barátság született.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/after/2026/12/08/neurotic-revu-pajor-tamas-lovasi-andras-co-lee-peterfy-bori",
-      "title": "Lovasi András, Péterfy Bori és még számos magyar zenész ünnepli egy koncerten a Neurotic életművét",
-      "published": "2026-12-08T18:02:53+01:00",
+      "url": "https://telex.hu/kulfold/2026/12/09/szaud-arabia-felhokarcolo-jemeni-huszik",
+      "title": "Ezúttal Rijád 300 méteres felhőkarcolóját vették célba a jemeni húszik, 13-an megsérültek",
+      "published": "2026-12-09T05:42:42+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Lovasi András, Péterfy Bori és több más magyar zenész egy koncerten ünneplik a Neurotic életművét. A koncert Budapest Parkban történik, ahol több előadó éneklik és rappelik a zenekar dalait. A Neurotic 1980-ban alakult és az első punk és new wave zenekarok közé tartozik. A zenekar 1987-ben oszlott fel, mivel Pajor Tamás csatlakozott a Hit Gyülekezetéhez. A zenekarnak egyetlen lemezanyaga a Budapesti látnok című demó, amit hivatalosan nem adtak ki. A zenekar teljesen performansz volt, nincs ismert koncertjük, amely elejétől a végéig lement volna rendben. Pajor Tamás szerint az akkori cezúrája ma is érvényes, de a dogmatikus és formális megkötöttségeit átértékelte. Pajor Tamás elismerte, hogy a felkérésre összefüggően elég lazán és rugalmasan monda, hogy igen. Pajor Tam központi szerepet vállal a koncerten, és több friss dalát is előadja.",
+      "summary": "Rijád 303 méteres Kingdom Tower-ját támadták a jemeni húszik. Legalább 13-an megsérültek a támadás során. Két ballisztikus rakétát sikerült megsemmisíteni. Ez az hatodik ilyen eset November óta. Vasárnap az Al-Faisaliah-tornyot is támadták, de akkor senki nem sérült meg. A Faisaliah-tornyot Rijád legrégebbi felhőkarcolója. A húszik 2015 óta harcolnak a szaúdi támogatott jemeni kormányerőkkel. Az évekig tartó fegyverszünet után idén nyáron újra felbukkantak a harcok. A húszik szeptemberben kiverték a kormánycsapatokat Mokhából és ellenőrzésük alá vették a Báb-el-Mandeb-szorost. Egyes szaúdi célpontokat, beleértve a rijádi reptert is, eltaláltak.",
       "older": false
     },
     {
-      "url": "https://telex.hu/kulfold/2026/12/08/a-magyar-kormany-azt-keri-az-europai-bizottsagtol-hogy-a-tagallamok-betilthassak-a-nikotinparnakat",
-      "title": "A magyar kormány azt kéri az Európai Bizottságtól, hogy a tagállamok betilthassák a nikotinpárnákat",
-      "published": "2026-12-08T17:46:00+01:00",
+      "url": "https://telex.hu/eszkombajn/2026/12/09/jachymov-cseh-banyavaros-tortenete-dollar-eredete",
+      "title": "Mi köze van egy cseh bányavárosnak a dollár eredetéhez?",
+      "published": "2026-12-09T05:03:38+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A magyar kormány hét másik tagállammal együtt kérte az Európai Bizottságtól, hogy a nikotinpárnák tilalma a tagállamok nemzeti hatáskörébe kerüljön. A levélben említenek, hogy a nikotinpárnák agresszívan marketinget alkalmaznak a fiatalok körében. A dohánytermékek hasonlóságát a nikotinpárnákkal szemben kiemelik, amely a dohányzásról való leszokás elősegítésére hivatkozik. A kormányok szorgalmazzák a dohánytermékek uniós szintű tilalmának megerősítését és a tagállamok szigorúbb intézkedésének bevezetését. A dohánymentes nikotinpárnákra jelenleg nem terjed ki az uniós szabályozás, ezért az irányelv felülvizsgálata időszerű. Az Európai Parlament kérte, hogy a nikotintasakokra is terjesszék ki a dohánytermékekre vonatkozó szabályokat.",
+      "summary": "A dollár névgyökereze Csehország egy bányavárosában, Jáchimovban, kezdődik. 1516-ban a helyen kibányászott ezüstből készült érmék a környező országokat érdekeltek. A helyi pénzérmék a Joachimsthal nevű területen keletkeztek, és a nevük alapján a thaler pénznem jött létre. A thaler szó a magyarországi tallér, a skandináv daler és a holland daalder kialakításának alapját képviseli. A csehországi bányák később bezártak, és az uraninit találata vezetett a rádium és polónium izolálásához. A terület az 1940-es években nácik által kísérleti atomreaktorral is vizsgálták, és a szovjetek 1949–1964 között több ezer foglyot küldtek, hogy uránt hozzák felszínre. A cseh bányaváros hatása a világ pénzügyi és nukleáris fejlődésére jelentős, mivel a dollár és a nukleáris fegyverek itt alakultak ki.",
       "older": false
     },
     {
-      "url": "https://telex.hu/techtud/2026/12/08/termeszet-folyo-jogi-helyzet-jogalany-tisza-pet-kupa",
-      "title": "A Tisza vajon valami vagy valaki?",
-      "published": "2026-12-08T17:30:16+01:00",
+      "url": "https://telex.hu/g7/kozelet/2026/12/09/gvh-vezetes-levaltas-torvenytervezet",
+      "title": "„Barbár” törvénnyel zavarná el a Tisza a versenyhivatal NER-es vezetőit",
+      "published": "2026-12-09T04:50:03+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A Tisza egy szakaszán 2013 óta civil akciók keretében gyűjtik a műanyaghulladékot, és eddig 5738 területet fedeztek fel a folyókban. Ebből 817 területet már megtisztítottak, és közel 500 tonna szennyezést távolítottak el a vizekből. A szervezők már évekkel ezelőtt határokon átívelő oktatási programokat és konferenciákat rendeznek, hogy megváltoztassák a szemléletet. A GoBodrog projekt két és fél év után ért véget, és a felső szakaszon megállította a műanyagáradatot. A Tisza jogalanyiságának lehetőségeit vizsgálják, mivel az új-zélandi Whanganui folyó már 2017 óta önálló jogi személyiségben él. A világ 67 országában már kapott jogok a természet elemei számára, és az Európai Bizottság 2027-ig várja az uniós polgári aláírásokat a természet jogai támogatására. A klímaváltozás egy mélyebb környezeti válság tünete, amely a természet és az emberek közötti viszonyt alakítja át.",
+      "summary": "A Gazdasági Versenyhivatal vezetői eltávolítását a Tisza Párt törvényével szabályoznák. A jogszabályt szakmai körökben kettős értékeléssel tekintik, néhányan „barbár” és mások „két szabad órájával” állítják le. A vezetők eltávolítása hónapok óta várt, a szervezet belsejében feszültség és szakemberhiány is jelentkezett. A kormány azonban nem várta, hogy az új versenytörvény elkészüljön, és az eltávolítást előbb hajtja végre. A törvény javaslatát Melléthei-Barna Márton vezeti, aki a versenytörvény átalakításánál is részt vett. A jogszabály nem tartalmaz széles körű szakmai egyeztetést, és a szervezeti átalakítás mértékét nem egyértelműen határozza meg.",
       "older": false
     },
     {
-      "url": "https://telex.hu/techtud/2026/12/08/integritas-hatosag-mesterseges-intelligencia-kockazatelemzo-rendszer-korrupcio-szerzodeskotes",
-      "title": "Rejtett korrupciós hálózatokra vadászik az Integritás Hatóság saját fejlesztésű mesterséges intelligenciája",
-      "published": "2026-12-08T17:19:37+01:00",
+      "url": "https://telex.hu/belfold/2026/12/08/orszagos-korhazi-foigazgatosag-fovarosi-pest-megyei-belgyogyaszati-osztalyok-betegek-atszallitas-videk",
+      "title": "Telítődtek a budapesti belgyógyászati osztályok, vidéki kórházakba szállíthatnak át betegeket",
+      "published": "2026-12-08T20:39:07+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Az Integritás Hatóság saját fejlesztésű mesterséges intelligenciával dolgozik a korrupciós hálózatok feltérképezésére. A rendszer az európai uniós közbeszerzések vizsgálatára épül, és már a kiírás után is képes gyanús jelzéseket felismerni. Az eljárásokat az AGATA és az ATLAS rendszerek segítségével elemzi, amelyek összefüggéseket tárak fel a szereplők között. A rendszer az interneten hozzáférhető adatokat és korábbi vizsgálatok eredményeit is felhasználja, hogy összefüggéseket találjon. Az IH már 1300 közbeszerzést vizsgált, 85 esetben jelzett célzott ajánlást, amelyeket az érintetteknek közvetített. A rendszer a teljesíthetetlen határidők, a túlárazás, a kartellgyanú, a visszatérő szereplők és ismétlődő feltételek alapján észleli a korrupciós potenciált.",
+      "summary": "Budapesti belgyógyászati osztályok telítődtek, hónapok óta kilencven százalék feletti kihasználtsággal működnek. A Bajcsy-Zsilinszky és a Dél-pesti Centrumkórház aktív kapacitása is telítődött, ezért kedd délelőttig szünetelt az akut betegfelvétel. A Bajcsy-Zsilinszky Kórház betegeit az Uzsoki Utcai, a Szent István és a Váci Jávorszky Ödön Kórházba helyezték át. A közép-magyarországi régióban az osztályok kihasználtsága október közepe óta meghaladja a kilencven százalékot. Az Országos Kórházi Főigazgatóság megvizsgálta a vidéki kórházakba való áthelyezés lehetőségét. A Nógrád, Komárom-Esztergom és Fejér megye kórházai szabad kapacitását visszaigazolták, továbbra is fenntartják a tehermentesítés érdekében. A három megye kórházainak áthelyezésére még nem volt szükség.",
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/08/felfuggesztette-merkely-belat-a-semmelweis-egyetem-fenntartoja-munkajogi-vizsgalat-indul-a-rektor-ellen",
-      "title": "Felfüggesztette Merkely Bélát a Semmelweis Egyetem fenntartója, munkajogi vizsgálat indul a rektor ellen",
-      "published": "2026-12-08T14:45:34+01:00",
+      "url": "https://telex.hu/kulfold/2026/12/08/eszt-vedelmi-miniszter-martin-herem-oroszorszag-fenyegetes-legicsapasok-dron-nato",
+      "title": "Észt védelmi miniszter: Az európai NATO-országok legfeljebb egy hétig bírnák az orosz légicsapásokat",
+      "published": "2026-12-08T19:35:29+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A Semmelweis Egyetem fenntartója felfüggesztette Merkely Bélát a rektori feladatok elvégzéséből. Munkajogi vizsgálat indul a rektor ellen, amely idejére mentesíti őt a rektori szerepétől. A felfüggesztés után az általános rektorhelyettes, Bánhidy Ferenc, látja el a rektori feladatokat. Merkely 2018-ban lett rektor, 2023-ban újra választották, de 2023. november 5-én lemondott, és január 1-jén újra megbízta a rektori pozíciót. A rektor korábban beült az alapítvány kuratóriumban, de az új szabályok miatt már nem lehetett tagja. A kormány megszüntette a közérdekű vagyonkezelő alapítványt, amely hatással volt a kuratóriumok és tagok áttelepítésére.",
+      "summary": "Az európai NATO-országok legfeljebb egy hétig bírnák ellenállni az orosz légicsapásoknak. Észtország védelmi minisztere szerint naponta kétszáz Geran típusú drón támadhat az országokra. A jelenleg használt légvédelmi rendszerek és vadászgépek túl drágák az orosz támadások elleni védekezéshez. A NATO-tagállamok túlságosan függnek a drónok elleni vadászgépek és rakéták használatától. Az orosz hadiipari termelés változatlan ütemben folytatódik, ami többletkapacitást eredményezhet más kelet-európai országokra. Az Egyesült Államok kulcsfontosságú szerepet tölt be a hírszerzésben és a tűzerő biztosításában, de a katonai jelenlét a Baltikumban jelentős.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/frank-miller-batman-sin-city-300-a-sotet-lovag-visszater-halalhir-391745.html",
-      "title": "69 éves korában meghalt Frank Miller, A sötét lovag visszatér, a Sin City, a 300 és más legendás képregények alkotója",
-      "published": "2026-12-08T17:50:00+01:00",
+      "url": "https://www.gsplus.hu/masvilag/tom-cruise-filmje-oriasit-bukott-a-mozikban-de-most-azert-kaphat-golden-globeot-391729.html",
+      "title": "Tom Cruise pár éve visszaadta az összes Golden Globe-ját, de most a Diggerrel nyerhet egy újat",
+      "published": "2026-12-08T22:37:44+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "69 éves korában elhunyt Frank Miller, a képregények egyik legfontosabb alkotója. A Batman: A sötét lovag visszatér című műve egy idősödő Bruce Wayne-t mutat be, aki újra felvett a denevérjelmezt. Miller a Daredevil és Elektra szereplőit is vezette be a képregények világába. A Sin City és a 300 művei jelentős hatást gyakoroltak a képregények és a filmek fejlődésén. A 300 filmje 2006-ban készült, és a DCEU-ba vezetett be a direktort. Miller a Robotzsaru 2. és a Will Eisner A szellem című művek adaptációit is írta, de a filmek nem értek el kiváló sikeret. 2015-ben bekerült a Will Eisner Hall of Fame-be, és 2026-ban jelent meg egy memoárában.",
+      "summary": "Tom Cruise újra jelölve lett a legjobb vígjátéki vagy musicalszínész díjára. A Digger filmében szerepel, de a film nem jelölték a legjobb vígjáték vagy musical díjára. A Golden Globe-ját Cruise 2021-ben visszaküldte, miután a HFPA körül balhé keletkezett. A döntésének indoklata nem volt megadva. A HFPA akkor komoly botrányokat ért el, ami a színészek és az NBC-t is érintette. A Digger pénzügyi teljesítménye 51 millió dollár, ami alacsony a várható 180 millió dollár szintjén. Anne Hathaway tízből tíz pontot adott a filmnek, Ben Affleck pedig másik irányból értékelte. A közönség a film bukásának érzékeltetése a stúdiók kockázatos ötleteit is eltántoríthatja.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/masvilag/fallout-shelter-the-experiment-reality-valosagshow-amazon-prime-video-bethesda-xbox-microsoft-391754.html",
+      "title": "Egymillió dollárért küzd harminc menedéklakó a januárban kezdődő első Fallout valóságshow-ban",
+      "published": "2026-12-08T22:03:38+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Harminc menedéklakó vesz részt egy valóságshowban, amely egymillió dollárral jutalmazza a legjobb teljesítményt. A műsor a Fallout Shelter játékkal kapcsolatos koncepciót használja fel. Két különböző társadalmi modellben dolgoznak a jelentkezők, egyikben mindenki szerepel, a másikban egy felügyelő irányítja. A résztvevők fizikai, pszichológiai és erkölcsi kihívásokat kell megoldani. A végén csak egy menedéklakó marad talpon. A műsor első négy epizódja január 13-án indul az Amazon Prime Video-n. A következő három hét alatt hetente három új rész jelenik meg. A produkció a Studio Lambert által készített Az árulók című realityt is használja. A gyártásban a Kilter Films és a Bethesda Game Studios is közreműködik. Todd Howard az egyik vezető szereplője a projektben.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/ninja-stream-csalad-szunet-fortnite-twitch-391686.html",
+      "title": "Ninja befejezi a rendszeres streamelést, felelősségteljes szülőként a lánya nevelését helyezi előtérbe",
+      "published": "2026-12-08T21:25:36+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Ninja befejezte a rendszeres streamelést, hogy a lánya nevelésére koncentráljon. A streamek jövőben sokkal különlegesebbek lesznek, de nem szűkülnek el teljesen. Ninja már 2011 óta aktívan streamel, főként esport játékokban. A Fortnite megjelenését követően a játék számára lényegében egybenőtt lett. Az Arc Raiders is számára hasonló szerelemmel volt. Áprilisban megelégelte a csalókat és a toxikus környezetet az online térben. A YouTube és Twitch egykori legendái már jó ideje családalapítás irányába fordultak. PewDiePie is határozatlan időre leállította a vlogolást. Ninja a jövőt nem ismeri, de most főként a családi életben szeretné eltölteni az időt.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/gta-6-rockstar-games-frissites-patch-hiba-mentes-ps5-xbox-series-x-391741.html",
+      "title": "Megérkezett a GTA 6 új frissítése, ami az automatikus mentés mellett egy kritikus hibát is orvosol",
+      "published": "2026-12-08T19:00:49+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A GTA 6 harmadik frissítése a 930.087.001 kódszámú tapasz 1.003.000-es verzióra frissíti a játékot. A PlayStation 5-ön a frissítés mérete 600MB, Xbox Series X/S-en 1,78GB. Az automatikus mentés rendszere megbízhatóbbá vált. A The Cartel Heist, a Power Play és a Fully Catered küldetések most már megfelelően működnek. A hőtorzulási grafikai hiba kijavítva van, a karakterek modelljei nem olvasnak össze. A Joey's Mod Shop műhelybe bátran besétálhatók. A játékos szövegeiben kevesebb hiba van, a körözési szintek megbízhatóbban működnek. A LOD váltások során is nincs hiba a képernyőn. A játék PC-s változata és az online multiplayer részlete nem rendelkezik hivatalos időponttal. A játékban található utalás lehet, hogy az online multiplayer részlet már indul.",
       "older": false
     },
     {
@@ -188,39 +221,6 @@
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
       "summary": "A Harry Potter-sorozat új előzetese bemutatja a Roxfort iskoláját, ahol egy 11 éves fiú, Harry Potter, életét megváltoztatja a felvételi levele. A történetben Harry a mágia, a barátság és a kalandok világába lép, de az iskola falai között veszedelmes titkok is rejtőznek. A fiú hamarosan szembe kell néznie a legsötétebb varázslóval, Voldemort-t. A szereplők között Dominic McLaughlin alakítja Harryt, Arabella Stanton Hermione-t, Alastair Stout Ron Weasley-t. A felnőtt szereplők között John Lithgow, Janet McTeer, Paapa Essiedu és Nick Frost ismert szerepet kapnak. A sorozat írója és executive producerja Francesca Gardiner, aki több epizód rendezésében is részt vesz. Rowling is közreműködik executive producerként, együttműködve David Heyman, Neil Blair és Ruth Kenley-Lets személyével.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/gs/ubisoft-rayman-fejlesztok-uzenet-easter-egg-rejtett-ai-391736.html",
-      "title": "“Szerinted mik vagyunk mi, nyavalyás számok?!” – A játékba rejtett üzenetben bírálták az új Rayman fejlesztői a Ubisoftot és az ipar egészét",
-      "published": "2026-12-08T16:40:56+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "A Rayman Legends Retold játék december 3-án jelent meg. A játékban elrejtett üzenetben a fejlesztők kritikában vannak az Ubisoft és az ipar hozzáállásával. Az üzenetet megnyithatják egy hosszú gombkombinációval. A fejlesztők kijelentik, hogy a játékok fejlesztésében az emberi szeretet és odaadás nem helyettesíthető az AI segítségével. A fejlesztők kérnek, hogy ne töröljék az otthonról történő munkavégzést. A játékban szerepel egy Shintaro nevű karakter, amely valószínűleg Cyberpunk 2077 karakterére utal. Az üzenet kifejezetten a Ubisoft AI-fejlesztési irányzatára vonatkozik.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/gs/mennyi-pusztitas-es-halal-az-istencsaszar-neveben-a-warhammer-40000-dawn-of-warjatekok-tortenete-391131-o1.html",
-      "title": "Mennyi pusztítás és halál az Istencsászár nevében - A Warhammer 40,000: Dawn of War-játékok története",
-      "published": "2026-12-08T15:11:42+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "A Warhammer 40.000: Dawn of War játék egy stratégiai sorozat, amely 2004-ben jelent meg és nagy sikert aratott. A történet a Tartarus bolygón kezdődik, ahol ork invázióval küzd egy virágzó birodalmi kolónia. A Blood Ravens rendház harmadik százada Gabriel Angelos vezetésével érkezik a bolygóra, hogy segítse a védelemben. A százados Isador Akios könyvtáros, aki régi barátja, együtt harcol a bolygó védelméért. A kutatás során kiderül, hogy az orkok szervezetten támadnak és egy szállítóhajóval hagyják el a hadszínteret, amelyet az eldák azonosítanak. A történet további részében kiderül, hogy az Alpha Legion, egy Káosz oldali rend, szándékosan szította az emberek és orkok közti konfliktust, hogy elrejtsék valódi célt.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/elet/egy-martin-scorsesemembol-lett-2026-magyar-szava-az-abszolut-filmszinhaz-391722.html",
-      "title": "Magyar Péternek köszönhetjük az év magyar szavát, ami igazából két szó: abszolút filmszínház!",
-      "published": "2026-12-08T10:52:19+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Az év magyar szava az „abszolút filmszínház” volt, amit a Magyar Nyelvstratégiai Kutatócsoport és a Magyar Nyelvi Szolgáltató Iroda választott. A kifejezés angol eredetű, Martin Scorsese képével vált mémkultúrává. Nálunk egy kicsit más értelme alakult ki. A kifejezés Magyar Péter által tett videóban vált népszerűvé. Az év ifjúsági szava a gatya, ami a szlengben rossz vagy gyenge dolgokat jelent. A gatya már 2024-ben szerepelt a jelöltek között, akkor a „tipik” nyert. Az év antiszavai az ügynökakták és a vezetőszár voltak. Az ügynökakták esetében figyelmeztetnek arra, hogy az iratokban érintett emberek felelőssége eltérhet. A vezetőszár esetében a szervezők kifogásolják a kényszerítő eszközzel kísért gyanúsítottakat a kamerák előtt látványként mutatni. Az év irodalmi szava az Újszentmargita volt, amely nevét egy közönségszavazáson választották Hajdú-Bihar vármegyében.",
       "older": false
     },
     {
@@ -254,7 +254,7 @@
       "publisherHome": "https://vox.hu/",
       "source": "vox",
       "summary": "A 2027-es Golden Globe-jelölésekben a dráma kategóriában a film „Odüsszeia” és a színészek között Matt Damon és Pedro Pascal szerepel. A vígjáték és musical kategóriában a leginkább jelentős művek a „The Debut” és „A Hail Mary-küldetés” voltak. A rendezők között Javier Calvo és Javier Ambrossi, valamint Christopher Nolan és Martin McDonagh szerepeltek. A legjobb zenekarok között a „Behemoth!” és „Odüsszeia” dalai kerültek előtérbe. A legjobb minisorozatok között „Balhé” és „Fivérség” szerepeltek, ahol a színészek között Christopher Abbott és Jamie Bell szerepeltek. A stand-up alakítások között Jamie Foxx, Trevor Noah és Wanda Sykes szerepelt, aki a legtöbbet szerepelt a jelölésekből.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://vox.hu/termek/rocky-50-stallone-80-vox-kulonszam/",
@@ -277,6 +277,17 @@
       "source": "vox",
       "summary": "Nick de Semlyen első könyve egy néhány híres amerikai komikus életútját és sztorijait összefoglalja. A könyvben szereplő sztorikat a nézők életében sokszor élték meg, különösen a nyolcvanas és kilencvenes években. A komikusok életének sok része szomorúság és küzdelmes helyzetekkel teli, de főként hangos nevetésükkel emlékeztet. Bill Murray börtönben is ült, és egyszer csúnyán összeverekedett Chevy Chase-val. Dan Aykroyd sörétes puskával lőtt a Holdra a legjobb barátja számára. John Belushi temetése előtt egy estén számos sztori szállt fel a száján. John Candy szakmabeli barátait felkapta és megpörgette, amikor ők üdvözölték őket. Steve Martin jó ötletnek tartotta, hogy kutyáknak adjon elő stand-up show-t. A könyv után az olvasók újra érdeklődnek egy-két klasszikus film megnézésére.",
       "older": true
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/a-2026-os-szezon-legnagyobb-csalodasai/",
+      "title": "A 2026-os szezon legnagyobb csalódásai – Fűzővel kifelé!",
+      "published": "2026-12-09T02:20:23+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A Los Angeles Chargers 2026-os szezonjában alulmúlta a várakozásokat. A csapat pontszámának csökkenése 21,6-ról 16,2-re mutat. A pontkülönbség -131, amely a liga legrosszabb értéke. Herbert 13 passzinterceptiót és 11,2 százaléka passzjátékának sackkel végződik. A támadófal továbbra is problémában van, a futójáték is rosszul működik. A védelem 26. helyre csúszott, a futás elleni védelem 17. helyre, a passz elleni 25. helyre. A sack rate 5,2 százalékról 8,2 száz. A csapat értékelése alulmúlta a várakozásokat, a játékosok és edzők közül is kiváltak csalódásokat. A csapat az év végén elhagyható lehet.",
+      "older": false
     },
     {
       "url": "https://fuzovelkifele.com/2026/12/touchdown-13-van-igazan-jo-csapat-az-afc-ben/",
@@ -320,17 +331,6 @@
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
       "summary": "Jahmyr Gibbs a Detroit Lions futója 61. mérkőzésén szerezte a 68. touchdownját. A Falcons elleni mérkőzésen tovább javította az NFL történetének legeredményesebb karrierkezdését. Gibbs már hálaadáskor megszerezte Jim Brown 1961 óta fennálló rekordját. Brown 62 touchdownját 62 mérkőzés után ért el. Gibbs az első 61 mérkőzésének 62, 63, 64 és 65 mérkőzésén is az NFL-rekordernek számított. Eddig 68 touchdownját szerezte, 56 futásból, 12 elkapásból. Mérkőzésenként átlagosan 1,11 touchdownot szerez. Az idei szezonban 12 találkozón 19 touchdownt szerzett, ebbőt 17 futásból. Ez már egyéni szezonrekord.",
-      "older": false
-    },
-    {
-      "url": "https://fuzovelkifele.com/2026/12/hihetetlen-mennyire-eros-az-nfc-north/",
-      "title": "Hihetetlen, mennyire erős az NFC North – Fűzővel kifelé!",
-      "published": "2026-12-08T09:11:10+01:00",
-      "datePrecision": "time",
-      "publisher": "Fűzővel kifelé!",
-      "publisherHome": "https://fuzovelkifele.com/",
-      "source": "fk",
-      "summary": "Az NFC North jelenleg a legjobb eredményekkel zárta a 13. játékhetet. A négy csapat összesített mérlege 35–13, a divízión kívüli ellenfelekkel szemben pedig 28–6-os eredményt ért el. A Chicago Bears 10–2-es mérleggel vezeti a csoportot, és divízión kívüli mérkőzéseit teljesen megnyerte. A Detroit Lions 9–3-mal áll, hét győzelmet szerzett más csoportok csapatai ellen. A Minnesota Vikings is 9–3-mal rendelkezik, a Green Bay Packers pedig 7–5-tel követi a riválisait. A csoport 82,4 százalékos győzelmi arányt ért el a divízión kívüli mérkőzéseken, ami az NFL történetének legjobb mutatója a 13. forduló után. Ha a hátralévő tíz mérkőzésből legalább hatot megnyernének, az NFC North megdönti az 1984-es AFC West rekordját.",
       "older": false
     }
   ],
