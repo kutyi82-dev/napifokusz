@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-11T12:00:17+01:00",
+  "generatedAt": "2026-12-11T18:03:42+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
+    {
+      "url": "https://formula.hu/f1/2026/12/11/hamilton-jobb-motorral-vb-t-nyertunk-volna",
+      "title": "Hamilton: Jobb motorral vb-t nyertünk volna",
+      "published": "2026-12-11T14:12:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Lewis Hamilton szerint a 2026-os világbajnokságban jobb hajtásláncgal megnyerték volna a bajnokságot. Az autó alapjai szerint rendben vannak, és a fejlődés során a csapat jelentősen haladni tudott. A hajtáslánc erőssége a csapat által érzett hátrányának fő oka. A csapat korábban túlságosan a karosszériára összpontosított, ami hibát jelentett. Hamilton szerint a motorerő hiányában nem voltak képesek a riválisokkal egyenlően versenyre lépni. A csapat mérnökeivel való együttműködésének hatása pozitívan befolyásolta az autó fejlődését. A fejlesztések teljesen megmaradtak az autóban, és az eredményeket az alapokon alapuló munka érte el. A csapat további fejlődését a hajtáslánc fejlesztésével lehetne támogatni.",
+      "older": false
+    },
     {
       "url": "https://formula.hu/f1/2026/12/11/jonathan-kinevezese-a-kirakos-utolso-darabja-newey",
       "title": "„Jonathan kinevezése a kirakós utolsó darabja” – Newey",
@@ -48,146 +59,58 @@
       "older": false
     },
     {
-      "url": "https://formula.hu/f1/2026/12/11/mivel-ervelhet-a-mclaren-a-felulvizsgalatnal",
-      "title": "Mivel érvelhet a McLaren a felülvizsgálatnál?",
-      "published": "2026-12-11T06:43:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "A McLaren felülvizsgálati kérelemmel érvel a Lando Norris Abu Dhabi Nagydíjon kapott öt másodperces büntetésével kapcsolatban. A csapat az autók 360 fokos kameráinak felvételét használja új bizonyítékként. Ezek a felvételek később érhetők el, nem állnak elérhetővé a futam során. A stewardok az előzéshez szükséges kritériumokat teljesítették, Norris viszont a pályaelhagyással tartós előnyt nyert. A büntetés komoly hatással volt a konstruktőri helyezésre és a pénzdíj-különbségre. A Williams korábban visszavonhatta egy büntetést hasonló módon. A Mercedes 2021-es Sao Pauló-i Nagydíjon hasonlóan próbálta meg a kamerafelvétel használatát. A meghallgatásra péntek késő délelőtt kerül sor, először a bizonyíték relevanciáját, majd a büntetés jogosságát tárgyalják.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/kultur/2026/12/11/pinter-bela-tarsulat-koltsegvetes-kulturalis-tamogatasok-fizeteskeptelenseg/",
-      "title": "70 milliós lyuk, Nagy Ervin leállított csomagja és Pintér Béla 47 milliós fizetése",
-      "published": "2026-12-11T07:53:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/11/fovaros-budapest-fovarosi-kozgyules-koltsegvetes-megtakaritas-kiss-ambrus-bkk-letszamcsokkentes-kamatok/",
+      "title": "A kormánnyal kötött megállapodás után súlyos lépésre készül Budapest, megtudtuk a részleteket",
+      "published": "2026-12-11T17:10:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "A független színház 2026/2027-es évad költségvetésében 70 millió forint hiányzik. A társulat 21 munkatársának megélhetése is veszélyben van. Pintér Béla vezetői díjazása és jogdíja együttesen havi 4 millió forintot ér. Hankó Balázs 22 millió forintot támogatott a társulatnak, részben béremelésre, részben működésre. A kulturális válságkezelő csomag hárommilliárd forintos összegét a botrány miatt leállították. Nagy Ervin államtitkár felajánlotta a lemondását, de Tarr Zoltán nem fogadta el. A társulat kérésére a minisztérium még nem közölte a pályázati lehetőségeket.",
+      "summary": "Budapest a kormánnyal kötött megállapodás alapján 2027-ig 20 milliárd forintot takarít meg. Hét intézkedésre készül, amelyek között a közlekedés hatékonyságának javítása, a kamatkiadás csökkentése és a dologi kiadások mérséklése szerepel. A város 2026-ban 14,4 milliárd forintot költhetett kamatokra, ezt 2027-ben jelentősen csökkentheti. A hitelek kamatainak csökkenése, valamint a folyószámlahitel-keret csökkentése is része a tervnek, amelynek határa 2026-os 80 milliárd forintból 40 milliárd forintba csökkenthető. Az idősotthonok térítési díjának emelése 14,5–25 százalékkal történhet, de a teljes emelés csak 52 százalékát érinti, többi 21 százalékban változatlan marad. A közétkeztetés díja 25 százalékkal nő, de az átlagokhoz képest továbbra is elmarad.",
       "older": false
     },
     {
-      "url": "https://index.hu/kulfold/2026/12/11/ursula-von-der-leyen-europai-bizottsag-elnok-tavozas-mandatum/",
-      "title": "Tíz év után távozik az Európai Bizottság éléről Ursula von der Leyen",
-      "published": "2026-12-11T06:40:00+01:00",
+      "url": "https://index.hu/kulfold/2026/12/11/aramutes-munkagodor-halalos-baleset-venezuela-guaicaipuro/",
+      "title": "Halálos csapda a járdán, áramütés végzett két fiatal férfival hazafelé menet egy buliból",
+      "published": "2026-12-11T10:46:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Ursula von der Leyen tíz év után távozik az Európai Bizottság éléről. A döntést 2029-ben, második mandátumának lejártakor hozza meg. Családi okokkal magyarázza, hogy több időt szeretne a gyermekével és unokáival tölteni. A döntést már egyik munkatársának is megosztotta. A bejelentés után az Európai Parlament elnöke méltatta a politikus munkáját és a két intézmény közötti együttműködést. Roberta Metsola nem válaszolt arra, hogy kinek lehet az utódja. A politikus saját jövőjéről azt mondta, lejárt az idő.",
+      "summary": "Vasárnap a venezuelai Guaicaipuro városban két fiatal férfi esett bele egy munkagödörbe, amelyet a járdán nem fedeltek le. A gödör vízben volt, és az elektromos vezetékekkel volt összeköttetve. A férfiak nem figyeltek a környezetre, mivel a járdán nem volt korlát. A gödörbe esett közvetlenül a ház előtt, ahol villanyszerelők dolgoztak. A két férfi áramütésben halt meg, aki megpróbálta kihúzni őket, az is életveszélyben volt. A polgármester a városi közművégzet felelőssé vállalta a balesetért.",
       "older": false
     },
     {
-      "url": "https://index.hu/kulfold/2026/12/11/oroszorszag-szarov-robbanas-meghalt-tudosok/",
-      "title": "Kísérleti katonai projektet vezető tudósok haltak meg a Putyin atomfegyvereit tároló kutatóközpontban",
-      "published": "2026-12-11T06:23:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/11/zsolti-bacsi-bango-sandor-bocsanatkeres-semjen-zsolt-radics-peti-pottyondy-edina/",
+      "title": "Megvan az első influenszer-bocsánatkérés „Zsolt bácsi” ügyben, Radics Peti és Pottyondy Edina is megszólalt",
+      "published": "2026-12-11T13:55:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "A Szarovi nukleáris kutatóközpontban december 3-án történt robbanásban hatan meghalt, akik a katonai védelmi projektekben dolgoztak. A hatóságok szerint a robbanás egy nem nukleáris üzemben történt, ahol egy lőporos töltet magától felrobbant. A hivatalos adatok szerint hatan vesztették életüket, eggyel többen, mint ahány áldozatot az orosz hatóságok hivatalosan közölték. A robbanás helyszíne a központ 19-es részlege, ahol a pirotechnikai anyagok fejlesztésében dolgoztak a kutatók. A legfiatalabb áldozat, Leonyid Mihajlov, 2022-ben a központ legjobb fiatal szakemberének választották, és sérüléseiben halott, mivel égési sérülései testének 97 százalékát borították. A hat áldozat között volt két laboratóriumi technikus és egy kutatómérnök, aki robbanóeszközök lézeres indításával foglalkozott.",
+      "summary": "Radics Peti bocsánatot kér Semjén Zsolttól, mert gyerekkorában szexuális bántalmazásra ért, és elhitte a politikussal kapcsolatos vádokat. Az influenszer hangsúlyozza, hogy ilyen történetek politikai felhasználása káros lehet a valódi áldozatok számára. Aki hosszú ideig nem beszélt róla, az számára is különösen nehéz lehet a bűnösnek tűnő vádok elismerése. A MeToo mozgalomnak is ártott az, hogy a vádokat maga a történet elégé tette bűnösnek. Radics Peti hangsúlyozza, hogy a bocsánatkérés az ő gyerekkori traumájának köszönhetően érzékeny és személyes. Pottyondy Edina továbbra is élesen bírálja Semjén Zsoltot, aki szerint politikai kampányként használta a Belzebub-vádat. A tartalomgyártó állítja, hogy ha valaki fizetett Bangó Sándornak hazudni, az érintetteket is felelősségre kell vonni.",
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/11/szaraz-istvan-matolcsy-adam-mnb-botrany/",
-      "title": "Száraz István: Matolcsy Ádám furán viselkedett és több rossz döntést is hozott az utóbbi években",
-      "published": "2026-12-11T09:27:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Matolcsy Ádám az utóbbi években furán viselkedett és több rossz döntést hozott. Száraz István nem vett részt a Quartz Befektetési Alapkezelő tulajdonosi átrendezéseiben. A tulajdonosi változások Matolcsy érdekkörén belül történtek szerint száraz István. A hatóságok tanúként hallgatták ki Száraz Istvánát, de gyanúsítás nélkül kezelték. A sajtóban szereplő gyanúsítottak mind azért vannak, mert részt vettek az ügyben. Száraz István szerint a büntetőeljárás részleteiről csak a sajtóból tud információt.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/techtud/2026/12/11/chatpuli-orbital-inc-mesterseges-intelligencia",
-      "title": "Az űrbe megy jövőre a ChatPULI, a magyar fejlesztésű MI-modell",
-      "published": "2026-12-11T11:57:39+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "A magyar fejlesztésű ChatPULI nyelvi mesterséges intelligencia-modell jövőre indul a világűrbe. Az ELTE Nyelvtudományi Kutatóközpontban hivatalos bejelentést tett a tanácsminiszter. A vállalat közreműködésével a modell részt vesz a 2027-es tesztküldetésen. A ChatPULI a világűrből válaszol majd magyar nyelvű kérdésekre. A kísérlet célja az, hogy megvizsgálják a nyelvi modellek futtatásának lehetőségeit a világűrben. A tervezett program az adatközpontok és nyelvi modellek takarékos használatát vizsgálja a végtelen energia környezetében.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/kulfold/2026/12/11/kijev-robbanas-auto",
-      "title": "Felrobbant egy autó Kijev központjában",
-      "published": "2026-12-11T11:39:25+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Kijev központjában felrobbant egy autó pénteken. Négy ember meghalt a robbanás után. A robbanás a régi Podil városrész és a Majdan tér között történt. Két másik autó is kigyulladt a robbanás után. A rendőrség dolgozik a helyszínen. A polgármester szerint a robbanás nem kapcsolódik az orosz támadáshoz. Oroszország újra támadta Kijev környékét csütörtökön éjszaka. A regionális hatóságok szerint négy ember meghalt a régióban.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/belfold/2026/12/11/az-alkotmanybirosag-szerint-elfogadhatatlan-ligeti-miklost-fenyegeti-fidesz",
-      "title": "Az Alkotmánybíróság szerint elfogadhatatlan, hogy a testületük tagját, Ligeti Miklóst is fenyegeti a Fidesz",
-      "published": "2026-12-11T11:35:37+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Az Alkotmánybíróság elfogadhatatlannak tartja a Fidesz által kivitegzett listázást, amely testület tagját fenyegető módon értelmezi. A listán szerepel Ligeti Miklós, aki alkotmánybíróként is szerepel. A Fidesz a listán szereplők között újságírókat, közéleti személyiségeket és politikusokat is tartalmaz. A listázás több szervezetet érint, beleértve az NVVH vezetőit, adóhivatali és bírósági dolgozókat is. A Kecskeméti Törvényszék megdöbbent a lépésről és a jogi lépések megfontolását kezdi. A NAV visszautasítja a listázást és bejelentést tett a NAIH-nál, valamint hatósági eljárást indított. A Nemzeti Védelmi Szolgálat is visszautasítja a politikai célú megnyilvánulásokat, amelyek az ÁVH-figyelőt követik.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/gazdasag/2026/12/11/eu-europai-unio-tanacsa-kapitany-istvan-ets",
-      "title": "Kapitány István legalább 2030-ig halasztaná az uniós karbonrendszer kiterjesztését a házakra és autókra",
-      "published": "2026-12-11T11:33:47+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Kapitány István 2030-ig halasztaná az ETS kiterjesztését a házakra és autókra. Az energiaügyi miniszter arra hívta fel a figyelmet, hogy a polgárokat ne terheljék túlságosan az energiaválság során emelkedő üzemanyagárak. Az ETS-ben a szennyező fizet elv alapján kell egységeket venni, amelyek eladhatók és vásárolhatók. A rendszer bevételeit a tagállami kormányok visszaforgatják emissziócsökkentő fejlesztésekre. 2028-ban terjesztenék ki az ETS-t a lakóépületekre és közúti járművekre. A tanács és az Európai Parlament közötti vitában az olasz és görög vezetők is újabb halasztást kértek. A módosítás érdekében a Tisza Párt, a Néppárt és a Patrióták Európáért frakciója együttműködött. A PfE szóvivője megerősítette, hogy ilyen levelet kaptak, és valószínűleg véletlenül. A Modernizációs Alap támogatását Kapitány István fontosnak tartja, mert segít a dekarbonizációra költött pénz fenntartásában. Az alapot az ETS-ből beérkező pénzből finanszírozzák.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/belfold/2026/12/11/egeszsegugy-tajekoztato-magyar-peter-hegedus-zsolt-belgyogyaszat-krizis-mentok",
-      "title": "Hegedűs Zsolt béremelést, kórházépítést, rövidebb várólistákat ígér az egészségügyben",
-      "published": "2026-12-11T09:19:08+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "A kormány válságstábot állított fel az egészségügyi problémák kezelésére. Tíz kórházban működik a várólista-csökkentési rendszer. A Dél-budai Centrumkórházat 2030-ig építeni szeretnék, de a helye még nem ismert. A szűrési rendszer jelenleg nem készen áll a növekvő kérésre. A miniszterelnök megemlítette, hogy a várólisták csökkentése nem történik meg a választás után. A háziorvosok és szakemberek szerepe a helybeni ellátásban fontos, és további képzéseket végeznek. A kormány szigorúbb szabályokat tervez a magánegészségügyi ellátásra, és az állami és magánterületek közötti különbséget el szeretné választani.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/masvilag/video-elmondjuk-miert-szakit-a-hoskultusszal-a-dune-3-391890.html",
-      "title": "VIDEÓ: Elmondjuk, miért szakít a hőskultusszal a Dűne 3.",
-      "published": "2026-12-11T11:57:39+01:00",
+      "url": "https://www.gsplus.hu/cw/mesterseges-intelligenciaval-regulaz-ai-ugynokoket-az-aws-391847.html",
+      "title": "Mesterséges intelligenciával reguláz AI ügynököket az AWS",
+      "published": "2026-12-11T17:40:00+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A Dűne 3. a Dűne trilógiában egy másik film, amely nem csupán időben, hanem felépítésben és mentalitásában is szakít a korábbi történetből. A film továbbra is látványos és hatásos, de a végén téveszt célt. Ez okozza, hogy a katarzis elmarad. A Dűne 3. december 17-től mutatkozik be a magyar mozikban, elővetítéseken már december 15-én. A kritika az írott változatban érhető el.",
+      "summary": "Az Amazon Web Services húsz évvel ezelőtt építőelemekké alakította az infrastruktúrát, amelyeket a fejlesztők könnyedén használhatnak. Napjainkra a szolgáltatások száma kétszáz fölé emelkedett, miközben a fejlesztők egyre több munkáját kódoló AI ügynökök veszik át. A re:Invent 2026 konferencián az AWS bejelentette az Amplify szolgáltatást, amely egyben egyesíti a hostingot, adatbázist, autentikációt és API-t. Az Amplify egy perc alatt élő URL-t ad a webalkalmazás közzétételéhez, és az előnézetekhez külön adatbázist hoz létre, nem kapcsolva az éles adatokkal. Az AWS Greenlight szolgáltatás egy előzetes változatát mutatta be, amely az AI ügynökök munkáját automatikusan ellenőrzi és a megszabott keretek között tartja. A szolgáltatás a vállalatok házirendjeit és ügymenetjeit elemzi, feltárja a hiányosságokat és a hiányosságok alapján determinisztikus szabályokat hoz létre.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/a-rendezoje-szerint-alig-12-hettel-a-bemutato-elott-fejeztek-be-a-doctor-doom-ebredeset-de-most-mar-keszen-all-hogy-lassak-az-emberek-391888.html",
-      "title": "A rendezője szerint alig 1-2 héttel a bemutató előtt fejezték be a Doctor Doom ébredését, de most már készen áll, hogy lássák az emberek",
-      "published": "2026-12-11T11:45:18+01:00",
+      "url": "https://www.gsplus.hu/gs/the-game-awards-2026-big-walk-house-house-xbox-game-pass-bojkott-391895.html",
+      "title": "Szabad Palesztinát vagy ingyen reklámot? Botrányt kavart a The Game Awards színpadán az Xbox bojkottjára felszólító fejlesztő",
+      "published": "2026-12-11T17:10:20+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A Doctor Doom ébredése készítésének végén már csak a bemutató előtt maradt kis időszak. Anthony Russo szerint a munka alig másfél héttel ezelőtt fejeződött be. A film december 16-án mutatkozik be a magyar mozikban. A rendező szerint a készítők nagy hangsúlyt fektettek a film teljes zárt színjátékán. A stúdió és az alkotók kikészítették a kicentizést, hogy semmi ne szivárogjon ki a bemutató előtt. A forgatás 2025 szeptemberében fejeződött be, de 2. nyáron további felvételeket is készítettek. A színészek szerződéseikben szerepel a további felvételre való hozzáférés. A film készítésének utolsó fázisa a bemutató előtt töltött időszak. A premier után a készítők már a következő filmre, a Titkos háborúra is dolgoznak. Anthony Russo leginkább a Doctor Doom bemutatóján szeretne túlesni.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/pcw/igen-ennyire-rossz-a-helyzet-ujra-gyartasba-kerulhet-a-geforce-rtx-3070-ti-391880.html",
-      "title": "Igen, ennyire rossz a helyzet: Újra gyártásba kerülhet a GeForce RTX 3070 Ti",
-      "published": "2026-12-11T11:17:45+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Az RTX 3070 Ti 2021-ben jelent meg az Ampere családban. A kártya 8 GB GDDR6X memóriával és 48 RT egységgel rendelkezik. A ray tracing teljesítménye viszonylag alacsony, DLSS 5 nem érhető el rajta. A kártya 290 W TGP fogyasztással érhető el teljesítmény, ami a Radeon RX 9060 XT-től hasonló. Az Nvidia már megállapodott a gyártókkal a chipszállításról, és december végétől kezdve szállítja őket. A kínai piacot elsődlegesnek tekintik, azután érkezhet Európába. A kártya visszahozatala azért fontos, mert a chiphiány okozta fájdalmat enyhíti.",
+      "summary": "A House House fejlesztő a The Game Awards színpadán közzétevette politikai állásfoglalását, amelyben a palesztinok mellett áll, és az Xbox bojkottját javasolja. A bojkott lépéseit konkrétan megadta: Game Pass előfizetés megszakítása és Xbox-játékok vásárlása elkerülése. A beszéd végén a „Szabad Palesztinát!” felszólítással zárta, amelyet a játékosoknak szánt. A Microsoft azonban nem válaszolt közvetlenül a fejlesztő állításaira, és a BDS mozgalom szempontjából az Xboxot különösen érinti. A Microsoft azonban korábban állította, hogy nincs bizonyíték a Gázában történt megfigyelésekkel kapcsolatban, és most már azokat a szolgáltatásokat függösszi, amelyeket az izraeli védelmi minisztérium használt. A vállalat öt területen ígért változtatásokat, de nem szakított el az izraeli védelmi minisztériummal való üzleti kapcsolatát.",
       "older": false
     },
     {
@@ -202,14 +125,25 @@
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/the-witcher-4-the-game-awards-trailer-cd-projekt-red-391852.html",
-      "title": "Lady Gaga is benne van a The Witcher 4-ben, megjött az új trailer és a megjelenési dátum",
-      "published": "2026-12-11T02:30:32+01:00",
+      "url": "https://www.gsplus.hu/pcw/igen-ennyire-rossz-a-helyzet-ujra-gyartasba-kerulhet-a-geforce-rtx-3070-ti-391880.html",
+      "title": "Igen, ennyire rossz a helyzet: Újra gyártásba kerülhet a GeForce RTX 3070 Ti",
+      "published": "2026-12-11T11:17:45+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A The Game Awards 2026 egy új előzetes trailerjét mutatták be, amiben Ciri beutazza a The Witcher 4 világának különböző helyszíneit. A trailerben szerepelnek ismert színészek, köztük Travis Fimmel, aki egy új vajákot alakít. Fimmel egy Griffin School-beli növendékét játszi a játékban. Matthew Lewis is szerepel, aki Kovir királyként jelent meg a történetben. Lady Gaga a játék egyik főbb antagonistájaként jelent meg, és ellenáll Ciri útjának. A trailer végén Geralt is megjelenik, egy rövid beszéd erejéig, és a játékban részt vesz Ciri útjának. A The Witcher 4 2028-ban fog bemutatkozni.",
+      "summary": "Az RTX 3070 Ti 2021-ben jelent meg az Ampere családban. A kártya 8 GB GDDR6X memóriával és 48 RT egységgel rendelkezik. A ray tracing teljesítménye viszonylag alacsony, DLSS 5 nem érhető el rajta. A kártya 290 W TGP fogyasztással érhető el teljesítmény, ami a Radeon RX 9060 XT-től hasonló. Az Nvidia már megállapodott a gyártókkal a chipszállításról, és december végétől kezdve szállítja őket. A kínai piacot elsődlegesnek tekintik, azután érkezhet Európába. A kártya visszahozatala azért fontos, mert a chiphiány okozta fájdalmat enyhíti.",
+      "older": false
+    },
+    {
+      "url": "https://vox.hu/mark-wahlberg-elarulta-mi-a-helyzet-az-uncharted-2-vel/",
+      "title": "Mark Wahlberg elárulta, mi a helyzet az Uncharted 2-vel - VOX.hu",
+      "published": "2026-12-11T15:30:00+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Mark Wahlberg megállapította, hogy az Uncharted 2 forgatókönyve már elkészült. A színész nem tudja megmondani, hol tart a produkció előkészítése. Sully szerepét ismét elvállalná, de csak akkor, ha a folytatás valódi hozzáadást hoz a korábbi filmhez. A második résznek nem kell csak újabb lehúzott bőr legyen. A rendező Paul King, aki már munkát végezett Paddington és Wonka filmekben. Tom Holland visszatérése fontos kérdés, mivel jelenleg egy Fred Astaire-ről szóló életrajzban dolgozik. Sony Pictures 2024 júniusában hivatalosan megerősítette a folytatás fejlesztését.",
       "older": false
     },
     {
@@ -221,7 +155,7 @@
       "publisherHome": "https://vox.hu/",
       "source": "vox",
       "summary": "A Vérapó 2 most már a mozikban látható, de az alkotók már tervezik a következő folytatásokat. Tommy Wirkola rendező szívesen bemutatná az Északi-sarkot, az ajándékgyártó műhelyt és a krampuszokat. A krampuszok az első és második részben is szerepelt, de költségvetési okokból hagyták ki. Wirkola szerint a krampuszok továbbra is szerepelhetnek a sorozatban. Kelly McCormick szerint a helyszínváltás jól illeszkedik a sorozathoz. A harmadik rész még csak lehetőségként van említve. Kristen Bell szerint a Télanyó jóval idősebb, és az eredete a krampuszokkal kapcsolatos. A Vérapos 2-ben a Mikulás egy gengszterrel száll szembe az Ezüstcsengő plázában. A varázsereje cserbenhagyja, de az öklére továbbra is számíthat. Az idei karácsonyi bevásárlás nem lesz békés.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://vox.hu/kritikak/a-szabadsag-ara-igy-tuntess-el-sok-zsozsot-az-erdoben/",
@@ -257,17 +191,6 @@
       "older": true
     },
     {
-      "url": "https://vox.hu/epres-attila-nem-rajong-azert-ha-csak-frocsog-a-ver/",
-      "title": "Epres Attila nem rajong azért, ha csak fröcsög a vér - VOX.hu",
-      "published": "2026-12-08T09:42:46+01:00",
-      "datePrecision": "time",
-      "publisher": "VOX",
-      "publisherHome": "https://vox.hu/",
-      "source": "vox",
-      "summary": "Epres Attila a Vérapó 2-ben Jared Harris alakját szinkronizálja. A filmben a főgonoszok szinte egymást érik brutális jelenetekkel. A színészt csodálatos színésznek tartja, mivel nem tud papírmasé lenni. Attila nem rajong azért, ha csak fröcsög a vér, mivel a filmben a vér fröcsölése nem szerepel a szinkronban. A színész szerint a karácsony értelme a család, amit a felesége is hangsúlyoz. A Vérapó 2 a UIP-Duna Film forgalmazásában már a mozikban is elérhető.",
-      "older": true
-    },
-    {
       "url": "https://fuzovelkifele.com/2026/12/afc-hierarchia-a-26-os-szezon-vege-elott/",
       "title": "AFC hierarchia a ’26-os szezon vége előtt – Fűzővel kifelé!",
       "published": "2026-12-11T07:16:50+01:00",
@@ -287,6 +210,17 @@
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
       "summary": "A Vikings és a Patriots közötti mérkőzésen csak egy mezőnygól történt, az első három támadásuk során azonban az egész félpályán átmentek. A Vikings az első három támadásban átmentek a félpályán, de egyik pont sem sikerült szerezniük. Kirk Cousins két interceptiont dobott, amikor a Patriots blitzelte és a labda hátrálásból felhajított. A félidő előtt a Vikings 0 ponttal vonultak szünetre, míg a Patriots egy mezőnygólal vezettek a félidőben. A második félidőben a Patriots nyolc sikertelen passzal és egy mínusz 3 yardos átadással hagyta el a lehetőségeket, így a Vikings eljutottak egy értelmes támadáshoz. Jordan Mason futott touchdownjával a Vikings feliratkoztak az eredményjelzőre, de a Patriots egy újabb mezőnygóllal is feliratkoztak, így a vége előtt 10-9 volt az állás. A Vikings két 3-and-outra futotta, de a Patriots nem élt meg a lehetőségekkel, és a védelem egy interceptiontel zárta le a mérkőzést.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/fk-first-craft-beer-fantasy-league-2026-a-13-fordulo/",
+      "title": "FK! FIRST Craft Beer Fantasy League 2026 – a 13. forduló – Fűzővel kifelé!",
+      "published": "2026-12-11T12:37:47+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A tizenharmadik forduló után a 3B ligában Angry Bears 222,92 ponttal nyert a legtöbb pontot. Turtle Maffia 5,10 ponttal hátrált, így a verseny szoros maradt. Tickle MY Pickens ötödik alkalommal szerezte a 3A ligában a legtöbb pontot. Hulkenstein vezető csapatában csak 0,90 pontot hagyott a padon, ezért kapta a legjobb coach-nak járó sörcsomagot. A 2D liga együttese kilenc tizedponttal maradt el az elméleti maximumtól. KentuckySloths 121,28 ponttal verette a papcsaba1992 csapatát, így nyerte az Arany Zakó-díjat. A 3B ligában Black Dow 0,02 ponttal vereséget szenvedett MonkeSpin ellen, ami két egymást követő héten is előfordult.",
       "older": false
     },
     {
@@ -310,17 +244,6 @@
       "source": "fk",
       "summary": "A Minnesota Vikings 10–9-re győzött a New England Patriots ellen csütörtökön idegenben. Ez a győzelem az 1978 óta folyó negatív sorozat vége. A mérkőzés a Gillette Stadiumban történt, ahol a Vikings korábban soha nem nyertek. A Patriots az előző idény óta 13–1-es mérkőzési előnyt értek el az AFC csapatai ellen. A Vikings azonban az NFC csapatai ellen hat találkozóját mind elveszítette. A csapat egész héten nem edzett, ami segített a játékosok regenerációjában. A győzelem mögött álló támadóteljesítmény gyenge volt, de a győzelem megjelent. A Patriots a legutóbbi húsz mérkőzésében 13–1-es előnyt értek el az AFC ellen. A Vikings az utolsó kilenc ilyen találkozóját egyaránt veszített.",
       "older": false
-    },
-    {
-      "url": "https://fuzovelkifele.com/2026/12/jayden-daniels-es-tee-higgins-is-jatekra-jelentkezik/",
-      "title": "Jayden Daniels és Tee Higgins is játékra jelentkezik – Fűzővel kifelé!",
-      "published": "2026-12-11T07:08:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Fűzővel kifelé!",
-      "publisherHome": "https://fuzovelkifele.com/",
-      "source": "fk",
-      "summary": "Jayden Daniels a Washington Commanders háza tájáról jelentkezik játékra, bokájának sérülésével kapcsolatban. A játékos csütörtökön azt mondta, hogy nincs korlátozása a játékban. A múlt heti vereség után Daniels nem volt játékban, de most már teljes értékű edzést végez. A játékban tíz mérkőzésen szerepelt, 64,5 százalék passzát teljesített. Tee Higgins a Cincinnati Bengals támadósorában is játékra jelentkezik, két mérkőzés után visszatér. A játékos combhajlítóizom-sérülés után kihagyta az előző két mérkőzést. Higgins csütörtökön teljes edzést végezett, és már jól érzi magát. A játékra való készültsége miatt a Chiefs elleni mérkőzésen való visszatérését is lehet elvárni.",
-      "older": false
     }
   ],
   "sources": [
@@ -338,7 +261,7 @@
       "name": "Index",
       "category": "Közélet",
       "home": "https://index.hu/",
-      "count": 4,
+      "count": 3,
       "status": "ok",
       "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
@@ -347,18 +270,18 @@
       "name": "Telex",
       "category": "Közélet",
       "home": "https://telex.hu/",
-      "count": 5,
-      "status": "ok",
-      "detail": ""
+      "count": 0,
+      "status": "error",
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "gsplus",
       "name": "GS Plus",
       "category": "Gaming és tech",
       "home": "https://www.gsplus.hu/",
-      "count": 5,
+      "count": 4,
       "status": "ok",
-      "detail": ""
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "vox",
