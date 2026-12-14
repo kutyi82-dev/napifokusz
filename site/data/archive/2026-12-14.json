@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T12:00:19+01:00",
+  "generatedAt": "2026-12-14T18:05:28+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
@@ -45,7 +45,7 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "Kimi Antonelli megnyerte a Formula-1-es világbajnokságot, de ezt már most kiemelte, hogy ez csak az utazás kezdete. A szezon elején már matematikailag biztosította a címet, hivatalosan azonban csak az FIA gáláján kapta meg a trófeát. A 2026-os évét Sanghajban értékelte, szerintem hihetetlen volt és sok változás történt a szabályzatban. A csapat hihetetlen munkát végzett, amivel erős csomagot biztosított. Az első szezonban sok nehézséget érzett, de a csapat bizalmát segítette a fejlődésében. Az utazás során érezte, hogy jobban élvezte a hétvégét és a pályát. A trófeát a családja, a csapata és mindenki másnak ajánlja. A sikertől függetlenül még mindig nem teljesen realizálták, mit értelmeztek. Antonelli várom a jövő évet, szerintem szoros lesz, és kitalálja, mit tudna jobban csinálni. Gyerekként az apja vitte versenyekre, aki tanította meg a pilóta mindenre, és a nagyapja is fontos szerepet játszott.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://formula.hu/f1/2026/12/13/herta-kijelentette-az-f1-es-ajto-bezarult",
@@ -59,36 +59,135 @@
       "older": true
     },
     {
-      "url": "https://index.hu/kulfold/2026/12/14/oroszorszag-tamadas-vlagyimir-putyin-andy-burnham-energiaszektor/",
-      "title": "Oroszország kibertámadást hajthatott végre Nagy-Britannia energiaszektora ellen",
-      "published": "2026-12-14T08:22:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/14/zavecz-research-kozvelemeny-kutatas-tisza-fidesz-mi-hazank/",
+      "title": "Závecz: két hónap alatt félmillió szavazót veszített a Fidesz",
+      "published": "2026-12-14T16:02:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Oroszország júniusban kibertámadást hajthatott végre egy brit energiaszektor-célpont ellen. A támadás hatása korlátozott volt, nem zavarta az ország energiaellátását. A brit kormány az esetet az orosz ellenséges tevékenységek szélesebb körű mintázatába sorolja. A Miniszterelnöki Hivatal arra figyelmeztet, hogy a támadás mögött álló szándék egyértelmű volt. A brit kabinet szankciókat jelentett be az orosz Szövetségi Biztonsági Szolgálat 16. központja ellen. A brit bejelentésrőt Dan Jarvis biztonsági miniszter is hivatkozta a BBC-nek.",
+      "summary": "Két hónap alatt a Fidesz támogatottsága 1997 óta nem látott alacsony ponton áll. A Závecz Research felmérése szerint a Fidesz–KDNP 1,1 millió támogatójából 900 ezer biztos szavazója van. A Tisza Párt 4,4 millió támogatójából 3,8 millió biztos szavazója lenne, ha a részvételi hajlandóságot figyelembe vennénk. A Fidesz az áprilisi választáson 2,176 millió szavazatot kapott. A fiatalok között a Mi Hazánk már többet szavazik, mint a Fidesz–KDNP. A budapestiek és a diplomások között a Fidesz-szimpatizánsok aránya 8 százalék. A 30 év alattiak között a Fidess szimpatizánsok aránya 6 százalék. A pártnélküliek aránya két hónap alatt 15 százalékról 20 százalékrá nőtt. A Fidesz több csoportban egy számjegyűvé csökkent. A felmérés 2026. december 4. és 11. között történt hibrid módszerrel, 1000 fővel történt.",
       "older": false
     },
     {
-      "url": "https://index.hu/kultur/2026/12/14/al-leong-meghalt-kaszkador-die-hard-halalos-fegyver/",
-      "title": "Meghalt Al Leong, a Halálos fegyver és a Die Hard emlékezetes rosszfiúja",
-      "published": "2026-12-14T09:12:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/14/nebih-magyarorszag-karosito-karcsudiszbogar-novenyvedelem-fertozes/",
+      "title": "Újabb magyar településeken bukkant fel a veszélyes kártevő, szigorú intézkedések léptek életbe",
+      "published": "2026-12-14T14:27:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Al Leong, kaliforniai Burbankban halt halál, a családja szóvivője erősítette meg. A halálhír The Guardian szerint szállt fel. Az 1980-as és 1990-es évek akciófilmjeiben gyakran gonosztevőként jelent meg. A legismertebb szerepei a Halálos fegyverkínzója és Die Hard-ban szereplő terroristák voltak. Első szerepe a Twilight Zone: The Movie-ben volt, ahol vietnámi falusi szerepet játszott. A forgatás során helikopter baleset történt, amely két gyermekszínész és Vic Morrow életét követelte. A baleset után átalakították az amerikai filmgyártás biztonsági szabályait. Harcművészetet tanult Ark Yuey Wong tanítványánál, ezt a tudást szerepeiben és kaszkadőrmunkáiban használta. A kaszkadőrmunkái során több csontja tört el. 1989-ben agyrákot diagnosztizáltak, 2005-ben agyvérzést kapott. 2011-ben jelent meg illusztrált emlékirata, 2014-ben bekerült a Martial Arts History Museum hírességei közé. 2018-ban dokumentumfilm készült róla.",
+      "summary": "Újabb magyar településeken jelent meg a kőrisrontó karcsúdíszbogár. A Nébih az Encsencsen, Nyírvasvári, Páci, Sátoraljaújhely és Karcsán is igazolta a faj megjelenését. A fertőzött területek körül 10 kilométeres zónában tilos a kőrisfaanyag és a kéreg kiszállítása. Egyes faanyagok esetében 100 kilométeres körzetben is szigorú szállítási szabályok élnek. A károsító mielőbbi felismerése hozzájárulhat a fertőzés felszámolásához. A szakemberek fokozottan figyelik a tüneteket. A lakosság bejelentését a helyi kormányhivatalok és a Nébih is fogadják. A tünetek között lombvesztés, korona ritkulása, kéreg elszíneződése, függőleges repedések és hosszú lárvajáratok szerepelnek. A kőrisrontó karcsúdíszbogár Ázsiából származó faj, amely korábban Észak-Amerikában és Kelet-Európában is megjelent.",
       "older": false
     },
     {
-      "url": "https://index.hu/gazdasag/2026/12/14/nav-csaladi-kedvezmeny-figyelmeztetes-ervenyesites/",
-      "title": "Figyelmeztet a NAV, súlyos bírságot kockáztathatnak a családi kedvezményre jogosultak",
-      "published": "2026-12-14T08:00:00+01:00",
+      "url": "https://index.hu/kultur/2026/12/14/kormany-koltsegvetes-kultura-tamogatas-nka-kozmedia/",
+      "title": "A közmédia és az NKA kapja a legnagyobb pofont, de a kultúra biztosan az új költségvetés vesztese",
+      "published": "2026-12-14T16:41:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "A Nemzeti Adó- és Vámhivatal figyelmeztet, hogy a családi kedvezményre jogosultak súlyos bírságot kockáztathatnak. A kedvezmény egy gyermek után, egy hónapra csak egyszer jár, és a szülők közös igénybevételére is korlátozott lehetőséget rendelnek. A szülők egymás között megoszthatják a kedvezményt, de az összeg nem haladhatja meg a család által járó összeget. A NAV a szja-bevallásokban szereplő adatokat összevetve kiszűri az eltéréseket, amelyeket a szülők nem a megfelelő hónapokra számolnak el. A NAV az elévülési időszakra, azaz öt éven belül, ellenőrzi a kedvezmények jogszerűségét. Tévedés vagy szándékos hiba esetén a szülőknek érdemes a bevallásukat önellenőrizni, mivel a jogosulatlan kedvezmény visszafizetésével együtt adóbírság és késedelmi pótlék is lehet. A családi kedvezmény szabályai különösen fontosak az év elején, amikor új nyilatkozatokat tennek.",
+      "summary": "A közmédia és az NKA támogatásának csökkenése a 2027-es költségvetésben jelentős. A közszolgálati hozzájárulás 141,3 milliárd forrdról 80 milliárdra csökken. Az előadó- és alkotóművészeti támogatások összege 62 milliárd forintból 8 milliárdra csökken. A fesztiválok támogatása nő, a Liget és a Lázár Ervin Program is továbbra is számít. A Csoóri Sándor Alap támogatása 4 milliárdból 2,5 milliárdra csökken. A filmszakmai támogatás külön sorban nem szerepel, de a közvetett támogatások és a Nemzeti Filmintézet támogatása továbbra is jelentős. A kultúrális örökségvédelemre fordított összeg jelentősen nő, a helyi kulturális dolgozók bérjellegű támogatása pedig több mint a duplájára nő. A teljes kultúrális támogatás összege csökken, de a különböző intézmények támogatása nem egyenlően változik.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/kulfold/2026/12/14/magyar7-kozeleti-hetilap-felvidek-megszunik",
+      "title": "Év végével megszűnik a Magyar7 nevű orbánista felvidéki hetilap",
+      "published": "2026-12-14T18:06:37+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Év végével megszűnik a Magyar7 nevű felvidéki hetilap. A lap főszerkesztője, Molnár Judit, december 11-én egy cikkében elbúcsúzott a lapról. A hetilap az alapítása óta több mint négymilliárd forintot kapott határon túli támogatásokból. A támogatás nagy része egy céghez került, amelynek nincs honlapja, elérhetősége vagy alkalmazottja. A terjesztés során több pénzt költöttek el, mint a kézbesítés árát. A kormányváltás után a lap nem kapott további támogatást. Molnár szerint a magyar kulturális minisztérium azt mondta, hogy azok a csoportok, akik migránsoznak, gendereznek, brüsszeleznek és sorosoznak, már nem számíthatnak állami támogatásra. A minisztérium azt írta, hogy a Ma7 ugyanúgy részt vehet nyílt pályázatokon, mint más határon túli médiumok.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/kulfold/2026/12/14/eu-europai-parlament-gyurk-andras-megemlekezes",
+      "title": "Egyperces néma felállással emlékeztek meg Gyürk Andrásról az Európai Parlamentben",
+      "published": "2026-12-14T17:45:16+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Az Európai Parlament egyperces néma felállással emlékezett meg Gyürk Andrásról. Roberta Metsola elnök közölte, hogy Gyürk András hirtelen halálát nagy megrázkódtatással és mély bánattal kell tudatnom. Gyürk András a Magyarország uniós csatlakozásának napjától öt cikluson át volt az EP tagja. Metsola emlékeztette, hogy először diákként találkoztak, amikor mindketten EU-csatlakozás mellett kampányoltak. Aki ismertette, emlékezni fog a kedvességére, elhivatottságára és az emberekkel való mély törődésére. Az EP tagjai együttérzését fejezték ki Gyürk András családjának, szeretteinek és barátainak. A testület nevében az imákat és gondolatait helyezték a családtagokhoz. Orbán Viktor miniszterelnök közölte, hogy Gyürk András tragikus hirtelenséggel elhunyt.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/belfold/2026/12/14/cogniplay-tanulas-modszertan-pedagogusok-ujitas-tatabanya-innovacio",
+      "title": "Az oktatási módszer, amivel gyorsabban fejlődhetnek a gyerekek, de sokkal több pedagógus kellene hozzá",
+      "published": "2026-12-14T17:38:39+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Egy új oktatási módszerrel gyorsabban fejlődhetnek a gyerekek, de hozzá sokkal több pedagógusra van szükség. Az iskolákban több csoportban dolgoznak a gyerekek, mindegyiknél egy felnőtt segít. A gyerekek kilenc percenként váltanak, mert ekkor tudnak teljes figyelmüvel koncentrálni. A tananyag minden területen ugyanaz, de különböző intelligenciaterületeken fejlesztik. A módszer alapja, hogy a gyerekek aktívak, csoportban tanulnak, de nem csoportmunkát végeznek. A pedagógusok többletmunkát végeznek, mert az órákhoz folyamatosan plusz munkát kell készíteniük.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/belfold/2026/12/14/parlament-napirend-elotti-felszolalas-magyar-peter-koltsegvetes-egeszsegugy",
+      "title": "Magyar Péter a Závecz friss kutatásáról: 1997 óta nem állt ilyen gyengén a Fidesz",
+      "published": "2026-12-14T13:09:26+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "A miniszterelnök hétfőn a parlamentben beszélt az egészségügy helyzetéről és a titkosszolgálat átvilágításáról. A kórházak karbantartásának ellenőrzése érdekében 48 órán belül készül átfogó jelentés minden kórházról. A miniszterelnök szerint a nemzetbiztonsági szolgálatok újraszervezése hosszabb időbe fog telni, de a bizalom újjáépítése nagyobb feladat lesz. A Fidesz ÁVH-figyelőjét szégyenletes, kétségbeesett és gonosz akciónak nevezte, és a politikusokat kérte, hogy ne hasonlítsanak az ÁVH vezetőjéhez. A Závecz Research Intézet friss felméréséből kiderült, hogy a Fidesz 1997 óta nem állt ilyen gyengén, két hónap alatt félmillió szavazót veszített. A 40 év alatti korosztályban és a diplomások körében a támogatás jelentősen csökkent.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/g7/vallalat/2026/12/14/b-n-liwo-uzemeltetes-takaritas-korhaz-ner",
+      "title": "Végrehajtás indult a NER kedvenc takarítócége ellen, amely több százmilliárdos üzletet bukhat",
+      "published": "2026-12-14T17:22:13+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "A NER kedvenc takarítócége, a B+N Referencia Zrt., ellen végrehajtást indított a bíróság. A cég több tíz, esetenként százmilliárdos közbeszerzéseket nyert az elmúlt években. A legnagyobb szerződésük a kórházak üzemeltetésére terjedt, 400 milliárd forint értékben, 2023-ban. A Szent János Kórházban a B+N mulasztása okozta melegvízszivárgást, amely 10 napig nem történő megrendelés után teljes csőtörésre vezetett. A cég a Liwo Zrt. ellen is végrehajtást indított, mivel nem fizetett meg egy garanciális visszatartásból eredő 1,8 millió forintos követelést. A Liwo Zrt. állítja, hogy a kifizetés adminisztratív mulasztás miatt maradt el, és nem következik a vállalat likviditási helyzete. A csoport hazai kilátásai rosszak, és valószínűleg más állami szerződéseket is bukathat.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/masvilag/a-baratsagos-es-kozkedvelt-pokember-2-evad-elozetes-venom-marvel-disney-392008.html",
+      "title": "Behálóhintázott A barátságos és közkedvelt Pókember 2. évadnának előzetese, amelyben Venom átveszi az irányítást Peter Parker felett",
+      "published": "2026-12-14T17:57:20+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Pókember 2. évadának előzetese szerint Peter Parker nem marad teljesen önállóan irányítva. Venom közeli kapcsolatba kerül Peterral és uralma alá hajtja. A sorozatban visszatér Fenegyerek és Szellempók, akik közvetlenül ismertek. Venom-Peterrel is összecsap. Doktor Oktopusz, Skorpió, Rinó, Gyík és Electro is szerepelnek a történetben. A történet egy alternatív idővonalon játszódik. Peter Parker Hudson Thames hangján szólal meg, és Norman Osborn mentorálása alatt próbálja egyensúlyt teremteni.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/masvilag/harry-potter-sorozat-petunia-dursley-bel-powley-vernon-dursley-daniel-rigby-interju-hbo-max-391998.html",
+      "title": "A Harry Potter-sorozat Petunia Dursley-je szerint az első évadban kiderül, hogy a karakter titokban szereti Harryt",
+      "published": "2026-12-14T17:35:02+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Petunia Dursley szereti Harryt, de ezt mélyen rejtve tartja magában. A karakter érzelmekének kifejezése az HBO sorozatban fontos szerepet kap. A színésznő szerint Petunia érzelmekében a nővérét a mágia, pontosabban Voldemort ölte meg. Harry történetében Petunia a saját kisebbrendűségi érzésére is emlékezteti. A Dursley házaspár viselkedése a sorozatban részletesebben megmagyarázható, de nem változik a kegyetlenségük következményei alól. Bel Powley gyerekként is éjfélig várta a Harry Potter könyveket. A színésznő Hermionéval azonosult. Vernon Dursley is éppen ideje, mivel Harry története a kulturális építményünk része. Az új feldolgozás lehetőséget nyit a regények teljesebb adaptációjára.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/pcw/ezt-jelenti-a-ti-az-nvidia-videokartyainak-neveben-391979.html",
+      "title": "Ezt jelenti a Ti az Nvidia videokártyáinak nevében",
+      "published": "2026-12-14T17:12:25+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A GeForce Ti a Titanium rövidítése, amit az Nvidia 2001-ben használt a GeForce Titanium sorozatban. A Ti neve a kínálatban jelöli a modell helyét, nem ad információt az alapanyagáról. Egy generáción belül a Ti változat általában a számozású alapmodell fölött kerül. Az RTX 5070 és az RTX 50 T i eltérő teljesítményűek, de a Ti utótag nem mutatja meg pontosan a különbséget. A memória, a fogyasztás, az ár és a teszteredmények határozzák meg a választást. A PCW egy RTX 3070 Ti-ről szóló cikke arra mutat példát, hogy a modellszám nem jelenti el minden kivitelt. A Super utótag másik nevet jelöl, amivel az Nvidia különböző generáción belüli változatokat különbözteti el.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/masvilag/negy-marvel-sztori-amiben-tony-starkbol-tenyleg-doctor-doom-lett-vagy-epp-forditva-391993.html",
+      "title": "Négy Marvel sztori, amiben Tony Starkból tényleg Doctor Doom lett, vagy épp fordítva",
+      "published": "2026-12-14T13:50:00+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Négy különböző világban történt, hogy Tony Stark és Victor von Doom egymás testében él. Egyik esetben Doom ellopta Stark életét, másikban pedig Stark épített fel Doomot. A képregényekben már korábban is látható volt a két karakter egymás testében való átmenete. A világban, ahol Stark testében él, Doom egy üzleti birodalmat épített, míg Stark a mérnöki tanulásból kezdett el új életet. A két karakter közötti harcban Stark nyert, de a hatalom elérése után a világ már nem ismerte meg az eredeti értékeiket.",
       "older": false
     },
     {
@@ -103,48 +202,15 @@
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/mar-14-jatekhoz-ad-ingyen-kiegeszitoket-az-epic-games-store-391948.html",
-      "title": "Már 14 játékhoz ad ingyen kiegészítőket az Epic Games Store",
-      "published": "2026-12-13T18:22:42+01:00",
+      "url": "https://vox.hu/a-sonic-a-sundiszno-4-mar-az-elozetesevel-rekordot-dontott/",
+      "title": "A Sonic, a sündisznó 4 már az előzetesével rekordot döntött - VOX.hu",
+      "published": "2026-12-14T17:47:22+01:00",
       "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Az Epic Games Store január 7-én délután ötkor zárja a karácsonyi ajándékokat, amelyek tizennégy játékhoz tartoznak. Az akcióban az Arknights: Endfield határideje január 10-én délután ötkor, a többi játék határideje január 7-én. A játékokhoz tartozó ajándékok lehetségesek a böngészőben is, a könyvtárba való hozzáadás nélkül. A játékok között szerepelnek különböző eszközök, karakterek és alapanyagok. A Star Trek Online ajándékának felhasználásához a Zen Store-ban kell bejelentkezni. A World of Warships extráinak használata csak az Epic Games Store-on keresztül létrehozott fiókok esetében történik. Az Epic Games Store egy hónap Discord Nitrót is kínál, amelyet az elmúlt évben nem használó felhasználók igényelhetnek. A próbahónap végén a havidíjat levonják, ha nem szükség esetén lemondják a fizetési módot.",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "A Sonic, a sündisznó 4 előzetese 24 óra alatt 161 millió megtekintést ért el világszerte. Ez új rekordot állított fel a videójátékok alapján készült mozifilmek történetében. A döntő érdeklődésben szerepet játszik Amy Rose, a rózsaszín sündisznó, aki az 1993-ban jelent meg Sonic CD-ben. A film hőseink az időben is száguldoznak, hogy megakadályozzák a világ pusztulását. A mozifilmben Jim Carrey visszatér Dr. Robotnik szerepében, Sir Ben Kingsley pedig egyik új szereplőként jelent meg. A rendező, Jeff Fowler, azt mondta, az eddigi legjobb Sonic-mozit készítették el. A sündisznó sorozat összbevételének összege az első három rész együttesen meghaladta az egymilliárd dollárt. A Paramount 2028 karácsonyára újabb Sonic-univerzumban játszódó filmet jelent be.",
       "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/masvilag/heti-streamajanlo-street-fighter-pideone-a-napolyi-zsaru-ray-gunn-beastbajnoksag-a-zongorahangolo-391976.html",
-      "title": "HETI STREAMAJÁNLÓ: Ringbe lépnek a Street Fighter harcosai, Piedone újra nyomoz, és Ray Gunn megmenti a jövőt",
-      "published": "2026-12-13T15:17:10+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "A Street Fighter mozifilmje digitális kölcsönzésben érhető el, ahol Ryu és Ken újra találkozik. A film története egy sötétebb összeesküvés mögött rejtőzik, amelyben Akumán és M. Bison is szerepel. A színészek között Jason Momoa, 50 Cent és Roman Reigns is szerepel. A Piedone második évadában egy új nyomozás kezdődik, ahol a rendőrség belüli feszültségek is fontos szerepet játszanak. A Ray Gunn animáció egy retrofuturista világban játszódik, ahol egy magánnyomozó keveredik idegen lényekkel és médiasztárkal. A zongorahangoló történetében egy fiatalember kénytelen két élet között választani, mivel a bűnözők figyelmét felkelti.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/gs/a-god-of-war-egyik-vezetoje-szerint-a-gta-6-olyan-mestermu-lett-amilyennek-nem-kellett-volna-lennie-391957.html",
-      "title": "A God of War egyik vezetője szerint a GTA 6 olyan mestermű lett, amilyennek nem kellett volna lennie",
-      "published": "2026-12-14T07:30:36+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "A GTA 6 egy olyan játék, amelyet nem kellett volna elkészíteni. Jason McDonald, a God of War fejlesztője, szerint a Rockstar a minőséget minden területen emelte. A játékban a játékos bármikor eltérhet az útról, és a rendszerek akkor is reagálnak egymásra. McDonald hangsúlyozza, hogy a kreatív ötletek és a technikai megvalósítás együttese lenyűgöző. A PS5 DualSense kontrollerének funkciói, például a haptikus visszajelzés és az adaptív ravasz, a legjobbak közé sorolódnak. A játékban a vezetés közben a gázpedállal együtt változik a ravasz ellenállása. A fejlesztők egyes esetekben elgondolkodnak azokon a megvalósításokon, amelyeket a játékban alkalmaznak.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/gs/egyetlen-mid-teszt-kellett-es-objektiven-maris-nem-a-gta-6-minden-idok-legjobb-jateka-391955.html",
-      "title": "Egyetlen mid teszt kellett és \"objektíven\" máris nem a GTA 6 minden idők legjobb játéka",
-      "published": "2026-12-13T10:15:19+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "A GTA 6 egyetlen mid tesztjével a Metacriticen 99 pontból 98-re csökkent a számozás. A The Jimquisition 7/10-et adott a játéknak, ami a kritikák között egyetlen vegyes értékelést jelent. A kritikában kiemelik a játék részletességét és karakteralkotását, de a történet tempója egyenetlennek tűnik. A 30 fps és a teljesítménymód hiánya is szerepel, amit a kritikus személyes érzékelésében értékel. A játék ára is problémának tűnik, bár az ár-érték arányt szubjektíven kell értékelni. A kritikus hangsúlyozza a Rockstar munkakörülményeit, amiket a játék elkészítéséhez használtak. A művész és mű elválasztása szakmai vitában van, de a kritikus személyes értékelése nem szállhat el a kreatív szabadság határán.",
-      "older": true
     },
     {
       "url": "https://vox.hu/szamar-szerelme-visszater-a-shrek-5-ben/",
@@ -188,17 +254,6 @@
       "publisherHome": "https://vox.hu/",
       "source": "vox",
       "summary": "Az új Parajelenségek-film visszatér az első film első házába. A rendező, James Wan, nagy rajongója az első filmnek, amelyet Oren Peli rendezett. Wan szerint a sorozat felélesztéséhez visszatérni kell az eredeti film szellemiségéhez. A rendező megemlítette, hogy a történet itt kezdődött, ezért most is itt kell folytatni. A cím nem jelenti azt, hogy Katie vagy Micah visszatér. Az új filmben az első film örökségéhez nyúl. Az új rendező, Ian Tuason, korábban az Undertone című horrorral ismert. Tuason szerint az első film nem mutatott meg semmit, csak hangokat használt. A hangokat a nézők képzeletére bízta. Az új filmben ez a módszer ismét használható lesz.",
-      "older": true
-    },
-    {
-      "url": "https://vox.hu/mark-wahlberg-elarulta-mi-a-helyzet-az-uncharted-2-vel/",
-      "title": "Mark Wahlberg elárulta, mi a helyzet az Uncharted 2-vel - VOX.hu",
-      "published": "2026-12-11T15:30:00+01:00",
-      "datePrecision": "time",
-      "publisher": "VOX",
-      "publisherHome": "https://vox.hu/",
-      "source": "vox",
-      "summary": "Mark Wahlberg megállapította, hogy az Uncharted 2 forgatókönyve már elkészült. A színész nem tudja megmondani, hol tart a produkció előkészítése. Sully szerepét ismét elvállalná, de csak akkor, ha a folytatás valódi hozzáadást hoz a korábbi filmhez. A második résznek nem kell csak újabb lehúzott bőr legyen. A rendező Paul King, aki már munkát végezett Paddington és Wonka filmekben. Tom Holland visszatérése fontos kérdés, mivel jelenleg egy Fred Astaire-ről szóló életrajzban dolgozik. Sony Pictures 2024 júniusában hivatalosan megerősítette a folytatás fejlesztését.",
       "older": true
     },
     {
@@ -281,9 +336,9 @@
       "name": "Telex",
       "category": "Közélet",
       "home": "https://telex.hu/",
-      "count": 0,
-      "status": "error",
-      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+      "count": 5,
+      "status": "ok",
+      "detail": ""
     },
     {
       "id": "gsplus",
