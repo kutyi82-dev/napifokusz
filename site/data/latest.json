@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:00:15+01:00",
+  "generatedAt": "2026-12-14T06:00:18+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
@@ -59,157 +59,102 @@
       "older": true
     },
     {
-      "url": "https://index.hu/belfold/2026/12/13/gyurk-andras-orban-viktor-fidesz-gyertyagyujtas/",
-      "title": "Közös imával és gyertyagyújtással emlékeztek Gyürk Andrásra, Orbán Viktor is megjelent",
-      "published": "2026-12-13T17:32:00+01:00",
+      "url": "https://index.hu/sport/2026/12/13/buzsik-borka-szoboszlai-dominik-tv2-aktiv-fogyas-terhesseg/",
+      "title": "Bocsánatot kért a TV2 műsora a Szoboszlai Dominik feleségéről szóló riportjuk miatt",
+      "published": "2026-12-13T18:50:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "December 13-án a Pasaréti téri templom előtt gyertyagyújtást és közös imát tartottak Gyürk András emlékére. Orbán Viktor is megjelent a megemlékezésen, aki a közösségi oldalán írt, hogy a pillanatokban elfogynak a szavak, csak a fájdalom, a barátság és az emlékezés marad. Dömötör Csaba szerint Gyürk András nem ismert embert volt, aki olyan barátja és példaképe lett volna mások számára. Deutsch Tamás hangsúlyozta, hogy Gyürk András elegáns és nyitott személyiségével volt egyedülálló, és a társaságában egyszerűen simogató volt. A gyertyagyújtásra több politikus is megjelent, beleértve Bayer Zsoltot, Hídvégit, Rákay Philipot és a polgármestert is. Gyürk András 1988-ban csatlakozott a Fideszhez, 1998-ban bejutott az Országgyűlésbe, és 2004-től az Európai Parlamentben politizált.",
+      "summary": "A TV2 Aktív műsora bocsánatot kér a Szoboszlai Dominik felesége róla szóló riportjában tett kijelentéseiről. A riportot törölték az online platformjukról, és a felelősöket figyelmeztetésben részesítették. Szoboszlai felesége felháborodva reagált, és kiírta, hogy a nők testének változása közbeszéd tárgya lehet, ami elszomorító és sértő. A bejegyzésében hangsúlyozta, hogy ez az egyén személyes ügye, és nem szabad nyilvánosságban tárgyalni. A TV2 kijelentette, hogy a szakértők bevonásával készülő külön riportban felhívják a figyelmet a jelenségre. A történtek miatt a felelősökkel szemben jogi lépéseket is megtesszük.",
       "older": false
     },
     {
-      "url": "https://index.hu/kulfold/2026/12/13/romania-europai-unio-olaszorszag-targyalas-brusszel/",
-      "title": "Váratlan telefonhívás kavarta fel az éjszakai brüsszeli tárgyalásokat, megakadt az uniós terv",
-      "published": "2026-12-13T17:41:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Váratlan telefonhívás zavarta a brüsszeli tárgyalások folyamatát. Románia környezetvédelmi minisztere jelentette be, hogy a tárgyalások hajnali 2 óráig tartottak. A klímapolitikáért felelős biztos külön figyelmeztetett a román gazdasági helyzetre. Románia, Bulgária és a visegrádi négyek közösen támogatták az egyeztetéseket. A román elnök személyesen hívta fel az olasz miniszterelnököt, és közös frontot alkottak. Magyarország legalább 2030-ig elhalasztja az ETS2 bevezetését. A tárgyalások eredménytelensége nem jelenti az ETS2 bevezetésének elhalasztását.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/sport/kezilabda/2026/12/13/magyarorszag-romania-noi-kezilabda-europa-bajnoksag-szurkolok-provokacio-tovizi-petra-lorane-ostase/",
-      "title": "Milyen provokáció? Kiakadt a románok játékosa a magyarok állítása miatt",
-      "published": "2026-12-13T16:44:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Romániában a magyarok elleni női kézilabda-mérkőzés után a sajtó katasztrófáról írt. A kolozsvári mérkőzésen 8050 néző volt, ebből 7000 román, semmilyen atrocitás nem történt a lelátón. Tóvizi Petra a magyar beálló értékelte a hangulatot, és kicsit odaszúrt a hazai szurkolóknak. A románoknak ebből a nyilatkozatból kiderült, hogy a magyarokat provokálták. Tóvizi azonban nem válaszolt a jelenetekről, és a választ később is megtagadta. A román játékos, Ostase, azt mondta, hogy a magyar kapitány említette a románok elfáradását, de ő ismerte a csapat tagjait, és gratulált nekik. Ostase azt is mondta, hogy rossz helyzetekben bármit mondhatnak az emberek. A magyar válogatott két győzelme esetén a románok is eljuthatnak a lengyelországi döntőbe.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/fomo/2026/12/13/x-faktor-rtl-finale-gyoztes-kovacs-anna-sara/",
-      "title": "Megnyerte a 36 milliót, de egészen másra vágyott az X-Faktor győztese a finálé után",
-      "published": "2026-12-13T11:40:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Kovács Anna Sára, 14 éves recski énekesnő, győztes lett az RTL X-Faktor 14. évadán. A döntőben Prince: Purple Rain és Have Yourself a Merry Little Christmas dalokkal szerepelt, majd Whitney Houston-dal is szerepelt. A győztes döntőben az első számával kezdett, és az izgalmat tökéletesen érezte. A győzlem meglepte, és az első pillanatokban nem tudta elhinni, hogy ő lesz a győztes. A családja és a szülőfalujában élők is támogatták, és az énekesnő szerint ez egy felfoghatatlan érzés volt. A 36 millió forintot a zenei pályájára, videóklipekre, dalszerzésre és stúdiózásra szeretné fordítani.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/belfold/2026/12/13/lannert-judit-oktatas-felsooktatas-egyetemek-minosegellenorzes/",
-      "title": "Szigorúbb ellenőrzés jöhet a felsőoktatásban, minden egyetemet megvizsgálnának",
-      "published": "2026-12-13T14:38:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Szigorúbb ellenőrzés jöhet a felsőoktatásban, minden egyetemet megvizsgálnának. Az akkreditáció független szakmai értékelés, nem csak adminisztratív eljárás. A vizsgálat a tantervek, az oktatók szakmai felkészültsége, a tananyag elméleti és gyakorlati aránya, valamint a szükséges feltételek ellenőrzésére kerül. A képzések során megszerezhető kompetenciák is vizsgálat alá vannak vetve. A pedagógusképzés ellenőrzése különösen fontos, mivel a leendő tanárok szakmódszertani, pszichológiai és pedagógiai ismereteire is szükség van. A valós iskolai gyakorlat biztosítása elengedhetetlen a hallgatók felkészítéséhez. A pedagógusképzés hatással van a későbbi tanulókra is. A szigorú minőségellenőrzés a hallgatók érdekeit szolgálja és erősíti a magyar diplomák nemzetközi elismertségét. Az akkreditáció minden egyetem esetében azonos mércét alkalmaz.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/kulfold/2026/12/13/donald-trump-zelenszkij-putyin-haboru-infrastruktura",
-      "title": "Zelenszkij szerint az oroszok megsokszorozták támadásaikat",
-      "published": "2026-12-13T17:54:55+01:00",
+      "url": "https://telex.hu/belfold/2026/12/14/orszaggyules-napirend-koltsegvetes",
+      "title": "Elfogadhatja a 2027-es költségvetést az Országgyűlés",
+      "published": "2026-12-14T05:26:40+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Zelenszkij állítja, hogy az oroszok megsokszorozták támadásaikat az utóbbi időben. Vasárnapi bejegyzésében említette, hogy az elmúlt héten 1750 dróntámadást és 1500 bombatámadást végeztek az oroszok. Több mint 80 rakétát lőttek ki Ukrajnára, ami folyamatosan megszakította az ország hídjait és víz- és áramellátását. Az ukrán elnök hangsúlyozta, hogy a nemzetközi színtérre érdemes felhívni a partnereit, ha az oroszok áramszünetet akarnak előidézni. A G20 csúcstalálkozó Miamiban folyik, Putyin részt vesz, Zelenszkij viszont nem hívott meg. Trump a beszélgetésben feszült hangvételű volt, és vádolta az ukrán vezetőt, hogy akadályozza a béke megteremtését.",
+      "summary": "Az Országgyűlés hétfőn elfogadhatja a 2027-es központi költségvetést. A tanácskozás három ülésnapot tart, ahol a képviselők megemlékeznek Marx Gyula haláláról. A döntés az átfogó gazdasági és kereskedelmi megállapodás (CETA) kihirdetéséről szól, amely a magyar gazdaság előnyös lehet. A 2027-es költségvetés megalapozásával csökken az államháztartási hiány és a GDP-arányos adósság. A személyi jövedelemadó csökken az alacsony jövedelműek számára, miközben az adózás súlypontja a legnagyobb teherbírók felé mozdul. A törvényalkotási bizottság módosítja az állami vagyon védelmét és a zárt körű befektetések szabályozását, figyelembe véve az Alkotmánybíróság véleményét. A parlament tárgyalja a gazdasági versenyhivatal, a Nemzeti Bank és a közlekedési törvények módosításait, valamint a sajtóalap költségvetését.",
       "older": false
     },
     {
-      "url": "https://telex.hu/g7/penz/2026/12/13/cegautok-ado-luxusautok-adokieses-koltsegvetes-szocialis-szfera",
-      "title": "Ha nem kedvezne az állam a céges luxusautóknak, a 25 százalékos fizetésemelés is elérhető lenne a szociális szférában",
-      "published": "2026-12-13T17:41:10+01:00",
+      "url": "https://telex.hu/g7/elet/2026/12/14/otthon-start-wekerle-kiemeles-lakasepites-lakas-epitoipar-onkormanyzat-kozlekedes",
+      "title": "Nem szűnik meg, de alaposan átszabnák az előző kormány épületszörny-generátorát",
+      "published": "2026-12-14T04:50:04+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Magyarországon céges luxusautók használata jelentős adóelkerülést okoz. Az Aston Martin esetében hat év alatt körülbelül 24 millió forint adó elkerülhető. Ez a hatékony adóelkerülés több ezer céges luxusautó esetében is érvényesül, összesen évi 45 milliárd forintot jelent. A céges autók használata az állami adóbevétel csökkenésének egyik fő okát képezi. Németországban, Szlovákiában és Csehországban a magáncélra használt autók adózásának szabályai másak, azokkal a szinten az adók nagyobb mértékben kerülnek fel. Ha nálunk is ilyen szabály lenne, akkor a szociális területen dolgozók bére jelentősen növekedne. A 25 százalékos béremelés elérhető lenne, ha az állam nem támogatná a céges luxusautók használatát.",
+      "summary": "A Szilas Liget fejlesztését 2025-ben nemzetgazdasági kiemelésként nyilvánították. A beruházás a korábbi kerületi szabályok eltéréseivel történik, és jelentős mennyiségű mélygarázs parkolóhelyet tervez. A lakosság és az önkormányzat kritikával válaszolt, mivel a közlekedési terhelés növekedése nem ígérkedett meg. A kormány december végéig felülvizsgálja a kiemelt beruházásokat. Az Otthon Start Program keretében 32 projekt kapott kiemelést, ami csökkentette az önkormányzatok személyes beleszólásának lehetőségét. Az új szabályozásban a kiemelés megtartásával együtt a beruházásoknak a közlekedési hatástanulmányt és a közterületi fejlesztéseket is meg kell határozni.",
       "older": false
     },
     {
-      "url": "https://telex.hu/after/2026/12/13/x-faktor-kovacs-anna-sara-gaspar-laci-majka-byealex",
-      "title": "Gáspár Laci mentoráltja nyerte meg az X-Faktort",
-      "published": "2026-12-13T16:34:12+01:00",
+      "url": "https://telex.hu/eszkombajn/2026/12/14/ongyilkossagok-1944-holokauszt-nemet-megszallas",
+      "title": "Az öngyilkosságok rekordéjszakája",
+      "published": "2026-12-14T04:37:00+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Gáspár Laci mentoráltja nyerte meg az X-Faktort. A 14 éves Kovács Anna Sára nyerte a show legfiatalabb győztese lett. A második helyen Szilver, Majka versenyzője végzett. Kristof Rebeka, ByeAlex versenyzője, búcsúzott a versenyből. A három dal előadása után a szavazás lezárult. A fődíjért csak Kovács Anna Sára és Szilver maradt. Ková- cs Anna Sára szombaton a Greatest Love Of All című Whitney Houston dalával érkezett. Szilver egy saját dallal érkezett. Kovács Anna Sára kapta a legtöbb szavazatot. Szilver a jövő évi Sziget Fesztiválon felléphet.",
+      "summary": "1944-ben Magyarország német megszállása után jelentkezett egy jelentős öngyilkossági hullám, amely főként a zsidók között történt. Dr. Bayor Dezső és más orvosok végrendeletében szerepel a szándék, hogy önkezűleg végeznek magukkal. A csillagviselés kötelezővé tétele és a költözési rendelkezések után nőtt meg a halálozás száma. A halálesetek többsége a gázmérgezés, a morfium vagy az ablakon való kiugrás okán követődött. Családtagok együttesen végzették el az öngyilkosságot, amelyet a szakértők jellegzetes magatartásformaként írnak le. A budapesti levéltár dokumentumokban egyértelműen feljegyzi a zsidók öngyilkosságát a megszállás után, és a haláleseteket külön rubrikában sorolja.",
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/13/megdobbent-a-fuggetlen-kozmedia-testulet-hogy-az-nmhh-exelnoke-a-sajtoszabadsagrol-doktorizik",
-      "title": "Megdöbbent a Független Közmédia Testület, hogy az NMHH exelnöke a sajtószabadságról doktorizik",
-      "published": "2026-12-13T15:18:05+01:00",
+      "url": "https://telex.hu/after/2026/12/13/buzsik-borka-aktiv-adas-bocsanatkeres-per-riport-szoboszlai-dominik",
+      "title": "Szoboszlai felesége jogi lépéseket helyezett kilátásba, a TV2 Aktív bocsánatot kért a bántó műsor miatt",
+      "published": "2026-12-13T21:52:19+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Az NMHH exelnöke, Koltay András, december 17-én a Magyar Tudományos Akadémián doktorizált a sajtószabadságról. A Független Közmédia Testület megdöbbent a döntésen, mivel az elnökség alatt a médiafelügyeleti jogkörök széles körben alkalmazták magukat. A testület hangsúlyozta, hogy a sajtószabadság nem csak akadémiai eszme, hanem alkotmányos érték. A tudományos munka hitelessége a szerző értékének megfelelő viselkedésével kapcsolatos. Koltay András elnöksége alatt az NMHH a Fidesz fejbelövős MI-videóval kapcsolatban nem engedélyezte a közösségi médiában történő vizsgálatot. A közös átvilágítás során kiderült, hogy a közmédia vezetői számos személyes és üzleti kapcsolatot tartottak fenn. A vizsgálatok során felvetették a leltár állapotát, a Balásy Gyula cégeivel való szerződéseket és az MTI dolgozóinak felsőbb utasításait.",
+      "summary": "Szoboszlai felesége jogi lépéseket helyezett kilátásba a TV2 Aktív műsorának egy pénteki adásában tett állításai miatt. A műsorban Buzsik Borka testalkatát firtatták, beleértve injekcióval való fogyasztást és mellműtétet. A feleség reagált, hogy nem mehet el szó nélkül, és megteszi a szükséges jogi lépéseket. A TV2 Aktív vasárnap este bocsánatot kértek Buzsik Borkától a bántó kijelentésekért. A róla készült riportot törölték a hivatalos oldalról, és a felelősöket figyelmeztetésben részesítették. A szervezet elítéli a testszégyenítést minden formájában. A külön riportban szakértők bevonásával felhívják a figyelmet a jelenségre és következményeire. A bocsánatkérés hétfői adásban is megteszik.",
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/13/kecskemeti-repulonap-ruszin-szendi-romulusz-bejelentes",
-      "title": "Jövőre ismét megrendezik a kecskeméti repülőnapot, Ruszin-Szendi látványos és hangos napot ígér",
-      "published": "2026-12-13T15:27:50+01:00",
+      "url": "https://telex.hu/kulfold/2026/12/13/liang-jie-cai-kinai-bevandorlo-sef-fiatal-tamadok-halal-new-york-metro-azsiai-kozosseg-rendorseg-vademeles",
+      "title": "Menekülni próbált, de csak a peronig jutott – egyre nagyobb hullámokat vet a New York-i metróban megtámadott kínai séf ügye",
+      "published": "2026-12-13T22:17:44+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Jövőre ismét megtartják a Kecskeméti repülőnapot. A rendezvény 2027. augusztus 13–15-én lesz a kecskeméti katonai repülőtérén. A honvédelmi miniszter már elindította a jegyértékesítést. A napra szervezett programok közé tartozik a látványos repülések, helikopter- és ejtőernyős bemutatók. A földi részben a Magyar Honvédség korszerű eszközei és védelmi ipari kiállítások is jelen lesznek. A honvédelmi miniszter ígérte, hogy a nap izgalmas, látványos és hangos lesz. A napijegy 8 ezer forint, de a gyerekek, katonák és azok családtagjai ingyenesen is részt vehetnek.",
+      "summary": "Egy 42 éves kínai bevándorló séf, Liang Csie-caj, november 25-én metróban ért el halálra a kínai–amerikai közösség számára jelentős támadásban. A támadók két fiú és egy 15 éves lány volt, akik a metrókocsiban és peronon is bántalmazták a férfit. A fiatalabb támadó 12 éves volt, az idősebb 17 éves, aki a földre lökött és fejbe vágta Liangot. A lány a metróban rúgta a férfit, de a peronon nem bántalmazta. A férfi súlyos agy- és koponyasérüléseket szenvedett, és egy hét múlva meghalt. A családja felajánlotta transzplantációra a működőképes szerveit, és több mint 12 millió dollár adománygyűjtést indított. A hatóságok a három gyanúsított ellen köröztek, és a támadókat tartóztatták le, de a bűncselekmény indítékát nem tudták megnevezni.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/prcikk/vagany-kontrollert-szerezhetsz-ha-te-is-gs-max-tagga-valsz-ev-vegi-akcionk-kereteben-391891.html",
-      "title": "Vagány kontrollert szerezhetsz, ha te is GS Max taggá válsz év végi akciónk keretében",
-      "published": "2026-12-13T18:00:01+01:00",
+      "url": "https://www.gsplus.hu/prcikk/nyugdij-mellett-is-belevaghatsz-egy-uj-munkaba-391783.html",
+      "title": "Nyugdíj mellett is belevághatsz egy új munkába",
+      "published": "2026-12-14T05:35:11+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A White Shark Centurion kontroller kényelmesen használható kanapéd mellett. A kontroller tökéletesen megfelel a játékok irányításának, különösen hosszabb időszakokra. Masszív és könnyű, csak 200 grammot nyom, így nem terheli a kezét. A felépítése klasszikus, nem kényelmetlen, és a tanulási görbe nem túl lapos. A kontroller 15 plusz 2 gombot tartalmaz, és van dupla vibramotor is. A beépített 60 T-600 mAh-es akku 6-8 órás használatot biztosít. A gyártó Sony PS4-hez ajánlja, de PS3-hez is csatlakoztatható USB kábellel. A GS Max év végi akciónk keretében a kontroller árakat csökkentve érhető el.",
+      "summary": "A nyugdíjba vonulás után sokan újra érdeklődnek a munkával. A munka lehetőséget ad arra, hogy életmódjukat változatosabbá tegyék. A munkával együtt is megőrizhetők a társas kapcsolataik. A szövetkezet segít a munkalehetőségek megtalálásában. A munka lehetőséget ad arra, hogy élményeket szerezzenek, amelyek örömet okoznak. A korábbi tapasztalatok segítenek abban, hogy belevágnak egy új elfoglaltságba. A munka lehetőséget ad arra, hogy életük értékét és motivációját növeljék. A munka lehetőséget ad arra, hogy új embereket ismerjenek meg és közös élményeket szerezzenek. A munka lehetőséget ad arra, hogy a napokat tartalmasabbá tegyék.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/pcw/egyetlen-firkabol-is-3ds-modellt-keszit-az-unreal-engine-59-uj-aieszkoze-391947.html",
-      "title": "Egyetlen firkából is 3D-s modellt készít az Unreal Engine 5.9 új AI-eszköze",
-      "published": "2026-12-13T17:31:36+01:00",
+      "url": "https://www.gsplus.hu/prcikk/a-diakmunka-segithet-megtalalni-a-neked-valo-szakmat-391785.html",
+      "title": "A diákmunka segíthet megtalálni a neked való szakmát",
+      "published": "2026-12-14T05:01:40+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Az Unreal Engine 5.9 egy új AI-eszközzel rendelkezik, amely egy fáról készült vázlatból 3D-s modellt hoz létre. A készült modell rögtön elhelyezhető a játékpályán. A fejlesztők már berendezett jelenetet is használhatnak a kísérleti környezetben. Az AI különböző épületekkel történő változatokat is generálhat, miközben a kamera a helyén marad. A Canvas képet, videót és 3D-s modellt is előállít, de a fejlesztőnek szüksége van saját API-kulcsára. Az animátor a karakter mozgását is megadhatja, és az Nvidia Kimodo segítségével elkészíthető a mozdulat. Az eredményt további kézzel is módosíthatják, és az Unreal Assistant a futó játékban is vizsgálhatja a gombnyomásokat.",
+      "summary": "A diákmunka segíthet abban, hogy megtaláljuk a saját szakmánkat. Az első munka elvállalása lehet egy hatékony kezdőlépés a jövőbeli pályán. A tanulás során érdemes végiggondolni, mit tanultál és milyen fejlődést értesz el. A munkahelyi tapasztalatok segítik a készségek fejlődését és a szakmai irányt megállapítását. A munka során megtanulhatók a kommunikáció, az önállóság és a felelősség vállalása. A diákmunka különböző szakterületekbe is bevezethető, így lehetőséget adhat a szakmai ismeretek széles körű szétválasztására.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/pcw/a-claude-fejlesztoi-szerint-egyre-nagyobb-bajt-okozhatna-a-modell-ellopasa-391945.html",
-      "title": "A Claude fejlesztői szerint egyre nagyobb bajt okozhatna a modell ellopása",
-      "published": "2026-12-13T17:02:35+01:00",
+      "url": "https://www.gsplus.hu/gs/250-gb-szabad-tarhelyet-ker-pcn-a-final-fantasy-vii-revelation-391967.html",
+      "title": "250 GB szabad tárhelyet kér PC-n a Final Fantasy VII Revelation",
+      "published": "2026-12-13T23:03:14+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Az Anthropic átértékelte a Claude ellopásának kockázatát, most már „bizonytalan” mértékben veszélyesnek tekinti. Augusztusban alacsonynak ítélte a katasztrofális következmények esélyét, most már ezt a megjelölést használja. A kutatók még a közepes veszélyt is túlzásnak tartják. A változás az egyre nagyobb előnyhöz való hozzáférés miatt történt. A Claude önállóan nem tudna új AI-t fejleszteni, de jelentősen felgyorsítja a kutatók munkáját. A fejlesztőcég nem biztosítja, hogy a modelljeik biztonságosak lennének egy jól felkészült támadó ellen. Az Anthropic januárra halasztotta a következő nagy modelljének betanítását. Kísérletképpen a kutatók két hétig nem használhatják az új modelljeiket további fejlesztésekben.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/pcw/csokkenni-fog-az-ssdk-ara-ez-mar-biztos-ahogy-az-is-hogy-erre-2028ig-varnunk-kell-391944.html",
-      "title": "Csökkenni fog az SSD-k ára - Ez már biztos, ahogy az is, hogy erre 2028-ig várnunk kell",
-      "published": "2026-12-13T16:32:53+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Az SSD-kben használt NAND flash memóriával kapcsolatban egy hét alatt több mint 20 százalékkal csökkent az ár. A legolcsóbb 512 gigabites TLC NAND-lapkákat tartalmazó szilíciumostyák ára ezen a szakaszon jelentős mértékben csökkent. A boltokban azonban a meghajtók ára még mindig kétszer-négyszer magasabb, mint a legolcsóbbak korábbi árát. A nagy vevők előre lekötik a gyártósorok kapacitását, így egy hirtelen áresés az előre kialkudott áron sem változtat. A TrendForce szerint a NAND szerződéses ára 2027 első három hónapjában 8–13 százalékkal nő, majd a piac stagnál, vagy legfeljebb ötszázalékos áresést mutat. A kínai felhőszolgáltatók hozhatják az árak csökkenését, mivel a vállalati SSD-k kérésének csökkenése az észak-amerikai adatközpontok növekvő igénye nélkül is fennáll.",
+      "summary": "A Final Fantasy VII remaké trilógiájának záró részéhez Square Enix 250 GB szabad SSD-t követel. Ez a szám korábbi 200 GB-os becsléstől 50 GB-tal magasabb. A telepítéshez szükséges tárhely mérete nem adja meg a letöltendő fájlok teljes méretét. A készítők a GeForce RTX 3060-at közepes beállításokhoz, az RTX 5070 Ti-t pedig magas beállításokhoz említik. A játék grafikai igényei a beállításokat is befolyásolják. A játék történeti előzetese a fejlesztés irányát mutatja be. A gépigény még a megjelenésig változhat. Szűk SSD-vel rendelkező felhasználók előrejelzésében eltávolítani kell a felesleges fájlokat.",
       "older": false
     },
     {
@@ -221,6 +166,17 @@
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
       "summary": "A GTA 6 egyetlen mid tesztjével a Metacriticen 99 pontból 98-re csökkent a számozás. A The Jimquisition 7/10-et adott a játéknak, ami a kritikák között egyetlen vegyes értékelést jelent. A kritikában kiemelik a játék részletességét és karakteralkotását, de a történet tempója egyenetlennek tűnik. A 30 fps és a teljesítménymód hiánya is szerepel, amit a kritikus személyes érzékelésében értékel. A játék ára is problémának tűnik, bár az ár-érték arányt szubjektíven kell értékelni. A kritikus hangsúlyozza a Rockstar munkakörülményeit, amiket a játék elkészítéséhez használtak. A művész és mű elválasztása szakmai vitában van, de a kritikus személyes értékelése nem szállhat el a kreatív szabadság határán.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/masvilag/heti-streamajanlo-street-fighter-pideone-a-napolyi-zsaru-ray-gunn-beastbajnoksag-a-zongorahangolo-391976.html",
+      "title": "HETI STREAMAJÁNLÓ: Ringbe lépnek a Street Fighter harcosai, Piedone újra nyomoz, és Ray Gunn megmenti a jövőt",
+      "published": "2026-12-13T15:17:10+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Street Fighter mozifilmje digitális kölcsönzésben érhető el, ahol Ryu és Ken újra találkozik. A film története egy sötétebb összeesküvés mögött rejtőzik, amelyben Akumán és M. Bison is szerepel. A színészek között Jason Momoa, 50 Cent és Roman Reigns is szerepel. A Piedone második évadában egy új nyomozás kezdődik, ahol a rendőrség belüli feszültségek is fontos szerepet játszanak. A Ray Gunn animáció egy retrofuturista világban játszódik, ahol egy magánnyomozó keveredik idegen lényekkel és médiasztárkal. A zongorahangoló történetében egy fiatalember kénytelen két élet között választani, mivel a bűnözők figyelmét felkelti.",
       "older": false
     },
     {
@@ -279,14 +235,25 @@
       "older": true
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/fk-coin-toss-a-legjobb-fogadasok-a-14-fordulora-2/",
-      "title": "FK! Coin Toss – A legjobb fogadások a 14. fordulóra – Fűzővel kifelé!",
-      "published": "2026-12-13T04:00:25+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/megserult-tommy-devito-megint-uj-iranyitoja-lehet-a-patriotsnak/",
+      "title": "Megsérült Tommy DeVito, megint új irányítója lehet a Patriotsnak – Fűzővel kifelé!",
+      "published": "2026-12-14T02:00:02+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "A 14. fordulóra készülő meccseken számos futó és elkapó játékosra vonatkozó fogadási lehetőségek vannak. Carnell Tate több számos elkapásra is előrejelzett, különösen a 89,5 és 109,5 yardos szinteken. Matthew Golden 100+ és 120+ yardos elkapásai is teljesítették a fogadásokat. Jahmyr Gibbs és Bucky Irving TD-jére is szintén jó a valószínűségi szint, bár a futókísérletek esetén a teljesítmények változók. Omarion Hampton 100+ és 120+ yardos futásai alapján is jó a fogadási ár, különösen a Raiders elleni meccsén. Travis Etienne 70+ és 80+ yardos futásai is előrejelzett, különösen a Saints elleni meccsén, ahol a futásvédekezés gyenge.",
+      "summary": "Tommy DeVito sérült bordájával a Minnesota Vikings elleni mérkőzésen. A sérülés miatt a Kansas City Chiefs elleni mérkőzésre való állapota elég kétséges. A játékos 33 passzkísérletéből 16 sikeres volt, 163 yardot szerzett, két interceptiont dobott. A mérkőzés után kellemetlenül érezte magát, de hangsúlyozta, hogy a futball természetes ütéseket hoz. Drake Maye egy hónapja nem játsszák, mert szárkapocscsont-törés miatt. A Patriots hetedik körös újonca, Rémszem Mordon Behren Morton, lehetne a kezdő, de eddig nincs érdemi alapszakasz-szereplése. A csapat rutinos Brandon Allent is szerződött a gyakorlócsapatába, így szükség esetén ő is szóba jöhet.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/matthew-stafford-konyokserulessel-jatszik-a-szezon-utan-mutetre-is-szuksege-lehet/",
+      "title": "Matthew Stafford könyöksérüléssel játszik, a szezon után műtétre is szüksége lehet – Fűzővel kifelé!",
+      "published": "2026-12-14T01:50:02+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "Matthew Stafford sérülten játszik, a jobb könyöke részleges UCL-szalagsérülésével. A sérülés kezelése jelenleg kezelésekkel és jegeléssel történik. A sérülés fájdalmat és gyengébb dobóerőt okozhat. A szezon után műtét szükséges lehet, ha az állapota romlik. Az UCL a könyökízület belső oldalán található szalag, amely stabilizálja a könyöket dobás közben. Stafford a kilencedik forduló óta minden sérülésjelentésben szerepel, de eddig teljes értékű résztvevő volt. A Rams vezetőedzője és Stafford korábban csak fájdalomként, illetve érzékenységként említették a problémát. Stafford novemberben azt mondta, 38 évesen már természetes, hogy jelentkeznek kisebb-nagyobb kellemetlenségek.",
       "older": false
     },
     {
@@ -312,26 +279,15 @@
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/spencer-rattler-kinos-tortenelmi-rekord-kuszoben/",
-      "title": "Spencer Rattler kínos történelmi rekord küszöbén – Fűzővel kifelé!",
-      "published": "2026-12-13T04:14:58+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/aiyuk-megsem-lep-palyara-uj-csapataban-dobbins-viszont-igen/",
+      "title": "Aiyuk mégsem lép pályára új csapatában, Dobbins viszont igen – Fűzővel kifelé!",
+      "published": "2026-12-13T01:40:59+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Spencer Rattler első 16 kezdőmérkőzéséből 15-öt vesztett, ez 1950 óta a negyedik ilyen eset. Az 1-14-es mérleggel rendelkező irányító az NFL történelmében korábban Steve DeBerg, Chris Weinke és DeShone Kizer is volt. Rattler hat első kezdőmérkőzését elvesztette, ebből a hat mérkőzésből az első kettőt a sérülés után szerezte meg. Tavaly 1-7-es mérleggel, idén pedig a Tyler Shough helyettesének szintjén vereséget szenvedett. Eddigi egyetlen győzelmét 2025. október 5-én szerezte meg, a New York Giants ellen. Egyetemi pályafutásának első évei során a játékosnak sokkal többet vártak. A 2022-es draft első választására a legesélyesebb játékosként szerepelt, végül azonban csak 2024-ben az ötödik körben választották ki.",
-      "older": false
-    },
-    {
-      "url": "https://fuzovelkifele.com/2026/12/peldatlan-sorozatot-allithat-fel-az-eagles/",
-      "title": "Példátlan sorozatot állíthat fel az Eagles – Fűzővel kifelé!",
-      "published": "2026-12-13T04:13:49+01:00",
-      "datePrecision": "time",
-      "publisher": "Fűzővel kifelé!",
-      "publisherHome": "https://fuzovelkifele.com/",
-      "source": "fk",
-      "summary": "A Philadelphia Eagles az Indianapolis Colts elleni mérkőzésén egy szokatlan NFL-rekordot állíthat fel, ha mindkét csapat eléri a 35 pontot. Ekkor az Eagles a liga történetében első csapata lenne, amely három mérkőzésen szerepel, amelyen mindkét fél legalább 35 pontot szerez. A csapat az elmúlt két mérkőzésben 39-38-ra legyőzte a Dallas Cowboyst, majd ugyanilyen arányban vereséget szenvedett az Arizona Cardinalstól. Az NFL történetében öt ilyen 39-38-as eredményt jelentett megelőzően. A 4-8-es mérleggel álló Eagles matematikailag elveszítheti az esélyét a rájátszásba jutásra, ha egy vereséggel és kedvezőtlen eredményekkel végződik a sorozat. Az Eagles öt playoffszereplés után maradhat le a rájátszásról, és ez már csak másodszor történik a franchise történetében. Nick Sirianni vezetőedző irányításával az Eagles először zárna negatív mérleggel egy szezont.",
-      "older": false
+      "summary": "Brandon Aiyuk a Washington Commanders nem lép pályára a következő mérkőzés előtt, bár a csapat további felkészítést végez vele. A játékos 2024 októberében hagyta el a San Francisco 49ers színeiben a csapatot, és azóta nem játszott pályán. A sérülés és a csapatok közötti konfliktus miatt maradt a gyakorlócsapatból. A Commanders a játéknap előtt még mindig nem aktiválja Aiyukot, bár a csapat más játékosaival is sérülés miatt hiányzik. J.K. Dobbins viszont már a Pittsburgh Steelers elleni mérkőzésen jelen lesz a Jacksonville Jaguars színeiben. Dobbins az elmúlt tíz mérkőzésben 324 yardot és három touchdownt-t szerzett a Denver Broncos színeiben. A játékideje azonban Bhayshul Tuten állapotától is függ.",
+      "older": true
     }
   ],
   "sources": [
@@ -349,9 +305,9 @@
       "name": "Index",
       "category": "Közélet",
       "home": "https://index.hu/",
-      "count": 5,
+      "count": 1,
       "status": "ok",
-      "detail": ""
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "telex",
