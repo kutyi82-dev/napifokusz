@@ -1,8 +1,30 @@
 {
-  "generatedAt": "2026-12-16T12:04:14+01:00",
+  "generatedAt": "2026-12-16T18:05:42+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
+    {
+      "url": "https://formula.hu/f1/2026/12/16/tamogatja-a-12-f1-es-csapatot-az-fia-elnok-foleg-ha-kinai",
+      "title": "Támogatja a 12. F1-es csapatot az FIA-elnök – főleg ha kínai",
+      "published": "2026-12-16T16:47:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Mohammed ben Sulayem, az FIA elnöke, nyitott a lehetőségére, hogy egy 12. csapat csatlakozzon az F1-es mezőnyéhez. Ez a lépés azonban nem egyszerű, mert az új csapatnak valódi értéket kell teremtenie a sportág számára. Az FIA elnöke hangsúlyozta, hogy az Egyesült Államok és Kína két ország, amelynek erős autóipara van. Az USA-nak már van F1-es csapata, ezért a kínai csapat érkezése stratégiai és kereskedelmi szempontból is ésszerű lenne. A kínai autóipar érdeklődése az F1-es versenyek iránt már korábban is megjelenő volt, például Guanyu Zhou versenyzője szerepelt az Alfa Romeo és a Sauber csapatokban. Az FIA elnöke szerint már most is nagy az érdeklődés, tárgyalások és egyeztetések zajlanak a kínai csapat kiválasztásával kapcsolatban.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/16/ket-ujabb-fontos-szakember-tavozik-a-cadillactol",
+      "title": "Két újabb fontos szakember távozik a Cadillactől",
+      "published": "2026-12-16T12:56:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "A Cadillac két fontos szakembert távoztat az első F1-es szezonjának után: Marc Hynes és Pat Symonds. Hynes februárban csatlakozott a csapatnak, aki a versenyzői programot és az istálló pályán végzett munkákat vezette. Symonds 2025 januárjától dolgozott a csapatnál, korábban a Benettonnal és Renault-nél is világbajnoki sikereket ért el. A két szakember a korábbi csapatfőnök, Graeme Lowdon menesztésével együtt távozott. A csapat átszervezése folytatódik Marcin Budkowski vezetésével, aki 2027-es idény előtt átfogó változásokat hajt végre. Szeptemberben a csapat leigazolta Craig Skinnert, aki a vezető fejlesztőmérnök lesz. Eric Blandin is csatlakozott, aki az aerodinamikai részleg vezetőjeként jött, korábban a Mercedesnél és Ferrarinál is dolgozott. Tim Lean is csatlakozott, aki az aerodinamikai modellezést és szimulációt vezeti. A Cadillac 2026-ban pontszerzés nélkül zárta a konstruktőri bajnokságot.",
+      "older": false
+    },
     {
       "url": "https://formula.hu/f1/2026/12/16/nyilt-levelet-irt-az-f1-rajongoknak-stefano-domenicali",
       "title": "Nyílt levelet írt az F1-rajongóknak Stefano Domenicali",
@@ -23,7 +45,7 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "Leclerc közzétett egy posztot, amelyben Vasseurról szól, és hálával érzi a kapcsolatukat. A kapcsolatuk a 2018-ban kezdődött, amikor Leclerc a Sauberben debütált. Vasseur akkor a csapatvezetője volt, és Leclerc elsőként láthatta, milyen erővel dolgozott a Ferrari visszatérésére. Leclerc hangsúlyozza, hogy Vasseur személyes és szakmai mentor volt neki. A csapatfőnök egyértelműen nevezte meg Leclercet az ütközésért felelősnek, a Las Vegas-i Nagydíj után. Lecl közös fotók kíséretében írta a háláját Vasseurról.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://formula.hu/f1/2026/12/15/megerositettek-mikor-kezd-gp-a-mclarennel",
@@ -34,28 +56,28 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "Gianpiero Lambiase 2027. július 1-től veszi fel a versenyigazgatói posztot a McLaren-nál. A Red Bull megerősítette, hogy Tom McCullough a versenyzésért felelős igazgató, Tom Hart pedig Verstappen versenymérnöke lesz. Lambiase 2027 júliusáig lesz kertészkedési szabadságon. A McLaren is megerősítette a dátumot, amelyet korábban csak „nem később, mint 2028-ban” fogalmaztak meg. A Red Bull hangsúlyozta, hogy a két új mérnök szakértelme és tapasztalata a csapat fejlődésében kulcsfontosságú. Mekies hangsúlyozta Lambiase munkájának jelentőségét az elmúlt évtized legnagyobb sikereiben.",
+      "older": true
+    },
+    {
+      "url": "https://index.hu/belfold/2026/12/16/ifjabb-kovacsics-ivan-elhunyt-magyar-nemzeti-bank-igazgato-orban-kormany-varga-mihaly-lelegeztetogep/",
+      "title": "Meghalt ifjabb Kovácsics Iván, az Orbán-kormány kínai beszerzéseinek egyik közreműködője",
+      "published": "2026-12-16T17:30:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Negyvennégy éves korában elhunyt ifjabb Kovácsics Iván, aki az Orbán-kormány kínai egészségügyi beszerzéseiben közreműködött. 2020-ban az Innovációs és Technológiai Minisztérium tanácsadójaként vett részt a beszerzésekben. Orbán Viktor személyesen is köszöntötte a repülőtéren a kínai eszközök érkezését követően. A CECZ Közép-Európai Kft. 5,8 milliárd forint értékben kapott állami megrendeléseket, amelyek egyik jelentős kedvezményezettjei voltak a beszerzésekben. Kovácsics édesapja volt a vállalat stratégiai vezérigazgató-helyettese. Ifjabb Kovácsics Iván később a Budapest–Belgrád-vasútvonal beruházásának társaságának igazgatóságának tagja is lett. A Nemzeti Adó- és Vámhivatal 2023. októberben intézkedett az egészségügyi beszerzések ügyében. A Nemzeti Nyomozó Iroda hűtlen kezelés gyanújával vizsgálja a szerződéseket. A cikk nem tartalmaz további részleteket a halálhír és az ügyek jelenlegi állaparól.",
       "older": false
     },
     {
-      "url": "https://formula.hu/f1/2026/12/15/ket-kulcsfigura-is-tavozik-a-cadillac-ujonceve-vegen",
-      "title": "Két kulcsfigura is távozik a Cadillac újoncéve végén",
-      "published": "2026-12-15T17:11:00+01:00",
+      "url": "https://index.hu/kulfold/2026/12/16/europai-bizottsag-magyarorszag-kotelezettsegszeges-ugy/",
+      "title": "Kötelezettségszegési eljárást indított Magyarország ellen az Európai Bizottság",
+      "published": "2026-12-16T17:54:00+01:00",
       "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "A Cadillac az F1-ben 2025-ben indult be, első szezonjában pont nélkül zárta a világbajnoki értékelést. A konstruktőri csoportban történt csapatfőnökváltás: Graeme Lowdont Marcin Budkowski váltotta. A jelenlegi vezető, Budkowski, kezdi végrehajtani a saját választott változtatásokat. A vezető mérnöki tanácsadó, Pat Symonds, távozik a csapatból a 2026-os évad végén. A versenyigazgató, Marc Hynes, is elhagyja a csapatot ugyanazon a ponton. Symonds korábban a Benettonnál, a Renault-nál, a Williamsnél és az F1-nél is műszaki szerepet töltött be. Hynes 2026-ban csatlakozott a Cadillachez, és a csapat versenyzői programját irányította. A két személy távozása a vezetők által szükséges változások egyik részét képezi.",
-      "older": false
-    },
-    {
-      "url": "https://formula.hu/f1/2026/12/15/miert-bukott-meg-a-vasseur-era-a-ferrarinal-gobodics-grid-32",
-      "title": "Miért bukott meg a Vasseur-éra a Ferrarinál? – Gobodics Grid #32",
-      "published": "2026-12-15T17:00:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "A Vasseur-korszak végére vezető okok a Ferrarinál szintjén történtek. A korszak végéhez vezető fő problémák a csapat teljesítményének csökkenése és a külső hatások. A Ferrarinál esetében a csapat teljesítménye jelentősen csökkent. A Vasseur-éra végére vezető fő okok a csapat belső irányításának és a technológiai fejlődésének hiányában állnak. A korszak végére vezető fő okok a csapat belső irányításának és a technológiai fejlődésének hiányában állnak. A jövőbeli Maranellóban a csapat teljesítményének javítása és a külső hatások kezelése jöhet szóba. A csapat teljesítményének javítása a jövőbeli Maranellóban fontos lehet. A korszak végére vezető fő okok a csapat belső irányításának és a technológiai fejlődésének hiányában állnak. A jövőbeli Maranellóban a csapat teljesítményének javítása és a külső hatások kezelése jöhet szóba.",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Az Európai Bizottság három új kötelezettségszegési eljárást indított Magyarországgal szemben. A fogyasztóvédelem terén a devizahitelek esetében nem biztosított megfelelő védelem. A bíróságok nem vizsgálják meg a tisztességtelen szerződési kikötések jogtalan voltát. A bérek átláthatóságának hiányozása akadályozza a munkavállalók hatékony jogérvényesítését. A magyar ország nem ültette át a bérek átláthatóságáról szóló irányelvet június 7-ig. Az automatizált kiviteli rendszer bevezetésének elmulasztása is kifogásolható volt.",
       "older": false
     },
     {
@@ -70,91 +92,102 @@
       "older": false
     },
     {
-      "url": "https://index.hu/gazdasag/2026/12/15/kapitany-istvan-mfb-waberers-kotveny-visszafizetes/",
-      "title": "„Érdekes fejlemény” – így reagált Kapitány István arra, hogy visszafizeti a 100 millió eurós kötvényt a Waberer's",
-      "published": "2026-12-15T20:31:00+01:00",
+      "url": "https://index.hu/kulfold/2026/12/16/europai-unio-eu-csucs-europai-kozponti-bank-ukrajna-mff/",
+      "title": "Lényegében csak vacsorázni mennek Brüsszelbe az unió vezetői",
+      "published": "2026-12-16T17:26:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Kapitány István visszafizeti a 100 millió eurós kötvényt a Waberer's-nek. A visszafizetés teljes összegét és a kamatokat a Waberer's szerdán történő teljesítésével valósítja meg. A Waberer's International Nyrt. megállapodást kötött az MFB-vel a kötvények visszafizetésével kapcsolatban. Az MFB a kötvények jelenlegi tulajdonosa és lejegyzője, így a visszafizetés után a kötvényekből eredő követeléseinek megszűnése következik be. A vállalat hangsúlyozza, hogy a beruházások még nem kezdődtek, így a pénzügyi fedezet teljes egészében rendelkezésre áll. A kötvénykibocsátás során a jogszabályoknak megfelelően járt el a társaság, de a sajtóhírek okoztak bizonytalanságot, amely kockázatokat eredményezett.",
+      "summary": "Brüsszelben csak vacsorázni mennek az unió vezetői. A csúcson az MFF és az Ukrajnának szánt új hitelről nem tárgyalnak. A spanyol és belga kormányváltások miatt a napirend jelentősen lecsökkent. A csúcson egy hosszú este, esti órában kezdődik a munkavacsora Narendra Modi miniszterelnökkel. A tagállamok vezetői hivatalosan megszavazzák az EKB új tagjait, de ezek már korábban meghatározottak voltak. A csúcson az uniós egységes piac fejlődését és az ír soros elnökség eredményeit is átbeszélik.",
       "older": false
     },
     {
-      "url": "https://index.hu/tudomany/2026/12/16/verteszt-rak-kimutatas-megelozes-egyesult-allamok-egeszsegugy/",
-      "title": "Jóváhagyták az új vértesztet, amely már a tünetek előtt kimutathatja a rákot",
-      "published": "2026-12-16T06:37:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Az USA Élelmiszer- és Gyógyszerügyi Hivatala jóváhagyta a Galleri nevű vértesztet. A teszt képes a rák több típusának felismerésére, még a tünetek megjelenése előtt. Főként az 50 év feletti korosztály számára készül. Egy egyszerű vérvétel elég a teszt elvégzéséhez. A hatékonyságát 175 ezer ember vizsgálatával érték el az Egyesült Államokban, Kanadában és Nagy-Britanniában. Az amerikai és kanadai kísérletekben 77 százalékban a rákgyanúsnak minősített esetekben később megerősítették a betegség jelenlétét. Az FDA illetékese a döntést fontos előrelépésnek nevezte a rák elleni küzdelemben. A teszt lehetővé teszi olyan daganattípusok korai felismerését, amelyekre jelenleg nincs széles körben alkalmazott szűrővizsgálat.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/belfold/2026/12/16/hataron-tuli-sporttamogatasok-tkkm-atalakitas",
-      "title": "Átalakítja a határon túli sporttámogatások rendszerét a kormány",
-      "published": "2026-12-16T11:57:58+01:00",
+      "url": "https://telex.hu/belfold/2026/12/16/kovacsics-istvan-mnb-meghalt",
+      "title": "Meghalt a férfi, akit Orbán Viktor portyázni küldött a Covid-járvány idején",
+      "published": "2026-12-16T18:05:11+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A kormány új pályázatot tervez 2027 elejére a határon túli sporttámogatások terén. A támogatás előnyben részesíti azokat a határon túli egyesületeket, amelyek gyermekkori sportolási lehetőséget biztosítanak. A fókusz átirányul a gyermek- és ifjúsági sporttámogatásra, nem a professzionális sportra. Tíz labdarúgó-akadémia 2026-ban 6 milliárd forintot kapott állami támogatásból, de ezt a támogatást 2027-ben nem fogják biztosítani. A TKKM és a Belügyminisztérium együttműködve vizsgálja a sportakadémiák pénzügyi helyzetét és fenntarthatóságát. A kormány célja, hogy a sportakadémiák és szervezetek egyre kevésbé függjenek az állami támogatásoktól, inkább piaci forrásokra támaszkodjanak.",
+      "summary": "Meghalt ifjabb Kovácsics Iván, aki a Magyar Nemzeti Bank igazgatója volt. Orbán Viktor 2020-ban köszönetet mondott neki a repülőtéren, amikor a kínai szállítmányt fogadta. A férfit húsz nappal a járvány első nagy szállítása után látogatta meg a miniszterelnök. A kínai cég, a CECZ, 5,8 millió forintos megrendelést nyert a koronavírusos beszerzések terén. A vállalat forgalma korábban 100–150 millió forint volt, de a védőfelszerelések miatt jelentős növekedést ért el. Idősebb Kovácsics Iván, aki korábban a NAV-ban dolgozott, azt mondta, hogy fiával nem beszélnek munkáról, és nem vesz részt a CECZ operatív irányításában.",
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/16/median-felmeres-tisza-part-fidesz-mi-hazank",
-      "title": "Csökkent a Tisza támogatottsága, de még mindig magasan vezetnek a Medián felmérésében",
-      "published": "2026-12-16T11:55:15+01:00",
+      "url": "https://telex.hu/sport/2026/12/16/leszavaztak-a-bovitest-nem-lesz-64-csapat-a-kovetkezo-foci-vb-n",
+      "title": "Leszavazták a bővítést, nem lesz 64 csapat a következő foci-vb-n",
+      "published": "2026-12-16T17:31:33+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A Tisza Párt támogatottsága novemberben három százalékkal csökkent a Medián felmérésében. A teljes lakosság körében 52 százalék támogatja a pártot. A Fidesz továbbra is 16 százalékon áll, a Mi Hazánk pedig 9 százalékon. A választani tudó biztos szavazók körében a Tisza támogatottsága nem változott, kétharmados maradt. A Fidesz ebben a csoportban 20 százalékon, a Mi Hazánk pedig 11 száz vagyon áll. A dolgok iránya tekintetében 57 százalék szerint jó irányba haladnak, 33 százalék szerint rossz irányba. Tíz százalék nem tudta vagy nem válaszolta meg a kérdést. A felmérés 2026. december 1–7. között történt, 1000 fős országos mintával. A minta súlyozásával korrigálták a kisebb torzulásokat, így a szavazókorú lakosság összetételét jól tükrözi. A hibahatár legfeljebb ±3,1 százalékpont.",
+      "summary": "A FIFA tanácsa elvette a 64 csapatos világbajnokság ötletét. A következő foci-vb-en 48 válogatott vesz részt. Európa kapott egy plusz pótselejtezős helyet. A kontinentális kvóták elosztása megtörtént, de a részvételi jogok nem változtak. Az interkontinentális pótselejtezőn nyolc csapat lesz érdekelt, míg az észak- és közép-amerikai régió csak egy helyet kap. Európa elsőként lesz képviselője a pótkvalifikáción. A pótseletező mezőnyét két ágra osztják, és két-két elődöntőt és egy finálét rendeznek. A világranglista dönti el a két első ágra való belépést.",
       "older": false
     },
     {
-      "url": "https://telex.hu/gazdasag/2026/12/16/parlament-torveny-vagyon-lex-4ig-lex-mbh",
-      "title": "Ismét megszavazták a lex 4iG–MBH néven ismert törvényt",
-      "published": "2026-12-16T11:41:18+01:00",
+      "url": "https://telex.hu/video/2026/12/16/parlamenti-vizsgalobizottsag-vegrehajtoi-visszaeles-volner-pal-schadl-gyorgy-sarkadi-zsolt-weiler-vilmos-elemzes",
+      "title": "A legnagyobb kérdés, hogy Rogán tényleg szólt-e Völnernek – mi a Schadl-ügy lényege?",
+      "published": "2026-12-16T17:04:59+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Az Országgyűlés ismét megszavazta a lex 4iG–MBH néven ismert törvényt. A javított változatot 138 képviselő támogatta, 47-en nemmel szavaztak, 6 képviselő pedig tartózkodott. A törvény az államnak segítene visszaszerezni a bizonyos vagyonelemek felett való kontrollját. Baka András elnök alkotmánybírósági kontrollra küldte a törvényt, ahol kivetnivalókat találtak. Az MBH bank már eleve kalkulált, hogy a törvény érintésében nem változik, és az állam átveszi a Szövetkezeti Hitelintézetek Integrációs Szervezetét. Az MBH tulajdonosai közel 200 milliárd forinttal közvetlenül az államnak tartoznak, és az idén osztalékot sem tudtak felvenni.",
+      "summary": "Schadl György meghallgatását a végrehajtói rendszert vizsgáló parlamenti bizottság tartotta. A meghallgatás során kiderült, hogy Rogán szólt-e Völnernek a lehallgatásról. A Schadl-ügy lényege az, hogy milyen módon működött a végrehajtói rendszer. A Telex két újságírójával, Sarkadi Zsolttal és Weiler Vilmossal egyeztette meg, hogy miről szól a Schadl–Völner-ügy. A meghallgatásról készült felvétel elérhető. A cikkben szereplő tények alapján nem állítható, hogy Rogán valóban szólt-e Völnernek. A Schadl-ügy fontossága az, hogy a végrehajtói rendszer működésének módját vizsgálja. A meghallgatás során felvetett kérdések a rendszer működésére utalnak. A felvétel elérhető a cikkben.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/pcw/a-microsoft-azt-mondja-hogy-mar-gyorsabb-a-pcs-xbox-app-te-is-kiprobalhatod-392060.html",
-      "title": "A Microsoft azt ígéri, hogy már sokkal gyorsabb a PC-s Xbox app, te is kipróbálhatod",
-      "published": "2026-12-16T11:45:15+01:00",
+      "url": "https://telex.hu/belfold/2026/12/16/balla-gyorgy-schadl-gyorgynek-egy-fereg",
+      "title": "Balla György féregnek és sarokba szorított patkánynak nevezte Schadl Györgyöt",
+      "published": "2026-12-16T16:47:21+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Balla György Schadl Györgyöt féregnek és sarokba szorított patkánynak nevezte. Schadl azt mondta, az ügyészség nem hallgatta meg Vízkelety Mariannat, aki 2024 januárjában meghalt. Balla azt állította, Schadl nem tudja úrnak szólítani. A képviselő szerint Schadl egy halott emberbe gázol, és csak egy sarokba szorított patkány képes ilyeneket tenni. Balla szerint Schadl sejtet dolgokat, rágalmaz. A képviselő azt mondta, Schadl művelése minden határon túlmutat. A Schadl–Völner-ügy meghallgatásáról a közvetítésben olvashatnak részleteket.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/the-witcher-4-platformok-megjelenes-cd-projekt-red-392074.html",
+      "title": "A CDPR egyelőre nem tudja megmondani, hogy minden platformra megjelenik-e a The Witcher 4",
+      "published": "2026-12-16T17:40:00+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A Microsoft újraírta a PC-s Xbox alkalmazást Rust nyelven. Az új verzió az előző változathoz képest akár 60 százalékkal gyorsabb töltésre képes. Legfeljebb 70 száz vagy kevesebb memóriát használ. A Microsoft egy ROG Ally X20-on 1,7 másodperc alatt sikerült a kezdőképernyőre elérni. Ugyanezen gépen az előző változat 4,6 másodpercet, a jelenlegi kiadás pedig 10,7 másodpercet igényelt. A teszt elérhető az Xbox Insider Hubban, ahol a PC Gaming – Kezelés menüben az Előzetesek csoportot kell kiválasztani és menteni. A frissítés az Xbox alkalmazás frissítésével történik a Microsoft Store-ban.",
+      "summary": "A CD Projekt RED 2028-ban tervezett megjelenési időpontban bemutatja a The Witcher 4 előzetes jelenetét. A videóban hiányzik a Switch 2 logója. Piotr Nielubowicz nem állítja meg, hogy a játék elérhető lesz a Nintendo Switch 2-re. A stúdió szerint alapvetően szeretnék, ha a játék a lehető legszélesebb közönséghez jut. A The Witcher 3 2019-ben, a Switch premierje után két évvel került a Switch-re. Az új generációs gépen elérhető a Cyberpunk 2077 is. A játékok technikai kompromisszumok árán váltak futtathatóvá. A The Witcher 4 esetében a Switch 2 korlátozott hardvere nagyobb kihívást jelenthet. A fejlesztők több időre is szükséggel lehetnek a teljesítmény eléréséhez. A Series S optimalizálásának tapasztalatai segíthetnek a jövőbeli döntésben.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/az-hbo-megkerte-a-rajongokat-is-hogy-tartsak-tavol-magukat-a-harry-pottersorozat-vilagpremierjetol-392067.html",
-      "title": "Az HBO megkérte a rajongókat (is), hogy tartsák távol magukat a Harry Potter-sorozat világpremierjétől",
-      "published": "2026-12-16T11:19:23+01:00",
+      "url": "https://www.gsplus.hu/pcw/iphone-19-20-esim-kartya-apple-392059.html",
+      "title": "Szakít a SIM-kártyákkal a 2027-ben érkező iPhone széria",
+      "published": "2026-12-16T17:05:51+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Az HBO a Harry Potter-sorozat világpremierjére vonatkozóan kérte a rajongókat, hogy ne menjenek a Leicester Square-re. A premier december 16-án lesz, de csak meghívottak számára lesz elérhető. A rendezvény nem lesz nyilvános, és a környező területeken sem lehet gyülekezni. A csatorna hangsúlyozta, hogy nincs hivatalos meghívó, akkor sem léphet be senki. A biztonsági intézkedések háttérében korábbi tiltakozások állnak, amelyek a franchise nézeteit érintik. J. K. Rowling transznemű emberekkel kapcsolatos állításai vezettek hozzá a tüntetésekhez.",
+      "summary": "Az Apple 2027-ben érkező iPhone széria négy új modellt mutat be egyszerre. A 19-es széria klasszikus lapos kijelzővel, a 20-as pedig lekerekített üveggel rendelkezik. A Fixed Focus Digital szerint a Pro modell készülékeit titán keretekkel építik fel. Mind a négy új iPhone csak eSIM-t fogad el, nem támogat fizikai SIM-kártyát. Ez a döntés különösen kellemetlen lehet azoknak, akik külföldre utaznak vagy régi kártyákkal rendelkeznek. Az Apple korábban már eSIM-es verziókat vezetett be Európában, de a jövő ősszel érkező modellként ezt a kizárását is megismétli. A bejelentés előtt nem lehet a döntést biztosnak tekinteni, de az előzmények alapján valószínű, hogy a fizikai SIM-kártyákkal való szakítás globális lesz.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/world-of-warcraft-midnight-season-3-eclipse-patch-frissites-csuszas-392063.html",
-      "title": "A World of Warcraft: Midnight következő szezonja csúszik, és ez nagyon jó hír mindenkinek",
-      "published": "2026-12-16T10:46:58+01:00",
+      "url": "https://www.gsplus.hu/masvilag/uj-darth-vaderregeny-es-eldekoralt-rossz-osztagkotet-jon-karacsony-elott-392080.html",
+      "title": "Új Darth Vader-regény és éldekorált Rossz Osztag-kötet jön karácsony előtt",
+      "published": "2026-12-16T16:21:00+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Blizzard belső csapata egy kis átrendezést hajt végre. Holly Longdale és Ion Hazzikostas jelentős előléptetéseket kapott. Ion Hazzikostas a World of Warcraft teljes irányítását veszi át. A csapat egy nyílt levélben közölte az első nagy változás eredményét. Azeroth töltődik teendőkkel, de a frissítések mennyisége és sűrűsége nem jelent nagy változást, ha a minőség kárára megy. A csapat módosítja az eredeti terveit az Eclipsre nézve, és most február 16-ot céloz. A csapat az extra időt nem új tartalmak beépítésével, hanem meglévő elemek csiszolgatásával fogja használni. Az Eclipse után is a 8 hetes frissítési ciklust fogják felül vizsgálni, ami lelassulhat. A WoW Forever megjelenése hatással van a kalandozókra, és ezzel a csapatnak több időt ad a tervek megvalósítására.",
+      "summary": "A Maxim Könyvkiadó karácsony előtt bemutat két új Star Wars-regényt és két képregényt. Az Adam Christopher által írt „Gonoszság mestere” című regény a Sith-ek bosszújával kapcsolatos történetet meséli, amely visszatér az Anakin Vader sötét oldalára. Vader a halált próbálja meggyőzni, és a Disóra utal a sámánra, aki képes visszahozni a holtakat. A regény december 16-án kerül megjelenésre, de a kiadó webshopján még csak előjegyezhető. A Lamar Giles által írt „Menedék – Rossz Osztag” című regény a Pabura viszo szerepét ismétli, amikor a csapat pénzt szerez a kincsvadász Phee Genoától. A menekülő párt fuvarozás során kiderül, hogy az utasok között van a csapat üldözője. A Maxim a kötetet első hazai Star Wars-könyvénként jelenti be, amely éldekorációval és aranyozott keménytáblával jelenik meg. A könyv december 18-án érkezik a nyomdából és a kiadó webshopján kapható.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/masvilag/gyilkos-pokok-es-demoni-megszallottak-utan-savas-veru-idegenek-alienfilmen-dolgozhat-a-gonosz-halott-egj-rendezoje-392077.html",
+      "title": "Gyilkos pókok és démoni megszállottak után savas vérű idegenek? Alien-filmen dolgozhat a Gonosz halott: Égj! rendezője",
+      "published": "2026-12-16T16:10:00+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Gonosz halott: Égj! rendezője, Sébastien Vaniček, egy önálló Alien-film fejlesztésében vesz részt. A film nem kapcsolódik a korábbi franchise történetéhez, sem a Weyland-Yutani vállalat, sem Ellen Ripley szerepét említi. Vaniček eredetileg a Romulus folytatásának rendezőjeként pályázott, de a stúdió félretette ezt a projektet. A rendező most már egy független történetet dolgoz ki, amelyet a vezetők tetszésére bízott. A 20th Century Studios titkolózásának okának egyik magyarázata, hogy megvizsgálják a franchise további irányát. A film fejlesztése zöld utat kapott, bár a stúdió nem nyilatkozott róla.",
       "older": false
     },
     {
@@ -166,17 +199,6 @@
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
       "summary": "A Doctor Doom ébredése egy multiverzumos háborúban játszódik, amely három különböző világ közötti összefutásra vezet. Ezek a világok közül kettő az X-Men, egy pedig a Fantasztikus Négyes univerzuma. A háborúban a három világ összeütközik, és halálra vannak ítélve, ha nem történik meg a megelőző intézkedés. A film a múltból származó Doom szereplőjének kialakítását is bemutatja, aki egy torzult elmevel rendelkezik. A multiverzum koncepciója a filmben egyre inkább megjelenik, de a hősök között nem jelennek meg az eredeti, nézők által kedvelt karakterek. A Marvel a film kialakításában későbbi változásokkal szembesül, amikor Doomot hozták be a szerepébe, mivel a korábbi Kang-antagonista helyett.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/masvilag/bosszuallok-avengers-mcu-marvel-doomsday-doctor-doom-ebredese-kritika-rotten-tomatoes-392056.html",
-      "title": "A Doctor Doom ébredése kritikái szerint messze ez a legrosszabb Bosszúállók-film, ami valaha készült",
-      "published": "2026-12-16T09:29:24+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "A Doctor Doom ébredése kritikái szerint a legrosszabb Bosszúállók-film a sorozat történetében. A film Rotten Tomatoes-on 120 vélemény alapján 48%-os értékelést kapott. Ez az alacsony szint a legkisebb értékelés, amit a Bosszúállók sorozatának egyik filmje is elérhetett. A kritikusok többnyire keményen értékelték a filmet, többnyire szürke és érdektelennek írták. A csatajelenetek megszokott, sablonos CGI-vel épülnek fel, és nem hatnak érzékenyen a nézőre. A film egyetlen szereplőjének személyes története sem kapott elég időt.",
       "older": false
     },
     {
@@ -235,6 +257,17 @@
       "older": true
     },
     {
+      "url": "https://fuzovelkifele.com/2026/12/playoff-ranking-14-10/",
+      "title": "Playoff Ranking #14 – Fűzővel kifelé!",
+      "published": "2026-12-16T17:39:19+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A jelenlegi playoff ranglistán az 1. helyen a San Francisco 49ers áll, akik 12-1-es eredménnyel játszanak. A Chicago Bears, a Buffalo Bills és a Denver Broncos is szerepelnek a csoportgyőztesek között. A New York Giants és a Carolina Panthers is a ranglistán szerepelnek, de kevesebb győzelmeikkel. A Detroit Lions, a Minnesota Vikings és a Kansas City Chiefs is a wild card kategóriában vannak. A Cleveland Browns a 14. helyen állnak, 8-5-es eredménnyel. Az AFC West csapatai között minden tag szerezte meg a NINE BINGO-t, amit a PFF értékeléséből származó adatok alapján határoztak meg. A NINE BINGO kialakulása a két game losing turnover és a 31-es grade miatt történt, amely Mahomest érdemelte meg.",
+      "older": false
+    },
+    {
       "url": "https://fuzovelkifele.com/2026/12/mi-ment-felre-a-mcdaniel-herbert-hazassagban/",
       "title": "Mi ment félre a McDaniel-Herbert házasságban? – Fűzővel kifelé!",
       "published": "2026-12-16T06:22:09+01:00",
@@ -277,17 +310,6 @@
       "source": "fk",
       "summary": "Blake Cashman, a Minnesota Vikings linebacker, kérni szeretné szerződésmegegyezést. A védő csalódott az elmúlt időszakban, mivel a klub nem érte el szerződéshez való egyezést. A kontraktusa az idény végén lejár. Cashman hangsúlyozza, hogy nem akarja elvonni a csapattársai figyelmét. Az idényben 93 szerelést, 5,5 sack-t és egy fumble-t értek el. Három minnesotai szezonjában összesen 349 szerelést, 12 sack-t, egy kiharcolt és két megszerzett fumble-t értek el. A forrás szerint nem lenne butaság szerződésmegegyezést kérni vele. A forrás szerint a klub pénzügyi helyzete miatt lehet, hogy Cashman a piacot is teszteli.",
       "older": false
-    },
-    {
-      "url": "https://fuzovelkifele.com/2026/12/a-jaguars-az-afc-north-legnagyobb-mumusa-megint/",
-      "title": "A Jaguars az AFC North legnagyobb mumusa – megint! – Fűzővel kifelé!",
-      "published": "2026-12-16T10:45:34+01:00",
-      "datePrecision": "time",
-      "publisher": "Fűzővel kifelé!",
-      "publisherHome": "https://fuzovelkifele.com/",
-      "source": "fk",
-      "summary": "A Jacksonville Jaguars a Pittsburgh Steelers elleni mérkőzésen 27-9-es eredménnyel győzött, és ezzel az AFC North összes csapatát legyőzte. A győzelmek összesített különbsége 70 pont volt, ami az AFC North 2002-es átszervezése után csak kétszer történt. A Jaguars mindkét alkalommal pontosan 116 pontot szerzett az AFC North csapatai ellen. A védelem 2017-ben átlagosan 7,5 pontot engedett, idén azonban 11,5-et. A Jaguars 2017-ben 10-6-os mérleggel nyerte az AFC South-t, és a rájátszásban másodszor is legyőzte a Steelerst. A jelenlegi mérlegük 9-4-es, és a Houston Texans elleni mérkőzésen bebiztosíthatja a divíziógyőzelmét.",
-      "older": false
     }
   ],
   "sources": [
@@ -305,7 +327,7 @@
       "name": "Index",
       "category": "Közélet",
       "home": "https://index.hu/",
-      "count": 3,
+      "count": 4,
       "status": "ok",
       "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
@@ -314,7 +336,7 @@
       "name": "Telex",
       "category": "Közélet",
       "home": "https://telex.hu/",
-      "count": 3,
+      "count": 4,
       "status": "ok",
       "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
