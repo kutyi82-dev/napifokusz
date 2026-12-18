@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:00:20+01:00",
+  "generatedAt": "2026-12-18T06:00:23+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
@@ -45,7 +45,7 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "A Ferrari vezetői képességét keresi, nem nagy neveket. A vezetői képesség két alapvető eleméből áll: a fejlődni akarásból és a magabiztos alázatból. A vezetőnek magabiztosnak kell lennie a saját képességeiben, de alázatosnak is, hogy megérthesse, senki nem tud mindent. A csapatmunka alapja a kölcsönös bizalom, amely folyamatosan épül fel napról napra. Ez a bizalom az idővel alakul ki, és ha hiányzik, akkor valami a működésben nem működik megfelelően.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://formula.hu/f1/2026/12/16/tamogatja-a-12-f1-es-csapatot-az-fia-elnok-foleg-ha-kinai",
@@ -59,25 +59,14 @@
       "older": true
     },
     {
-      "url": "https://index.hu/belfold/2026/12/17/matolcsy-gyorgy-meghallgatas-magyar-nemzeti-bank-mnb-borton/",
-      "title": "„Aminek ki kell derülnie, annak ki kell derülnie” – véget ért Matolcsy György meghallgatása a börtönben",
-      "published": "2026-12-17T16:23:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/17/magyar-peter-rogan-antal-toroczkai-laszlo-kihallgatas/",
+      "title": "Magyar Péter: Rogán Antalt az ügyészségnek kellene kihallgatnia egészen más módon",
+      "published": "2026-12-17T21:01:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Matolcsy György meghallgatása a börtönben véget ért a parlamenti vizsgálóbizottság számára. A meghallgatás során az MNB-törvény kialakításának és az alapítványi rendszer létrehozásának hátterét vizsgálták. A volt jegybankelnök nem akarta vallomást tenni, és a megjelenését feltételekhez kötötte. A bizottság arra kérdezett, ki indította az alapítványokat, milyen alapján történt az elosztás, és honnan származtak a pénzforrások. Matolcsy György azt mondta, hogy a 266 milliárd forint eredete a devizahitelek forintosításából származó jegybanki nyereségből keletkezett. A vizsgálóbizottság további meghallgatásokat tervez, beleértve Orbán Viktor korábbi szerepét is.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/belfold/2026/12/17/matolcsy-gyorgy-meghallgatas-vizsgalobizottsag-mnb-ugy-magyar-nemzeti-bank-jegybank/",
-      "title": "„Politikai értelemben történelmi napra ébredtünk” – fényképet közöltek Matolcsy Györgyről a börtönben",
-      "published": "2026-12-17T10:09:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Egy parlamenti vizsgálóbizottság először tart ülést egy börtönben. A meghallgatás Matolcsy Györgyre vonatkozik, aki szóbeli nyilatkozatot adhat. A vizsgálóbizottság elsősorban a 2013-as MNB-törvény kialakítását, a kormányzati egyeztetéseket és az alapítványi struktúra ötletgazdáját kérdezi. A bizottság tagjai a bonyolultság miatt többkörös meghallgatásra is szükséget jelentenek. A meghallgatás nem nyilvános, de jegyzőkönyv készül, amit később nyilvánosságra hoznak. Az ügyészség egyértelműen állítja, hogy a vizsgálóbizottság munkája nem veszélyezteti az eljárást.",
+      "summary": "Rogán Antal meghallgatását a parlamenti vizsgálóbizottság tartotta, amelynek elnöke Toroczkai László volt. Magyar Péter azt állítja, hogy Rogán Antalt nem a bizottság, hanem az ügyészségnek kellene kihallgatnia. A meghallgatás a Schadl György és Völner Pál elleni büntetőeljárással kapcsolatosan történt. Schadl 2018 és 2021 között több millió forintot adott Völnernek, hogy az államtitkár folyamatosan rendelkezésre álljon. A vádirat szerint Völner legalább 83 millió forintért cserébe közreműködött a személyek végrehajtói kinevezésében. A vádirat emeli, hogy Völner vállalta, hogy állami pályázati támogatást szerez a Schadl korábbi elnökének egyik cége számára. Az ügyészség huszonkét emberrel szemben emelt vádat.",
       "older": false
     },
     {
@@ -92,14 +81,14 @@
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/17/hegedus-zsolt-szakrendelo-cegled-atadas/",
-      "title": "Még mindig nem nyílt meg a csaknem ötmilliárd forintból épült ceglédi szakrendelő, pedig nyolc hónapja átadták",
-      "published": "2026-12-17T17:42:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/17/matolcsy-gyorgy-meghallgatas-vizsgalobizottsag-mnb-ugy-magyar-nemzeti-bank-jegybank/",
+      "title": "„Politikai értelemben történelmi napra ébredtünk” – fényképet közöltek Matolcsy Györgyről a börtönben",
+      "published": "2026-12-17T10:09:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "A ceglédi szakrendelő még mindig nem nyitott meg, bár nyolc hónapja átadták. Az átadást Gulyás Gergely és Földi László végezte el április 8-án, négy nappal az országgyűlési választás előtt. A tárcavezető szerint a működési átadás ellenére a rendelő továbbra is zárt. A DENCO Kft. volt a kivitelező, amely korábban 137 közbeszerzésben nyert. A vállalkozás felszámolás alá került, ami a munkálatokat lassította. Az épület műszaki átadásához legalább 100 millió forint értékű hibajavítás szükséges. A jogi eljárások és a kivitelező felszámolása továbbra is akadályozzák a beköltözést. Az egészségügyi miniszter jelentette, hogy dolgoznak a megoldásra, és fokozatosan végzik a szükséges lépéseket.",
+      "summary": "Egy parlamenti vizsgálóbizottság először tart ülést egy börtönben. A meghallgatás Matolcsy Györgyre vonatkozik, aki szóbeli nyilatkozatot adhat. A vizsgálóbizottság elsősorban a 2013-as MNB-törvény kialakítását, a kormányzati egyeztetéseket és az alapítványi struktúra ötletgazdáját kérdezi. A bizottság tagjai a bonyolultság miatt többkörös meghallgatásra is szükséget jelentenek. A meghallgatás nem nyilvános, de jegyzőkönyv készül, amit később nyilvánosságra hoznak. Az ügyészség egyértelműen állítja, hogy a vizsgálóbizottság munkája nem veszélyezteti az eljárást.",
       "older": false
     },
     {
@@ -114,91 +103,80 @@
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/17/oszinte-szembenezest-szorgalmazott-a-fidesz-gyulesen-cser-palkovics-andras-szekesfehervari-polgarmester",
-      "title": "Cser-Palkovics András a Fideszt is kritizálta a párt gyűlésén: Nagy szükség van szembenézésre és bocsánatkérésre",
-      "published": "2026-12-17T17:58:09+01:00",
+      "url": "https://telex.hu/kulfold/2026/12/18/olaszorszag-szicilia-sziget-fiatalok-maradas-havi-500-euro-tamogatas",
+      "title": "Havi 500 eurós támogatással tartanák Szicílián a fiatalokat",
+      "published": "2026-12-18T05:44:43+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Cser-Palkovics András a Fidesz gyűlésén éles kritikát vetett a párt működésére. A közigazgatásban dolgozók félnek, és a kormányzás működése alapvetően megbetegedt. A hatalom koncentrációja a jelenlegi kormányban példátlan, csak két-három személy hozza a legfontosabb döntéseket. A Fidesz kormány túlzott központosítása vezetett rossz politikai döntésekhöz, beleértve a megye- és helyi szintű intézmények kiüresítését. A Tisza Párt vezetői úgy képzelik a nemzet egyesítését, hogy az ellentéteseket eltörlik, miközben a választások után az érintettek kezdenek felébredni. Cser-Palkovics szerint 2027 a településeken élők számára nehéz év lesz, mert a választások után a normatív támogatások csak kis mértékben nőttek.",
+      "summary": "Szicília havi 500 eurós támogatással akadályozná meg a fiatalok elvándorlását. A támogatás az 18 és 25 év közötti fiatalok részére kerül, akiknek családjuk éves jövedelme nem haladja meg a 35 ezer eurót. A támogatás egy éven keresztül legfeljebb 60 000 eurót teremthet, amelyet egyetemi tandíjra, szakmai képzésre vagy lakbérre fordíthatnak. Szicília az olaszország legszegényebb régiója, ahol évek óta folyik az elvándorlás. A CNEL jelentése szerint 2011 és 2024 között 163 ezer fiatal hagyta el a szigetet. A program kezdeti finanszírozása 25 millió euró volt, de a regionális hatóságok végül csak egymillió eurót jóváhagyott, így legfeljebb kétezer fiatal részesülhet benne.",
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/17/hegedus-zsolt-cegledi-szakrendelo-felujitas-atadas-denco-kft-felszamolas",
-      "title": "Áprilisban ünnepélyesen átadták a ceglédi szakrendelőt, ami nincs kész, sőt a kivitelezőt épp felszámolják",
-      "published": "2026-12-17T17:33:37+01:00",
+      "url": "https://telex.hu/after/2026/12/18/ezekert-erdemes-moziba-menni-december-17-tol-25-ig",
+      "title": "Ezekért érdemes moziba menni december 18-től 26-ig",
+      "published": "2026-12-18T05:12:01+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Áprilisban ünnepélyesen átadták a ceglédi szakrendelőt. Az épület még nem kész, a kivitelező felszámolás alá került. A DENCO Kft. több mint évtizedes közbeszerzési tapasztalata van. A felszámolás hátráltatja a hibák kijavítását és a szakrendelések beköltözését. A választások előtt történt a szalagátvágás, a tényleges működésre azonban több mint nyolc hónapja várnak az itt élők. A miniszter hangsúlyozza, hogy a ceglédi lakosság működő egészségügyi intézményt érdemel. A ceglédi projekt Lázár János akkori minisztériumának irányításával valósult meg. A kórházban is zajlott egészségügyi tevékenység. Magyar Péter miniszterelnökkel december 11-én jelentette be egy nagy egészségügyi csomagot.",
+      "summary": "December 18-től 26-ig a Telex Diszpó heti hírlevélben szerepel moziba való bejelentés. A hírlevél hetente egy alkalommal küldöttek, és a következő 14 nap programját tartalmazza. A cikk egy rövidsített változatát mutatja be, amely 7 napot szed össze. A hírlevél december 18-án kezdődik, és a programot december 25-ig terjed ki. A teljes program december 31-ig is folytatódna. A hírlevél feliratkozásával lehetőség nyílik arra, hogy a következő hetekben is megtegye a feliratkozást.",
       "older": false
     },
     {
-      "url": "https://telex.hu/techtud/2026/12/17/meta-facebook-instagram-korlatozas-16-even-aluliak-amerika",
-      "title": "Napi két órára korlátozzák a 18 év alattiak Facebook- és Instagram-használatát egyes amerikai államokban",
-      "published": "2026-12-17T17:32:34+01:00",
+      "url": "https://telex.hu/techtud/2026/12/18/karacsonyi-vasar-mi-zene-leverkusen-nemetorszag",
+      "title": "Egy kis MI-éjizene: Leverkusen karácsonyi vására a jogdíjakon spórol",
+      "published": "2026-12-18T05:10:04+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Egyes amerikai államokban korlátozzák a 13–17 évesek Facebook és Instagram használatát. A korlátozások hatására a fiatalok minden 15 percnyi görgetés után értesítést kapnak szünetről. A szülők képesek vagyunk arra, hogy a gyerekek csak a szüleik által követett tartalmakat láthassák. A korlátozások hatására a 16 éven aluliak éjfél és reggel 6 óra között nem írhatnak bejegyzéseket. Éjfél és reggel 6 óra között a fiatalok nem nézhetik meg a hírfolyamot, és este 10 órától reggel 7 óráig nem kapnak értesítéseket. A korlátozások hatására a közvetlen üzenetküldés marad elérhető, de a szülők ezt is letilthatják. A Meta augusztusban egy peren kívüli egyezség keretében vállalta a korlátozások bevezetését.",
+      "summary": "Leverkusenben nem fizetnek jogdíjat a karácsonyi dalokért, mert azokat mesterséges intelligencia segítségével hozzák létre. A döntés az AP hírportálján szerepel, és a szervezők szerint ez 8000 eurót (2,9 millió forintot) takarított meg. A dalok száncsengős-hallelujás formájúak, sablonos szövegekkel. A szervező szerint az MI-dalok hangja hasonlít a Frank Sinatra vagy Mariah Carey énekeihez. A biztonsági és energiaköltségek nőttek, de a megtakarított pénzből lehetőséget adnak élelmiszeres előadók fogadására. A PRO MUSIK szervezet fenyegetésnek látja az MI-zenét, mivel sokan már streamingeken és reklámban használják.",
       "older": false
     },
     {
-      "url": "https://telex.hu/kulfold/2026/12/17/safe-penzek-magyarorszag-europai-bizottsag-ujabb-osszeg",
-      "title": "Újabb SAFE-pénzek jöhetnek Magyarországra, 620 milliárd forintot költhetünk védelemre",
-      "published": "2026-12-17T17:14:01+01:00",
+      "url": "https://telex.hu/eszkombajn/2026/12/18/ady-endre-sajtoper-nagyvarad-eliteles-foghaz-3-nap",
+      "title": "„Legmihasznább, legingyenélőbb emberek” – a cikk, ami miatt Ady Endre három nap börtönt kapott",
+      "published": "2026-12-18T04:54:21+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Az Európai Bizottság csütörtökön jóváhagyta az új SAFE-pénzügyi kérelmeit, amelyek 12,7 milliárd euróért szállnak be. Magyarország 5,4 milliárd eurót (kb. 620 milliárd forintot) igényel, ami a második körben érhető el. A kormány ezt a szintet az előző kormány túligénylésének következtében csökkentette. A SAFE-programban összesen 21 tagállam fog költeni 141 milliárd eurót védelmi projektekhez. A biztonságért felelős biztos és a védelmi biztos a programot történelmi eszköznek nevezik. Az egész csomagból 9 milliárd euró maradt ki, amely december 31. után nem használható tovább, és a sorsa még nem ismert.",
+      "summary": "Ady Endre 1901-es cikkében a kanonokokat kritikai szemmel vizsgálta, amelyet a nagyváradi bíróság szintén észrevette. A cikkben az előkelők lakosainak életmódját és a társadalmi helyzetét értékelte, hangsúlyozva, hogy a legmihasznább, legingyenélőbb emberek a társadalom legnagyobb szélső pontján vannak. A Friss Újságban jelent meg a cikk, ahol vendégszerzőként írt, és nem volt munkatársa, de a sajtóban keltett visszhangot. A bíróság az ítéletét az írás szándékát és a tárgyalás keretében hozta, de Ady nem tudott hatásosan védekezni, mivel a bíró nem fogadta el a büntetlen előéletét. Az ítélet után Ady fellebbezett, és a Kúriában is vizsgálták az ügyet, ahol az eredeti döntés jóváhagyott. A börtönbe vonult, ahol a rab-éjszakán egy gondolat keringett, hogy a börtön lehetne a társadalom megváltásának módszere.",
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/17/feljelentes-magyar-mentoszolgalat-alapitvany-200-millio-takacs-peter-huth-gergely-porsche",
-      "title": "Valóban létezik a Vérporsche, csak vért nem szállítottak vele",
-      "published": "2026-12-17T12:01:07+01:00",
+      "url": "https://telex.hu/gazdasag/2026/12/18/kozmuvek-atirasa-fizetos-ingyenes-kormanyhivatal-vizsgalat",
+      "title": "Ha eddig fizetett a közművek átírásáért, van egy rossz hírünk",
+      "published": "2026-12-18T04:53:20+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A Magyar Mentőszolgálat Alapítványa 2021-ben 200 millió forintot kapott sürgősségi vérszállításra. Ebből egy ötéves Porsche Cayenne-t vásárolt 20 millió forintért. Az autó nem került a Vérlovagok közösségéhez, hanem egy vezető közeli személyéhez. Vért sosem szállítottak vele, ami nem tűnik észszerűnek a vérszállításra való támogatás szempontjából. A Vérlovagok Facebookon bejelentették, hogy feloszlatják az önkéntes közösségüket, mivel a vezetők döntései ők nem voltak tudtában. A támogatásból vett pénz több részével a fideszes médiaholdudvar számára is hasznosult, több szállító céggel kapcsolatban.",
+      "summary": "Három fizetős honlap kínálja a közműátírást, amelyek hasonlóan épülnek fel és azonos ügyintézési díjat tüntetnek fel. Az oldalak a hivatalos e-bejelentővel összetéveszthetők, és az állami szolgáltatás nevét is használják. A cég nem áll kapcsolatban az állami szolgáltatókkal, sem az e-bejelentő üzemeltetőjével. A szolgáltatásokat az ügyfélnek szükséges adatok megadásával, valamint meghatalmazásával járulnak hozzá. A hulladékszállítás elintézésére a cég külön vállalkozik, de az állami e-bejelentőn nem lehet elvégezni. A Pest Megyei Kormányhivatal bírságot szabott ki az oldalak megtévesztő megjelenéséért, és kötelezte azokat a módosításra.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/pcw/rekordosszegu-birsagot-kapott-a-tiktok-az-europai-uniotol-a-fuggoseget-okozo-mukodese-miatt-392123.html",
-      "title": "Rekordösszegű bírságot kapott a TikTok az Európai Uniótól a függőséget okozó működése miatt",
-      "published": "2026-12-17T17:28:42+01:00",
+      "url": "https://www.gsplus.hu/gs/steam-teli-vasar-winter-sale-valve-akcio-learazas-392135.html",
+      "title": "Elstartolt a Steam téli vására, több ezer leárazott játék várja, hogy kinyisd a pénztárcád",
+      "published": "2026-12-18T06:01:42+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Az Európai Bizottság 1,9 milliárd eurós bírságot szabott ki a TikToknak a függőség kockázatának kezelésére vonatkozóan. A bírság oka a platform végtelen görgetésének, automatikus videólejátszásának és túl sok push értesítésének a felhasználók agyára gyakorolt hatása. A TikTok fellebbez a határozat ellen, és állítja, hogy a döntés nem alapozódik objektív bizonyítékokon. A Bizottság különösen a kiskorúak védelmét szem előtt tartva követelte, hogy a platform kötelező szüneteket vezessen be és tiltsa a fiatalok éjszakai használatát. A kiskorú felhasználók 15 százaléka naponta négy órát tölt a szolgáltatáson. A változtatásokat a TikTok jövő májusig kell bemutatni, és jövő nyárig kell megjelenniük.",
+      "summary": "A Steam téli vására január 4-éig tart, és több ezer játék kínál kedvezményes áron. A kínálatban szerepelnek kisebb független fejlesztések és híres kasszasikerek is. A frissebb játékokra általában kisebb árengedmények vannak, de az összes játékot érdemes átböngészni. A vásárra különösen érdemes figyelni a Steam Awards trófeáiért versenyezett játékokat. A játékok árakat és engedményeket mutatnak be, amelyeket a felhasználók számára érdemes megnézni.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/epic-games-store-ingyen-jatek-my-time-at-sandrock-392122.html",
-      "title": "Egy 9999 forintos, posztapokaliptikus játék az Epic Games Store második karácsonyi ajándéka, és mostantól mindennap másik játék lesz ingyenes",
-      "published": "2026-12-17T17:07:21+01:00",
+      "url": "https://www.gsplus.hu/pcw/2027-elejen-johet-a-macbook-neo-2-mar-12-gb-memoriaval-392118.html",
+      "title": "2027 elején jöhet a MacBook Neo 2, már 12 GB memóriával",
+      "published": "2026-12-17T21:42:22+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Decembertől a PC-s játékosoknak ingyenesen elérhető a My Time at Sandrock. A játék posztapokaliptikus világban játszódik, ahol egy építőmester bőrébe bújva érkezel egy hanyatló sivatagi településre. Feladatod, hogy nyersanyagokat gyűjts, gépeket készíts és műhelyt fejlessz. A város lakói különféle megbízásokkal bírnak, így barkácsolás, építkezés és más tevékenységek is elérhetőek. Felfedezhetők az ősi romok, szörnyekkel csaphatsz össze, növényeket termeszthetsz és részt vehetsz fesztiválokon. Több mint harminc karakterrel alakítható ki kapcsolat. A játék több száz mellékküldetését is tartalmazza. A játék legfeljebb négyfős többjátékos módot is kínál. A játék eredeti ára 9999 forint.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/masvilag/tom-hardy-allitolag-annyira-ra-van-kattanva-a-gta-6ra-hogy-ez-meg-a-gengsztervilag-forgatasat-is-keslelteti-392121.html",
-      "title": "Tom Hardy állítólag annyira rá van kattanva a GTA 6-ra, hogy ez még a Gengsztervilág forgatását is késlelteti",
-      "published": "2026-12-17T16:35:33+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Tom Hardy annyira megszállott a GTA 6-ra, hogy ez késlelteti a Gengsztervilág harmadik évadának forgatását. A színész saját lakókocsijában játszik a játékon, és elmerül a küldetéseiben. A felvételek között szinte megfeledkezik a munkáról. A játékot már a kezében tartja, mint egy színjátékot, és a stábtagoknak is várakozniuk kell, amíg befejezi egy küldetést. A Gengsztervilág új évadának forgatása szeptemberben kezdődik, ami a GTA 06 megjelenésével egyidejű. Hardy állítólagos érdeklődése a produkciónak különösen rosszkor jött. Egyébként korábban felmerült, hogy összekülönbözött a producerekkel, és a távozása a sorozatból komolyan felmerült. Ez a veszély végül elhárult, és Hardy maradt a sorozatban.",
+      "summary": "2027 elején lehet, hogy bemutatja az Apple a MacBook Neo új változatát. Az új modell az A19 Pro chipet és 12 GB memóriát kapná. A chipről és a memóriáról szóló információk korábban is szivárgottak. Az első Neo verziója az A18 Pro chip és 8 GB memóriával volt felvértezve. A grafikus rész is öt aktív magra korlátozható. A kijelző mérete, a 256 GB-os alapmodell és a két USB-C port maradhat. Új színváltozatok is lehetnek, de konkrét árnyalatok nem szivárgottak. A jelenlegi Neo ára az Egyesült Államokban 699 dollár, Magyarországon 319 990 forint. A Macworld az új modellről is 699 dollárra számol, de ezt nincs külön alapján. Az Apple nem közölte az új modell árát.",
       "older": false
     },
     {
@@ -213,70 +191,15 @@
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/a-doomsday-refund-hirtelen-a-google-search-egyik-kedvenc-kifejezese-lett-miutan-a-rajongok-szembesultek-a-film-kritikaival-392097.html",
-      "title": "A „Doomsday refund” hirtelen a Google Search egyik kedvenc kifejezése lett, miután a rajongók szembesültek a film kritikáival",
-      "published": "2026-12-17T09:20:13+01:00",
+      "url": "https://www.gsplus.hu/pcw/rekordosszegu-birsagot-kapott-a-tiktok-az-europai-uniotol-a-fuggoseget-okozo-mukodese-miatt-392123.html",
+      "title": "Rekordösszegű bírságot kapott a TikTok az Európai Uniótól a függőséget okozó működése miatt",
+      "published": "2026-12-17T17:28:42+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A Doctor Doom című Marvel-film kritikái alapján rosszul értékeltek, a Rotten Tomatoes 44%-os értékelést mutatott. A külföldi kritikusok a filmet a legrosszabb Bosszúállók-filmjének nevezik. A rajongók reagáltak a negatív véleményekre, sokan elvitték a jegyeket. A Google Trends adatok szerint az elmúlt napokban 800%-kal több ember írta be a „Doomsday Refund” kifejezést. A visszaváltás hullámának oka nemcsak a rossz kritikák, hanem az Infinity Vision-vetítések korlátozott elérhetősége is. Az IV-vásznak szükséges ára miatt többen kiakadtak, mert nem kaptak teljes filmet.",
+      "summary": "Az Európai Bizottság 1,9 milliárd eurós bírságot szabott ki a TikToknak a függőség kockázatának kezelésére vonatkozóan. A bírság oka a platform végtelen görgetésének, automatikus videólejátszásának és túl sok push értesítésének a felhasználók agyára gyakorolt hatása. A TikTok fellebbez a határozat ellen, és állítja, hogy a döntés nem alapozódik objektív bizonyítékokon. A Bizottság különösen a kiskorúak védelmét szem előtt tartva követelte, hogy a platform kötelező szüneteket vezessen be és tiltsa a fiatalok éjszakai használatát. A kiskorú felhasználók 15 százaléka naponta négy órát tölt a szolgáltatáson. A változtatásokat a TikTok jövő májusig kell bemutatni, és jövő nyárig kell megjelenniük.",
       "older": false
-    },
-    {
-      "url": "https://vox.hu/kritikak/bosszuallok-doctor-doom-ebredese-regen-minden-jobb-volt-legyen-megint-regen/",
-      "title": "Bosszúállók: Doctor Doom ébredése - Régen minden jobb volt, legyen megint régen! - VOX.hu",
-      "published": "2026-12-17T11:31:58+01:00",
-      "datePrecision": "time",
-      "publisher": "VOX",
-      "publisherHome": "https://vox.hu/",
-      "source": "vox",
-      "summary": "Doctor Doom ébred a Marvel Mozis Univerzumában, és felkészül arra, hogy helyreállítson a korábbi hírnevét. A Bosszúállók-film után a moziban jelentős érzékenység van a hírnevétől való veszteséggel. A film különösen hangsúlyozza a régi karakterek visszatérését, beleértve Robert Downey Jr. és Chris Evans szerepét. A Russo testvérek rendezőként szerepelnek, és a forgatókönyv egyes részei logikai hiányokat mutatnak. Doctor Doom bejövetele hasonlít a Palpatine ébredéséhez, és a karakter motivációja alapján érzékelhető, hogy nincs saját filmje. A film néhány részében hatékony fan service és humora van, de a teljes élmény nem teljesíti a várt szintet. A film csak a felét éli meg, és a jövőbeli fejlesztések irányában még nem jelenik meg teljesen. A Russo testvérek egy helyzetet teremtenek, amelyet a későbbi Titkos háborúkban lehet érdekessé tenni. A film végén még nem döntött el, hova fut ki az egész történet.",
-      "older": false
-    },
-    {
-      "url": "https://vox.hu/kritikak/dune-harmadik-resz-finom-homok-a-gepezetben/",
-      "title": "Dűne: Harmadik rész - Finom homok a gépezetben - VOX.hu",
-      "published": "2026-12-16T07:41:20+01:00",
-      "datePrecision": "time",
-      "publisher": "VOX",
-      "publisherHome": "https://vox.hu/",
-      "source": "vox",
-      "summary": "A Dűne – Harmadik rész gyorsabb, látványosabb és feszültebb, mint a korábbi részek. Denis Villeneuve a harmadik részben kiszáll, és nem foglalkozik tovább az Atreides-klán történetével. Paul Atreides, aki már több mint 60 milliárd életet tett semmissé, megbuktatása a sztori legnehezebb és legkönnyebb feladatát is jelenti. Timothée Chalamet színjátéka a vérgonosz uralkodóként kevésbé hihető, míg a többi színészek is ellopják a show-t. A karakterek időbeli változása, különösen Chalamet és Zendaya esetében, nehéz elhinni, mivel a fizikai megjelenés nem illeszkedik a történeti fejlődéshez. A film több akciót tartalmaz, amelyek a könyvben nem szerepelnek, és néhány esetben értelem nélkül történnek. A film teljesítménye nagyban megnő, de a végkifejezésben jelentkező hirtelen karakterváltozások és kérdések zavaró hatást gyakorolnak. A harmadik rész a széria legrosszabb darabja lehet, de nem rossz filmnek tekinthető.",
-      "older": true
-    },
-    {
-      "url": "https://vox.hu/magyar-profizmus-a-dune-harmadik-resz-kulisszatitkai/",
-      "title": "Magyar profizmus: A Dűne – Harmadik rész kulisszatitkai - VOX.hu",
-      "published": "2026-12-15T19:59:01+01:00",
-      "datePrecision": "time",
-      "publisher": "VOX",
-      "publisherHome": "https://vox.hu/",
-      "source": "vox",
-      "summary": "A Dűne – Harmadik rész több mint 100 napig készült, több száz magyar szakember közreműködött a film kreatív és végrehajtó megvalósításában. A belső helyszínek többi részében is, a rákospalotai Origo Studiosban, a fóti stúdiókomplexumban és a fóti homokbányában is készültek felvételek. A film legnagyobb belső díszlete a Korda Stúdió 6000 m²-es, 20 méter magas műtermében épült trónterem. A legnagyobb külső díszlet, a Veteránnegyed, a budapesti Hungexpo területén helyezkedett el. A film nyitó jelenete Budapest egyik külső helyszínén, három héten át készült felvételekkel. A szabadtéri LED-fal 112 méter széles és 18 méter magas volt, 6000 nit fényerőt ért el, vízálló és robbanásokat is tűrő volt. A homokférgek szerepe a filmben nőtt, Budapesten és Abu-Dzabiban is forgatták, 49 nap alatt több mint 300 beállítást készítettek.",
-      "older": true
-    },
-    {
-      "url": "https://vox.hu/david-harbour-a-megszallottsag-rendezojenek-uj-filmjeben/",
-      "title": "David Harbour a Megszállottság rendezőjének új filmjében! - VOX.hu",
-      "published": "2026-12-15T08:41:01+01:00",
-      "datePrecision": "time",
-      "publisher": "VOX",
-      "publisherHome": "https://vox.hu/",
-      "source": "vox",
-      "summary": "David Harbour csatlakozott a Csak szellemeket című horrorvígjáték szereplőgárdájához. A film rendezője, Curry Barker, már jóval a bemutató előtt leforgatta a produkció jelentős részét. A készülő filmben két szélhámos szellemvadász szerepel, akik kamu természetfeletti jelenségeket hoznak létre hiszékeny ügyfeleik számára. A vállalkozásuk kezdeti szakaszában sikeresen működik, de egy olyan ház megtisztítására kapott megbízás megtörölte az egyensúlyukat. A valódi szellemek tanyájának felismerése a két szellemvadász számára komoly kihívást jelent. A film készítői december 7-én egybeesett a Golden Globe-jelölések nyilvánosságra hozatalával. Harbour a DTF St. Louis című minisorozatban alakításáért kapott jelölést.",
-      "older": true
-    },
-    {
-      "url": "https://vox.hu/a-sonic-a-sundiszno-4-mar-az-elozetesevel-rekordot-dontott/",
-      "title": "A Sonic, a sündisznó 4 már az előzetesével rekordot döntött - VOX.hu",
-      "published": "2026-12-14T17:47:22+01:00",
-      "datePrecision": "time",
-      "publisher": "VOX",
-      "publisherHome": "https://vox.hu/",
-      "source": "vox",
-      "summary": "A Sonic, a sündisznó 4 előzetese 24 óra alatt 161 millió megtekintést ért el világszerte. Ez új rekordot állított fel a videójátékok alapján készült mozifilmek történetében. A döntő érdeklődésben szerepet játszik Amy Rose, a rózsaszín sündisznó, aki az 1993-ban jelent meg Sonic CD-ben. A film hőseink az időben is száguldoznak, hogy megakadályozzák a világ pusztulását. A mozifilmben Jim Carrey visszatér Dr. Robotnik szerepében, Sir Ben Kingsley pedig egyik új szereplőként jelent meg. A rendező, Jeff Fowler, azt mondta, az eddigi legjobb Sonic-mozit készítették el. A sündisznó sorozat összbevételének összege az első három rész együttesen meghaladta az egymilliárd dollárt. A Paramount 2028 karácsonyára újabb Sonic-univerzumban játszódó filmet jelent be.",
-      "older": true
     },
     {
       "url": "https://fuzovelkifele.com/2026/12/beharangozo-es-spread-tippek-week-15-video-2/",
@@ -312,25 +235,25 @@
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/a-lions-szurkoloi-pro-bowlba-szavaznak-caleb-williamst-hogy-kiszurjanak-a-bearsszel/",
-      "title": "A Lions szurkolói Pro Bowlba szavaznák Caleb Williamst – hogy kiszúrjanak a Bearsszel – Fűzővel kifelé!",
-      "published": "2026-12-17T07:36:03+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/todd-bowles-nem-ismeri-a-sajat-jatekosait-kinos-jelenet-jatszodott-le-az-oltozoben/",
+      "title": "Todd Bowles nem ismeri a saját játékosait, kínos jelenet játszódott le az öltözőben – Fűzővel kifelé!",
+      "published": "2026-12-18T05:28:12+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "A Detroit Lions szurkolói kampányt indítottak Caleb Williams bekerülésére az NFC Pro Bowl-keretébe. Ez a lépés azért történne, mert a Pro Bowl-választás növelné a fiatal vezető 2029-es ötödik éves opciójának értékét. A jelenlegi becslés 29,68 millió dollár, ezzel a választással 43,76 millió dollárra nőhetne. Ez a különbség több mint 14 millió dollárra, ami a Chicago Bears fizetési sapkáját is érintené. A Lions szurkolói ezzel a lépésben a Bears számára kisebb kapacitást hozna létre. A kampány hatását a Bears hamarosan új szerződésével lehetne megszüntetni. A szurkolók ezzel a lépésben egy kreatív, de korlátozott hatású stratégiát alkalmaznak. A különbség a jövőbeni szerződési lehetőségekkel szemben nem jelent jelentős változást.",
+      "summary": "Todd Bowles vezetőedző a meccs után egy másik tight endnek adta a meccslabdát, bár Cade Otton kapta el a touchdownt. A főedző nem látta, ki szerezte az elkapást, és ezt a tényt megosztotta a sajtótájékoztatón. A meccs után a meccslabdát Baker Mayfield is átadta Cade Ottonnak. Mindkét tight end a pályán volt, Bowles pedig védőoldali edzőként is működött. A meccslabdák kiosztása kínos jelenet volt az öltözőben. A főedző úgy érezte, a játékosoknak van értéke, és ezért örülniük kell a győzelmüknek.",
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/kedon-slovis-marad-a-cardinals-kezdoiranyitoja-carson-beck-csak-csere/",
-      "title": "Kedon Slovis marad a Cardinals kezdőirányítója, Carson Beck csak csere – Fűzővel kifelé!",
-      "published": "2026-12-17T07:17:22+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/elveszitette-kezdo-centeret-a-giants/",
+      "title": "Elveszítette kezdő centerét a Giants – Fűzővel kifelé!",
+      "published": "2026-12-18T02:54:48+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "A pihenőhét után az Arizona Cardinals nem változtatott az irányítói poszton. Mike LaFleur vezetőedző szerdán hivatalosan megerősítette, hogy Kedon Slovis lesz a csapat kezdőquarterbackje a New York Jets elleni mérkőzésnél. Carson Beck visszatért az edzésekre, de ezen a héten csak csereként számol a csapatban. Slovis először a Philadelphia Eagles elleni mérkőzésen kapta meg a kezdőként való lehetőséget, és ott 17 pontos passzkísérletet, 309 yardot és három touchdownpasszt értek el. A Cardinals ezzel a győzelmel eljutott pihenőhétig, és a stáb döntött úgy, hogy Slovis helyét a Jets elleni mérkőzésnél is megtartják. LaFleur elismerte, hogy a döntés nem volt egyszerű, mivel Beckben is észrevétlen lehetőséget látott.",
+      "summary": "A New York Giants szezon hátralévő részére elveszítették kezdő centerjét. Bryan Hudson súlyos bokasérülést szenvedett a Seattle Seahawks elleni mérkőzésen. A boka sérülésében négy szalag elszakadt, amely műtéti beavatkozásra is vezet. Hudson az első negyedben megsérült, de végigjátszotta a mérkőzést. A 61 snap során a pályán maradt, így a sérülés hatását a játékban korlátozottan lehetett észrevenni. Hudson a negyedik fordulóban került be a kezdőcsapatba, és azóta mind a tíz mérkőzésen kezdőként szerepelt. A helyét várhatóan John Michael Schmitz veszi át.",
       "older": false
     }
   ],
@@ -349,9 +272,9 @@
       "name": "Index",
       "category": "Közélet",
       "home": "https://index.hu/",
-      "count": 5,
+      "count": 4,
       "status": "ok",
-      "detail": ""
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "telex",
@@ -367,18 +290,18 @@
       "name": "GS Plus",
       "category": "Gaming és tech",
       "home": "https://www.gsplus.hu/",
-      "count": 5,
+      "count": 4,
       "status": "ok",
-      "detail": ""
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "vox",
       "name": "VOX",
       "category": "Film és sorozat",
       "home": "https://vox.hu/",
-      "count": 5,
-      "status": "ok",
-      "detail": ""
+      "count": 0,
+      "status": "quiet",
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "fk",
