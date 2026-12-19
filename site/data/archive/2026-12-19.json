@@ -1,0 +1,393 @@
+{
+  "generatedAt": "2026-12-19T06:04:46+01:00",
+  "windowHours": 24,
+  "backfillHours": 168,
+  "articles": [
+    {
+      "url": "https://formula.hu/f1/2026/12/18/olasz-sajto-rivola-es-coletta-egyutt-jon-a-ferrarihoz",
+      "title": "Olasz sajtó: Rivola és Coletta együtt jön a Ferrarihoz?",
+      "published": "2026-12-18T19:41:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Massimo Rivola és Antonello Coletta együtt vehetnék át Fred Vasseur helyét a Ferrari csapatvezetésében. A Gazzetta dello Sport szerint a két olasz szakember együtt is jönne Maranellóba. Rivola lenne a csapatfőnök, felelős a menedzselésért és a politikai képviseletért az F1 Bizottságban. Rivola kezelné a pénzügyeket és a HR-t. Coletta lenne a technikai tanácsadó, felelős a csapat belső átstrukturálásáért és a gyár működéséért. Coletta hasonló felelősséget vállalna, mint Andrea Stellának a McLarennél. A két vezető együttműködésével a döntéshozatal gyorsulna, főleg a technikai területen. A felállás nem gyengítené a csapatfőnöki pozíció tekintélyét. Mindkét személy folyamatosan jelen lenne a versenyhétvégéken.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/18/fred-nem-politikus-szenvedett-wolff",
+      "title": "„Fred nem politikus, szenvedett” – Wolff",
+      "published": "2026-12-18T16:41:58+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Fred Vasseur nem politikus, hanem motorsport-ember. Wolff szerint őt is felőrölte a Ferrari csapatfőnöki székével járó nyomás. A Ferrari irányítása nagyon megterhelő, mivel az ország számára nemzeti szintű jelentőségű. A csapat sikerében sokat felnagyítanak, hibában pedig sokkal keményebben kritizálnak. Wolff szerint Fred rendkívüli szakmai hozzáértésű, de az elmúlt két évben sokat szenvedett a helyzettől. Wolff sajnálja, hogy Fred távozik a Ferraritól, de szerintem helyesen döntött. A motorsportban és a Formula–1-ben Fred hagyományosan élt öröksége tovább él.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/18/antonelli-mar-a-szimulatorban-keszul-2027-re",
+      "title": "Antonelli már a szimulátorban készül 2027-re",
+      "published": "2026-12-18T16:33:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Kimi Antonelli fiatal, de reálisan látja magát. Toto Wolff szerint a szimulátorban folyamatosan dolgozik a csapat mérnökeivel. A 2027-es autót már Angliában tesztelte. A világbajnoki cím megnövelte a hírnévét, de új kihívásokat hozott magával. Wolff szerint a csapat megvédni fogja a fiatal személyiségét a népszerűség és a kötelezettségek hatásaitól. Kimi nem támadja a csapatát, még akkor sem, ha hibázik. A csapat az időt biztosítja neki, hogy ne fáradt vagy kifulladva kezdje a következő szezont.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/18/vadlottkent-allt-birosag-ele-adrian-sutil",
+      "title": "Vádlottként állt bíróság elé Adrian Sutil",
+      "published": "2026-12-18T14:08:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Adrian Sutil vádlottként állt bíróság elé egy csalási ügy miatt. A család 2025. december 31-én tett feljelentést, amikor fenyegetésekkel érkezett az orosz Wagner-csoporthoz köthető személy. Az állítások szerint kilenc luxusautót kellett átadniuk, összértéke 17 millió euró. Az eltűnt járművek között volt Ferrari, Rolls-Royce, Koenigsegg és egy régi Elvis Presley tulajdonában lévő Mercedes-Benz. A hatóságok vizsgálták, hogy az autók eltűnése a lefoglalás megakadályozására volt-e szándék. A vád szerint Sutil 2020 és 2025 között 60 alkalommal követhetett el sikkasztást. A vállalkozás pénzügyi nehézségei a koronavírus-járvány idején nőttek, mivel csökkent a kereslet és az autók ára.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/18/kihasznalja-a-motortrukkot-az-audi-2027-ben",
+      "title": "Kihasználja a motortrükköt az Audi 2027-ben",
+      "published": "2026-12-18T13:27:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Az Audi 2027-es F1 erőforrásának egyik kulcsfontosságú változása a sűrítési viszony agresszívabb kihasználása lesz. A gyártó a 16:1-es sűrítési arányt nem csak megközelíti, hanem az eredeti terve alapján működtet. A teljesítmény növeléséhez az Audi az eredeti szabályokat is meghaladja, amelyek korábban korlátozták a sűrítési arányt. A 130 fokos hőmérsékleten végzett ellenőrzés a 2027-től teljesen érvényesül, a hideg állapotban történő vizsgálatok kizáródnak. Mattia Binotto szerint az Audi teljesítményt hagyta az asztalon, mivel az eredeti terve nem tartozott a 16:1-es határértékhez. A sűrítési arány növelése lehetőséget adhat 5 kilowatt teljesítménytöbbletre, ami körönként 0,15 másodpercet jelent.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/gazdasag/2026/12/18/agrarium-mezogazdasag-kukorica-aszaly-klimavaltozas-valsag/",
+      "title": "Már hét éve figyelmeztettek arra, ami most a magyar földeken történik",
+      "published": "2026-12-18T20:24:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Már hét éve figyelmeztettek a klímaváltozás hatásainak kialakulására a magyar mezőgazdaságban. Kutatók 2019-ben modellezték a búza- és kukoricatermesztés 2050-re és 2100-ra történő változásait. A kukorica termesztési területe az elmúlt két évben 285 ezer hektárral zsugorodott, miközben a termésátlag 41,8 százalékkal csökkent. A klímaváltozás miatt az északabbra tolódik a termesztésre alkalmas terület, és olyan növények is megjelenhetnek, amelyek korábban kevésbé voltak alkalmasak. A kukorica termelésének helyzetét veszélyezteti a hőstressz és a csapadékhiány, amelyek a gazdák tapasztalatait alakítják alapjában. A támogatások, mint a kábítószer, könnyen bevezethetők, de megszüntetésük nagy nehézséggel jár, mivel a gazdaságok az árakba is beépítik őket.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/kultur/2026/12/18/meszaros-marta-filmrendezo-meghalt-kossuth-dij-balazs-bela-dij/",
+      "title": "Meghalt Mészáros Márta filmrendező, Jancsó Miklós volt felesége",
+      "published": "2026-12-18T20:13:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Mészáros Márta filmrendező halálát közölte a Magyar Filmművészek Szövetsége. A család kérésére a szövetség tudatta az MTI-vel a hírt. Kispesten született 1931. szeptember 19-én, édesapja szobrászművész volt és a szovjetunióban épített akadémia alapítója. A család 1935-ben a Szovjetunióba költözött, apja és anyja később kivégezték és halottak lettek. Mészáros Márta a moszkvai filmfőiskolát végezte, majd itthon és Bukarestben rendezett riportfilmeket. 1958-ban feleségül ment Jancsó Miklóshoz, aki a Mafilm rövidfilmrendezője volt. A rendező több filmjében a nők döntéshelyzeteit és magatartásformáit vizsgálta, különösen a múlt századi történelemből.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/kulfold/2026/12/18/csehorszag-kibertamadas-rendorszakszervezet/",
+      "title": "Döbbenet Csehországban: kiderült, honnan indítottak kibertámadást a belügyminisztérium ellen",
+      "published": "2026-12-18T18:11:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Csehországban kiderült, hogy a belügyminisztérium ellen kibertámadást indítottak. A támadás csütörtökön indult és pénteken vezetett le a minisztérium összes összekapcsolt rendszerét. A rendőrség, tűzoltóság és parkolási rendszerek is elérhetetlenné váltak, szolgáltatások szüneteltettek. A vizsgálatok szerint a támadás mérete hasonló volt az Európai Bizottság vagy más országok rendszereinek korábbi támadásainak. A miniszterhelyettes állítja, hogy a támadó a rendszer belsejében mozoghatott, és az egyetlen hatékony válasz az azonnali leállítás. A belügyi tárca szerint több mint 3500 számítógép ellenőrzése és kitisztítása szükséges, és új rendszert építenek fel.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/belfold/2026/12/18/matolcsy-adam-oroszorszag-moszkva-menekules-elfogatoparancs/",
+      "title": "Matolcsy Ádám már Oroszországból is elmenekülhetett",
+      "published": "2026-12-18T18:57:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Matolcsy Ádám már Oroszországból is elhagyhatta. A hatóságok egyelőre nem tudnak pontosan megállapítani róla, ezért külső segélyt kérnének a kereséséhez. Tarjányi Péter szakértő szerint az orosz hatóságok tudhatták a jelenlétét és a szökését is. Aki elhagyta az országot, az orosz hatóságok nem akartak belemenni a kiadatási politikai helyzetbe. Stofa György esetében az orosz börtönben maradás 2027 januárjáig terjed, és az orosz hatóságok nem tudják még, kiadják-e őt Magyarországnak. Matolcsy szökésének következménye lehet, hogy a vagyonának csökkenése folyamatosan tovább halad.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/belfold/2026/12/18/varga-bajusz-veronika-huth-gergely-mentelmi-jog/",
+      "title": "Ezzel a csavarral hoznák ki a börtönből Varga-Bajusz Veronikát",
+      "published": "2026-12-18T19:31:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Varga-Bajusz Veronika letartóztatásának felfüggesztésére a parlamenti mandátum átadása lehetőséget teremthet. A Fidesz képviselői között sokan kevés szót szólnak, és a bukás után visszahúzódtak. Egy képviselő lemondása lehetőséget adhatna a mandátum megszerzésére. A mentelmi jog az országgyűlési választás után megilleti az ügyfeleket, de az Országgyűlés később felfüggesztheti ezt. A letartóztatás felfüggesztése a mentelmi jog megszüntetésével következne, de a bíróság döntése alapján ismét letartóztatásra kerülhet. A Fidesz elnöksége nem válaszolt a felvetésre.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/g7/kozelet/2026/12/19/europa-gaztarolo-halogatas-foldgaz-lng-arak",
+      "title": "Milliárdokba került Európának, hogy halogatták a gáztárolók feltöltését",
+      "published": "2026-12-19T04:50:03+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Európának milliárdokba került a gáztárolók lassú töltése. A tárolók telítettsége szeptember végére még mindig alacsony volt az elmúlt évek szintjén. A vevők ősz elején egyszerre kezdték bevásárolni, mivel a gáz ára magas maradt. A különböző iparágak és költségvetések is fizetnek a költségek miatt. A becslések szerint a többletköltség 9–16 milliárd eurós lehet. A hiány és az árak különbsége a piacok között jelentősen befolyásolja a költségeket. Magyarországnak is érintkezik a helyzet, mivel a hazai árak a holland TTF-re épülnek.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/kulfold/2026/12/18/afd-nemetorszag-szelsojobboldal-betiltas-bundesrat",
+      "title": "Vizsgálni fogja a Bundesrat, hogy be lehet-e tiltani az AfD-t",
+      "published": "2026-12-18T23:51:25+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "A német szövetségi felsőház megszavazta egy bizottság felállítását, amely kivizsgálja az AfD párt betiltásának lehetőségét. Ez a bizottság 12 német tartományból származó támogatást kapott. A jelentés 2027 novemberéig kell készüljön, amelyben nemcsak a betiltás, hanem más büntetőintézkedések is értékelődnek. A pártok betiltására van jogi lehetőség, de ez egy komplex folyamat, melyben a bíróság előtt bizonyítani kell az alkotmányellenes hozzáállást és a militáns módszerek használatát. Németországban több tízezer ember tüntetett az AfD ellen. A Szász-Anhalt tartományban új AfD-s kormány alakult, amelyik Ulrich Siegmund vezetésével működik. Siegmund a Bundestagban elmondta, hogy a betiltás lehetőségének vizsgálata demokrácia elleni támadásnak tűnik.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/gazdasag/2026/12/18/mnb-revolut-atm-automata-keszpenz",
+      "title": "Több mint 100 magyar településen a Revolutnak kell majd bankautomatát telepítenie",
+      "published": "2026-12-18T22:22:49+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Több mint 100 magyar településen a Revolutnak kell bankautomatát telepítenie. A Magyar Nemzeti Bank 19/2025. (VI. 26.) rendeletével hatályosan megállapította a településeket. A rendelet a pénzforgalmi szolgáltatók költségeinek megosztására vonatkozik. Az OTP, az MBH, a K&H és a Magnet Bank korábban kötelezett volt a telepítésre. A Varga Mihály elnök újraosztotta a településeket. 104 településre vonatkozóan a Revolut kapott kötelezettséget. A pénzforgalmi szolgáltatók 120 napon belül kötniük kell szerződést a közös telepítésre és működtetésre.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/after/2026/12/18/apple-tv-justin-timberlake-dokumentumfilm-kritika",
+      "title": "Justin Timberlake a világ egyik legnagyobb popsztárja lett, de a gyerekkori traumái elől nem tudott elmenekülni",
+      "published": "2026-12-18T22:11:33+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Justin Timberlake a világ egyik legnagyobb popsztárja lett, de gyerekkori traumáit nem sikerült elhagynia. A gyerekkori felvételek mutatják, hogy már hároméves korában szexuális bántalmazás áldozata lett. A bántalmazás történetét az intézmény munkatársai, köztük egy baptista lelkész is vádolták. A történtek feldolgozása a szülei házasságának felbomlásában is szerepet játszott. Timberlake most először nyilvánosan elmondja ezt a történetet, amikor a dokumentumfilm során beszél a gyerekkori életének szakaszaiból. A sorozat egyik legfontosabb pontja, hogy a szólóelőadóként való sikere után is folyamatosan érez a szerepeltetési kényszerben.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/gazdasag/2026/12/18/magyar-peter-meszaros-lorinc-szijj-laszlo-autopalya-koncesszio",
+      "title": "Hivatalosan is visszavette az állam az autópályákat Mészároséktól",
+      "published": "2026-12-18T21:30:33+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Az állam hivatalosan visszavette az autópályák koncesszióját Mészároséktól. Az 1230 km hosszú autópálya működtetése áprilistól a Magyar Közút veszi át. A kormány határozata a koncesszió megszüntetéséről és az állami üzemeltetésről szól. A döntés előtt a kormány tárgyalásokat folytatott a Mészáros–Szíjj-tandemmel. A megszüntetés végül november elején került hatályba. Az M1-es autópálya kivételével az összes autópálya átadása az államnak történik.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/puli/meghalt-meszaros-marta-a-magyar-filmmuveszet-nemzetkozi-hiru-rendezoje-392179.html",
+      "title": "Meghalt Mészáros Márta, a magyar filmművészet nemzetközi hírű rendezője",
+      "published": "2026-12-18T22:05:00+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Mészáros Márta, a magyar filmrendező, életének 96. évében halt halálhírét a család kérésére a Magyar Filmművészek Szövetsége közölte. A családjával gyerekként a Szovjetunióba költözött, édesapja a sztálini rendszer áldozata lett. Moszkvai filmfőiskolán tanult, majd dokumentum- és rövidfilmeket készített. Első játékfilmje, az Eltávozott nap, 1968-ban jelent meg. 1975-ben az Örökbefogadás című filmjével nyerte el a Berlini Filmfesztivál fődíját. A Napló gyermekeim és a Napló szerelmeim művei különböző nemzetközi filmfesztiválokon kapott díjat. Munkásságát nemzetközi és hazai díjak is ismerték el.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/oriasi-kedvezmenyekkel-rajtolt-el-a-ps-store-unnepi-vasara-de-meg-nem-mindenki-valogathat-az-akcios-cimek-kozott-392178.html",
+      "title": "Óriási kedvezményekkel rajtolt el a PS Store ünnepi vására, de még nem mindenki válogathat az akciós címek között",
+      "published": "2026-12-18T21:48:35+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A PS Store december 21-ig hozzáférhető ünnepi vására az aktív PS Plus-tagsággal rendelkező felhasználók számára kínálja az akciós játékokat. A kínálat közel 500 játékot ér el, amelyeknél jelentős árcsökkenések vannak. A kedvezményekkel kínált játékok között szerepelnek például Elden Ring, Battlefield 6 vagy Star Wars Zero Company. A legnagyobb kedvezményt a Mafia: Definitive Edition és az Assassin's Creed Valhalla teljes kiadása érzi, ahol az ár 85%-kal csökken. A LEGO Star Wars és a A Plague Tale: Innocence ismeretlenek között is jelentős árleszállításokat mutatnak. A kínálat teljes listáját a felhasználók át lehet nézni. A cikk nem állítja, hogy mindenki választhat az akciós játékok közül, de a hozzáférés korlátozott.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/nagy-hatassal-volt-a-red-dead-redemption-2-a-the-witcher-4-fejlesztesere-392163.html",
+      "title": "Nagy hatással volt a Red Dead Redemption 2 a The Witcher 4 fejlesztésére",
+      "published": "2026-12-18T21:26:00+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A The Witcher 4 fejlesztése a Red Dead Redemption 2-ből merített hatással van. A játék rendezője hangsúlyozza, hogy Arthur Morgan kalandjai nagyon hatást gyakoroltak rá. A CD Projekt RED szeretné, hogy a játékosok saját kíváncsiságuk alapján felfedezzenek a világban. A stúdió már a The Witcher 3 Complete Edition-ban kikapcsolta a térképen a kérdőjeleket, ami előrejelzi a folytatás irányát. Egy külön csapat fejlesztője a fakultatív élmények integrálását és a véletlenszerű találkozások emlékezetességét. A The Witcher 4 2028-ban érkezik a PC, PlayStation 5 és Xbox Series X|S platformokra. A Switch 2-es verzió sorsa még nem ismert.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/masvilag/attack-on-titan-eloszereplos-adaptacio-warner-392168.html",
+      "title": "Az emberevő óriások besétálnak Hollywoodba: A Warnernél készül az élőszereplős Attack on Titan",
+      "published": "2026-12-18T20:57:00+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Warner Bros. az Attack on Titan adaptációjának készítését kezdi, ahol J.A. Bayona fog vezényelni. A projekt végső forgatókönyvét Justin Kuritzkes készíti, aki Jane Goldman korábbi munkáját átdolgozza. A munkálatok most kezdenek, miután a stúdió 2018 óta kíséri a vállalható feldolgozás kialakítását. A mangával az 2021-ben zárt, az anime pedig 2023-ban végzett. A színészekről és a premierdátumról még nincs szó.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/maris-itt-az-epic-games-store-ujabb-ingyenes-jateka-24-oratok-van-behuzni-392173.html",
+      "title": "Máris itt az Epic Games Store újabb ingyenes játéka, 24 órátok van behúzni",
+      "published": "2026-12-18T17:36:00+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Az Epic Games Store naponta ingyenes játékot kínál a szokásos év végi ajándékdömpingjének keretében. A váltás 17:00 órakor történik, most a PlateUp! játékot lehet elraktározni ingyen. A játék egy kooperatív mókát képvisel, amely az Overcooked konyhai őrületét és étteremmenedzselést ötvözi. Egyedül vagy három baráttal építhető fel egy vendéglátóhely a nulláról. A játékban az étlapot, a konyha elrendezését és az eszközöket is lehet megtervezni. A roham során a rendeléseket fel kell venni, az ételeket elkészíteni és felszolgálni. A műszakok között az éttermet fejleszthetik és átrendezhetik, automatizálhatják a munkafolyamatokat. A vendégek türelmetlensége és a növekvő kihívások megakadályozzák a nyugtató pillanatokat. A játék december 19-ig érhető el ingyen, onnantól egy másik PC-s játékot lehet elraktározni. A következő ajándékcsomag tartalma még nem ismert.",
+      "older": false
+    },
+    {
+      "url": "https://vox.hu/mikecz-estilla-nem-kell-felni-a-sotetsegtol/",
+      "title": "Mikecz Estilla: Nem kell félni a sötétségtől - VOX.hu",
+      "published": "2026-12-18T10:15:56+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Mikecz Estilla szinkronizálta Florence Pugh színésznő által alakított Irulan hercegnő szerepét a Dűne harmadik részében. A szinkronálás során nem csak a hangját, hanem a tartását is meghatározta, és előre megtervezte a ruhát, amit felvett. Estilla hangsúlyozza, hogy a munka nagyon megtiszteltető, mivel az első alkalom, amikor meghallotta Bozai Józsit, felugrott a székből. A színésznő szerint a filmben nem szerepel olyan szerethető figura, hanem inkább sorsok, amelyek a személyek életét megváltoztatják. A világ működésének megértésével nő a szabad akarat, de ez egy „üvegbúra” alakul, amelyben a világ előre eldöntött. Estilla szerint a sötétséget nem kell félni, hanem integrálni, és a saját belső értékeket kell használni a boldogság eléréséhez.",
+      "older": false
+    },
+    {
+      "url": "https://vox.hu/kritikak/bosszuallok-doctor-doom-ebredese-regen-minden-jobb-volt-legyen-megint-regen/",
+      "title": "Bosszúállók: Doctor Doom ébredése - Régen minden jobb volt, legyen megint régen! - VOX.hu",
+      "published": "2026-12-17T11:31:58+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Doctor Doom ébred a Marvel Mozis Univerzumában, és felkészül arra, hogy helyreállítson a korábbi hírnevét. A Bosszúállók-film után a moziban jelentős érzékenység van a hírnevétől való veszteséggel. A film különösen hangsúlyozza a régi karakterek visszatérését, beleértve Robert Downey Jr. és Chris Evans szerepét. A Russo testvérek rendezőként szerepelnek, és a forgatókönyv egyes részei logikai hiányokat mutatnak. Doctor Doom bejövetele hasonlít a Palpatine ébredéséhez, és a karakter motivációja alapján érzékelhető, hogy nincs saját filmje. A film néhány részében hatékony fan service és humora van, de a teljes élmény nem teljesíti a várt szintet. A film csak a felét éli meg, és a jövőbeli fejlesztések irányában még nem jelenik meg teljesen. A Russo testvérek egy helyzetet teremtenek, amelyet a későbbi Titkos háborúkban lehet érdekessé tenni. A film végén még nem döntött el, hova fut ki az egész történet.",
+      "older": true
+    },
+    {
+      "url": "https://vox.hu/kritikak/dune-harmadik-resz-finom-homok-a-gepezetben/",
+      "title": "Dűne: Harmadik rész - Finom homok a gépezetben - VOX.hu",
+      "published": "2026-12-16T07:41:20+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "A Dűne – Harmadik rész gyorsabb, látványosabb és feszültebb, mint a korábbi részek. Denis Villeneuve a harmadik részben kiszáll, és nem foglalkozik tovább az Atreides-klán történetével. Paul Atreides, aki már több mint 60 milliárd életet tett semmissé, megbuktatása a sztori legnehezebb és legkönnyebb feladatát is jelenti. Timothée Chalamet színjátéka a vérgonosz uralkodóként kevésbé hihető, míg a többi színészek is ellopják a show-t. A karakterek időbeli változása, különösen Chalamet és Zendaya esetében, nehéz elhinni, mivel a fizikai megjelenés nem illeszkedik a történeti fejlődéshez. A film több akciót tartalmaz, amelyek a könyvben nem szerepelnek, és néhány esetben értelem nélkül történnek. A film teljesítménye nagyban megnő, de a végkifejezésben jelentkező hirtelen karakterváltozások és kérdések zavaró hatást gyakorolnak. A harmadik rész a széria legrosszabb darabja lehet, de nem rossz filmnek tekinthető.",
+      "older": true
+    },
+    {
+      "url": "https://vox.hu/magyar-profizmus-a-dune-harmadik-resz-kulisszatitkai/",
+      "title": "Magyar profizmus: A Dűne – Harmadik rész kulisszatitkai - VOX.hu",
+      "published": "2026-12-15T19:59:01+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "A Dűne – Harmadik rész több mint 100 napig készült, több száz magyar szakember közreműködött a film kreatív és végrehajtó megvalósításában. A belső helyszínek többi részében is, a rákospalotai Origo Studiosban, a fóti stúdiókomplexumban és a fóti homokbányában is készültek felvételek. A film legnagyobb belső díszlete a Korda Stúdió 6000 m²-es, 20 méter magas műtermében épült trónterem. A legnagyobb külső díszlet, a Veteránnegyed, a budapesti Hungexpo területén helyezkedett el. A film nyitó jelenete Budapest egyik külső helyszínén, három héten át készült felvételekkel. A szabadtéri LED-fal 112 méter széles és 18 méter magas volt, 6000 nit fényerőt ért el, vízálló és robbanásokat is tűrő volt. A homokférgek szerepe a filmben nőtt, Budapesten és Abu-Dzabiban is forgatták, 49 nap alatt több mint 300 beállítást készítettek.",
+      "older": true
+    },
+    {
+      "url": "https://vox.hu/david-harbour-a-megszallottsag-rendezojenek-uj-filmjeben/",
+      "title": "David Harbour a Megszállottság rendezőjének új filmjében! - VOX.hu",
+      "published": "2026-12-15T08:41:01+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "David Harbour csatlakozott a Csak szellemeket című horrorvígjáték szereplőgárdájához. A film rendezője, Curry Barker, már jóval a bemutató előtt leforgatta a produkció jelentős részét. A készülő filmben két szélhámos szellemvadász szerepel, akik kamu természetfeletti jelenségeket hoznak létre hiszékeny ügyfeleik számára. A vállalkozásuk kezdeti szakaszában sikeresen működik, de egy olyan ház megtisztítására kapott megbízás megtörölte az egyensúlyukat. A valódi szellemek tanyájának felismerése a két szellemvadász számára komoly kihívást jelent. A film készítői december 7-én egybeesett a Golden Globe-jelölések nyilvánosságra hozatalával. Harbour a DTF St. Louis című minisorozatban alakításáért kapott jelölést.",
+      "older": true
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/kezdodik-a-rajatszas-college-checkdown-15/",
+      "title": "Kezdődik a rájátszás! – College Checkdown #15 – Fűzővel kifelé!",
+      "published": "2026-12-18T08:30:47+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A Texas Longhorns egy év után visszatért a rájátszásba, de a szezon elején erős vereségekkel szállt fel. A csapat erős védelmet mutat, amely országosan top 10-ben áll a sikerességi és explozív játék rátában. A védelem kiváló játékosokkal rendelkezik, beleértve a legjobb pass rushert és a legjobb safety-t. A támadó viszont erősen gyengeségben van, különösen a futók és a labdával való irányítás terén. A csapat az elődöntőig való eljutása esetén is kockázatot jelent, mert a támadóképessége nem bizonyítja a hosszú sorozatban való hatékony működést.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/a-regi-chargers-visszatert-magabiztosan-nyert-a-49ers/",
+      "title": "A régi Chargers visszatért, magabiztosan nyert a 49ers – Fűzővel kifelé!",
+      "published": "2026-12-18T06:22:52+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A 49ers a 15. fordulóban magabiztosan nyert a Chargers ellen. Az első három támadásukból három touchdownt szereztek, és 213 yardot értek el. Christian McCaffrey és Kaelon Black, illetve George Kittle is hatpontost szerzett. A meccs első felében a 49ers vezetést szereztek, és a második félidőben újra jól jöttek ki. Mike Evans elkapása után Kyle Juszczyk hatpontosával 28-7-re állt az eredményjelző. A Chargers visszatért a régi fényéhez, de a támadófal belseje és a special team teljesítménye szörnyű volt. A meccs végén a 49ers mezőnygólját blokkolták és visszavigyék touchdownra, ami hihetetlennek tűnt a spread tippelők szemszögéből.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/hivatalos-trevor-lawrence-kihagyja-a-texans-elleni-rangadot/",
+      "title": "Hivatalos: Trevor Lawrence kihagyja a Texans elleni rangadót – Fűzővel kifelé!",
+      "published": "2026-12-19T02:10:01+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "Trevor Lawrence kihagyja a Houston Texans elleni mérkőzést agyrázkódás miatt. A Jacksonville Jaguars vezetőedzője, Liam Coen, hivatalosan bejelentette a kihagyást. Lawrence az előző hétfői Steelers elleni mérkőzés után került a konkrét agyrázkódási protokollba. Az irányító állapota napról napra javult, de a rendelkezésre álló idő nem volt elegendő a visszatéréshez. Quinn Ewers kapja meg a helyét a mérkőzésen. Ewers augusztus végén szerezte meg a Dolphins től való hatodik körös draftjogot, és az idejében két mérkőzésen szerepelt a Jaguarsban.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/gimis-edzonek-allt-cj-gardner-johnson/",
+      "title": "Gimis edzőnek állt CJ Gardner-Johnson – Fűzővel kifelé!",
+      "published": "2026-12-19T02:05:02+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "C.J. Gardner-Johnson a Buffalo Bills-tól szállt el, és most New Smyrna Beach High School védőkoordinátora. A középiskolában már korábban dolgozott az edzőjével, John Wilkinsonnal. A játékost érdekel, hogy fiatalokat neveljen, és értékeket átadjon a futballon túl. Az NFL-ben több csapatnál is játszott, közöttük a Philadelphia Eagles, ahol 2024-ben a Super Bowl LIX-et nyertek. 2025-ben három mérkőzés után távozott Houstonból, majd a Ravens gyakorlócsapatában is megfordult. A Buffalo Billsnél az októberi mérkőzésen történt eset miatt eltiltották, és ezt követően felbontották a szerződést. Gardner-Johnson szeretne továbbra is futballozni, de tudatában van a csapatok közötti vándorlásnak és a figyelem körülötte. Terapeutával is dolgozik, és próbálja megtalálni a pályafutásának folytatásának módját. A Paradise City utánpótlásprogramban is játékosmegfigyelőként és fejlesztőként dolgozik.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/bucky-irving-nem-jatszik-a-hetvegen-egyelore-nincs-hivatalos-info-a-visszavonulasrol/",
+      "title": "Bucky Irving nem játszik a hétvégén, egyelőre nincs hivatalos infó a visszavonulásról – Fűzővel kifelé!",
+      "published": "2026-12-19T02:00:03+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "Bucky Irving nem lép pályára a hétvégén. A Tampa Bay Buccaneers továbbra is támogatja a futót. Irving több alkalommal közösségi médiában említette, hogy befejti a pályafutását. Hivatalos visszavonulási bejelentés még nem érkezett. Irving szerdán személyes okokra hivatkozva kapott felmentést. Instagram-on írt, hogy lezár egy fejezetet, és már nem futballjátékos. Kérte az embereket, hogy hagyják őket békében élni. A csapat vezetőedzője hangsúlyozta, hogy a biztonság és jólléte fontosak. Irving a szezonban 13 mérkőségen 1170 futott yardot és 10 touchdownt szerzett. A következő mérkőzésen Sean Tucker és Josh Williams kapnak nagyobb szerepet.",
+      "older": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "boxutca",
+      "name": "M4 Sport · Boxutca",
+      "category": "Forma–1",
+      "home": "https://m4sport.hu/boxutca/",
+      "count": 5,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "id": "index",
+      "name": "Index",
+      "category": "Közélet",
+      "home": "https://index.hu/",
+      "count": 5,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "id": "telex",
+      "name": "Telex",
+      "category": "Közélet",
+      "home": "https://telex.hu/",
+      "count": 5,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "id": "gsplus",
+      "name": "GS Plus",
+      "category": "Gaming és tech",
+      "home": "https://www.gsplus.hu/",
+      "count": 5,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "id": "vox",
+      "name": "VOX",
+      "category": "Film és sorozat",
+      "home": "https://vox.hu/",
+      "count": 5,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "id": "fk",
+      "name": "Fűzővel kifelé!",
+      "category": "NFL",
+      "home": "https://fuzovelkifele.com/",
+      "count": 5,
+      "status": "ok",
+      "detail": ""
+    }
+  ]
+}
