@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:04:46+01:00",
+  "generatedAt": "2026-12-19T12:00:31+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
@@ -59,47 +59,36 @@
       "older": false
     },
     {
-      "url": "https://index.hu/gazdasag/2026/12/18/agrarium-mezogazdasag-kukorica-aszaly-klimavaltozas-valsag/",
-      "title": "Már hét éve figyelmeztettek arra, ami most a magyar földeken történik",
-      "published": "2026-12-18T20:24:00+01:00",
+      "url": "https://index.hu/belfold/nagyito/2026/12/19/baka-andras-veto-alkotmanybirosag-karman-andras-vagyonvedelem/",
+      "title": "Baka András csak részben örülhet, egyik vétóját lesöpörték az asztalról",
+      "published": "2026-12-19T11:38:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Már hét éve figyelmeztettek a klímaváltozás hatásainak kialakulására a magyar mezőgazdaságban. Kutatók 2019-ben modellezték a búza- és kukoricatermesztés 2050-re és 2100-ra történő változásait. A kukorica termesztési területe az elmúlt két évben 285 ezer hektárral zsugorodott, miközben a termésátlag 41,8 százalékkal csökkent. A klímaváltozás miatt az északabbra tolódik a termesztésre alkalmas terület, és olyan növények is megjelenhetnek, amelyek korábban kevésbé voltak alkalmasak. A kukorica termelésének helyzetét veszélyezteti a hőstressz és a csapadékhiány, amelyek a gazdák tapasztalatait alakítják alapjában. A támogatások, mint a kábítószer, könnyen bevezethetők, de megszüntetésük nagy nehézséggel jár, mivel a gazdaságok az árakba is beépítik őket.",
+      "summary": "Az Országgyűlés december 16-án 136 igen és 47 nem szavazattal elfogadta a vagyonvédelmi törvényt. A szavazás során a Mi Hazánk képviselői a tartózkodás mellett döntöttek. Baka András elnök november 9-én az Alkotmánybírósághoz fordult a törvény két részére, amelyeket támadott. A törvény két részére hivatkozott az államfő a jogbiztonság és a kisebbségi befektetők érdekeinek védelmére. Az Országgyűlés a törvényt alig 26 óra alatt, nélkül szakmai egyeztetés nélkül fogadta el. Az alkotmánybírák határozata szerint az állami vagyon védelme indokolhatja a tulajdon korlátozását, de a magánbefektetők érdekeinek érvényesítése nem. A törvény módosítása az állami többséggel működő alapokra korlátozza a kezelőváltást.",
       "older": false
     },
     {
-      "url": "https://index.hu/kultur/2026/12/18/meszaros-marta-filmrendezo-meghalt-kossuth-dij-balazs-bela-dij/",
-      "title": "Meghalt Mészáros Márta filmrendező, Jancsó Miklós volt felesége",
-      "published": "2026-12-18T20:13:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/19/veszprem-tuz-kollegium-tuzoltok-katasztrofavedelem/",
+      "title": "Lángolt egy kollégium Veszprémben, 240 embernek kellett elhagynia az épületet",
+      "published": "2026-12-19T10:30:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Mészáros Márta filmrendező halálát közölte a Magyar Filmművészek Szövetsége. A család kérésére a szövetség tudatta az MTI-vel a hírt. Kispesten született 1931. szeptember 19-én, édesapja szobrászművész volt és a szovjetunióban épített akadémia alapítója. A család 1935-ben a Szovjetunióba költözött, apja és anyja később kivégezték és halottak lettek. Mészáros Márta a moszkvai filmfőiskolát végezte, majd itthon és Bukarestben rendezett riportfilmeket. 1958-ban feleségül ment Jancsó Miklóshoz, aki a Mafilm rövidfilmrendezője volt. A rendező több filmjében a nők döntéshelyzeteit és magatartásformáit vizsgálta, különösen a múlt századi történelemből.",
+      "summary": "Veszprémben tűz ütött ki egy kollégium második emeletén a József Attila utcában. A lángokat a veszprémi, pétfürdői és balatonfűzfői hivatásos tűzoltók oltották el. A munkálatokat a Veszprém megyei katasztrófavédelmi műveleti szolgálat irányította. Összesen 240 ember hagyta el a kollégiumot. A tűz a konyhában kezdődött. A kollégium épületét a rajok átvizsgálták. Budapesten is tűz történt a Csontváry Általános Iskolában. A károk után a Városgazda Zrt. kollégái segítenek az épület ideiglenes lezárásában. A Klebelsberg Központtal is elkezdték az egyeztetéseket.",
       "older": false
     },
     {
-      "url": "https://index.hu/kulfold/2026/12/18/csehorszag-kibertamadas-rendorszakszervezet/",
-      "title": "Döbbenet Csehországban: kiderült, honnan indítottak kibertámadást a belügyminisztérium ellen",
-      "published": "2026-12-18T18:11:00+01:00",
+      "url": "https://index.hu/kulfold/2026/12/19/ukrajna-valerij-zaluzsnij-londoni-nagykovet-volodimir-zelenszkij-ukran-elnok/",
+      "title": "Váratlan lépést tett Zelenszkij lehetséges legfőbb kihívója, új helyzet állhat elő Ukrajnában",
+      "published": "2026-12-19T07:06:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Csehországban kiderült, hogy a belügyminisztérium ellen kibertámadást indítottak. A támadás csütörtökön indult és pénteken vezetett le a minisztérium összes összekapcsolt rendszerét. A rendőrség, tűzoltóság és parkolási rendszerek is elérhetetlenné váltak, szolgáltatások szüneteltettek. A vizsgálatok szerint a támadás mérete hasonló volt az Európai Bizottság vagy más országok rendszereinek korábbi támadásainak. A miniszterhelyettes állítja, hogy a támadó a rendszer belsejében mozoghatott, és az egyetlen hatékony válasz az azonnali leállítás. A belügyi tárca szerint több mint 3500 számítógép ellenőrzése és kitisztítása szükséges, és új rendszert építenek fel.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/belfold/2026/12/18/matolcsy-adam-oroszorszag-moszkva-menekules-elfogatoparancs/",
-      "title": "Matolcsy Ádám már Oroszországból is elmenekülhetett",
-      "published": "2026-12-18T18:57:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Matolcsy Ádám már Oroszországból is elhagyhatta. A hatóságok egyelőre nem tudnak pontosan megállapítani róla, ezért külső segélyt kérnének a kereséséhez. Tarjányi Péter szakértő szerint az orosz hatóságok tudhatták a jelenlétét és a szökését is. Aki elhagyta az országot, az orosz hatóságok nem akartak belemenni a kiadatási politikai helyzetbe. Stofa György esetében az orosz börtönben maradás 2027 januárjáig terjed, és az orosz hatóságok nem tudják még, kiadják-e őt Magyarországnak. Matolcsy szökésének következménye lehet, hogy a vagyonának csökkenése folyamatosan tovább halad.",
+      "summary": "Valerij Zaluzsnij, az ukrán fegyveres erők korábbi főparancsnoka, váratlanul távozott londoni nagyköveti tisztségéből. A távozásának okai egyelőre nem ismertek, Zaluzsnij pedig nem akarja megindokolni döntését. A két főszereplő viszonya korábban megromlott, miután Zelenszkij felmentette őt a hadsereg főparancsnoki tisztségéből. Az elnöki hivatal nem nyilatkozik az ügyről, amíg nem készen áll. Zaluzsnij szeretett volna az Egyesült Államokba visszatérni, de Zelenszkij elutasította ezt a kérését. A volt főparancsnok támogatottsága az elmúlt időben csökkent, és a közvélemény-kutatások szerint az elnökhöz képest veszített előnyt.",
       "older": false
     },
     {
@@ -114,69 +103,47 @@
       "older": false
     },
     {
-      "url": "https://telex.hu/g7/kozelet/2026/12/19/europa-gaztarolo-halogatas-foldgaz-lng-arak",
-      "title": "Milliárdokba került Európának, hogy halogatták a gáztárolók feltöltését",
-      "published": "2026-12-19T04:50:03+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Európának milliárdokba került a gáztárolók lassú töltése. A tárolók telítettsége szeptember végére még mindig alacsony volt az elmúlt évek szintjén. A vevők ősz elején egyszerre kezdték bevásárolni, mivel a gáz ára magas maradt. A különböző iparágak és költségvetések is fizetnek a költségek miatt. A becslések szerint a többletköltség 9–16 milliárd eurós lehet. A hiány és az árak különbsége a piacok között jelentősen befolyásolja a költségeket. Magyarországnak is érintkezik a helyzet, mivel a hazai árak a holland TTF-re épülnek.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/kulfold/2026/12/18/afd-nemetorszag-szelsojobboldal-betiltas-bundesrat",
-      "title": "Vizsgálni fogja a Bundesrat, hogy be lehet-e tiltani az AfD-t",
-      "published": "2026-12-18T23:51:25+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "A német szövetségi felsőház megszavazta egy bizottság felállítását, amely kivizsgálja az AfD párt betiltásának lehetőségét. Ez a bizottság 12 német tartományból származó támogatást kapott. A jelentés 2027 novemberéig kell készüljön, amelyben nemcsak a betiltás, hanem más büntetőintézkedések is értékelődnek. A pártok betiltására van jogi lehetőség, de ez egy komplex folyamat, melyben a bíróság előtt bizonyítani kell az alkotmányellenes hozzáállást és a militáns módszerek használatát. Németországban több tízezer ember tüntetett az AfD ellen. A Szász-Anhalt tartományban új AfD-s kormány alakult, amelyik Ulrich Siegmund vezetésével működik. Siegmund a Bundestagban elmondta, hogy a betiltás lehetőségének vizsgálata demokrácia elleni támadásnak tűnik.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/gazdasag/2026/12/18/mnb-revolut-atm-automata-keszpenz",
-      "title": "Több mint 100 magyar településen a Revolutnak kell majd bankautomatát telepítenie",
-      "published": "2026-12-18T22:22:49+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Több mint 100 magyar településen a Revolutnak kell bankautomatát telepítenie. A Magyar Nemzeti Bank 19/2025. (VI. 26.) rendeletével hatályosan megállapította a településeket. A rendelet a pénzforgalmi szolgáltatók költségeinek megosztására vonatkozik. Az OTP, az MBH, a K&H és a Magnet Bank korábban kötelezett volt a telepítésre. A Varga Mihály elnök újraosztotta a településeket. 104 településre vonatkozóan a Revolut kapott kötelezettséget. A pénzforgalmi szolgáltatók 120 napon belül kötniük kell szerződést a közös telepítésre és működtetésre.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/after/2026/12/18/apple-tv-justin-timberlake-dokumentumfilm-kritika",
-      "title": "Justin Timberlake a világ egyik legnagyobb popsztárja lett, de a gyerekkori traumái elől nem tudott elmenekülni",
-      "published": "2026-12-18T22:11:33+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Justin Timberlake a világ egyik legnagyobb popsztárja lett, de gyerekkori traumáit nem sikerült elhagynia. A gyerekkori felvételek mutatják, hogy már hároméves korában szexuális bántalmazás áldozata lett. A bántalmazás történetét az intézmény munkatársai, köztük egy baptista lelkész is vádolták. A történtek feldolgozása a szülei házasságának felbomlásában is szerepet játszott. Timberlake most először nyilvánosan elmondja ezt a történetet, amikor a dokumentumfilm során beszél a gyerekkori életének szakaszaiból. A sorozat egyik legfontosabb pontja, hogy a szólóelőadóként való sikere után is folyamatosan érez a szerepeltetési kényszerben.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/gazdasag/2026/12/18/magyar-peter-meszaros-lorinc-szijj-laszlo-autopalya-koncesszio",
-      "title": "Hivatalosan is visszavette az állam az autópályákat Mészároséktól",
-      "published": "2026-12-18T21:30:33+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Az állam hivatalosan visszavette az autópályák koncesszióját Mészároséktól. Az 1230 km hosszú autópálya működtetése áprilistól a Magyar Közút veszi át. A kormány határozata a koncesszió megszüntetéséről és az állami üzemeltetésről szól. A döntés előtt a kormány tárgyalásokat folytatott a Mészáros–Szíjj-tandemmel. A megszüntetés végül november elején került hatályba. Az M1-es autópálya kivételével az összes autópálya átadása az államnak történik.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/puli/meghalt-meszaros-marta-a-magyar-filmmuveszet-nemzetkozi-hiru-rendezoje-392179.html",
-      "title": "Meghalt Mészáros Márta, a magyar filmművészet nemzetközi hírű rendezője",
-      "published": "2026-12-18T22:05:00+01:00",
+      "url": "https://www.gsplus.hu/masvilag/breaking-egesz-estes-halofilm-es-warcrafttevesorozat-is-keszul-a-skydance-es-az-xbox-kozos-megallapodasat-kovetoen-392191.html",
+      "title": "BREAKING: Egész estés Halo-film és Warcraft-tévésorozat is készül a Skydance és az Xbox közös megállapodását követően",
+      "published": "2026-12-19T11:30:05+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Mészáros Márta, a magyar filmrendező, életének 96. évében halt halálhírét a család kérésére a Magyar Filmművészek Szövetsége közölte. A családjával gyerekként a Szovjetunióba költözött, édesapja a sztálini rendszer áldozata lett. Moszkvai filmfőiskolán tanult, majd dokumentum- és rövidfilmeket készített. Első játékfilmje, az Eltávozott nap, 1968-ban jelent meg. 1975-ben az Örökbefogadás című filmjével nyerte el a Berlini Filmfesztivál fődíját. A Napló gyermekeim és a Napló szerelmeim művei különböző nemzetközi filmfesztiválokon kapott díjat. Munkásságát nemzetközi és hazai díjak is ismerték el.",
+      "summary": "A Skydance és az Xbox együttműködésében készül egész estés Halo-film, valamint Warcraft-ből származó tévésorozat. A Halo-film a Skydance és az Xbox csapatának együttműködésében fog készülni. A Warcraft-tévésorozat Jonathan Nolan és Lisa Joy vezeti. David Ellison és Asha Sharma közölték, hogy komolyan veszik a felelősségüket az IP-k fejlesztése iránt. A fejlesztés során tiszteletben tartják a játékosok és alkotók munkáját. A filmek és sorozatok pontos kiadási dátuma még nem ismert.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/masvilag/a-dune-3-jelmeztervezo-szerint-a-dalai-lama-inspiralta-paul-atreides-egyik-jelmezet-kinaban-azonnal-toroltek-is-a-film-vetiteseit-a-vilagpremiert-is-lefujtak-392190.html",
+      "title": "A Dűne 3. jelmeztervezője szerint a Dalai Láma inspirálta Paul Atreides egyik jelmezét, Kínában azonnal törölték a film vetítéseit, a premiert is lefújták",
+      "published": "2026-12-19T11:01:20+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Dűne 3. kínai bemutatója veszélybe került. A film jelmeztervezője, Jacqueline West, megjegyezte, hogy Paul Atreides jelmeze Olaszországban szőtték kézzel, és a dalai láma viselkedését alakította alapjául. A kínai hatóságok a dalai láma említését vörös posztóként érték el. Kína a dalai láma politikai szeparatistának és nemzeti szuverenitás fenyegetőjeként tekinti. A kínai filmiroda azonnal törölte a film minden előzetes vetítését. A december 21-re tervezett premierjét is elkaszálták. A rendező és a forgalmazó nem kommentálták az esetet. A Disney csendben számol a pénzt, mivel a Doctor Doom bemutatása 200 millió dollár körüli bevételt hozhat.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/the-lord-of-the-rings-az-egy-gyuru-gyuruk-ura-fortnite-szivargas-adatbanyaszat-epic-games-battle-royal-392167.html",
+      "title": "A Gyűrűk Ura is bekerül a Fortnite-ba, az adatbányászok ráleltek az Egy Gyűrűre",
+      "published": "2026-12-19T10:40:06+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Gyűrűk Ura történetének elemei kerülhetnek a Fortnite-ba. Az adatbányászok ráleltek az Egy Gyűrűre vonatkozó információkra. Sauron egy bossként jelenik meg a játékból. A gyűrű begyűjthető Saurontól. A gyűrű viselése csökkenti a mozgási sebességet 10 százalékkal. A szem a gyűrű viselőjét keresi, ami folyamatos sebzést okozhat. A gyűrű viselője láthatatlan lesz, de mindenkit láthat. A játékból bekerül egy kozmetikai cucc, amely Gandalfot, Aragornt és más karaktereket ábrázol. A megjelenési dátum még nem ismert.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/20-perces-videot-kaptunk-a-the-long-dark-2-jatekmeneterol-392149.html",
+      "title": "20 perces videót kaptunk a The Long Dark 2 játékmenetéről, amiben sokkal kegyetlenebb lesz a túlélés",
+      "published": "2026-12-19T09:57:09+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A The Long Dark 2 játékmenetének 20 perces bemutatása egyedülálló, online kooperatív vagy NPC-túlélőcsoportokkal történő életben maradásra épül. A Columbia Basin 36 négyzetkilométeres területén a játékos egyedül küzdhet az életben maradásért. A fakivágás és rönkhasogatás a valós idejű, dőlésirányt figyelembe vevő fizikai mechanikával történik. A tűzgyújtás parázsfújó minijátékkal indul. A játékban egy hőhatás nézet is érhető el, ahol a meleg terjedését és a szigetelés hatékonyságát követhetjük. A fagy, a vadállatok és a radioaktív Blackfrost-viharok együttműködnek, hogy nehezítse a túlélést. A karakter mentális állapota és egyedi képességei is menedzselhetők. A Hinterland Studios tovább mélyíti az első részben kialakult mechanikákat, anélkül, hogy újra feltalálná a túlélőjátékok műfaját. A játék sikerének megőrzése a rajongók számára fontos lehetőséget jelent.",
       "older": false
     },
     {
@@ -191,36 +158,14 @@
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/nagy-hatassal-volt-a-red-dead-redemption-2-a-the-witcher-4-fejlesztesere-392163.html",
-      "title": "Nagy hatással volt a Red Dead Redemption 2 a The Witcher 4 fejlesztésére",
-      "published": "2026-12-18T21:26:00+01:00",
+      "url": "https://vox.hu/zambori-soma-civilben-en-is-kapitany-vagyok/",
+      "title": "Zámbori Soma: Civilben én is kapitány vagyok! - VOX.hu",
+      "published": "2026-12-19T08:54:59+01:00",
       "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "A The Witcher 4 fejlesztése a Red Dead Redemption 2-ből merített hatással van. A játék rendezője hangsúlyozza, hogy Arthur Morgan kalandjai nagyon hatást gyakoroltak rá. A CD Projekt RED szeretné, hogy a játékosok saját kíváncsiságuk alapján felfedezzenek a világban. A stúdió már a The Witcher 3 Complete Edition-ban kikapcsolta a térképen a kérdőjeleket, ami előrejelzi a folytatás irányát. Egy külön csapat fejlesztője a fakultatív élmények integrálását és a véletlenszerű találkozások emlékezetességét. A The Witcher 4 2028-ban érkezik a PC, PlayStation 5 és Xbox Series X|S platformokra. A Switch 2-es verzió sorsa még nem ismert.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/masvilag/attack-on-titan-eloszereplos-adaptacio-warner-392168.html",
-      "title": "Az emberevő óriások besétálnak Hollywoodba: A Warnernél készül az élőszereplős Attack on Titan",
-      "published": "2026-12-18T20:57:00+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "A Warner Bros. az Attack on Titan adaptációjának készítését kezdi, ahol J.A. Bayona fog vezényelni. A projekt végső forgatókönyvét Justin Kuritzkes készíti, aki Jane Goldman korábbi munkáját átdolgozza. A munkálatok most kezdenek, miután a stúdió 2018 óta kíséri a vállalható feldolgozás kialakítását. A mangával az 2021-ben zárt, az anime pedig 2023-ban végzett. A színészekről és a premierdátumról még nincs szó.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/gs/maris-itt-az-epic-games-store-ujabb-ingyenes-jateka-24-oratok-van-behuzni-392173.html",
-      "title": "Máris itt az Epic Games Store újabb ingyenes játéka, 24 órátok van behúzni",
-      "published": "2026-12-18T17:36:00+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Az Epic Games Store naponta ingyenes játékot kínál a szokásos év végi ajándékdömpingjének keretében. A váltás 17:00 órakor történik, most a PlateUp! játékot lehet elraktározni ingyen. A játék egy kooperatív mókát képvisel, amely az Overcooked konyhai őrületét és étteremmenedzselést ötvözi. Egyedül vagy három baráttal építhető fel egy vendéglátóhely a nulláról. A játékban az étlapot, a konyha elrendezését és az eszközöket is lehet megtervezni. A roham során a rendeléseket fel kell venni, az ételeket elkészíteni és felszolgálni. A műszakok között az éttermet fejleszthetik és átrendezhetik, automatizálhatják a munkafolyamatokat. A vendégek türelmetlensége és a növekvő kihívások megakadályozzák a nyugtató pillanatokat. A játék december 19-ig érhető el ingyen, onnantól egy másik PC-s játékot lehet elraktározni. A következő ajándékcsomag tartalma még nem ismert.",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Zámbori Soma huszonöt éve hajóskapitány. A tengeren érezhető természet számára fontosabb, mint a világ más része. A hajózás segít lecsendesíteni, és az isteni kreativitást és humorérzéket a vizekben látja. A civil életben is kapitányként érzi magát, amit Amerika Kapitány szinkronjával is tükrözi. Chris Evans felhajtásának nagyságát nem bírja elviselni. Nem szereti a tömeges helyeket, de a Bosszúállók filmjét szereti, mivel a gyerekei is ott vannak. A filmrőtől függetlenül nem beszélt a cselekményekről, mivel aláírt titoktartási szerződést. A színészi életben inkább az elvonulás és a csend fontos szára.",
       "older": false
     },
     {
@@ -232,7 +177,7 @@
       "publisherHome": "https://vox.hu/",
       "source": "vox",
       "summary": "Mikecz Estilla szinkronizálta Florence Pugh színésznő által alakított Irulan hercegnő szerepét a Dűne harmadik részében. A szinkronálás során nem csak a hangját, hanem a tartását is meghatározta, és előre megtervezte a ruhát, amit felvett. Estilla hangsúlyozza, hogy a munka nagyon megtiszteltető, mivel az első alkalom, amikor meghallotta Bozai Józsit, felugrott a székből. A színésznő szerint a filmben nem szerepel olyan szerethető figura, hanem inkább sorsok, amelyek a személyek életét megváltoztatják. A világ működésének megértésével nő a szabad akarat, de ez egy „üvegbúra” alakul, amelyben a világ előre eldöntött. Estilla szerint a sötétséget nem kell félni, hanem integrálni, és a saját belső értékeket kell használni a boldogság eléréséhez.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://vox.hu/kritikak/bosszuallok-doctor-doom-ebredese-regen-minden-jobb-volt-legyen-megint-regen/",
@@ -268,69 +213,58 @@
       "older": true
     },
     {
-      "url": "https://vox.hu/david-harbour-a-megszallottsag-rendezojenek-uj-filmjeben/",
-      "title": "David Harbour a Megszállottság rendezőjének új filmjében! - VOX.hu",
-      "published": "2026-12-15T08:41:01+01:00",
-      "datePrecision": "time",
-      "publisher": "VOX",
-      "publisherHome": "https://vox.hu/",
-      "source": "vox",
-      "summary": "David Harbour csatlakozott a Csak szellemeket című horrorvígjáték szereplőgárdájához. A film rendezője, Curry Barker, már jóval a bemutató előtt leforgatta a produkció jelentős részét. A készülő filmben két szélhámos szellemvadász szerepel, akik kamu természetfeletti jelenségeket hoznak létre hiszékeny ügyfeleik számára. A vállalkozásuk kezdeti szakaszában sikeresen működik, de egy olyan ház megtisztítására kapott megbízás megtörölte az egyensúlyukat. A valódi szellemek tanyájának felismerése a két szellemvadász számára komoly kihívást jelent. A film készítői december 7-én egybeesett a Golden Globe-jelölések nyilvánosságra hozatalával. Harbour a DTF St. Louis című minisorozatban alakításáért kapott jelölést.",
-      "older": true
-    },
-    {
-      "url": "https://fuzovelkifele.com/2026/12/kezdodik-a-rajatszas-college-checkdown-15/",
-      "title": "Kezdődik a rájátszás! – College Checkdown #15 – Fűzővel kifelé!",
-      "published": "2026-12-18T08:30:47+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/fk-coin-toss-a-legjobb-fogadasok-a-15-fordulora-3/",
+      "title": "FK! Coin Toss – A legjobb fogadások a 15. fordulóra – Fűzővel kifelé!",
+      "published": "2026-12-19T08:22:32+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "A Texas Longhorns egy év után visszatért a rájátszásba, de a szezon elején erős vereségekkel szállt fel. A csapat erős védelmet mutat, amely országosan top 10-ben áll a sikerességi és explozív játék rátában. A védelem kiváló játékosokkal rendelkezik, beleértve a legjobb pass rushert és a legjobb safety-t. A támadó viszont erősen gyengeségben van, különösen a futók és a labdával való irányítás terén. A csapat az elődöntőig való eljutása esetén is kockázatot jelent, mert a támadóképessége nem bizonyítja a hosszú sorozatban való hatékony működést.",
+      "summary": "A 15. forduló meccseinek fogadási ajánlásai hamarosan frissülnek. A meccsök eredményeinek elemzése alapján több futó és passzjátékra is szerepel a teljesítmény. KC Concepcion és Travis Kelce elkapott yardjai alapján pozitív fogadásokat javasolnak. A Seahawks futóinak nagyobb szerepe a támadásban, különösen Emmanuel Wilson és DJ Moore esetében. A Rams és a Panthers közötti passzvédelem gyengeségei a fogadásokat is befolyásolják. A Buccaneers futóinak teljesítménye a jövő meccsben is fontos szerepet játszik.",
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/a-regi-chargers-visszatert-magabiztosan-nyert-a-49ers/",
-      "title": "A régi Chargers visszatért, magabiztosan nyert a 49ers – Fűzővel kifelé!",
-      "published": "2026-12-18T06:22:52+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/serulesjelentes-a-15-fordulora/",
+      "title": "Sérülésjelentés a 15. fordulóra – Fűzővel kifelé!",
+      "published": "2026-12-19T07:30:12+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "A 49ers a 15. fordulóban magabiztosan nyert a Chargers ellen. Az első három támadásukból három touchdownt szereztek, és 213 yardot értek el. Christian McCaffrey és Kaelon Black, illetve George Kittle is hatpontost szerzett. A meccs első felében a 49ers vezetést szereztek, és a második félidőben újra jól jöttek ki. Mike Evans elkapása után Kyle Juszczyk hatpontosával 28-7-re állt az eredményjelző. A Chargers visszatért a régi fényéhez, de a támadófal belseje és a special team teljesítménye szörnyű volt. A meccs végén a 49ers mezőnygólját blokkolták és visszavigyék touchdownra, ami hihetetlennek tűnt a spread tippelők szemszögéből.",
+      "summary": "A Seattle Seahawks nem játszik Demarcus Lawrence, Nehemiah Pritchett és Ty Okada. Zach Charbonnet és Jarran Reed kérdőjeles résztvevők. A Philadelphia Eagles nem játszik Darius Cooper, Dallas Goedert, Kelee Ringo és Tariq Woolen. Drew Kendall, Jonathan Jones és Mac McWilliams is kérdőjeles. A Chicago Bears nem játszik Colston Loveland, Ozzy Trapilo, Cam Lewis és Clark Phillips III. Hayden Large, Austin Booker és Coby Bryant is kérdőjeles. A Buffalo Bills nem játszik Keleki Latu. Gregory Rousseau is kérdőjeles.",
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/hivatalos-trevor-lawrence-kihagyja-a-texans-elleni-rangadot/",
-      "title": "Hivatalos: Trevor Lawrence kihagyja a Texans elleni rangadót – Fűzővel kifelé!",
-      "published": "2026-12-19T02:10:01+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/aaron-donald-nem-erre-szamitottam/",
+      "title": "Aaron Donald: Nem erre számítottam – Fűzővel kifelé!",
+      "published": "2026-12-19T07:27:27+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Trevor Lawrence kihagyja a Houston Texans elleni mérkőzést agyrázkódás miatt. A Jacksonville Jaguars vezetőedzője, Liam Coen, hivatalosan bejelentette a kihagyást. Lawrence az előző hétfői Steelers elleni mérkőzés után került a konkrét agyrázkódási protokollba. Az irányító állapota napról napra javult, de a rendelkezésre álló idő nem volt elegendő a visszatéréshez. Quinn Ewers kapja meg a helyét a mérkőzésen. Ewers augusztus végén szerezte meg a Dolphins től való hatodik körös draftjogot, és az idejében két mérkőzésen szerepelt a Jaguarsban.",
+      "summary": "Aaron Donald visszatérése a Los Angeles Rams-ban nem alakult meg olyan gyorsan, mint eredetileg számított. A csapat két védőjének első együttműködésük a kilencedik fordulóban történt. A Rams jelenlegi célja, hogy bejusson a rájátszásba. A csapat esélye a rájátszásban papíron van, ha megnyeri a hátralévő meccseit. A legfontosabb kihívás a két Seahawks elleni meccs, ahol a csapat elváltozhat. Donald most nem foglalkozik a jövőbeli pályafutásával, hanem csak a jelenlegi célra koncentrál. A csapatnak most az a legfontosabb, hogy hétről hétre nyerjen.",
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/gimis-edzonek-allt-cj-gardner-johnson/",
-      "title": "Gimis edzőnek állt CJ Gardner-Johnson – Fűzővel kifelé!",
-      "published": "2026-12-19T02:05:02+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/mccaffrey-megint-tortenelmet-irt/",
+      "title": "McCaffrey megint történelmet írt – Fűzővel kifelé!",
+      "published": "2026-12-19T07:26:42+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "C.J. Gardner-Johnson a Buffalo Bills-tól szállt el, és most New Smyrna Beach High School védőkoordinátora. A középiskolában már korábban dolgozott az edzőjével, John Wilkinsonnal. A játékost érdekel, hogy fiatalokat neveljen, és értékeket átadjon a futballon túl. Az NFL-ben több csapatnál is játszott, közöttük a Philadelphia Eagles, ahol 2024-ben a Super Bowl LIX-et nyertek. 2025-ben három mérkőzés után távozott Houstonból, majd a Ravens gyakorlócsapatában is megfordult. A Buffalo Billsnél az októberi mérkőzésen történt eset miatt eltiltották, és ezt követően felbontották a szerződést. Gardner-Johnson szeretne továbbra is futballozni, de tudatában van a csapatok közötti vándorlásnak és a figyelem körülötte. Terapeutával is dolgozik, és próbálja megtalálni a pályafutásának folytatásának módját. A Paradise City utánpótlásprogramban is játékosmegfigyelőként és fejlesztőként dolgozik.",
+      "summary": "Christian McCaffrey nyolcadik alkalommal érte el a 100 elkapott yardot egy mérkőzésen. A Los Angeles Chargers elleni mérkőzésen hét elkapásból 113 yardot és egy touchdownt szerzett. Ez a teljesítmény a találkozó legeredményesebb játékosa volt elkapott yardok tekintetében. A Carolina Panthers színeiben hat alkalommal érte el a 100 yardos határt, ebből egyszer a rájátszásban. A 49ers játékosa másodszor sikerült neki ugyanez a teljesítmény. Az NFL történetében a második helyen áll a futók között. A rekordot Lenny Moore tartja, aki 13 ilyen mérkőzést érte el. Három másik futó is elérte nyolc ilyen mérkőzést: Frank Gifford, Timmy Brown és Marshall Faulk.",
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/bucky-irving-nem-jatszik-a-hetvegen-egyelore-nincs-hivatalos-info-a-visszavonulasrol/",
-      "title": "Bucky Irving nem játszik a hétvégén, egyelőre nincs hivatalos infó a visszavonulásról – Fűzővel kifelé!",
-      "published": "2026-12-19T02:00:03+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/ujabb-achilles-in-serulest-szenvedett-mike-evans/",
+      "title": "Újabb Achilles-ín-sérülést szenvedett Mike Evans – Fűzővel kifelé!",
+      "published": "2026-12-19T07:24:46+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Bucky Irving nem lép pályára a hétvégén. A Tampa Bay Buccaneers továbbra is támogatja a futót. Irving több alkalommal közösségi médiában említette, hogy befejti a pályafutását. Hivatalos visszavonulási bejelentés még nem érkezett. Irving szerdán személyes okokra hivatkozva kapott felmentést. Instagram-on írt, hogy lezár egy fejezetet, és már nem futballjátékos. Kérte az embereket, hogy hagyják őket békében élni. A csapat vezetőedzője hangsúlyozta, hogy a biztonság és jólléte fontosak. Irving a szezonban 13 mérkőségen 1170 futott yardot és 10 touchdownt szerzett. A következő mérkőzésen Sean Tucker és Josh Williams kapnak nagyobb szerepet.",
+      "summary": "Mike Evans újabb Achilles-ín-sérülést szenvedett, most a bal lábán. A sérülés nincs szakadásos, és kevésbé súlyos, mint az előző eset. Kyle Shanahan szerint Evans akár az alapszakaszban visszatérhet. A 33 éves elkapó az idényben 45 elkapásból 746 yardot és négy touchdownt-et szerzett. Elkapásonkénti átlaga 16,6 yard, ami a 49ersnél a harmadik legjobb mutató. Evans pályafutása első 11 szezonjában átlépte az 100 vagy 1000 yardos határt, amivel NFL-rekordot állított fel. Idén további 254 yardra van szüksége a tizenkettedik 1000 yardos szezonhoz.",
       "older": false
     }
   ],
@@ -349,18 +283,18 @@
       "name": "Index",
       "category": "Közélet",
       "home": "https://index.hu/",
-      "count": 5,
+      "count": 4,
       "status": "ok",
-      "detail": ""
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "telex",
       "name": "Telex",
       "category": "Közélet",
       "home": "https://telex.hu/",
-      "count": 5,
-      "status": "ok",
-      "detail": ""
+      "count": 0,
+      "status": "error",
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "gsplus",
