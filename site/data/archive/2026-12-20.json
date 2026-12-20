@@ -1,0 +1,338 @@
+{
+  "generatedAt": "2026-12-20T06:04:21+01:00",
+  "windowHours": 24,
+  "backfillHours": 168,
+  "articles": [
+    {
+      "url": "https://formula.hu/f1/2026/12/19/verstappen-kinevezte-lambiaset-a-mclaren-diktatoranak",
+      "title": "Verstappen kinevezte Lambiasét a McLaren diktátorának",
+      "published": "2026-12-19T15:41:16+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Max Verstappen megtalálta Gianpiero Lambiase új munkakörének legszórakoztatóbb értelmezését. Lambiase 2027. július 1-jétől a McLaren csapatában fog dolgozni. A hivatalos elnevezése a chief racing officer, amit Verstappen diktátori megnevezéssel értelmezett. Lambiase magyarázta, hogy a feladatot a Red Bullnál meglévő munkáját továbbviszi, nem viszi át a versenymérnöki szerepkört. A beszélgetésben a két személy emlékezett a közös éveikre, és néztek végig egy sor bekeretezett fényképet. Verstappen egy 2023-as Katari Nagydíj felvételét említette, amelyen Lando Norris és Oscar Piastri szerepel, akik a jövőben Lambiase mellett dolgoznak a McLarennél. Verst. a három pilótát ábrázoló fotóról azt mondta, hogy ezt ki kellene tenni a mérnöki irodában.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/18/olasz-sajto-rivola-es-coletta-egyutt-jon-a-ferrarihoz",
+      "title": "Olasz sajtó: Rivola és Coletta együtt jön a Ferrarihoz?",
+      "published": "2026-12-18T19:41:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Massimo Rivola és Antonello Coletta együtt vehetnék át Fred Vasseur helyét a Ferrari csapatvezetésében. A Gazzetta dello Sport szerint a két olasz szakember együtt is jönne Maranellóba. Rivola lenne a csapatfőnök, felelős a menedzselésért és a politikai képviseletért az F1 Bizottságban. Rivola kezelné a pénzügyeket és a HR-t. Coletta lenne a technikai tanácsadó, felelős a csapat belső átstrukturálásáért és a gyár működéséért. Coletta hasonló felelősséget vállalna, mint Andrea Stellának a McLarennél. A két vezető együttműködésével a döntéshozatal gyorsulna, főleg a technikai területen. A felállás nem gyengítené a csapatfőnöki pozíció tekintélyét. Mindkét személy folyamatosan jelen lenne a versenyhétvégéken.",
+      "older": true
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/18/fred-nem-politikus-szenvedett-wolff",
+      "title": "„Fred nem politikus, szenvedett” – Wolff",
+      "published": "2026-12-18T16:41:58+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Fred Vasseur nem politikus, hanem motorsport-ember. Wolff szerint őt is felőrölte a Ferrari csapatfőnöki székével járó nyomás. A Ferrari irányítása nagyon megterhelő, mivel az ország számára nemzeti szintű jelentőségű. A csapat sikerében sokat felnagyítanak, hibában pedig sokkal keményebben kritizálnak. Wolff szerint Fred rendkívüli szakmai hozzáértésű, de az elmúlt két évben sokat szenvedett a helyzettől. Wolff sajnálja, hogy Fred távozik a Ferraritól, de szerintem helyesen döntött. A motorsportban és a Formula–1-ben Fred hagyományosan élt öröksége tovább él.",
+      "older": true
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/18/antonelli-mar-a-szimulatorban-keszul-2027-re",
+      "title": "Antonelli már a szimulátorban készül 2027-re",
+      "published": "2026-12-18T16:33:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Kimi Antonelli fiatal, de reálisan látja magát. Toto Wolff szerint a szimulátorban folyamatosan dolgozik a csapat mérnökeivel. A 2027-es autót már Angliában tesztelte. A világbajnoki cím megnövelte a hírnévét, de új kihívásokat hozott magával. Wolff szerint a csapat megvédni fogja a fiatal személyiségét a népszerűség és a kötelezettségek hatásaitól. Kimi nem támadja a csapatát, még akkor sem, ha hibázik. A csapat az időt biztosítja neki, hogy ne fáradt vagy kifulladva kezdje a következő szezont.",
+      "older": true
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/18/vadlottkent-allt-birosag-ele-adrian-sutil",
+      "title": "Vádlottként állt bíróság elé Adrian Sutil",
+      "published": "2026-12-18T14:08:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Adrian Sutil vádlottként állt bíróság elé egy csalási ügy miatt. A család 2025. december 31-én tett feljelentést, amikor fenyegetésekkel érkezett az orosz Wagner-csoporthoz köthető személy. Az állítások szerint kilenc luxusautót kellett átadniuk, összértéke 17 millió euró. Az eltűnt járművek között volt Ferrari, Rolls-Royce, Koenigsegg és egy régi Elvis Presley tulajdonában lévő Mercedes-Benz. A hatóságok vizsgálták, hogy az autók eltűnése a lefoglalás megakadályozására volt-e szándék. A vád szerint Sutil 2020 és 2025 között 60 alkalommal követhetett el sikkasztást. A vállalkozás pénzügyi nehézségei a koronavírus-járvány idején nőttek, mivel csökkent a kereslet és az autók ára.",
+      "older": true
+    },
+    {
+      "url": "https://index.hu/kulfold/2026/12/19/oroszorszag-toborzas-afrika-mesterseges-intelligencia/",
+      "title": "Moszkva mindent bevet, új módszerrel vadásznak ágyútöltelékekre az orosz toborzók",
+      "published": "2026-12-19T18:34:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Moszkva mesterséges intelligenciával szervezi a toborzását az orosz hadseregbe. A hirdetésekben ígérték, hogy a jelentkezők a hátországban dolgoznak, nem a fronton harcolnak. A toborzók a jelentkezők adatait kezelik, és hozzáférést adnak az orosz bankszámlájukhoz. A rendszer a Claude, ChatGPT és OpenAI eszközeivel működik, és a felhasználók helyét, SMS-jeit és hívásnaplóját is megfigyeli. A toborzás 2025 óta 70 ezer emberre ért el, de csak 70-en kerültek be a hadseregbe. Az orosz vállalat később fizetett a béreket, és mintegy 6,5 millió rubellel tartozik az alkalmazottainak.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/techtud/2026/12/19/unas-webshop-adatvedelem-hacker/",
+      "title": "Feltörték az egyik legnagyobb magyar webáruházrendszert, megszólalt a cég",
+      "published": "2026-12-19T15:24:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Az egyik legnagyobb magyar webáruházrendszert feltörték. Az UNAS december 14-én észlelte egy illetéktelen személy hozzáférését. A támadó egy nem publikált biztonsági rést használt ki. A cég néhány órán belül kijavította a hibát. Az incidens valamennyi UNAS-webáruházat és vásárlóit érinti. A megszerzett adatai között szerepelnek e-mail-címek, telefonszámok, számlázási és szállítási adatok, valamint hashelt jelszavak. A cég nem talált bizonyítékot az adatok tényleges megtekintésére, de ezt nem tudják teljes bizonyossággal kizárni.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/belfold/2026/12/19/retvari-bence-iskolaigazgato-menesztes-lannert-judit/",
+      "title": "Rétvári Bence Lannert Juditot és a soproni tankerületi vezetőt is távozásra szólította fel",
+      "published": "2026-12-19T20:24:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Rétvári Bence távozásra szólította fel a soproni tankerület vezetőjét és Lannert Juditot is. Az iskolaigazgató politikai okokból távozott, mert szülői kérésre kérte a szülők véleményét az LMBT-foglalkozásokról. 298 szülő közül 298 nem járult hozzá a gyerekek részvételéhez. A KDNP elnöke állítja, hogy az igazgató az egyre erősödő genderdiktatúra áldozata lett. A Salamandra Tisza Sziget Sopron hadjáratot indított az igazgatónő ellen. A tankerület vezetője szerint szolgalelkűen teljesítette a követelést. Lannert Judit nem korábbi oktatási tapasztalata alapján vált igazgatóvá, hanem politikai okokból. A pedagógusok véleménynyilvánító szavazásán kevés szavazat érkezett, a minisztérium tíz évre titkosította a szavazatok számát. Rétvári Bence szerint mindkét vezető távozásra szólított fel.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/belfold/2026/12/19/halalos-baleset-m1-es-autopalya-karolyhaza/",
+      "title": "Kamion alá szorult egy személyautó az M1-esen, két ember meghalt",
+      "published": "2026-12-19T21:26:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Kamion alá szorult egy személyautó az M1-esen Károlyháza térségében. Ketten meghaltak a balesetben. A forgalom félpályán megindult. A rendőr-főkapitányság tájékoztatása szerint a baleset tisztázatlan körülmények között történt. A személyautóból három embert emeltek ki tűzoltók feszítővágóval. Az Útinform figyelmeztet, hogy továbbra is nagy a torlódás, az 1-es úton kerülni érdemes.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/belfold/2026/12/19/orszagos-uj-horgaszrend-2027-valtozasok-potdij-alkohol/",
+      "title": "Januártól tilos lesz részegen horgászni",
+      "published": "2026-12-19T21:02:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "2027. január 1-jétől a horgászat számos területén új szabályokat éli meg. A Magyar Országos Horgász Szövetség elfogadta az Országos Horgász Rendet, amely 73 pontból áll. A rendelkezések szerint a vízhiány vagy aszály miatt is elrendelhető rendkívüli horgászati tilalom. A szomszédos horgászok között legalább öt méter távolság kell tartani, ha nem állapodtak meg másként. Az alkoholos befolyásoltság esetén a horgászat megkezdését is tilosnak számítja, a hivatásos halőr továbbra is jogosult hatósági intézkedésre. A folyóvizeken a jégen való tartózkodás is tilos, a lékhorgászat feltételei azonban az állóvízeken nem változnak. A halak csonkítására vonatkozó szankciók ötszörösére nőnek, a pótdíj az elpusztított hal kártérítési értékének ötszöröse lesz.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/pcw/villanykapcsolo-doom-fps-barkacs-relay-392207.html",
+      "title": "A Doom természetesen egy villanykapcsolón is elfut",
+      "published": "2026-12-20T06:00:54+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Wink Relay egy okosotthoni eszköz, amely gombokat cserél ki érintőkijelzőre. Ez a funkció hozzájárul a DOOM játék futtatásához, mivel a szükséges hardver komponensekkel rendelkezik. A játék futtatásához szükséges szoftvereket a 4.3-es Android verzió, a Jelly Bean koordinálja. A Crafty_dingus nevű Reddit felhasználó a projektet „Winky Doom” néven hívta el. A játék elindításához a firmware feltörése volt a legnagyobb feladat. A feltöréshez egy 9 éves oktatóvideót használtak fel. A játék átalakítása során egy Android-kompatibilis csomag lett létrehozva. A jövőben a Wink Relay gombjait is szeretnék használni a játék irányítására.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/ingyen-jatek-itchio-potion-hut-392188.html",
+      "title": "Most ingyen bódíthatod el az elmét, csalhatod tévútra az érzékeket, forralhatsz dicsőséget, zárhatsz hírnevet a palackba és rejtheted dugó alá a halált",
+      "published": "2026-12-19T22:33:19+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Perselus Piton nem oktatja a bájitaltan, de az Itch.io-on elérhető Potion Hut játékban egy boszorkány szerepét nyújtja. A játékban vásárlók különböző, bizarr kívánságokat írhatnak meg, amelyeket teljesíteni kell. A receptek pontos sorrendben és gyorsan kell készíteni, mivel a hírnevű boszorkány nem engedheti meg a csalódást. A környéken szellemek ólálkodnak, és szabotálják a főzést, kifejezetten a számításokat keresztülhúzva. A szellemek hatására a hozzávalók elcsenhetnek vagy összekuszálhatók. A szellemeket hatékonyan lehet elválasztani egy jól irányzott elektromos csapással. A Potion Hut játék letöltéséhez az Itch.io oldalán kell látogatni, a Donate or claim lehetőséget választani, majd az adományt visszautasítani, ha nem támogatjuk. A játék december 20-án, 19:30-kor, magyar idő szerint jár le, így korábban érdemes hozzáadni a gyűjteményhez.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/jujutsu-kaisen-the-culling-game-part-2-trailer-premier-datum-392211.html",
+      "title": "A Jujutsu Kaisen új szezonjának első trailere jövő őszi premiert ígér",
+      "published": "2026-12-19T22:00:32+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Jujutsu Kaisen új szezonja az első részével zárta be a három varázsló csatáját. A csaták egyre súlyosabbak és részletesebbek lettek a panelekban. A MAPPA a szezon két részre bontotta, mivel a teljes animáció hosszú ideig tart. A második rész első előzetese a Jump Festa 2027-en mutatkozott be. Az előzetes végén távoli premieridőszakot ígért a sorozatnak. A Part 2 a manga 221. fejezeteig fogja lefedni a történetet.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/masvilag/nem-csak-a-kritikusok-de-a-nezok-sincsenek-megelegedve-a-doctor-doom-ebredesevel-a-film-minden-komolyabb-ertekelo-rendszer-szerint-gyengelkedik-392213.html",
+      "title": "Nem csak a kritikusok, de a nézők sincsenek megelégedve a Doctor Doom ébredésével, a film minden komolyabb értékelő rendszer szerint gyengélkedik",
+      "published": "2026-12-19T21:12:57+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Doctor Doom ébredése a kritikusok és a nézők véleményében is gyengül. A Rotten Tomatoes 84%-os értékelése két százalékkal meghaladja az Ultron korát, de messze elmarad az eredeti Bosszúállók filmjeitől. Az IMDb-en a film 6,9 pontot ér el, ezzel az Ultron korának (7,3) és a többi legjobb filmnek képest is alulról marad. A Metacritic 6,4 pontot ad, ami alacsonyabb, mint az Ultron (7,1) és a többi fő film. A CinemaScore B-osztályzatot ad, ami az MCU történetében első alkalommal egy ilyen értékelésre vezet. Az előző Bosszúállók-filmek többsége A- vagy A+-os minősítést kapott. A film korábbi értékeléseit a stúdió vezetői már érzékelik, és az elvárásokat lehet, hogy kicsit csökkentik. Csirke, aki a filmet nézte, nem volt teljesen megelégedve, de a szerkesztőségből szerint a legjobban tetszett.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/itt-is-van-az-epic-games-store-kovetkezo-ingyenes-jateka-ami-igen-jo-kritikakat-kapott-szoval-menjetek-ra-mert-csak-24-oratok-van-behuzni-392210.html",
+      "title": "Itt is van az Epic Games Store következő ingyenes játéka, ami igen jó kritikákat kapott, szóval menjetek rá, mert csak 24 órátok van behúzni!",
+      "published": "2026-12-19T17:00:00+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Az Epic Games Store 2027. december 20-án 16:59-ig nyújtja az 1000xRESIST nevű játékot ingyenesen. Ez egy történetközpontú, sci-fi témájú interaktív dráma, nem akciójáték. A játék egy ezer évvel későbbi világban játszódik, ahol az emberiséget kipusztította egy idegen faj. A föld alatti közösségben élő túlélők egy halhatatlan nő, az ALLMOTHER által irányított társadalommal élnek. A játékos Watcher szerepébe bújik, és az ALLMOTHER emlékein keresztül megismeri a múltat. A játék nem lineáris történetet kínál, és a filmszerű párbeszédekkel együtt összetett témákat mutat be. A játék értékelései szerint jó, a Metacriticen 86 pontot ér el, és a felhasználók szerint megérdemel egy nyolcast.",
+      "older": false
+    },
+    {
+      "url": "https://vox.hu/zambori-soma-civilben-en-is-kapitany-vagyok/",
+      "title": "Zámbori Soma: Civilben én is kapitány vagyok! - VOX.hu",
+      "published": "2026-12-19T08:54:59+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Zámbori Soma huszonöt éve hajóskapitány. A tengeren érezhető természet számára fontosabb, mint a világ más része. A hajózás segít lecsendesíteni, és az isteni kreativitást és humorérzéket a vizekben látja. A civil életben is kapitányként érzi magát, amit Amerika Kapitány szinkronjával is tükrözi. Chris Evans felhajtásának nagyságát nem bírja elviselni. Nem szereti a tömeges helyeket, de a Bosszúállók filmjét szereti, mivel a gyerekei is ott vannak. A filmrőtől függetlenül nem beszélt a cselekményekről, mivel aláírt titoktartási szerződést. A színészi életben inkább az elvonulás és a csend fontos szára.",
+      "older": false
+    },
+    {
+      "url": "https://vox.hu/mikecz-estilla-nem-kell-felni-a-sotetsegtol/",
+      "title": "Mikecz Estilla: Nem kell félni a sötétségtől - VOX.hu",
+      "published": "2026-12-18T10:15:56+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Mikecz Estilla szinkronizálta Florence Pugh színésznő által alakított Irulan hercegnő szerepét a Dűne harmadik részében. A szinkronálás során nem csak a hangját, hanem a tartását is meghatározta, és előre megtervezte a ruhát, amit felvett. Estilla hangsúlyozza, hogy a munka nagyon megtiszteltető, mivel az első alkalom, amikor meghallotta Bozai Józsit, felugrott a székből. A színésznő szerint a filmben nem szerepel olyan szerethető figura, hanem inkább sorsok, amelyek a személyek életét megváltoztatják. A világ működésének megértésével nő a szabad akarat, de ez egy „üvegbúra” alakul, amelyben a világ előre eldöntött. Estilla szerint a sötétséget nem kell félni, hanem integrálni, és a saját belső értékeket kell használni a boldogság eléréséhez.",
+      "older": true
+    },
+    {
+      "url": "https://vox.hu/kritikak/bosszuallok-doctor-doom-ebredese-regen-minden-jobb-volt-legyen-megint-regen/",
+      "title": "Bosszúállók: Doctor Doom ébredése - Régen minden jobb volt, legyen megint régen! - VOX.hu",
+      "published": "2026-12-17T11:31:58+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Doctor Doom ébred a Marvel Mozis Univerzumában, és felkészül arra, hogy helyreállítson a korábbi hírnevét. A Bosszúállók-film után a moziban jelentős érzékenység van a hírnevétől való veszteséggel. A film különösen hangsúlyozza a régi karakterek visszatérését, beleértve Robert Downey Jr. és Chris Evans szerepét. A Russo testvérek rendezőként szerepelnek, és a forgatókönyv egyes részei logikai hiányokat mutatnak. Doctor Doom bejövetele hasonlít a Palpatine ébredéséhez, és a karakter motivációja alapján érzékelhető, hogy nincs saját filmje. A film néhány részében hatékony fan service és humora van, de a teljes élmény nem teljesíti a várt szintet. A film csak a felét éli meg, és a jövőbeli fejlesztések irányában még nem jelenik meg teljesen. A Russo testvérek egy helyzetet teremtenek, amelyet a későbbi Titkos háborúkban lehet érdekessé tenni. A film végén még nem döntött el, hova fut ki az egész történet.",
+      "older": true
+    },
+    {
+      "url": "https://vox.hu/kritikak/dune-harmadik-resz-finom-homok-a-gepezetben/",
+      "title": "Dűne: Harmadik rész - Finom homok a gépezetben - VOX.hu",
+      "published": "2026-12-16T07:41:20+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "A Dűne – Harmadik rész gyorsabb, látványosabb és feszültebb, mint a korábbi részek. Denis Villeneuve a harmadik részben kiszáll, és nem foglalkozik tovább az Atreides-klán történetével. Paul Atreides, aki már több mint 60 milliárd életet tett semmissé, megbuktatása a sztori legnehezebb és legkönnyebb feladatát is jelenti. Timothée Chalamet színjátéka a vérgonosz uralkodóként kevésbé hihető, míg a többi színészek is ellopják a show-t. A karakterek időbeli változása, különösen Chalamet és Zendaya esetében, nehéz elhinni, mivel a fizikai megjelenés nem illeszkedik a történeti fejlődéshez. A film több akciót tartalmaz, amelyek a könyvben nem szerepelnek, és néhány esetben értelem nélkül történnek. A film teljesítménye nagyban megnő, de a végkifejezésben jelentkező hirtelen karakterváltozások és kérdések zavaró hatást gyakorolnak. A harmadik rész a széria legrosszabb darabja lehet, de nem rossz filmnek tekinthető.",
+      "older": true
+    },
+    {
+      "url": "https://vox.hu/magyar-profizmus-a-dune-harmadik-resz-kulisszatitkai/",
+      "title": "Magyar profizmus: A Dűne – Harmadik rész kulisszatitkai - VOX.hu",
+      "published": "2026-12-15T19:59:01+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "A Dűne – Harmadik rész több mint 100 napig készült, több száz magyar szakember közreműködött a film kreatív és végrehajtó megvalósításában. A belső helyszínek többi részében is, a rákospalotai Origo Studiosban, a fóti stúdiókomplexumban és a fóti homokbányában is készültek felvételek. A film legnagyobb belső díszlete a Korda Stúdió 6000 m²-es, 20 méter magas műtermében épült trónterem. A legnagyobb külső díszlet, a Veteránnegyed, a budapesti Hungexpo területén helyezkedett el. A film nyitó jelenete Budapest egyik külső helyszínén, három héten át készült felvételekkel. A szabadtéri LED-fal 112 méter széles és 18 méter magas volt, 6000 nit fényerőt ért el, vízálló és robbanásokat is tűrő volt. A homokférgek szerepe a filmben nőtt, Budapesten és Abu-Dzabiban is forgatták, 49 nap alatt több mint 300 beállítást készítettek.",
+      "older": true
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/fk-coin-toss-a-legjobb-fogadasok-a-15-fordulora-3/",
+      "title": "FK! Coin Toss – A legjobb fogadások a 15. fordulóra – Fűzővel kifelé!",
+      "published": "2026-12-19T08:22:32+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A 15. forduló meccseinek fogadási ajánlásai hamarosan frissülnek. A meccsök eredményeinek elemzése alapján több futó és passzjátékra is szerepel a teljesítmény. KC Concepcion és Travis Kelce elkapott yardjai alapján pozitív fogadásokat javasolnak. A Seahawks futóinak nagyobb szerepe a támadásban, különösen Emmanuel Wilson és DJ Moore esetében. A Rams és a Panthers közötti passzvédelem gyengeségei a fogadásokat is befolyásolják. A Buccaneers futóinak teljesítménye a jövő meccsben is fontos szerepet játszik.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/serulesjelentes-a-15-fordulora/",
+      "title": "Sérülésjelentés a 15. fordulóra – Fűzővel kifelé!",
+      "published": "2026-12-19T07:30:12+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A Seattle Seahawks nem játszik Demarcus Lawrence, Nehemiah Pritchett és Ty Okada. Zach Charbonnet és Jarran Reed kérdőjeles résztvevők. A Philadelphia Eagles nem játszik Darius Cooper, Dallas Goedert, Kelee Ringo és Tariq Woolen. Drew Kendall, Jonathan Jones és Mac McWilliams is kérdőjeles. A Chicago Bears nem játszik Colston Loveland, Ozzy Trapilo, Cam Lewis és Clark Phillips III. Hayden Large, Austin Booker és Coby Bryant is kérdőjeles. A Buffalo Bills nem játszik Keleki Latu. Gregory Rousseau is kérdőjeles.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/aaron-donald-nem-erre-szamitottam/",
+      "title": "Aaron Donald: Nem erre számítottam – Fűzővel kifelé!",
+      "published": "2026-12-19T07:27:27+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "Aaron Donald visszatérése a Los Angeles Rams-ban nem alakult meg olyan gyorsan, mint eredetileg számított. A csapat két védőjének első együttműködésük a kilencedik fordulóban történt. A Rams jelenlegi célja, hogy bejusson a rájátszásba. A csapat esélye a rájátszásban papíron van, ha megnyeri a hátralévő meccseit. A legfontosabb kihívás a két Seahawks elleni meccs, ahol a csapat elváltozhat. Donald most nem foglalkozik a jövőbeli pályafutásával, hanem csak a jelenlegi célra koncentrál. A csapatnak most az a legfontosabb, hogy hétről hétre nyerjen.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/mccaffrey-megint-tortenelmet-irt/",
+      "title": "McCaffrey megint történelmet írt – Fűzővel kifelé!",
+      "published": "2026-12-19T07:26:42+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "Christian McCaffrey nyolcadik alkalommal érte el a 100 elkapott yardot egy mérkőzésen. A Los Angeles Chargers elleni mérkőzésen hét elkapásból 113 yardot és egy touchdownt szerzett. Ez a teljesítmény a találkozó legeredményesebb játékosa volt elkapott yardok tekintetében. A Carolina Panthers színeiben hat alkalommal érte el a 100 yardos határt, ebből egyszer a rájátszásban. A 49ers játékosa másodszor sikerült neki ugyanez a teljesítmény. Az NFL történetében a második helyen áll a futók között. A rekordot Lenny Moore tartja, aki 13 ilyen mérkőzést érte el. Három másik futó is elérte nyolc ilyen mérkőzést: Frank Gifford, Timmy Brown és Marshall Faulk.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/ujabb-achilles-in-serulest-szenvedett-mike-evans/",
+      "title": "Újabb Achilles-ín-sérülést szenvedett Mike Evans – Fűzővel kifelé!",
+      "published": "2026-12-19T07:24:46+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "Mike Evans újabb Achilles-ín-sérülést szenvedett, most a bal lábán. A sérülés nincs szakadásos, és kevésbé súlyos, mint az előző eset. Kyle Shanahan szerint Evans akár az alapszakaszban visszatérhet. A 33 éves elkapó az idényben 45 elkapásból 746 yardot és négy touchdownt-et szerzett. Elkapásonkénti átlaga 16,6 yard, ami a 49ersnél a harmadik legjobb mutató. Evans pályafutása első 11 szezonjában átlépte az 100 vagy 1000 yardos határt, amivel NFL-rekordot állított fel. Idén további 254 yardra van szüksége a tizenkettedik 1000 yardos szezonhoz.",
+      "older": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "boxutca",
+      "name": "M4 Sport · Boxutca",
+      "category": "Forma–1",
+      "home": "https://m4sport.hu/boxutca/",
+      "count": 5,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "id": "index",
+      "name": "Index",
+      "category": "Közélet",
+      "home": "https://index.hu/",
+      "count": 5,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "id": "telex",
+      "name": "Telex",
+      "category": "Közélet",
+      "home": "https://telex.hu/",
+      "count": 0,
+      "status": "error",
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+    },
+    {
+      "id": "gsplus",
+      "name": "GS Plus",
+      "category": "Gaming és tech",
+      "home": "https://www.gsplus.hu/",
+      "count": 5,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "id": "vox",
+      "name": "VOX",
+      "category": "Film és sorozat",
+      "home": "https://vox.hu/",
+      "count": 5,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "id": "fk",
+      "name": "Fűzővel kifelé!",
+      "category": "NFL",
+      "home": "https://fuzovelkifele.com/",
+      "count": 5,
+      "status": "ok",
+      "detail": ""
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:00:22+01:00",
+  "generatedAt": "2026-12-20T06:04:21+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
@@ -23,7 +23,7 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "Massimo Rivola és Antonello Coletta együtt vehetnék át Fred Vasseur helyét a Ferrari csapatvezetésében. A Gazzetta dello Sport szerint a két olasz szakember együtt is jönne Maranellóba. Rivola lenne a csapatfőnök, felelős a menedzselésért és a politikai képviseletért az F1 Bizottságban. Rivola kezelné a pénzügyeket és a HR-t. Coletta lenne a technikai tanácsadó, felelős a csapat belső átstrukturálásáért és a gyár működéséért. Coletta hasonló felelősséget vállalna, mint Andrea Stellának a McLarennél. A két vezető együttműködésével a döntéshozatal gyorsulna, főleg a technikai területen. A felállás nem gyengítené a csapatfőnöki pozíció tekintélyét. Mindkét személy folyamatosan jelen lenne a versenyhétvégéken.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://formula.hu/f1/2026/12/18/fred-nem-politikus-szenvedett-wolff",
@@ -59,6 +59,17 @@
       "older": true
     },
     {
+      "url": "https://index.hu/kulfold/2026/12/19/oroszorszag-toborzas-afrika-mesterseges-intelligencia/",
+      "title": "Moszkva mindent bevet, új módszerrel vadásznak ágyútöltelékekre az orosz toborzók",
+      "published": "2026-12-19T18:34:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Moszkva mesterséges intelligenciával szervezi a toborzását az orosz hadseregbe. A hirdetésekben ígérték, hogy a jelentkezők a hátországban dolgoznak, nem a fronton harcolnak. A toborzók a jelentkezők adatait kezelik, és hozzáférést adnak az orosz bankszámlájukhoz. A rendszer a Claude, ChatGPT és OpenAI eszközeivel működik, és a felhasználók helyét, SMS-jeit és hívásnaplóját is megfigyeli. A toborzás 2025 óta 70 ezer emberre ért el, de csak 70-en kerültek be a hadseregbe. Az orosz vállalat később fizetett a béreket, és mintegy 6,5 millió rubellel tartozik az alkalmazottainak.",
+      "older": false
+    },
+    {
       "url": "https://index.hu/techtud/2026/12/19/unas-webshop-adatvedelem-hacker/",
       "title": "Feltörték az egyik legnagyobb magyar webáruházrendszert, megszólalt a cég",
       "published": "2026-12-19T15:24:00+01:00",
@@ -70,80 +81,80 @@
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/19/betegseg-virus-koronavirus-orszagos-tisztifoorvos-maszkviseles/",
-      "title": "Rohamosan terjed a koronavírus Magyarországon, ezt tanácsolja a tiszti főorvos karácsony előtt",
-      "published": "2026-12-19T12:05:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/19/retvari-bence-iskolaigazgato-menesztes-lannert-judit/",
+      "title": "Rétvári Bence Lannert Juditot és a soproni tankerületi vezetőt is távozásra szólította fel",
+      "published": "2026-12-19T20:24:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Magyarországon rohamosan terjed a koronavírus. A háziorvosok mintájában 23,4 százalékban jelen volt a kórokozó. Az influenzavírus és az RSV aránya jelentősen alacsonyabb. A kórházakban súlyos légúti fertőzések száma növekedett. A tiszti főorvos hangsúlyozza, hogy több légúti vírus egyidejűleg terjed. A maszkviselés a fertőzés veszélyének csökkentésére szolgál, nem pedig általános kötelezettségként.",
+      "summary": "Rétvári Bence távozásra szólította fel a soproni tankerület vezetőjét és Lannert Juditot is. Az iskolaigazgató politikai okokból távozott, mert szülői kérésre kérte a szülők véleményét az LMBT-foglalkozásokról. 298 szülő közül 298 nem járult hozzá a gyerekek részvételéhez. A KDNP elnöke állítja, hogy az igazgató az egyre erősödő genderdiktatúra áldozata lett. A Salamandra Tisza Sziget Sopron hadjáratot indított az igazgatónő ellen. A tankerület vezetője szerint szolgalelkűen teljesítette a követelést. Lannert Judit nem korábbi oktatási tapasztalata alapján vált igazgatóvá, hanem politikai okokból. A pedagógusok véleménynyilvánító szavazásán kevés szavazat érkezett, a minisztérium tíz évre titkosította a szavazatok számát. Rétvári Bence szerint mindkét vezető távozásra szólított fel.",
       "older": false
     },
     {
-      "url": "https://telex.hu/zacc/2026/12/19/donut-a-suket-macska-nyavog-a-leghangosabban-a-vilagon",
-      "title": "MIJJJJÁÁÁÚÚÚ! Hivatalosan is Donut, a süket macska nyávog a leghangosabban a világon",
-      "published": "2026-12-19T17:37:13+01:00",
+      "url": "https://index.hu/belfold/2026/12/19/halalos-baleset-m1-es-autopalya-karolyhaza/",
+      "title": "Kamion alá szorult egy személyautó az M1-esen, két ember meghalt",
+      "published": "2026-12-19T21:26:00+01:00",
       "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Egy négyéves süket szibériai macska hivatalosan tartja a leghangosabban nyávogó házi macska rekordját. A Nottinghamben élő Donut hangjának mértéke 82,7 dBA volt, amely az emberi fül érzékenységéhez igazított mérési egység. Ez az érték az A-súlyozott decibelben mérhető, és a 80–85 dBA közötti tartományba esik, ami már erős zajként számít. A mérés azt mutatja, hogy a macska akkor nyávog erősen, ha nem látja a gazdáit. A gazda szerint Donut már kiscica korában megtanulta, hogy hangos nyávogás hatékony módszer a figyelmet kérni. A 82,7 dBA érték a háztartási zajokhoz hasonlóan értékelhető, de nem jelenti, hogy a macska érzékeli a halláskárosodást.",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Kamion alá szorult egy személyautó az M1-esen Károlyháza térségében. Ketten meghaltak a balesetben. A forgalom félpályán megindult. A rendőr-főkapitányság tájékoztatása szerint a baleset tisztázatlan körülmények között történt. A személyautóból három embert emeltek ki tűzoltók feszítővágóval. Az Útinform figyelmeztet, hogy továbbra is nagy a torlódás, az 1-es úton kerülni érdemes.",
       "older": false
     },
     {
-      "url": "https://telex.hu/gazdasag/2026/12/19/szelenerfgia-eromu-mekh-gem-unios-vallalas",
-      "title": "Feltűnően sietősen megérkezett a második széltender",
-      "published": "2026-12-19T17:01:48+01:00",
+      "url": "https://index.hu/belfold/2026/12/19/orszagos-uj-horgaszrend-2027-valtozasok-potdij-alkohol/",
+      "title": "Januártól tilos lesz részegen horgászni",
+      "published": "2026-12-19T21:02:00+01:00",
       "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "A Magyar Energetikai és Közmű-szabályozási Hivatal második kapacitáspályázatát sietően hirdette. A Bicske Dél és a Gönyűi csomópontokra kiosztottak 100 és 200 MVA teljesítményt. A pályázatokat 2027. március 1-től április 15-éig lehet benyújtani. A dokumentáció még teljesen nem áll rendelkezésre, és a benyújtási időpont is elég messze van a hatályba lépéstől. Az első széltender eredménye alapján az unió észlelte, hogy a kiírás nem sikerült jól, és ezért újra kell kiosztani a kapacitást. A második kiírás mérete 300 MVA, ami alacsonyabb, mint az eredeti 400 MVA terve.",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "2027. január 1-jétől a horgászat számos területén új szabályokat éli meg. A Magyar Országos Horgász Szövetség elfogadta az Országos Horgász Rendet, amely 73 pontból áll. A rendelkezések szerint a vízhiány vagy aszály miatt is elrendelhető rendkívüli horgászati tilalom. A szomszédos horgászok között legalább öt méter távolság kell tartani, ha nem állapodtak meg másként. Az alkoholos befolyásoltság esetén a horgászat megkezdését is tilosnak számítja, a hivatásos halőr továbbra is jogosult hatósági intézkedésre. A folyóvizeken a jégen való tartózkodás is tilos, a lékhorgászat feltételei azonban az állóvízeken nem változnak. A halak csonkítására vonatkozó szankciók ötszörösére nőnek, a pótdíj az elpusztított hal kártérítési értékének ötszöröse lesz.",
       "older": false
     },
     {
-      "url": "https://telex.hu/kulfold/2026/12/19/el-nino-peru-ecuador-paraguay-aradasok-esozes-foldcsuszamlas",
-      "title": "Lassan lemossa Dél-Amerika egy részét a térképről az El Niño",
-      "published": "2026-12-19T16:59:08+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Az El Niño időjárási anomália felborította Dél-Amerika éghajlati mintáit. A Csendes-óceán vízmelegedése okozta a száraz partokon esőzést, míg az Indonézia és Ausztrália szárazsága növekedett. Peru nyugati régiójában több napnyi eső és jégverés destabilizált a talajt, és egy vízvezeték eltorlódása után földcsuszamlások történtek. A földcsuszamlások során 21 halál és több tíz eltűnés is rögzítették a helyzetet. Ecuadorban 11 halál és 12 eltűnés is történt, az országban már 74 ember veszett el az El Niño hatásai miatt. Paraguayban több ezer lakos kimenekítése szükséges volt, mivel a Pilcomayo folyó áradása elérte a fővárosban is.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/after/2026/12/19/heaven-street-seven-hs7-abraham-zsolt-nev-bejegyzes-vita",
-      "title": "Névvita árnyékolhatja be a Heaven Street Seven újjáalakulását",
-      "published": "2026-12-19T16:20:39+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "A Heaven Street Seven újraalakulásának bejelentése vitatja a névhasználatot. Szűcs Krisztián bejelentette, hogy 2027-ben újra elindítja a HS7-et az ő szerepével. Az egykori tagok ezt egy levelet követően vitatják. Ábrahám Zsolt és társai Facebookon közölték, hogy a név védjegyezési eljárását indította. A régi tagok nem vitatják Szűcs szerepét a zenekar történetében. A közleményben kifejezik, hogy szívesen koncerteznek vele HS7 néven. A tagok kérésére a Heaven Street Seven neve maradjon az, ami a közös története. A döntés jogorvoslattal élt, még nem született végleges határozat.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/belfold/2026/12/19/kozel-290-millio-forint-kozpenzbe-kerult-novak-katalin-es-balog-zoltan-ausztraliai-es-papua-uj-guineai-utja",
-      "title": "Közel 290 millió forint közpénzbe került Novák Katalin és Balog Zoltán ausztráliai és pápua új-guineai útja",
-      "published": "2026-12-19T14:52:07+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Novák Katalin és Balog Zoltán 2023 őszén Ausztráliában és Pápua Új-Guineában töltött három hét alatt egy 30 fős delegáció kíséretében útjára ment. Az utazás teljes költsége 288 millió forint volt, ami 4,3 millió forint alapján számolva több mint az ötvenszerese. A költségek főként repülőjegyek és szállásköltségek hatására emelkedtek. A delegáció részére szállásköltség 17,3 millió forint volt, ebből az ötcsillagos Langham Hotelben történt a megszállás. A delegáció számára 300 ezer forintért kerékpárt bérelt, különböző belépőjegyek és kulturális programok 2 millió forintot, egy kulturális program során pedig 4 millió forintot emésztettek fel. Az utazás előtt 17 napig zajlott előkészítés a helyszíneken, amelynek során biztosították a fogadást, WiFi-hotspotokat, új SIM-kártyákat, étkezést és reprezentációs ajándékokat. A külügy protokoll főosztályának a teljes költségeket kellően támogatta.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/pcw/a-ps6-meg-jobban-ragyurhat-a-ray-tracingre-a-sony-uj-szabadalma-szerint-392199.html",
-      "title": "A PS6 még jobban rágyúrhat a ray tracingre a Sony új szabadalma szerint",
-      "published": "2026-12-19T17:39:09+01:00",
+      "url": "https://www.gsplus.hu/pcw/villanykapcsolo-doom-fps-barkacs-relay-392207.html",
+      "title": "A Doom természetesen egy villanykapcsolón is elfut",
+      "published": "2026-12-20T06:00:54+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A PS6 egy új szabadalmi bejelentésben leírja, hogyan javítható a ray tracing hatása. A játékokban a fények és tükröződéseket a számítások által hozzák létre, de ez sok időt igényel. A Sony szerint a gép kevesebb fénysugárral dolgozva a kép szemcséssé válik. A fejlesztő egy nagyobb AI-modellt használna, amely az eredeti képkockákból tisztítaná a képet. Ezután egy kisebb modellt betanítanak az eredeti és a javított képeken. A játék közben ez a kis modell működne, és a képet igazítaná. A megoldás hasonlít a Nvidia DLSS Ray Reconstruction eljárására. A Sony minden játékhoz külön beállítaná a képtisztítást. Ez nem azonos a képfelbontás növelésével.",
+      "summary": "A Wink Relay egy okosotthoni eszköz, amely gombokat cserél ki érintőkijelzőre. Ez a funkció hozzájárul a DOOM játék futtatásához, mivel a szükséges hardver komponensekkel rendelkezik. A játék futtatásához szükséges szoftvereket a 4.3-es Android verzió, a Jelly Bean koordinálja. A Crafty_dingus nevű Reddit felhasználó a projektet „Winky Doom” néven hívta el. A játék elindításához a firmware feltörése volt a legnagyobb feladat. A feltöréshez egy 9 éves oktatóvideót használtak fel. A játék átalakítása során egy Android-kompatibilis csomag lett létrehozva. A jövőben a Wink Relay gombjait is szeretnék használni a játék irányítására.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/ingyen-jatek-itchio-potion-hut-392188.html",
+      "title": "Most ingyen bódíthatod el az elmét, csalhatod tévútra az érzékeket, forralhatsz dicsőséget, zárhatsz hírnevet a palackba és rejtheted dugó alá a halált",
+      "published": "2026-12-19T22:33:19+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Perselus Piton nem oktatja a bájitaltan, de az Itch.io-on elérhető Potion Hut játékban egy boszorkány szerepét nyújtja. A játékban vásárlók különböző, bizarr kívánságokat írhatnak meg, amelyeket teljesíteni kell. A receptek pontos sorrendben és gyorsan kell készíteni, mivel a hírnevű boszorkány nem engedheti meg a csalódást. A környéken szellemek ólálkodnak, és szabotálják a főzést, kifejezetten a számításokat keresztülhúzva. A szellemek hatására a hozzávalók elcsenhetnek vagy összekuszálhatók. A szellemeket hatékonyan lehet elválasztani egy jól irányzott elektromos csapással. A Potion Hut játék letöltéséhez az Itch.io oldalán kell látogatni, a Donate or claim lehetőséget választani, majd az adományt visszautasítani, ha nem támogatjuk. A játék december 20-án, 19:30-kor, magyar idő szerint jár le, így korábban érdemes hozzáadni a gyűjteményhez.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/jujutsu-kaisen-the-culling-game-part-2-trailer-premier-datum-392211.html",
+      "title": "A Jujutsu Kaisen új szezonjának első trailere jövő őszi premiert ígér",
+      "published": "2026-12-19T22:00:32+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Jujutsu Kaisen új szezonja az első részével zárta be a három varázsló csatáját. A csaták egyre súlyosabbak és részletesebbek lettek a panelekban. A MAPPA a szezon két részre bontotta, mivel a teljes animáció hosszú ideig tart. A második rész első előzetese a Jump Festa 2027-en mutatkozott be. Az előzetes végén távoli premieridőszakot ígért a sorozatnak. A Part 2 a manga 221. fejezeteig fogja lefedni a történetet.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/masvilag/nem-csak-a-kritikusok-de-a-nezok-sincsenek-megelegedve-a-doctor-doom-ebredesevel-a-film-minden-komolyabb-ertekelo-rendszer-szerint-gyengelkedik-392213.html",
+      "title": "Nem csak a kritikusok, de a nézők sincsenek megelégedve a Doctor Doom ébredésével, a film minden komolyabb értékelő rendszer szerint gyengélkedik",
+      "published": "2026-12-19T21:12:57+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Doctor Doom ébredése a kritikusok és a nézők véleményében is gyengül. A Rotten Tomatoes 84%-os értékelése két százalékkal meghaladja az Ultron korát, de messze elmarad az eredeti Bosszúállók filmjeitől. Az IMDb-en a film 6,9 pontot ér el, ezzel az Ultron korának (7,3) és a többi legjobb filmnek képest is alulról marad. A Metacritic 6,4 pontot ad, ami alacsonyabb, mint az Ultron (7,1) és a többi fő film. A CinemaScore B-osztályzatot ad, ami az MCU történetében első alkalommal egy ilyen értékelésre vezet. Az előző Bosszúállók-filmek többsége A- vagy A+-os minősítést kapott. A film korábbi értékeléseit a stúdió vezetői már érzékelik, és az elvárásokat lehet, hogy kicsit csökkentik. Csirke, aki a filmet nézte, nem volt teljesen megelégedve, de a szerkesztőségből szerint a legjobban tetszett.",
       "older": false
     },
     {
@@ -155,39 +166,6 @@
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
       "summary": "Az Epic Games Store 2027. december 20-án 16:59-ig nyújtja az 1000xRESIST nevű játékot ingyenesen. Ez egy történetközpontú, sci-fi témájú interaktív dráma, nem akciójáték. A játék egy ezer évvel későbbi világban játszódik, ahol az emberiséget kipusztította egy idegen faj. A föld alatti közösségben élő túlélők egy halhatatlan nő, az ALLMOTHER által irányított társadalommal élnek. A játékos Watcher szerepébe bújik, és az ALLMOTHER emlékein keresztül megismeri a múltat. A játék nem lineáris történetet kínál, és a filmszerű párbeszédekkel együtt összetett témákat mutat be. A játék értékelései szerint jó, a Metacriticen 86 pontot ér el, és a felhasználók szerint megérdemel egy nyolcast.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/masvilag/hogy-a-faszba-maradtam-ki-ebbol-samuel-l-jackson-szamon-kerte-a-marvelt-nick-fury-miatt-392197.html",
-      "title": "„Hogy a f*szba maradtam ki ebből?” - Samuel L. Jackson számon kérte a Marvelt, hogy Nick Fury miért marad ki minden fontosabb buliból",
-      "published": "2026-12-19T16:13:49+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Samuel L. Jackson kritikája azért érdekes, mert Fury hiányzik a Bosszúállók: Doctor Doom ébredésében. A színész az Entertainment Weeklynek mondta, hogy Fury a Végjátékban is látható, de csak kis szereppel. Jackson szerint Fury nem kapott érdemi szerepet a történetekben. A Végtelen háború wakandai csatájában is hiányzik a karakter. A polgárháborúból való kimaradás is értetlenül tűnik fel. Jackson szerint Fury akár közbeléphetett volna a hősök közötti veszekedésekben. A Marvelnél pontosan tudják, mit gondolnak a döntésekről. A Bosszúállók: Titkos háborúkban visszatér, de a szerep mérete még nem ismert.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/pcw/apple-intelligence-mesterseges-intelligencia-keses-392194.html",
-      "title": "Az Apple elnapolja a mindig hallgatozó AI-funkcióit",
-      "published": "2026-12-19T15:36:24+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Az Apple az AI-funkciók kibontakozásával kapcsolatban újra felveti a személyes adatok kezelésének kérdését. A Siri Recap és Live Rewind funkciók később kerülnek megjelenésre, nem azonnal. A funkciók továbbra is tesztelhetők a béta verziókban. Az Apple a későbbi megjelenési időpontját nem közölte. A vállalat a terveit újra vizsgálja, de az adatbiztonsági aggályok nem csökkentek. A vállalat magyarázatot adott a helyzetéről, de az érdeklődés nem csillan. A későbbi lépések a vállalat által tett döntéseket tükrözik.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/gs/ingyen-jatek-gog-circle-empires-392187.html",
-      "title": "Még rövid ideig ingyen letöltheted a GOG ajándék játékát",
-      "published": "2026-12-19T15:06:49+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "GOG hozza a Circle Empires játékot ingyenesen december 21-éig, magyar idő szerint 16 óráig. A játék egy stratégiai cím, amelyben kör alakú birodalmakat vezetünk. A világban több önálló terület található, mindegyikkel saját élővilág és nyersanyagok vannak. A játékban több mint 150 különböző játékelem szerepel. A fejlesztők különböző királyságok és ellenfelek meghódítását szimulálják valós idejű csatákban. A játék minden új játékos számára meglepetéseket tartalmaz. A megszerzéshez csak a GOG oldalán kell bejelentkezni és a játékot hozzáadni a gyűjteményhez. A játék után bármikor letölthető, és a felhasználók számára végleges lesz a gyűjteményük része.",
       "older": false
     },
     {
@@ -316,18 +294,18 @@
       "name": "Index",
       "category": "Közélet",
       "home": "https://index.hu/",
-      "count": 2,
+      "count": 5,
       "status": "ok",
-      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+      "detail": ""
     },
     {
       "id": "telex",
       "name": "Telex",
       "category": "Közélet",
       "home": "https://telex.hu/",
-      "count": 5,
-      "status": "ok",
-      "detail": ""
+      "count": 0,
+      "status": "error",
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "gsplus",
