@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-21T12:00:38+01:00",
+  "generatedAt": "2026-12-21T18:00:35+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
+    {
+      "url": "https://formula.hu/f1/2026/12/21/cowell-tavozik-uj-motorfonok-az-astonnal",
+      "title": "Cowell távozik, új motorfőnök az Astonnál",
+      "published": "2026-12-21T15:32:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Andy Cowell távozik az Aston Martinból, helyére David Rogers kerül a motorintegráció és motorteljesítmény felelőssége mellett. Cowell korábban a Mercedesnél szerepelt a turbókorszak első fázisában. Lawrence Strollék 2024-ben megszereztek őt, amelynek komoly igazolása volt. Cowell a vezérigazgató és rövid ideig csapatfőnök is volt. A távozása nem meglepő, mivel alig 12 hónappal a csatlakozása után áthelyezték a szerepköröket. Cowell december végén hagyja el az idei szezonban szenvedő istállót. David George a Honda és más gyártók mérnöki tapasztalataiból származik. George 2027 januárjától fogja elvégezni a motorintegrációért és motorteljesítményért felelős technikai igazgató szerepét. George közvetlenül Enrico Cardile-nak fog jelenteni, aki a Honda együttműködését és a hajtáslánc optimalizálását fogja vezetni. Az új vezetőségi átalakításokat néhány hete megelőzte egy másik csomag, amelyben Jonathan Wheatley csapatfőnöki kinevezését erősítették meg.",
+      "older": false
+    },
     {
       "url": "https://formula.hu/f1/2026/12/21/vigna-elmondta-miben-kell-fejlodnie-a-ferrarinak",
       "title": "Vigna elmondta, miben kell fejlődnie a Ferrarinak",
@@ -34,7 +45,7 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "Kimi Antonelli versenytempója figyelmeztetően magas szintű. Eddie Irvine szerint ez a tempó a legnagyobb bajnokok sajátjaihoz hasonlít. Mika Hakkinen korábbi időmérőjének hibája miatt is közel volt Ayrton Sennához, de a versenyeken Senna eltűnt. George Russell jelenlegi legnagyobb problémája az, hogy a versenyen nem tudja megőrizni az időmérőn elért előnyt. Kimi Antonelli tempója pontos, és ez a nyers tehetsége. Luca Baldisserri már öt éve figyelte az olasz fiatalot. Irvine azt mondja, hogy Antonelli tehetsége hihetetlen, és az őrültsége azonos a Schumacherével, de az erőssége a tehetsége, nem a munka. A versenyen Kimi tehetsége megjelenik, amikor a versenyen szárnyal.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://formula.hu/f1/2026/12/20/nem-lehet-vezert-valasztani-a-ferrarinal-irvine",
@@ -45,182 +56,182 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "Eddie Irvine nem tartja hatékonynak a Ferrari jelenlegi pilótájának vezetését. Ő 1996–1999 között Schumacher csapattársaként versenyzett a Ferrari csapatnál. Irvine szerint a Ferrari csapatban nincs meg a tudáscsere, amit a brit csapatoknál tapasztalnak. A Ferrari egy saját szigetet alkot Olaszországban, ami fontos hatással van a munkájukra. Hamilton és Leclerc mindkét esetben csodálatosan teljesített, de Verstappen mindig szörnyeteg köröket fut, ami hihetetlen. A Ferrari két nagyon jó versenyzőjének jelenlétében nehéz megállapítani, hogy ki a vezér. Irvine nem hiszi, hogy bármelyikük érdemelné a kettes vagy első helyet. A csapat egymástól veszi el a pontokat, miközben nem lehet beáldozni egyik pilótájának szezonját. Irvine emlékezett arra, hogy 1999-ben Schumacher megsérült, és ő mögötte maradt, ami elhagyta a bajnoki címét. A sebességkülönbség Schumin és ő között akkor nagyobb volt, mint most Hamilton és Leclerc között.",
-      "older": false
-    },
-    {
-      "url": "https://formula.hu/f1/2026/12/20/kockaztat-2027-es-f1-es-autojaval-a-red-bull",
-      "title": "Kockáztat 2027-es F1-es autójával a Red Bull",
-      "published": "2026-12-20T11:37:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "A Red Bullnak 2027-es autójával komoly kockázatot kell vállalnia, hogy versenyképes legyen. A csapatfőnök szerint az idei fejlődés nem biztosít automatikusan előnyt a következő évre. A Red Bull úgy véli, hogy a versenyképesség érdekében hatalmas kockázatot kell vállalniuk. A kockázat bukásokkal jár, de lehetőséget ad a győzelmekért való küzdelemre. A mezőnyben már négy élcsapat harcol, amelyek között a Mercedes, a Ferrari és a McLaren is szerepel. A különbségek tovább csökkennek, és a jövőben lehet, hogy öt vagy hat csapat is részt vesz a küzdelemben. Az idei eredmények nem jelentenek biztosított előnyt a következő évre.",
       "older": true
     },
     {
-      "url": "https://index.hu/kulfold/2026/12/21/milos-vucsevics-szerb-miniszterelnok-orizetbe-vetel/",
-      "title": "Őrizetbe vették a volt szerb miniszterelnököt",
-      "published": "2026-12-21T09:30:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/21/orszaggyules-parlament-kormany-magyar-peter-tisza-part-fidesz-kdnp-mi-hazank-mozgalom/",
+      "title": "„Egy hölgy ruházatán gúnyolódott” – Dúró Dóra ruhája miatt csapott össze Toroczkai László és Magyar Péter",
+      "published": "2026-12-21T16:25:21+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "A volt szerb miniszterelnök, Milos Vucsevics, őrizetbe vételre került. Az ügyészség gyanúja szerint ő közreműködött egy vállalat tulajdonában lévő telkeken való kisajátításban. A kisajátítás egy nem készült út építésével került indokolásra. Ez a tevékenység vezetett több mint 38 millió dinár jogtalan vagyoni előnyhöz. A gyanú szerint több mint egymilliárd dinár értékű vagyon került egy ingatlanfejlesztő vállalathoz. Az illegálisan szerzett vagyonból egy lakó- és üzleti komplexum építését finanszírozták. Vucsevics 2012 és 2022 között Újvidék polgármestere volt, majd 2022 és 2025 között több tisztségben is szerepelt a szerb kormányban.",
+      "summary": "A nemzetiségi szószóló szerint a nemzetiségi támogatások 2027-es költségvetésében nem csökkennek. A nemzetiségek évszázadokon keresztül saját hazájuknak tekintették Magyarországot. A miniszterelnök hangsúlyozta, hogy a nemzetiségek jelen vannak a gazdaság, kultúra és sportéletben. A szociális miniszter elárulta, hogy a civil szervezetek 2027-ben nagyobb teret kapnak az Országos Fogyatékosságügyi Tanácsban. A Fidesz képviselője állította, hogy az építőiparban 40 százalékkal csökkent az új szerződések száma, és a következő munkahelyek veszélybe kerülhetnek. A miniszterelnök a foglalkoztatási ráta javulását említette, de Magyar Péter azt állította, hogy a kormány hazugságokat mond, és a kritikákat nem érti.",
       "older": false
     },
     {
-      "url": "https://index.hu/velemeny/2026/12/21/vizsgalobizottsag-magyar-peter-tisza-part-kormany-valasztas-rogan-antal-fidesz-karacsony/",
-      "title": "Fodor Gábor: A Tisza a Fidesz tönkretételéhez ácsolt színpadot, de a saját képviselői szerepeltek le",
-      "published": "2026-12-21T05:59:00+01:00",
+      "url": "https://index.hu/sport/kezilabda/2026/12/21/kezilabda-eb-ovas-norvegia-magyar-valogatott-bronzmeccs/",
+      "title": "Elutasították Norvégia óvását a magyar válogatott elleni Eb-bronzmeccs után",
+      "published": "2026-12-21T12:23:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "A Tisza-kormány választási sikerével együtt megjelent a kettősség, melyben külpolitikai javulások mellett itthon romboló kampányok is figyelhetők meg. A vizsgálóbizottságok működésében a kormánypárt képviselői szerepeltek, amelyeket a közösségi média színvonala alapján értékelhetünk. A testületek az ellenzék eszköztárához tartoznak, nem hoznak ítéleteket, és nem értékelik a büntetőjogi felelősséget. A kormány hatalma a vizsgálódásokban a saját képviselői szerepét is felhasználta, amelyet a Fidesz tönkretételének színpadának ácsolásával is mutatott be. A képviselők többsége a valóság megismerésére való törekvés hiányában kulturálatlan és hatalmi gőggel szerepelt, amelyeket a közvélemény számára ismeretlenekké tettek. A kormányfő által támogatott, a politikai ellenfél megalázására irányuló hangnem a 1945 utáni népbíróságokhoz hasonlít, és olyan mondatokat tartalmaz, amelyek a tiszteletteljes kommunikáció ellenére is szerepelnek.",
+      "summary": "Norvégia óvást nyújtott be a magyar válogatott elleni Eb-bronzmeccs után. A norvég szövetség hétfőn 9 óráig rendelkezett az indoklás beadásával. A játékvezetők négy hibát követett el Vámos góljának megítélésével. A játék leállítása mielőtt Vámos kapuba dobta a labdát, három norvég játékos volt a hatoson belül. Vámos kétszer indulást követett el, amely a játék leállítását okozta. A magyar válogatott 25 másodperccel a játékidő vége előtt került előnybe. A norvég csapat vezetője kérte az EHF-t, hogy vizsgálja meg újra a játékvezetés alkalmazását. Az EHF elutasította az óvást, állítva, hogy ilyen döntések a játékvezetői hatáskörébe tartoznak. A döntéssel szemben hétfő 20 óráig lehet fellebbezni.",
       "older": false
     },
     {
-      "url": "https://index.hu/kulfold/2026/12/21/emberkereskedelem-thaifold-hatosagok-nyomozas-banglades-mianmar/",
-      "title": "Elhagyatott, szögesdróttal körülvett táborra bukkantak Thaiföldön, 240 külföldit találtak a szigeteken",
-      "published": "2026-12-21T10:29:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/21/belugyminiszterium-valasztasi-kampany-hazkutatas-hutlen-kezeles/",
+      "title": "Rétvári Bence kampányához készülhettek anyagok a Belügyminisztériumban, házkutatásokat tartottak",
+      "published": "2026-12-21T17:28:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Thaiföldön fedezték fel elhagyatott táborokat, amelyek szögesdróttal kerítették körbe. Három kisebb szigeten összesen 240 külföldi embert találtak meg a hatóságok. A tábor egy gumifaültetvényen épült fel, és benne volt konyha, tavi és lőfegyver. A tartózkodók szerint naponta csak egyszer kaptak ételt. A rendőrség vizsgálja, hogy az emberek emberkereskedelem áldozatai voltak-e. Ha nem, az illegális határátlépés miatt eljárás indulhat ellenük.",
+      "summary": "Rétvári Bence kampányához készülhettek anyagok a Belügyminisztériumban. A feljelentés szerint a kampányanyagok kizárólag a miniszterhelyettes egyéni választókerületi kampányát szolgálták. A Belügyminisztérium vezetői névsora szerint Rétvári Bence volt a vizsgált időszakban. A kampány véget ért, de a nyomozók már több kihallgatást végeztek. Házkutatásokat és lefoglalásokat hajtottak végre a rendőrség. A hatóság nem részletezte, hogy pontosan mit foglaltak le. A minisztérium vagyoni hátrányt okozott, de ezen a hátrány mértéke ismert nem. A kormány szeptemberben nyilvánosságra hozta a minisztériumok feljelentéseinek listáját. A Tartalom Előkészítő Osztályt a kormány állami pénzből készített pártpropagandának nevezte. A rendőrség nem állította, hogy a mostani házkutatások a feljelentéshez kapcsolódnak.",
       "older": false
     },
     {
-      "url": "https://index.hu/techtud/2026/12/21/kvantumszamitogep-internet-chip-svedorszag-fejlesztes-alkatresz/",
-      "title": "Egy apró alkatrész hozhatja el az internet új korszakát",
-      "published": "2026-12-21T09:28:00+01:00",
+      "url": "https://index.hu/kulfold/2026/12/21/iran-egyesult-allamok-gazdasag/",
+      "title": "Trump olyan fegyvert vetett be Irán ellen, amely most kezdi éreztetni pusztító hatását",
+      "published": "2026-12-21T11:21:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Egy apró alkatrész csökkentheti a kvantuminformáció átvitelénél keletkező hőt. A svéd kutatók egy optomechanikai kristályt fejlesztettek ki, amely teljes felületén kapcsolódik a hordozóhoz. Az új szerkezet 18 decibellel mérsékelte a nem kívánt hőhatást. A hagyományos megoldásnál több mint háromezerszer nagyobb optikai energiát kezelt a zajszint csökkentésével. A kutatók a rendszer működését alacsony hőmérsékleten vizsgálták. A fejlesztés hatásának pontos oka még nem ismert, lehet, hogy az anyag szerkezeti hibái vagy a hőátadás hatása vezethet ehhez. A következő lépésben a felületek és új anyagok, például zafír, javítására kerül sor.",
+      "summary": "Trump olyan fegyvert indított Irán ellen, amelynek hatása most észrevehetővé vált. Az iráni elnök egyetlen asztali lámpa fényénél dolgozott, amit a teheráni televízió mutatott be. A pénzügyminiszter kommentált, hogy az iráni vezetés szándéka energiatakarékosságra ösztönözni a népet. Az irániak az energiahiány miatt iskolákban és otthonokban sötétségbe borulnak. Az iráni kormány december 22-én újra bevezeti az országos leállást, mivel a földgázhiány napi 130 millió köbmétert ér el. Irán a márciusi légicsapások után több mint 100 millió köbméter gázfeldolgozó kapacitást visszanyerte, de az áramtermelés 80 százaléka földgáztüzelésű erőművekkel működik.",
       "older": false
     },
     {
-      "url": "https://index.hu/kulfold/2026/12/21/fogyas-szer-gyogyszer-betegseg-vitamin-hiany/",
-      "title": "Az egyik népszerű fogyasztószer használata okozhatta egy férfi halálát",
-      "published": "2026-12-21T06:08:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/21/kozbeszerzes-tender-digitalis-kormanyzati-ugynokseg/",
+      "title": "Nyolcvanmilliárdos állami tenderen nyert számos NER-közeli cég",
+      "published": "2026-12-21T15:27:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Egy 69 éves férfi halálát a tirzepatid nevű fogyasztószer használatának lehetett okozni. A férfi két hónappal korábban kezdte szedni a szeret, amely a fogyáshoz szolgál. A kezelés első napján csillapíthatatlan hányás jelentkezett, amelyet a B1-vitamin-hiányra vezettek vissza. A fogyás hatékony volt: kilenc nap alatt hat kilót adott le, ezért a férfi kezdetben folytatta a kezelést. A tünetek, köztük a szédülés, eleinte ketózissal és kiszáradással magyarázták, de ezek a jelenségek később súlyosabbak váltak. Két héttel később súlyos neurológiai tünetekkel visszakerült a kórházba, amikor az MRI-felvételek a Wernicke-enkefalopátia klasszikus jeleit mutatták. A férfi leletei javultak, de nem tért magához, és végül hospice-ellátásba került, majd egy nappal később meghalt. A szakemberek szerint a Wernicke-enkefalopátia a tirzepatid használata során ritka, de megelőzhető szövődmény.",
+      "summary": "Nyolcvanmilliárdos állami tenderen több NER-közeli vállalkozás nyert. A keretszerződés nettó 50 milliárd forintos, bruttó 63,5 milliárd forint értékű. Összesen 42 vállalkozás nyert, többük közös ajánlatot nyújtott be. 11 részszerződés alakult ki a szerződés során. A nyertesek között szerepelnek a One, a 4iG, a Tigra, az SCI-Hálózat és a Visual Europe. A szerződés 24 hónapig érvényes, további hat hónapra meghosszabbítható.",
       "older": false
     },
     {
-      "url": "https://telex.hu/kulfold/2026/12/21/krim-kercsi-hid-helykozi-vonat-kozlekedes-autoforgalom-lezaras",
-      "title": "A helyközi vonatok újraindulhattak a krími hídon, de a távolsági vonatok és autók helyett kompok járnak",
-      "published": "2026-12-21T11:44:33+01:00",
+      "url": "https://telex.hu/video/2026/12/21/evzaro-adas-szabo-andrea-tabor-aron-sz-biro-andras-zsiday-viktor-elo-kozvetites-vizio",
+      "title": "Magyar tarolt, Orbán bukott – Szabó Andreával értékeljük az évet",
+      "published": "2026-12-21T18:01:34+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A helyközi vonatok hétfőn újraindultak a kercsi hídon. A vasárnapi támadás után a híd vasúti szakaszának külön menetrend szerint közlekednek a kisebb vonatok. A nagyobb távolsági vonatok helyett kompok szállítják az utasokat Krím és Krasznodar között. Az autóforgalom továbbra is szünetel. Az ukrán vezérkar szerint több mint 20 találat érte a híd szerkezetét, több Flamingo rakéta is a legsebezhetőbb részére célozott. Az orosz szakértők vizsgálják a híd stabilitását, de az orosz védelmi minisztérium képeket is közzétett a Dnyipro folyón átívelő hídról.",
+      "summary": "A 2026-os év zárópontra szakértők értékelik a belpolitikai, külpolitikai és gazdasági fejlődést. Szabó Andrea szociológus az évek alatti társadalmi tendenciákat vizsgálja. Tábor Áron az Egyesült Államok szerepét a nemzetközi viszonyokban értékeli. Sz. Bíró Zoltán az oroszországi helyzet hatását vizsgálja a magyar külpolitikában. Zsiday Viktor a gazdasági kihívásokat és a pénzügyi fejlődést ismerteti. A beszédeket az ELTE oktatói és kutatói szakértői középpontjában tartják. A műsor az évek értékelésével és a jövőbeli irányokkal foglalkozik. A szakértők közös értékelése a jövőbeli fejlődésre vonatkozó előrejelzéseket is tartalmaz.",
       "older": false
     },
     {
-      "url": "https://telex.hu/gazdasag/2026/12/21/nebih-hatosagi-ellenorzes-etrend-kiegeszito",
-      "title": "Kórházi gyógyszertár nevével visszaélő webshopot kezdtek vizsgálni, 35 raklapnyi étrend-kiegészítőt találtak",
-      "published": "2026-12-21T11:27:26+01:00",
+      "url": "https://telex.hu/ugynokaktak/2026/12/21/patyi-andras-alkotmanybirosag-szakvelemeny-ugynokaktak",
+      "title": "Az Alkotmánybíróság szerint „nincs további tennivaló” Patyi András ügynökmúltjával kapcsolatban",
+      "published": "2026-12-21T17:19:21+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Kórházi gyógyszertár nevével visszaélő webshopot kezdték ellenőrizni. A vizsgálat során 35 raklapnyi étrend-kiegészítőt találtak. A termékek egy budapesti kórházi gyógyszertár nevét használták, de a kórház nem üzemeltetett ilyen webáruházat. A webáruház üzemeltetője és forgalmazója nem azonosítható volt az ellenőrzés során. A hatóságok egy közös ellenőrzést végeztek, amely során a termékek élelmiszerbiztonsági hiba és hamisítás gyanúja miatt lettek foglalva. Az étrend-kiegészítők élelmiszernek minősülnek, nem gyógyszerek, és nincs bizonyítva, hogy hatástalanul gyógyítanak vagy betegségeket enyhítenek.",
+      "summary": "Az Alkotmánybíróság azt állítja, hogy nincs további tennivaló Patyi András ügynökmúltjával kapcsolatban. A szakvélemények szerint semmilyen dokumentum nem bizonyítja, hogy Patyi András együttműködött volna a diktatúra állambiztonsági szerveivel. Két találat van Patyi András alkotmánybíróra a 6-os kartonon, ahol fedőneve „Kocsis Márton” volt. Az ifjúságvédelem területén számítottak rá. Az Alkotmánybíróság meghallgatta Patyi Andrást és kérte két szakértőt szakvéleményt. A szakvélemények alapján az ügyben nincs további tennivaló. A testület az adatbázisban szereplő nevet nem hagyta figyelmen kívül. A Telex ügynökakták mellékletét a Szabad Sajtóért Közhasznú Alapítvány támogatja.",
       "older": false
     },
     {
-      "url": "https://telex.hu/g7/adat/2026/12/21/magyar-cegek-mesterseges-intelligencia-mi-hasznalat-kozep-kelet-europa",
-      "title": "Feleannyi magyar cég használ mesterséges intelligenciát, mint ahány cseh",
-      "published": "2026-12-21T11:13:42+01:00",
+      "url": "https://telex.hu/belfold/2026/12/21/orszaggyulesi-torveny-letartoztatott-kepviselok-tiszteletdija-hanko-balazs-sesztak-miklos",
+      "title": "Törvénybe írják, hogyan kaphatnak fizetést a letartóztatott képviselők",
+      "published": "2026-12-21T17:14:55+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Magyar cégek 2026-ban 17,5 százalékban használják a mesterséges intelligenciát. Csehország 2021-ben kevesebb mint 5 százalékban alkalmazta az MI-t, 2026-ban viszont 35,4 százalékra nőtt. A magyar cégek MI-használatának aránya a csehhez képest 18 százalékpontra nőtt. Az egész EU-ban az MI-t alkalmazó cégek aránya 2026-ban nőtt minden tagállamban. Hollandia, Ausztria és Csehország érte el a legnagyobb növekedést. A közép-kelet-európai országok többsége már az uniós átlag fölött van az MI-használatban. Magyarország 2026-ban a mezőny alsó negyedében helyezkedik el.",
+      "summary": "A Tisza Párt képviselői javaslatot tettek arra, hogy a szavazások hiányzására nem vonják le a tiszteletdíjat. A jelenlegi szabály szerint a frakcióvezetők igazolják a képviselők hiányzását, különben csökkentik a tiszteletdíjukat. A módosítás szerint ezt a büntetést a plenáris és bizottsági szavazások esetében is megszüntetik. A letartóztatott képviselők tiszteletdíját felének a hivatal kapja, a másik felét pedig egy letéti számlán tartják. Ha a bíróság elítéli a képviselőt, az Országgyűlés Hivatala kapja meg a letéti összeget, ha viszont felmentik, akkor tizenöt napon belül átutalják. A letartóztatás végrehajtásáról a letartóztató szerv haladéktalanul értesíti az Országgyűlés Hivatalát.",
       "older": false
     },
     {
-      "url": "https://telex.hu/kulfold/2026/12/21/jegesmedve-izland-allatkiloves",
-      "title": "Izlandon kilőttek egy jegesmedvét és a bocsát",
-      "published": "2026-12-21T11:02:39+01:00",
+      "url": "https://telex.hu/belfold/2026/12/21/m76-os-autout-utburkolati-hiba-javitas-csak-tavasszal-balatonszentgyorgyi-feluljaro-fel-palya-lezarva",
+      "title": "Csak tavasszal lehet javítani az M76-os útburkolati hibáját, addig a fél pálya zárva marad",
+      "published": "2026-12-21T17:13:47+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Izlandon északnyugati területein bukkantak fel jegesmedvék. A hím medveboccsal azonnal végeztek a helyi hatóságok. Az anyját a levegőben és a földön keresztül keresték meg. Hétfőn, hajnali két órakor találták meg és megölték. A keresés során helikoptereket, drónokat és hőkamerákat használtak. A hatóságok három indokot adtak meg a kilőzésre. Az állatok veszélyeztetik az embereket és a haszonállatokat. A tévedő példányok a kelet-grönlandi populációból származnak.",
+      "summary": "Az M76-os autóút bal pályájának 4 kilométeres szakasa szeptember végétől zárták le a járműforgalom elől. A zárás oka egy burkolati hiba, amely a balatonszentgyörgyi felüljárón keletkezett. A hibát csak a felső aszfaltréteg eltávolításával lehet javítani, amit csak tavasszal lehet elvégezni. A javítás során a bal pályaszakasz teljesen lezárva marad. A párhuzamos 76-os út használható a javításig. A jobb pályára nincs korlátozás. A minisztérium nem adott választ arra, hogy a 4 kilométeres szakaszon a járművek díjmentesen használhatók-e.",
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/21/orban-viktor-vej-szokira-tamas-banki-erik-kulugyminiszterium-email",
-      "title": "Orbán Viktor vejének, Szokira Tamásnak a neve is felbukkant egy külügyminisztériumi levelezésben",
-      "published": "2026-12-21T09:27:56+01:00",
+      "url": "https://telex.hu/belfold/2026/12/21/hazkutatast-tartottak-az-orban-viktor-kozossegi-medias-oldalait-kezelo-cegeknel",
+      "title": "Házkutatást tartottak az Orbán Viktor közösségi médiás oldalait kezelő cégeknél",
+      "published": "2026-12-21T15:45:49+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Egy külügyminisztériumi levelezésben Szokira Tamás neve szerepel, aki Orbán Viktor férje. A levelezésben Bánki Erik, a Fidesz országgyűlési képviselője kérte, kihez irányítható egy új tévécsatorna terve. A külügyminisztérium válaszol, hogy ilyen ügyeket Rogán miniszter és Szokira Tamás kezeli. A válaszban felajánlották, hogy Bánki elérhetőségére szükség esetén Szokira elérhetőségét is elküldik. A Külügyminisztérium ellenőrizte, hogy Szokira Tamás neve szerepel-e a levelezési rendszerében. Magyar Péter december 16-i parlamenti felszólalásán megemlítette Szokira Tamás nevét. Magyar Péter a Bóka Jánosnak címzett felszólalásában írta, hogy Szokira Tamásnak szól, és kérdezi, milyen megbízásokat kapott az Indexnél, a TV2-nél és Hont Andrásnál.",
+      "summary": "Házkutatást tartott a Nemzeti Nyomozó Iroda több olyan cégnél, amelyek érintett voltak Orbán Viktor közösségi médiás megjelenéseivel kapcsolatos szerződésekben. A Miniszterelnökség augusztusban feljelentette, hogy a korábbi Miniszterelnöki Kabinetiroda 2022-ben kötött keretszerződéseket érintett. A cég vezetője, Kaminski Fanny, havi 63 millió 680 ezer forintos díjat kapott a szerződés alapján. A Triton Communications nevű cég 44 hónap alatt bruttó 4 milliárd 228 millió forintot kapott közpénzt a közösségi médiával kapcsolatos tartalmak gyártására. A szerződést kivették a közbeszerzési eljárás hatálya alól, mivel a miniszterelnök védett személynek számít. A nyomozók házkutatásokat tartottak, és elektronikai adatokat, szerződéseket, könyvelési anyagokat foglaltak le. A helyszíni cselekmények után kihallgatásokat is folytattak. Az NNI különösen hűtlen kezelés és más bűncselekmények gyanúja miatt indított nyomozást.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/a-motorola-razrtol-az-iphone-duoig-igy-nottek-fel-a-hajlithato-mobilok-391175.html",
-      "title": "A Motorola Razrtól az iPhone Duóig - így nőttek fel a hajlítható mobilok",
-      "published": "2026-12-21T11:36:14+01:00",
+      "url": "https://www.gsplus.hu/masvilag/hamarosan-ujraindul-a-muszak-itt-a-veszhelyzet-pittsburghben-3-evadanak-magyar-feliratos-elozetese-392270.html",
+      "title": "Hamarosan újraindul a műszak, itt a Vészhelyzet Pittsburghben 3. évadának magyar feliratos előzetese",
+      "published": "2026-12-21T17:30:11+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "1996-ban a Motorola StarTAC bevezette az összecsukható telefonokat, amelyek nagy hatással voltak a mobilok fejlődésére. A Motorola Razr V3 kialakítása a dizájn és a használhatóság miatt híres lett, és sokan a kagylótelefonok királyaként emlegetik. A mobilok fejlődése során a felhasználók egyre inkább a minimalizmust és a színes, egyszerű felületeket választották. 2018-ban a Royole FlexPai az első hajlítható AMOLED-kijelzős mobil volt, de gyakorlati problémákkal küzdött. A Samsung Galaxy Fold bevezetése után a hajlítható mobilok piacán jelentős fejlődést értek el, bár a készülék használhatósága és hűsége kezdetben kritikus volt. A hajlítható kijelzők gyártásában a poliimid alapú rétegek széleskörűen használódnak, de a hosszú idejű használat során elhasználódhatnak. A koncepció egyre inkább elterjedt, és a nagy gyártók is bevezették hajlítható modelljeiket, például a Huawei Mate XT vagy a Google Pixel Fold.",
+      "summary": "A Vészhelyzet Pittsburghben harmadik évada 2027. január 8-án indul az HBO Maxon. Az évad 15 epizódos, hetente egy új rész jelenik meg. Az évadzáró epizód április 16-án kerül bemutatásra. A sorozat főszerepét Noah Wyle tölti be, aki a korábbi évadokban is szerepelt. A második évad 26 Emmy-jelölést kapott, hét díjat nyert, beleértve a legjobb drámasorozatnak járó elismerést. A sorozat minden évada egy 15 órás műszak eseményét követi végig. Az új előzetest a sorozat hivatalos oldalán lehet megtekinteni.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/allitolag-crossplay-elofizeteses-modell-es-szerencsejatek-lesz-a-gta-6-onlineban-d-392252.html",
-      "title": "Állítólag crossplay, előfizetéses modell és szerencsejáték lesz a GTA 6 Online-ban, de elég gyenge lábakon áll a szivárgás",
-      "published": "2026-12-21T11:02:43+01:00",
+      "url": "https://www.gsplus.hu/gs/itt-is-az-epic-games-store-mai-ingyenes-ajandeka-egy-napotok-van-begyujteni-azt-392266.html",
+      "title": "Itt is az Epic Games Store mai ingyenes ajándéka, egy napotok van begyűjteni azt",
+      "published": "2026-12-21T17:00:00+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A Rockstar még nem mutatta be a GTA 6 online módját. Egy Roro nevű adatbányász által felvetett nyomok az Xbox Series verziójának fájljai között szerepelnek. A Redditen közölt összefoglaló szerint a fájlok utalásokat tartalmaznak a platformok közötti játékra. Ez lehetővé tenné, hogy az Xbox és a PS5 játékosok együtt járják be Leonidát. A cikk említi kooperatív küldetéseket, kaszinókat és egy GTA+-hoz hasonló előfizetési modellt is. A crossplay lehetőségét támogató kifejezések a Microsoft fejlesztői eszközeiben is megtalálhatók.",
+      "summary": "Az Epic Games Store minden nap ingyenes játékot kínál a felhasználóknak. A december 21-inek meglepetése az Epic Games Store által elárulta, hogy a Graveyard Keeper helyett a Demonic Mahjong játék kerül bevezetésre. A Demonic Mahjong egy olyan játék, amely a mahjong szabályait és a roguelike mechanikákat egyesíti. A játék célja, hogy a játékosok szellemtársakat és ereklyéket gyűjtsenek, majd ezekkel pontszámokat érjenek el, és legyőzzék az alvilág főellenfeleit. A játékban száz gyűjthető szövetséges és száz ereklye áll rendelkezésre. A játék menete minden alkalommal eltér, mivel a véletlenszerű események befolyásolják a játékot. A játék grafikája az anime rajzfilmek világát idézi. A Steamen több mint 4000 felhasználó értékelte a játékot pozitívan. A Demonic Mahjong december 22-én 17:00-ig ingyenesen érhető el az Epic Games Store-on.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/a-doctor-doom-ebredesenek-kepregenyes-alapja-sokkal-sotetebb-tortenetet-meselt-el-392247.html",
-      "title": "A Doctor Doom ébredésének képregényes alapja sokkal sötétebb történetet mesélt el",
-      "published": "2026-12-21T10:34:16+01:00",
+      "url": "https://www.gsplus.hu/gs/az-epic-hurraoptimizmusa-az-aival-kapcsolatban-csak-odaig-tart-amig-valaki-meg-nem-bizergalja-vele-a-fortniteot-392261.html",
+      "title": "Az Epic hurráoptimizmusa az AI-val kapcsolatban csak odáig tart, amíg valaki meg nem bizergálja vele a Fortnite-ot",
+      "published": "2026-12-21T16:21:23+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A Doctor Doom ébredése egy képregényben szereplő történetben egy egész bolygót pusztítani kell a világ megmentéséért. Az eredeti történetben Steve Rogers a Földön kívüli hatalmak ellen küzd, míg Tony Stark és társai titokban más Földöket pusztítanak. Thanos egy kegyetlen csapat élén védi a Földet, miközben Wakanda megszállva van. A háttérben egy nagyobb multiverzum játszma zajlik, amelyben Thor és Hyperion kutatnak a multiverzum pusztulásának felelőseit. Doctor Strange különös szövetségeseket talál, míg Victor von Doom egy kísérlettel indítja el a térfúziók láncolatát. A történetben a jó és a rossz közötti határ elmosódik, és a világvége megakadályozására tett kísérletek vezetnek a 2. Titkos háborúhoz.",
+      "summary": "Az Epic Games az elmúlt időben hangsúlyozza a mesterséges intelligencia fejlődését, és felhívja a figyelmet arra, hogy AI segítségével hosszabb időn belül elkészíthető lenne egy nagy, nyitott világú játék, mint a GTA 6. Az Epic felhasználási feltételei egyik pontja tiltja az érintett játékokból kinyert kódot vagy tartalmakat generatív AI tanítására használni. Ez a szabály a Fortnite, a Rocket League és a Fall Guys játékokra is érvényes. A tiltás az AI-tanításra vonatkozik, amikor az adatokból tanuló rendszerekkel dolgozunk. Ez a szabály ellentmondásos, mivel az Epic nyíltan támogatja az AI használatát a játékfejlesztésben. A tiltás korábban is szerepelt az uniós játékosoknak szóló feltételekben. Az Epic a technológia lehetőségeit hangsúlyozza, miközben a saját termékei elleni védelem is jelen van. A cég nem ünnepli a technológiai fejlődést olyan hangosan, mint amilyenek a konkurencia játékaival.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/gs-awards-2026-az-ev-legnagyobb-videojatekos-csalodasai-toplista-391989.html",
-      "title": "GS Awards 2026: Ezek az év legnagyobb videójátékos csalódásai szerintünk",
-      "published": "2026-12-21T10:11:53+01:00",
+      "url": "https://www.gsplus.hu/gs/a-playstation-socialose-egy-pillanatra-elfelejtette-hogy-nem-kene-arrol-szep-nosztalgikus-multrol-posztolnia-amit-a-sony-eppen-beszant-392257.html",
+      "title": "A PlayStation socialöse egy pillanatra elfelejtette, hogy a Sony épp felszámolja azt a múltat, amire nosztalgiát építene",
+      "published": "2026-12-21T13:32:45+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A videójátékok iparosodása során növekszik a mesterséges intelligencia szerepe, ami veszélyezti a kreatív művészeteket. A játékok árak egyre drágábbak, bár a technológiai fejlődés hatására a jövőben olcsóbbak lehetnek. Rövid életű játékok gyakran elhagyják a piacot, mert a kritikus tömeg elérése nehébb, mint korábban. A Steam Machine kiadása súlyosan megszakadt, mert a memóriatermelés csökkenésével a hardverek ára nőtt. A Bluepoint Games bezárása a kultikus játékok átdolgozásának vesztesége, amely a művészeti tapasztalatok elvesztésével jár. A Bungie válsága a nem tömegtermékeket gyártó csapatok számára jelentős kockázatot mutat be. Az Xbox szerepe a piacban nem változott, de a játékok árak és elérhetőségei változhatnak.",
+      "summary": "A PlayStation német Twittere nosztalgiázni próbál egy múltat, amire a következő generációnak már nincs hozzáférésére. A Sony 2028 januárjától megszünteti a lemezes játékok gyártását. A hivatalos oldal törölte a nosztalgiás posztot. A Sony a tiltakozás ellenére is fennmarad a terve mellett. A játékok dobozos kiadásában lemez helyett letöltőkód lesz. A PlayStation 6-ban valószínűleg nem lesz lemezmeghajtó. A Sony lehet, hogy kiad egy USB-s ROM-ot, hogy elhallgattassa az elégedetleneket. Ez az intézkedés lehet az igazi arconcsapás.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/meghalt-lance-henriksen-az-alienfilmek-bishopja-es-a-millennium-sorozat-sztarja-392242.html",
-      "title": "Meghalt Lance Henriksen, az Alien-filmek Bishopja és a Mass Effect Hackett admirálisa",
-      "published": "2026-12-21T05:54:39+01:00",
+      "url": "https://www.gsplus.hu/masvilag/kaosz-ovezte-a-doctor-doom-ebredese-fogatasat-a-vilag-ossze-penzet-elszortak-chris-evansnek-a-semmi-kozepen-kellett-bujkalnia-mikozben-robert-downey-jr-egy-palotaban-lakott-392249.html",
+      "title": "Káosz övezte a Doctor Doom ébredése forgatását, a világ összes pénzét elszórták, Chris Evansnek a semmi közepén kellett bujkálnia, miközben Robert Downey Jr. egy palotában lakott",
+      "published": "2026-12-21T12:00:35+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Lance Henriksen, 86 éves korában elhunyt, aki ismert volt az Alien és a Millennium sorozatok színésze. A színész több mint 220 műben szerepelt, különösen a sci-fi és horror műfajokban. Az Alien-filmekben az android Bishop és a James Cameron Terminátor - A halálosztó című filmjében a nyomozó Ed Traxler szerepe ismert volt. A Millennium sorozatban Frank Black szerepét alakította, aki a gyilkosok gondolkodásába is belát. A színész szinkronmunkában is szerepelt, például a Tarzan és a Tron: Uprising animációs filmekben. A Mass Effect trilógia és a Call of Duty játékokban is szerepelt, ahol a hősi szerepek közé tartoztak. A család és barátai a halálhírrel együtt búcsúztak tőle, és emlékeztek a szíves, humoros és erős személyiségére.",
+      "summary": "A Doctor Doom ébredése forgatásának költségei hírek szerint 400 millió dollárra emelkedtek, ezt a marketing is tovább növelte. A film első hétvégéjén 975 millió dollárt ért el, ami a Végjáték után a második legnagyobb nyitóhétvégét jelenti. A forgatás során több hétre leállt a munkálat, mert alaposan át kellett írni a forgatókönyvet. A szereplők bejelentése után a színészeknek meg kellett válni a korábbi szereplőktől, így Robert Downey Jr. helyett Doctor Doomjával kellett megválasztani egy másik színészt. A színészek egyes részleteiben egy vidéki házban rejtőzködtek, míg Downey Jr. egy kvázi palotában tartózkodott. A forgatás során sok színész unatkozott, mert a filmben sok szereplő volt, és mindenki csak pár pillanatot kapott. A rendezői változatban több jelenet végül a kukában maradt, és a színészek többnyire nem látták visszaköszönni a végleges verziót.",
+      "older": false
+    },
+    {
+      "url": "https://vox.hu/megyeri-balazs-zendaya-osszekevert-jason-momoaval/",
+      "title": "Megyeri Balázs: Zendaya összekevert Jason Momoával - VOX.hu",
+      "published": "2026-12-21T12:17:11+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Megyeri Balázs a Dűne harmadik részében újra felvett a Jason Momoával kapcsolatos sztorit. Momoa dublőre exkluzív történeteket mesélt a forgatásról és a színészek viselkedéséről. A Dűne 2021-es első részében Balázs volt Jason Momoa dublőre, és ezt a szerepet nagy élménynek számítja. A harmadik részben Duncan Idaho visszatér a halálból, de nem úgy, mint ahogyan sokan várják. Balázs szerint a film vizuális hangulata sokkal sötétebb és izgalmasabb, mint az előzőeknél. A forgatás során többször összecsapott Timothée Chalamet által játszott Paul Atreidesszel, vagy a dublőrével, és több látványos harci jelenet is van a két szereplő között.",
       "older": false
     },
     {
@@ -232,7 +243,7 @@
       "publisherHome": "https://vox.hu/",
       "source": "vox",
       "summary": "Három nap szeptemberben egy 2003-as chilei filmről szól, amely egy díszes vidéki esküvőre berongyol egy vőlegény szeretője. A film egyetlen, vágás nélküli beállításban mutatja be az eseményeket és következményeit. A 2026-ban már sokszor elsütött poénnak számít, de a film hatását a három nap szeptemberben kisebb, mint amennyit nyer. A film ritmusa döcög, és sok szereplőnek alig látható az arcán. A menyasszony útjának éjszakai vándorlása szintén változatos, de mindig egy pár száz méter sugarú körben történik. A színészek kiválók, a hangvétel és a humor szimpatikus, de nincs egyetlen emlékezetes pillanat. A nyitó és záró jelenetek nem szükségesek, mivel a 75 perces játékidő határt jelenti.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://vox.hu/varga-gabor-onzo-erdekekbol-is-pedro-pascalnak-drukkolok/",
@@ -268,15 +279,15 @@
       "older": true
     },
     {
-      "url": "https://vox.hu/kritikak/bosszuallok-doctor-doom-ebredese-regen-minden-jobb-volt-legyen-megint-regen/",
-      "title": "Bosszúállók: Doctor Doom ébredése - Régen minden jobb volt, legyen megint régen! - VOX.hu",
-      "published": "2026-12-17T11:31:58+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/masodik-olvasas-15-ettol-a-pantherstol-rettegni-kell/",
+      "title": "Második olvasás #15 – Ettől a Pantherstől rettegni kell! – Fűzővel kifelé!",
+      "published": "2026-12-21T14:19:33+01:00",
       "datePrecision": "time",
-      "publisher": "VOX",
-      "publisherHome": "https://vox.hu/",
-      "source": "vox",
-      "summary": "Doctor Doom ébred a Marvel Mozis Univerzumában, és felkészül arra, hogy helyreállítson a korábbi hírnevét. A Bosszúállók-film után a moziban jelentős érzékenység van a hírnevétől való veszteséggel. A film különösen hangsúlyozza a régi karakterek visszatérését, beleértve Robert Downey Jr. és Chris Evans szerepét. A Russo testvérek rendezőként szerepelnek, és a forgatókönyv egyes részei logikai hiányokat mutatnak. Doctor Doom bejövetele hasonlít a Palpatine ébredéséhez, és a karakter motivációja alapján érzékelhető, hogy nincs saját filmje. A film néhány részében hatékony fan service és humora van, de a teljes élmény nem teljesíti a várt szintet. A film csak a felét éli meg, és a jövőbeli fejlesztések irányában még nem jelenik meg teljesen. A Russo testvérek egy helyzetet teremtenek, amelyet a későbbi Titkos háborúkban lehet érdekessé tenni. A film végén még nem döntött el, hova fut ki az egész történet.",
-      "older": true
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A Carolina Panthers másodszor nyerte meg az NFC Southt, és az elmúlt két héten 97 pontot szerzett, ami franchise-rekord. A támadósor átlagos pontszámát 24,9-ről 34,5-re növelte, az utolsó öt mérkőzésében négyszer is legalább 35 pontot ért el. Bryce Young négy touchdownt passzolt a Bengals ellen, és a passzjáték EPA mutatója +0,24-re emelkedett, miközben a futójátéké +0,11-re javult. A rövid passzok aránya 65,4-ről 70,9 százalékra nőtt, és a play-action aránya a ligában a második legmagasabb lett. Young átlagosan 2,43 másodperc alatt engedte el a labdát, az ötödik leggyorsabb irányítók között. A passzblokkolás viszont nem javult, bár a támadósor több szállított 20 yardos passzjátékot és a kapcsolatok után több yardot is szerzett.",
+      "older": false
     },
     {
       "url": "https://fuzovelkifele.com/2026/12/mar-60-iranyito-kezdett-iden-az-nfl-ben/",
@@ -312,15 +323,15 @@
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/ugy-tunik-veget-ert-joe-milton-szezonja/",
-      "title": "Úgy tűnik véget ért Joe Milton szezonja – Fűzővel kifelé!",
-      "published": "2026-12-21T08:34:03+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/a-2026-os-szezon-legnagyobb-pozitiv-meglepetesei/",
+      "title": "A 2026-os szezon legnagyobb pozitív meglepetései – Fűzővel kifelé!",
+      "published": "2026-12-20T08:33:56+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Joe Milton súlyos bokasérülést szenvedett a Seattle Seahawks elleni mérkőzésen. Az MRI vizsgálat bal bokájában kimutatta egy magas szintű bokasérülést. A sérülés 4–6 hét kihagyást jelent, ami a szezon végére való visszatéréséhez valóban veszélyes. A mérkőzés során Milton kezdőként lépett pályára, és 24 passzkísérletéből 16 volt sikeres. A sérülés egy sack után következett be, és az öltözőben már mankóval közlekedett. A szezon utolsó három mérkőzésén aligha számíthat rá a Philadelphia Eagles. Tanner McKee és Cole Payton vehetik át a helyét. Milton októberben érkezett a Cowboys gyakorlócsapatából, és november elején vette át a vezérlést. A hálaadásnapi győzelme során különösen jól teljesített, de a következő mérkőzéseken jobban kijöttek a limitáltságai. A szezon végén a klubnak lehetősége van a megtartására, mivel a holtszezonban korlátozott szabadügynök lesz.",
-      "older": false
+      "summary": "A Browns játékai a 2026-os szezonban jelentős előrelépést értek el, bár a szezon még nem zárult. A támadóként kinevezett Todd Monken nem mutatott eredményt a kezdeti fázisban, de a csapat jelenlegi teljesítménye már határozottan javult. Deshaun Watson kiesése után Shedeur Sanders hatékonyan vezetett, és a csapat már 8-5-ös mérleggel vezeti a szezonot. A támadó EPA értéke jelentősen javult, és a csapat most már a középmezőnyben helyezkedik el. A védelem teljesen jó teljesítményt ér el, még akkor is, ha a szélső pass rush hiányzik, és a csapat kizárólag nickel felállást használ. A csapat az NFL-ben a legnagyobb arányban alkalmazza az emberfogásos védekezést és a single-high safety felállást.",
+      "older": true
     }
   ],
   "sources": [
@@ -374,9 +385,9 @@
       "name": "Fűzővel kifelé!",
       "category": "NFL",
       "home": "https://fuzovelkifele.com/",
-      "count": 4,
+      "count": 5,
       "status": "ok",
-      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+      "detail": ""
     }
   ]
 }
