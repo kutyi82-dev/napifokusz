@@ -1,8 +1,30 @@
 {
-  "generatedAt": "2026-12-22T06:00:22+01:00",
+  "generatedAt": "2026-12-22T12:00:25+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
+    {
+      "url": "https://formula.hu/f1/2026/12/22/egy-szarnynyira-vagyok-a-gyozelemtol-hadjar",
+      "title": "„Egy szárnynyira vagyok a győzelemtől” – Hadjar",
+      "published": "2026-12-22T10:08:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Hadjar egyetlen első szárnynyira van az első F1-es győzelmétől. A Las Vegas-i futam során csak 20 körig szállt be, és ezt az időt elvették az első szárnytől. A dobogós helyeken harcolva tört le az első légterelője. A pilóta szerint a következő lépcsőfok a francia számára az első győzelmek megszerzése lesz. Hadjar egyetért a technikai igazgatóval, hogy a győzelmek közelednek. A pilóta szerint a futamokban már az is kiváltság, hogy ott lehet a harcban, mert ezt álmodta. A győzelmek után nem gondolja, hogy az lesz életem legszebb pillanata. A jövőben nyerni akar, és a 2027-es célkitűzésre is említette.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/22/imolaban-unnepelt-majd-a-papanal-jart-antonelli",
+      "title": "Imolában ünnepelt, majd a pápánál járt Antonelli",
+      "published": "2026-12-22T08:57:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Imolában 20 ezer rajongó előtt járatta meg Kimi Antonelli a W17-es autóját. A hétvégén az Imolai autóversenyhelyen történt ünnepelt rendezvényen a pilóta szerepelt. Hétfőn a XIV. Leó pápa is fogadta Antonellit. A Vatikán tájékoztatása szerint a pilóta elvitte megáldani az első győzelme alkalmával viselt bukósisakját. A pápa és Antonelli többek között az olasz edzésrutinjáról és azokról a városokról beszélgetett, amelyekre az F1 ellátogat. A pápa ki is fejezte sajnálatát, hogy az „ő Chicagójában” nem rendeznek nagydíjat.",
+      "older": false
+    },
     {
       "url": "https://formula.hu/f1/2026/12/21/cowell-tavozik-uj-motorfonok-az-astonnal",
       "title": "Cowell távozik, új motorfőnök az Astonnál",
@@ -23,7 +45,7 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "Benedetto Vigna a Ferrari vezérigazgatójaként fegyelmet, egységes csapatmunkát és magabiztos alázatot nevezett meg a csapat fejlődésének kulcsaiként. A vezérigazgató hangsúlyozta, hogy a versenyzők is részei a csapatnak, és a siker az emberek együttműködéséből származik. A csapatmunka fontosabb, mint az egyéni teljesítmények. A csapatmunka alapján értékelik az eredményeket, nem pedig egyéni teljesítmények alapján. A csapatmunka az alapja a sikernek, és ez a csapatmunka a legfontosabb tényező. Vigna hangsúlyozta, hogy a csapatmunka a siker feltétele.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://formula.hu/f1/2026/12/21/megnyitotta-f1-es-motorgyarat-a-cadillac",
@@ -34,171 +56,105 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "General Motors megnyitotta az első amerikai F1-es motorközpontját a Defender Wayen. A központban kilenc fékpadi tesztcella és több komponensvizsgáló állomás működik. A létesítményben jelenleg több mint 325 szakember dolgozik, január elején tovább bővül a létszám. A központ munkáját egy meglévő létesítmény is támogatja, amely a 3D-nyomtatást és anyagtudományi kutatásokat szolgálja. A vezérigazgató szerint a központ nem csak egy gyár, hanem egy teljes képesség és csapat alapja. A Cadillac F1-es projekt 2030-ra változott az új V8-as éra kezdete után, és a jelenlegi szabályrendszerre már nem épít motort.",
-      "older": false
-    },
-    {
-      "url": "https://formula.hu/f1/2026/12/20/egy-dolog-mutatja-meg-igazan-antonelli-tehetseget",
-      "title": "Egy dolog mutatja meg igazán Antonelli tehetségét Eddie Irvine szerint",
-      "published": "2026-12-20T15:49:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "Kimi Antonelli versenytempója figyelmeztetően magas szintű. Eddie Irvine szerint ez a tempó a legnagyobb bajnokok sajátjaihoz hasonlít. Mika Hakkinen korábbi időmérőjének hibája miatt is közel volt Ayrton Sennához, de a versenyeken Senna eltűnt. George Russell jelenlegi legnagyobb problémája az, hogy a versenyen nem tudja megőrizni az időmérőn elért előnyt. Kimi Antonelli tempója pontos, és ez a nyers tehetsége. Luca Baldisserri már öt éve figyelte az olasz fiatalot. Irvine azt mondja, hogy Antonelli tehetsége hihetetlen, és az őrültsége azonos a Schumacherével, de az erőssége a tehetsége, nem a munka. A versenyen Kimi tehetsége megjelenik, amikor a versenyen szárnyal.",
       "older": true
     },
     {
-      "url": "https://formula.hu/f1/2026/12/20/nem-lehet-vezert-valasztani-a-ferrarinal-irvine",
-      "title": "„Nem lehet vezért választani a Ferrarinál” – Irvine",
-      "published": "2026-12-20T15:19:04+01:00",
-      "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "Eddie Irvine nem tartja hatékonynak a Ferrari jelenlegi pilótájának vezetését. Ő 1996–1999 között Schumacher csapattársaként versenyzett a Ferrari csapatnál. Irvine szerint a Ferrari csapatban nincs meg a tudáscsere, amit a brit csapatoknál tapasztalnak. A Ferrari egy saját szigetet alkot Olaszországban, ami fontos hatással van a munkájukra. Hamilton és Leclerc mindkét esetben csodálatosan teljesített, de Verstappen mindig szörnyeteg köröket fut, ami hihetetlen. A Ferrari két nagyon jó versenyzőjének jelenlétében nehéz megállapítani, hogy ki a vezér. Irvine nem hiszi, hogy bármelyikük érdemelné a kettes vagy első helyet. A csapat egymástól veszi el a pontokat, miközben nem lehet beáldozni egyik pilótájának szezonját. Irvine emlékezett arra, hogy 1999-ben Schumacher megsérült, és ő mögötte maradt, ami elhagyta a bajnoki címét. A sebességkülönbség Schumin és ő között akkor nagyobb volt, mint most Hamilton és Leclerc között.",
-      "older": true
-    },
-    {
-      "url": "https://index.hu/kulfold/2026/12/21/jens-frederik-nielsen-gronland-egyesult-allamok-elfogas-mute-egede/",
-      "title": "A kétségbeesés lett úrrá a grönlandi kormányon, a miniszterelnök azt hitte, elfogják az amerikaiak",
-      "published": "2026-12-21T21:24:00+01:00",
+      "url": "https://index.hu/gazdasag/2026/12/22/suranyi-gyorgy-makrogazdasag-magyar-peter-orban-viktor-kormany-novekedes-gdp-inflacio-kormanyvaltas/",
+      "title": "Surányi György: Magyar Péter hiába mondja, hogy nincs megszorítás, van, és helyesen",
+      "published": "2026-12-22T08:00:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "A grönlandi kormányban a kétségbeesés lett a legfontosabb érzés. A miniszterelnök azt hitte, hogy az amerikaiak elfogják őt is. A kormányzat szintén morbid beszélgetéseket élt át a tisztviselők között. A külügyminiszter nem aludt, mert a helyzettől folyamatosan fél. A kormányzat vészforgatókönyveket készített a lehetséges drasztikus lépések esetében. Az Egyesült Államok törekvését arra, hogy Grönland amerikai területté váljon, Dánia és Grönland is megerősítette. Az egyezmény lehetővé teszi az amerikai katonai jelenlét bővítését a szigeten.",
+      "summary": "A magyar gazdaságnak szüksége van még nagyobb költségvetési kiigazításra. A monetáris politika az elmúlt negyedszázadban több kárt okozott, mint hasznot hozott. A forint túlzott erősödése és a jegybank szigorú kamatpolitikája veszélyezti a növekedést. A rezsicsökkentés és a nyugdíjkiegészítések rendszere átalakítaná, valamint két magasabb szja-kulcsot vezetnének be. Az Orbán-rendszer egyik legnehezebben orvosolható öröksége az állami gondoskodásról való függőség. A kormányváltás jó érzéssel történt, mivel a társadalom változásai jelentőséggel bírtak.",
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/21/orszaggyules-parlament-kormany-magyar-peter-tisza-part-fidesz-kdnp-mi-hazank-mozgalom/",
-      "title": "„Egy hölgy ruházatán gúnyolódott” – Dúró Dóra ruhája miatt csapott össze Toroczkai László és Magyar Péter",
-      "published": "2026-12-21T16:25:21+01:00",
+      "url": "https://index.hu/belfold/2026/12/22/magyarorszag-orszagos-nepegyeszsegugyi-intezet-covid-19-influenza-jarvany-figyelmeztetes/",
+      "title": "Rohamosan terjed a Covid és az influenza Magyarországon, figyelmeztetést küldött az ONI",
+      "published": "2026-12-22T10:19:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "A nemzetiségi szószóló szerint a nemzetiségi támogatások 2027-es költségvetésében nem csökkennek. A nemzetiségek évszázadokon keresztül saját hazájuknak tekintették Magyarországot. A miniszterelnök hangsúlyozta, hogy a nemzetiségek jelen vannak a gazdaság, kultúra és sportéletben. A szociális miniszter elárulta, hogy a civil szervezetek 2027-ben nagyobb teret kapnak az Országos Fogyatékosságügyi Tanácsban. A Fidesz képviselője állította, hogy az építőiparban 40 százalékkal csökkent az új szerződések száma, és a következő munkahelyek veszélybe kerülhetnek. A miniszterelnök a foglalkoztatási ráta javulását említette, de Magyar Péter azt állította, hogy a kormány hazugságokat mond, és a kritikákat nem érti.",
+      "summary": "Magyarországon rohamosan terjed a Covid-19 és az influenza. A légúti figyelőszolgálat 50. héten 273 ezer beteg jelentkezett akut légúti fertőzés tüneteivel. A kórházakban 253 beteget vettek fel súlyos fertőzés miatt. A légúti minták 23,9 százalékában a SARS-CoV-2, 16,9 százalékában az influenzavírus volt észrevehető. A vírusok járványos terjedését a kórházak és szociális intézményekben is figyelik. Az ONI figyelmeztet, hogy az oltás csökkenti a súlyos megbetegedés kockázatát.",
       "older": false
     },
     {
-      "url": "https://index.hu/fomo/2026/12/21/nostradamus-joslat-2027-kibertamadas-energiahalozat/",
-      "title": "Sosem látott káoszt jósol 2027-re az élő Nostradamus",
-      "published": "2026-12-21T19:54:00+01:00",
+      "url": "https://index.hu/kultur/2026/12/22/okovacs-szilveszter-premium-fozo-virag-operahaz/",
+      "title": "NSZO: 43 millió forint célprémiumot kapott Ókovács Szilveszter és helyettese, a volt főigazgató reagált az Indexnek",
+      "published": "2026-12-22T11:36:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "A brazil jós Athos Salomé szerint 2027-ben a kibertámadások egyre nagyobb kockázatot jelentenek a globális rendszerek számára. Ezek a támadások a mesterséges intelligencia fejlődésével egyre hatékonyabbá válnak. A jós szerint a hackerek az energiaellátás irányító rendszereit is célozhatják meg. Ez vezethet olyan áramszünetekhez, amelyek 48-72 órán át is tarthatnak. Az áramkimaradás megbánhatja a kórházakat, a közlekedést, a távközlést és a pénzügyi intézményeket is. A jós szerint ezek az események egy egymást követő események láncolata alapján vezethetnek globális következményekhez.",
+      "summary": "Ókovács Szilveszter és helyettese összesen 43 millió forintot kapott célprémiumként. A kifizetések a főzeneigazgatói feladatok és közösségi médiás tevékenység ellátásához kapcsolódtak. 2023–2026 között összesen 55,05 millió forintot fizettek ki az intézmény, amelyet az érintett vezetők között osztottak szét. A célprémiumok alapján az érintettek havi bruttó bére 500 ezer forintból 690 ezer forintig nőtt. Ókovács szerint minden kifizetés konkrét munkavégzéshez kapcsolódott, nem jutalmazás. A dokumentumok szerint az intézmény nem állítja elő olyan jogdíjas döntést, amely igazolná a célprémiumok fenntartójának jóváhagyását.",
       "older": false
     },
     {
-      "url": "https://index.hu/kulfold/2026/12/21/iran-egyesult-allamok-gazdasag/",
-      "title": "Trump olyan fegyvert vetett be Irán ellen, amely most kezdi éreztetni pusztító hatását",
-      "published": "2026-12-21T11:21:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/22/nesterseges-intelligencia-karacsony-ajandek-termekfelelosseg-karokozas/",
+      "title": "Rábízná a karácsonyi vásárlást az AI-ra? Mutatjuk, ki felel, ha az asszisztens hibázik",
+      "published": "2026-12-22T11:23:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Trump olyan fegyvert indított Irán ellen, amelynek hatása most észrevehetővé vált. Az iráni elnök egyetlen asztali lámpa fényénél dolgozott, amit a teheráni televízió mutatott be. A pénzügyminiszter kommentált, hogy az iráni vezetés szándéka energiatakarékosságra ösztönözni a népet. Az irániak az energiahiány miatt iskolákban és otthonokban sötétségbe borulnak. Az iráni kormány december 22-én újra bevezeti az országos leállást, mivel a földgázhiány napi 130 millió köbmétert ér el. Irán a márciusi légicsapások után több mint 100 millió köbméter gázfeldolgozó kapacitást visszanyerte, de az áramtermelés 80 százaléka földgáztüzelésű erőművekkel működik.",
+      "summary": "Az AI-asszisztens egyes esetekben hibákat okozhat, például várólistákat törölhet vagy rendeléseket hibásan kezeli. A rendszer nem jogalany, így a felhasználó is felelhet a károkért, ha az elvárható óvintézkedéseket elhagyta. A kár az AI hibájából nem következhet ki, ha a döntés az elvárható szabályozás vagy a felhasználó jogosultságai ellenére történik. Az AI-rendszer terméknek minősül, és a gyártója felelhet a hibás működésért, ha a biztonság elvárható szintjét nem biztosítja. A károk megelőzésére javasolt pénzügyi korlátok, emberi jóváhagyás, jogosultságok elkülönítése, visszakövethetőség és biztonsági mentések bevezetése. A felelősség megállapítása nehézséget okoz, ha több szolgáltató AI-rendszere közösen működik, és a döntések a kereskedők érdekei mellett történnek.",
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/21/korhaz-felso-leguti-megbetegedesek-influenza-covid-kotelezo-maszkviseles/",
-      "title": "Három vírus is gyorsan terjed, több kórházban újra kötelező a maszkviselés",
-      "published": "2026-12-21T20:22:00+01:00",
+      "url": "https://index.hu/kultur/degusztator/2026/12/22/eszkimo-sutemeny-recept-dio-karacsony-unnep-keszulodes/",
+      "title": "Ezt a süteményt kapkodják el először az ünnepi asztalról, még a bejglit is letaszítja a trónról",
+      "published": "2026-12-22T06:16:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Három vírus – az influenza, a koronavírus és az RSV – gyorsan terjed. Több mint 270 ezer ember jelentkezett háziorvosi rendelőben akut légúti panaszokkal. Nemcsak az influenzával, hanem az RSV vírussal is számítanak a fertőzések. A megbetegedések száma az ünnepeket követően tovább növekedhet. Több kórházban, köztük Pécsen, Kecskeméten és Egerben, újra kötelező a maszkviselés. A gyógyszertárak nem tudnak azonnal kiszolgálni a maszk- és tesztelési kéréseket, mivel korábban alacsony volt a kereslet. A tisztifőorvos ajánlja a maszkviselést a munkahelyeken, iskolákban, bevásárlásnál és a közlekedésben is.",
+      "summary": "Az eszkimó sütemény egy mutatós, édes és savanykás étele, amely jól illeszkedik az ünnepi asztalra. A recept alapanyagai szinte minden házi kamrában elérhetők, így könnyen elkészíthetők. A tészta elkészítéséhez szükséges tojás, cukor, dió, liszt és víz, a krémhez pedig tej, liszt, vaj és porcukor. A sütemény elkészítéséhez szükséges egy 25x30 centiméteres tepsire, ahol 20–24 szelet készíthető. A kész süteményt legalább négy órára hűtőben kell pihenni, hogy megdermedjen, és csak akkor szeleteljük, amikor már teljesen hűvös. Az eszkimó nem hivalkodó, de az elsők között fogy el a tálcáról, és az ünnepi asztalra tett eszkimó biztosan sikerrel jár.",
       "older": false
     },
     {
-      "url": "https://telex.hu/eszkombajn/2026/12/22/renszarvas-kor-ragadozo-orveny-vedelem",
-      "title": "Akár több ezer rénszarvas is összefog, ha ragadozót látnak, és van egy bizarr trükkjük a túlélésre",
-      "published": "2026-12-22T05:02:12+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Rénszarvasok, amikor veszélyt érzének, nem szétszélednek, hanem szorosan egymás mellett körbe-körbe futnak. Ez a viselkedés, amit rénszarvasciklonnak neveznek, több ezer állat is részt vehet benne. A mozgás azért hatékony, mert a ragadozóknak nehéz kiszemelni egyetlen állatot a tömegből. A csorda nincs vezetője, de szervezetten mozog, a nagyobb állatok a külső, a sérültek pedig közepén helyezkednek el. A mozgás iránya általában óramutató járásával ellentétes, ami lehet egy viselkedési lateralizációval magyarázható. A csoport egyre jobban igazodik a körülöttük futó állatok sebességéhez és irányához, és így alakul ki egy szabályosan forgó alakzat.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/gazdasag/2026/12/22/zsiday-viktor-2026-evertekelo-gazdasag",
-      "title": "Zsiday Viktor szerint a populizmusnak hosszú árnyéka van, ezért is nehéz kivezetni a rezsicsökkentést",
-      "published": "2026-12-22T04:50:04+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "A populizmus hosszú árnyékát a közgazdász szerint a rezsicsökkentés meglépésének nehézségében tükrözi. A kormány költségvetése a nemzetközi pénzpiacokat meggyőzte, és realisztikusnak tűnik a 2030-as évek eleji eurózónás csatlakozásához. Az energiaárak emelkedése a rezsicsökkentési intézkedés költségeit növelte, és az élelmiszerek árát is növelte. A közgazdász szerint a költségvetésben lévő tartalék fontos, mert ha nincs, akkor 2027-28-ban költségcsökkentő intézkedést kell megtervezni. A rezsicsökkentés helyett a nagyon rászoruló családoknak céltámogatást javasol, mert a lakosság többsége hosszú távon rosszabb helyzetbe kerülne. A kormány az első hónapjában megteremtette a versenykörnyezetet, amely lehetővé teszi a befektetők bejöveteleit.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/g7/adat/2026/12/22/ovoda-bolcsode-unios-tamogatas-bovites-fejlesztes",
-      "title": "Térképre vittük a bölcsődei fejlesztések nyerteseit és veszteseit",
-      "published": "2026-12-22T04:50:04+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "A bölcsődei fejlesztések fő célja az új férőhelyek létrehozása volt. A bölcsődei férőhelyek száma 2017 és 2025 között 62 százalékkal nőtt. Az óvodai fejlesztések leginkább a meglévő intézmények felújítására és korszerűsítésére irányultak. A támogatások területi eloszlása követette a három-öt éves gyerekek létszámát. A férőhelyekkel legkevesebb ellátott településeken kevesebb óvodai támogatás érhető el. A bölcsődék bővítése a munkaerőpiaci feszültségek kezelésére is szolgált. Az óvodák kapacitásai gyakran nem használhatók ki, mivel a gyermeklétszám csökken.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/techtud/2026/12/21/openai-chatgpt-astra-mesterseges-intelligencia-pin-kodok-szajrol-olvasas-keziras-iratmegsemmisito",
-      "title": "PIN-kódokat tör fel, ledarált dokumentumokat rak össze és szájról is tud olvasni az új ChatGPT-modell",
-      "published": "2026-12-21T22:26:42+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Az új ChatGPT-modell, az Astra (GPT-6.3), képes szájról olvasni és PIN-kódokat kitalálni az ujjmozgás alapján. A modell iratmegsemmisítőkben ledarált dokumentumokat is összerakhat. A tesztelők szerint azonban nem teljesíti teljesen a várt hatékonyságot az ilyen feladatokban. A modell az elődjéhez képest jobban kommunikál, és képes a hang és a mozgás közötti összefüggéseket érzékelni. A magyar nyelvű felhasználásnál a modell gyakran elhasalt, és a szövegértés pontossága alacsony. A modell különféle feladatokban különböző eredményeket ad, attól függően, hogy milyen beállításokkal használják.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/belfold/2026/12/21/szabo-andrea-elemzes-2026-evertekelo",
-      "title": "Szabó Andrea szerint abnormális állapot, hogy a Tiszának 70 százalékos a támogatottsága",
-      "published": "2026-12-21T20:18:16+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "A Tisza Párt támogatottsága 70 százalék, ami abnormális állapot, mert szembesül a választói támogatottság hagyományos ciklusával. A támogatottság nem csökken a választás után, hanem újra növekszik, ami szokatlan mértékű változás. A Fidesz kampányának eredménye kevés volt, mert az intézkedések erkölcsileg megbukottak és hatástalanok voltak. A Tisza Párt támogatottsága minden korosztályban magasabb, mint a Fideszének, és már néppárti támogatottságról lehet beszélni. A társadalom gyorsan reagál a politikai cselekvésekre, és a támogatottság emelkedése akkor is jelent, ha bűnügyi esetek vagy költségvetési döntések történnek. A magyar társadalom 2024 után kezdte el az őrkutya funkciót betölteni, és az attitűdje jelentősen megváltozott, pesszimizmus-optimizmus skálán a világátlag fölött van.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/pcw/hackerek-azt-mondjak-hogy-feltortek-az-amazont-de-a-ceg-szerint-nem-tortent-semmi-baj-392200.html",
-      "title": "Hackerek azt mondják, hogy feltörték az Amazont, de a cég szerint nem történt semmi baj",
-      "published": "2026-12-21T21:44:55+01:00",
+      "url": "https://www.gsplus.hu/pcw/valami-miatt-a-google-kiszedi-az-sms-funkciok-egy-reszet-az-uzenetekbol-392278.html",
+      "title": "Valami miatt a Google kiszed egy SMS-funkciót az Üzenetekből",
+      "published": "2026-12-22T11:39:15+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A n0n nevű csoport azt állítja, hogy több mint 102 millió adatrekord van az Amazon rendszerében. A csoport a darknetes oldalán közzétevett listákat mutat be, amelyek 2021-es jelöléssel szerepelnek. A listán 96 millió vásárlási és streaming adat, 868 ezer piactéri eladó és több mint 5,2 millió Amazon Music bejegyzés szerepel. A csoport nem mutatott be mintát, és nem magyarázta el, hogy milyen adatokat tartalmaznak. A számok nem jelentenek érintett ügyfeleket, és az sem bizonyított, hogy személyes adatokat tartalmaznak. A dátumok 2019 és 2022 közöttiak, és nem bizonyítják a betörés történelmét. A csoport visszaszámlálóval fenyegeti a közzétételig, de ez nem bizonyítja a valóságot. A jelenlegi ügy nem kapcsolódik az előző, nyitott adatbázisú esethez. A PCW tanácsa szerint az üzenetben szereplő linkre való belépés nem ajánlott.",
+      "summary": "A Google Üzenetekben egy beállítás eltűnik, amivel egy beszélgetésben kizárólag SMS vagy MMS küldés lehet. Ez a funkció korábban előnyben volt, még akkor is, ha az RCS elérhető volt. A Google nem közölte, hogy pontosan mikor és miért történik meg a változás. A változás sok felhasználónak kellemetlen, mert az RCS-üzenetek néhány esetben nem érkeznek meg. Az SMS és az MMS nem szűnik meg, de az így küldött üzenetek nem rendelkeznek végpontok közötti titkosítással. A sikertelenül kézbesített üzenetek újraküldése kézzel is lehetséges.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/legio-a-nevem-mert-sokan-vagyunk-megerkezett-az-uj-ordoguzofilm-nagy-elozetese-hogy-ma-este-se-aludjunk-mar-392273.html",
-      "title": "Légió a nevem, mert sokan vagyunk: Megérkezett az új Ördögűző-film nagy előzetese, hogy ma este se aludjunk már",
-      "published": "2026-12-21T20:20:24+01:00",
+      "url": "https://www.gsplus.hu/masvilag/elhunyt-richard-portnow-a-maffiozok-szinesze-392284.html",
+      "title": "Elhunyt Richard Portnow, a Maffiózók színésze",
+      "published": "2026-12-22T10:40:31+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Márciusban bemutatkozik az új Ördögűző-film a mozikban. A film előző verziójának emlékét valószínűleg feledteti. A producer és a Universal súlyos pénzügyi költséget fizetett a film jogaiért. Mike Flanagan, a modern horror egyik legnagyobb mestere, nyúlt a témához. A főhős egy Scarlett Johansson által játszott nyomozónő, aki 13 éve elkapott egy sorozatgyilkost. Most újabb gyilkosságok történnek, és a helyszínen az ő nevét vérrel írják fel. A hősnő újra elővinnie a régi ügyet, és egy olyan összefüggést talál, amely az elmúlt évtizedek számos hírhedt sorozatgyilkosát összeköti. A témában a légió a nevük, és sokan vannak. A film nagy előzetese pedzegeti a sztorit, de erős atmoszférával és parafaktorral rendelkezik. A filmhez egy új, oldschool plakát is készült.",
+      "summary": "79 éves Richard Portnow elhunyt Los Angelesben december 20-án. A halálhírét elsőként a TMZ hírportál közölte. A család közleményében megemlítették a veszteséget, de a halál hivatalos okát nem közölték. Portnow saját kezével végezte meg az élet végét nyugat-hollywoodi otthonában. A színész több mint öt évtizedes színészi pályafutásának részleteit a Maffiózók sorozatban is mutatja be. A szerepét Harold „Mel” Melvoin ügyvédként a sorozatban több mint száz televíziós produkcióban is szerepelt.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/steam-awards-2026-dijatado-szavazas-392263.html",
-      "title": "Itt nem nyerhet a GTA 6 - megjött a Steam Awards 2026 döntőseinek listája",
-      "published": "2026-12-21T19:55:01+01:00",
+      "url": "https://www.gsplus.hu/gs/a-the-witcher-4-tovabbra-is-a-tokeletes-mellekkuldetesekrol-szol-majd-az-is-szamithat-hogyan-ertelmezzuk-a-nyomokat-392255.html",
+      "title": "A The Witcher 4 is a tökéletes mellékküldetésekről szól majd, és bőven lesz detektívmeló is",
+      "published": "2026-12-22T10:11:15+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A Steam Awards 2026 első körében meghatározta a döntőszakaszban szereplő játékokat. A dicsőségtábla díját a Witcher 3, Baldur's Gate 3, Red Dead Redemption 2 és más játékok osztják. Az év játéka díját Forza Horizon 6, Crimson Desert és más fejlesztések kapják. A VR kategóriában Hot Dogs és Into the Radius 2 jelöltek. A szeretettel készült díj a Dota 2, Project Zomboid és más játékok között kerül kijelölésre. A legjobb hordozható játék kategóriában Valheim és Palworld szerepel. A díjat a legjobb hordozható játékok között a szavazatok alapján határozzák meg.",
+      "summary": "A The Witcher 4-ben a mellékküldetések továbbra is fontosak lesznek. A CD Projekt RED a nyomozásokat újrafejleszti, és a kimenetel is függ a játékos következtetéseitől. Philipp Weber szerint a nyomok alapján történő értelmezés befolyásolja a küldetés végét. A mellékküldetések szabadabban lehetnek, mert a főcselekmény kötöttsége nélkül bármilyen témát is el tudnak mesélni. A vaják világában a szörnyekről való kutatás is része lesz a játéknak. A játékosnak aktívan kell értelmeznie a megtalált bizonyítékokat, nem csak megjelölt nyomokra kellene rákattintania.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/masvilag/titkos-haboru-magyarazo-a-2015os-kepregenyben-doctor-doom-uj-vilagot-epitett-a-marvel-romjaibol-392235.html",
+      "title": "TITKOS HÁBORÚ MAGYARÁZÓ: A képregény, amiben Doctor Doom új világot épített a Marvel romjaiból",
+      "published": "2026-12-21T20:57:41+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Két univerzum, a 616-os és az Ultimate, közeledik egymáshoz, és az ütközés hatására mindkettő pusztul. A Fantasztikus Négyes vezetője, Reed Richards, épít egy mentőbárkát, hogy valaki életben maradhasson a pusztulás után. A bárkán azonban csak egy maroknyi ember jut helyet, és a családok közül sokan választanak a menekülés helyett. A bárkán az utazók között szerepelnek Peter Parker, Jane Foster és a Fekete Párduc, aki a mentést vezeti. A bárka kibontakozik, és a leszakadt részben Sue Storm és két gyerek, Franklin és Valeria, az utolsó pillanatban veszítik életüket. A csatavilág, Battleworld, egy korábbi térfúzióból maradt meg, ahol különböző univerzumok lakóinak részei élnek együtt. A bolygón Doom felesége, aki egy másik világban él, és ahol a családja életét megmentette.",
       "older": false
     },
     {
@@ -213,14 +169,80 @@
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/itt-is-az-epic-games-store-mai-ingyenes-ajandeka-egy-napotok-van-begyujteni-azt-392266.html",
-      "title": "Itt is az Epic Games Store mai ingyenes ajándéka, egy napotok van begyűjteni azt",
-      "published": "2026-12-21T17:00:00+01:00",
+      "url": "https://vox.hu/megyeri-balazs-zendaya-osszekevert-jason-momoaval/",
+      "title": "Megyeri Balázs: Zendaya összekevert Jason Momoával - VOX.hu",
+      "published": "2026-12-21T12:17:11+01:00",
       "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Az Epic Games Store minden nap ingyenes játékot kínál a felhasználóknak. A december 21-inek meglepetése az Epic Games Store által elárulta, hogy a Graveyard Keeper helyett a Demonic Mahjong játék kerül bevezetésre. A Demonic Mahjong egy olyan játék, amely a mahjong szabályait és a roguelike mechanikákat egyesíti. A játék célja, hogy a játékosok szellemtársakat és ereklyéket gyűjtsenek, majd ezekkel pontszámokat érjenek el, és legyőzzék az alvilág főellenfeleit. A játékban száz gyűjthető szövetséges és száz ereklye áll rendelkezésre. A játék menete minden alkalommal eltér, mivel a véletlenszerű események befolyásolják a játékot. A játék grafikája az anime rajzfilmek világát idézi. A Steamen több mint 4000 felhasználó értékelte a játékot pozitívan. A Demonic Mahjong december 22-én 17:00-ig ingyenesen érhető el az Epic Games Store-on.",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Megyeri Balázs a Dűne harmadik részében újra felvett a Jason Momoával kapcsolatos sztorit. Momoa dublőre exkluzív történeteket mesélt a forgatásról és a színészek viselkedéséről. A Dűne 2021-es első részében Balázs volt Jason Momoa dublőre, és ezt a szerepet nagy élménynek számítja. A harmadik részben Duncan Idaho visszatér a halálból, de nem úgy, mint ahogyan sokan várják. Balázs szerint a film vizuális hangulata sokkal sötétebb és izgalmasabb, mint az előzőeknél. A forgatás során többször összecsapott Timothée Chalamet által játszott Paul Atreidesszel, vagy a dublőrével, és több látványos harci jelenet is van a két szereplő között.",
+      "older": false
+    },
+    {
+      "url": "https://vox.hu/kritikak/harom-nap-szeptemberben/",
+      "title": "Három nap szeptemberben - Egysnittes esküvő - VOX.hu",
+      "published": "2026-12-20T17:30:00+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Három nap szeptemberben egy 2003-as chilei filmről szól, amely egy díszes vidéki esküvőre berongyol egy vőlegény szeretője. A film egyetlen, vágás nélküli beállításban mutatja be az eseményeket és következményeit. A 2026-ban már sokszor elsütött poénnak számít, de a film hatását a három nap szeptemberben kisebb, mint amennyit nyer. A film ritmusa döcög, és sok szereplőnek alig látható az arcán. A menyasszony útjának éjszakai vándorlása szintén változatos, de mindig egy pár száz méter sugarú körben történik. A színészek kiválók, a hangvétel és a humor szimpatikus, de nincs egyetlen emlékezetes pillanat. A nyitó és záró jelenetek nem szükségesek, mivel a 75 perces játékidő határt jelenti.",
+      "older": true
+    },
+    {
+      "url": "https://vox.hu/varga-gabor-onzo-erdekekbol-is-pedro-pascalnak-drukkolok/",
+      "title": "Varga Gábor: Önző érdekekből is Pedro Pascalnak drukkolok - VOX.hu",
+      "published": "2026-12-20T10:17:04+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Varga Gábor Pedro Pascalnak szinkronizálta a hangját az MCU-ban. Az alkotásokban szinte semmit nem látott, mivel titoktartási szerződést kötöttek. Önző érdekekből is drukkol a színésznek, hogy több mozit és sorozatot csináljon. A színészt nem minden esetben választják magyar hangjával. A Bosszúállók – Doctor Doom ébredése már a mozikban érhető el. A Kétesélyes szerelem és a Mandalóri film is szerepet játszik a szinkronizálásban. Gábor nem tud válaszolni arra, hogy melyik produkció a legközelebb áll hozzá.",
+      "older": true
+    },
+    {
+      "url": "https://vox.hu/zambori-soma-civilben-en-is-kapitany-vagyok/",
+      "title": "Zámbori Soma: Civilben én is kapitány vagyok! - VOX.hu",
+      "published": "2026-12-19T08:54:59+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Zámbori Soma huszonöt éve hajóskapitány. A tengeren érezhető természet számára fontosabb, mint a világ más része. A hajózás segít lecsendesíteni, és az isteni kreativitást és humorérzéket a vizekben látja. A civil életben is kapitányként érzi magát, amit Amerika Kapitány szinkronjával is tükrözi. Chris Evans felhajtásának nagyságát nem bírja elviselni. Nem szereti a tömeges helyeket, de a Bosszúállók filmjét szereti, mivel a gyerekei is ott vannak. A filmrőtől függetlenül nem beszélt a cselekményekről, mivel aláírt titoktartási szerződést. A színészi életben inkább az elvonulás és a csend fontos szára.",
+      "older": true
+    },
+    {
+      "url": "https://vox.hu/mikecz-estilla-nem-kell-felni-a-sotetsegtol/",
+      "title": "Mikecz Estilla: Nem kell félni a sötétségtől - VOX.hu",
+      "published": "2026-12-18T10:15:56+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Mikecz Estilla szinkronizálta Florence Pugh színésznő által alakított Irulan hercegnő szerepét a Dűne harmadik részében. A szinkronálás során nem csak a hangját, hanem a tartását is meghatározta, és előre megtervezte a ruhát, amit felvett. Estilla hangsúlyozza, hogy a munka nagyon megtiszteltető, mivel az első alkalom, amikor meghallotta Bozai Józsit, felugrott a székből. A színésznő szerint a filmben nem szerepel olyan szerethető figura, hanem inkább sorsok, amelyek a személyek életét megváltoztatják. A világ működésének megértésével nő a szabad akarat, de ez egy „üvegbúra” alakul, amelyben a világ előre eldöntött. Estilla szerint a sötétséget nem kell félni, hanem integrálni, és a saját belső értékeket kell használni a boldogság eléréséhez.",
+      "older": true
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/touchdown-15-a-chiefs-is-keves-a-super-bowlhoz/",
+      "title": "Touchdown #15 – A Chiefs is kevés a Super Bowlhoz – Fűzővel kifelé!",
+      "published": "2026-12-22T08:49:46+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A Chiefs nem jutnak a Super Bowlba, mert a támadósoruk gyengén működik. A védelem, bár jó, nem elegendő a Super Bowlhoz, mert a támadás alapján nem tudnak hatékonyan játszani. Mahomes személyes teljesítménye nem biztosítja a szükséges erőt, különösen fontos helyzetekben. A tackle-ök rosszak, ezek a játékosok nem tudnak megfelelően védni a passzjátékokat. A passzjáték korlátozott, mert az elkapók nem hatékonyak és a dropback-játékok gyorsan megtörténnek. A csapat a szezon kezdetétől 3-13 a mérlegük a pozitív mérlegű csapatok ellen, ami jelentős gyengeséget mutat. A csapat nem szerez pontot a negyedik negyedekben, és a vereségeikkel együtt 48 pontot értek el, ami a játékukat erősen csökkenti.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/a-patriots-megviccelte-a-chiefst/",
+      "title": "A Patriots megviccelte a Chiefst! – Fűzővel kifelé!",
+      "published": "2026-12-22T06:52:55+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A Patriots az utolsó pillanatban legyőzte a Chiefs-t, amikor Eli Raridon egy touchdownot szerzett. A mérkőzés elején a Patriots hatékonyan kezdett, és az első félpályán két mezőnygólt is elértek. A Chiefs azonban végigmaradt a pályán, és Kenneth Walker két hatpontos átmenetet is elértek. A félidő végén a Patriots bírói ítéletekkel nem voltak elégedettek, mivel egy szigorúan megítélt turnover és egy pass interference miatt vesztették a célterületet. A második félpályán a Chiefs két sackot hozott, amelyekkel két mezőnygólt is elértek, és a játék végére közelítették a végjátékot. A Patriots az utolsó negyedben egy sikeres passzal, amit Tommy DeVito osztott ki Hunter Henrynek, nyertek, és 23-20-re zárták a mérkőzést. A Patriots játékosai több yardot és jobb sikerességi rátát értek el, és a védelem is hatékonyan tartotta a Chiefs-t.",
       "older": false
     },
     {
@@ -235,36 +257,25 @@
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/mar-60-iranyito-kezdett-iden-az-nfl-ben/",
-      "title": "Már 60 irányító kezdett idén az NFL-ben – Fűzővel kifelé!",
-      "published": "2026-12-21T09:24:28+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/igy-nez-ki-a-harc-a-rajatszasert-3-korrel-a-vege-elott/",
+      "title": "Így néz ki a harc a rájátszásért 3 körrel a vége előtt – Fűzővel kifelé!",
+      "published": "2026-12-22T10:24:03+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Az NFL 2026-os alapszakaszán 60 különböző kezdő irányító játszott már pályán. Ez az érték a 2007-es idényt meghaladja. A játékossztrájkokkal érintett szezonokat kivéve, az 1978-ban bevezetett 16 mérkőzéses alapszakasz óta nem történt ilyen eset. A 32 csapattól 12 azonos kezdő irányítóval játszott minden mérkőzésén. A listában szereplő csapatok: New York Jets, Tennessee Titans, Carolina Panthers, Denver Broncos, Cincinnati Bengals, Dallas Cowboys, Detroit Lions, Green Bay Packers, Houston Texans, Los Angeles Rams, Buffalo Bills, Kansas City Chiefs. A 60-es szám tovább nőhet a szezon hátralévő részében. Az NFL akár új rekordot is felállíthat.",
+      "summary": "A playoff mezőnye 3 körrel a vége előtt így néz ki: az AFC-ban a Bills és a Jaguars bebiztosították a csoportgyőzelmét. A Broncos és a Bills lemeccseli találkozóban az első kiemelést döntik el. A Brownsnak 44% esélye van az utolsó wild card helyre, a Patriotsnak és a Steelersnek pedig 80%. Az NFC-ban a 49ers és a Panthers is bebiztosították a csoportgyő- zelmét. A Commanders már csak matematikai eséllyel bír a playoffra. Az NFC North csapatai következő hetekben egymás ellen döntik el a sorrendjét. A Seahawks a Rams ellenében is megteszi a wild cardért a két meccs megfelezésével, a Packers esélye ekkor 22%.",
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/a-jaguars-az-evezredben-eloszor-jutott-be-ketszer-egymas-utan-a-rajatszasba/",
-      "title": "A Jaguars az évezredben először jutott be kétszer egymás után a rájátszásba – Fűzővel kifelé!",
-      "published": "2026-12-21T09:13:56+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/igy-nez-ki-a-draftsorrend-3-korrel-a-vege-elott/",
+      "title": "Így néz ki a draftsorrend 3 körrel a vége előtt – Fűzővel kifelé!",
+      "published": "2026-12-22T10:13:20+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "A Jacksonville Jaguars egymás után két szezonban megnyerte az AFC South csoportját. Ez az első eset, amikor a csapat az 1998–1999-es idény óta egymást követően jutott be a rájátszásba. A csoportelsőséget Houston Texans elleni 16–10-es győzelmével biztosították. A csapat ezzel hatodik divíziógyőzelme lett az AFC South-ban, és a harmadik alkalommal végzett az élen. A rájátszásrészvétel már matematikailag garantált volt a győzelmek után. A csapat tavaly is megnyerte a csoportot, az alapszakasz utolsó fordulójában biztosítva a részvételt. A Jaguars ezzel az első alkalommal jutott be a playoffba két éven át, az elmúlt évtizedekben pedig egyáltalán nem volt képes tartósan a liga élmezőnyében maradni. A 2022-es csoportgyőzelmének nem jelentett új korszakot, most viszont Liam Coen vezetésével valóan egy új, sikeres érába léptek be. A Jaguars ezzel maga mögött hagyta a Brownst és a Commanderst, akiket eddig nem sikerült két éven át egymás után playoffba jutni.",
-      "older": false
-    },
-    {
-      "url": "https://fuzovelkifele.com/2026/12/a-serulesektol-sujtott-bears-visszaigazolja-c-j-gardner-johnsont/",
-      "title": "A sérülésektől sújtott Bears visszaigazolja C.J. Gardner-Johnsont – Fűzővel kifelé!",
-      "published": "2026-12-21T08:59:04+01:00",
-      "datePrecision": "time",
-      "publisher": "Fűzővel kifelé!",
-      "publisherHome": "https://fuzovelkifele.com/",
-      "source": "fk",
-      "summary": "A Chicago Bears secondaryjében sérüléshullám érte az elmúlt napokban. Több védő is kihagyta a játékot, többnyire különböző izom- és csontsérülések miatt. Cam Lewis, Clark Phillips III, Kyler Gordon és Dillon Thieneman is sérültek, közülük kettő agyrázkódást, egy lábujjsérülést kapott. A csapatnak újra kell szüksége van olyan veteránvédőre, aki a rájátszásban is képes lenne. C.J. Gardner-Johnson 2025-ben ismét a Bears csapatában volt, és tavaly 55 szerelést, három sacket és két interceptiont értek el. A védő most újra hívásra válaszol, és a Bears által kérhető szerepét ismét el fogja vállalni.",
+      "summary": "Miami Dolphins 1-13, 0.601 helyen maradnak az első helyen. A Tennessee Titans 3-11-es eredményével 3. helyre csúszott. A Colts helyén a Jets húz, a Cowboys helyén is a Jets húz. A Rams helyén a Browns húz, a Packers helyén a Cowboys húz. A Ravensnek a döntetlen hiánya miatt nem jött jól. A Jets győzelmével öt helyet esett hátra. A Dolphins és a Chargers között vasárnap zajlik a tank bowl. A Dolphins helyzete nem változott.",
       "older": false
     }
   ],
@@ -292,9 +303,9 @@
       "name": "Telex",
       "category": "Közélet",
       "home": "https://telex.hu/",
-      "count": 5,
-      "status": "ok",
-      "detail": ""
+      "count": 0,
+      "status": "error",
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "gsplus",
@@ -310,18 +321,18 @@
       "name": "VOX",
       "category": "Film és sorozat",
       "home": "https://vox.hu/",
-      "count": 0,
-      "status": "quiet",
-      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+      "count": 5,
+      "status": "ok",
+      "detail": ""
     },
     {
       "id": "fk",
       "name": "Fűzővel kifelé!",
       "category": "NFL",
       "home": "https://fuzovelkifele.com/",
-      "count": 4,
+      "count": 5,
       "status": "ok",
-      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+      "detail": ""
     }
   ]
 }
