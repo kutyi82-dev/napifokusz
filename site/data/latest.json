@@ -1,8 +1,30 @@
 {
-  "generatedAt": "2026-12-22T12:00:25+01:00",
+  "generatedAt": "2026-12-22T18:00:22+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
+    {
+      "url": "https://formula.hu/f1/2026/12/22/wolff-meg-nem-nevezne-generacios-tehetsegnek-antonellit",
+      "title": "Wolff még nem nevezné generációs tehetségnek Antonellit",
+      "published": "2026-12-22T13:51:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Toto Wolff nem nevezné Kimi Antonellit generációs tehetségnek. Ezért hosszabb időn át kell, hogy egy pilótának sikeres legyen. Antonelli idén legyőzte George Russell-t és vált világbajnokává. A Mercedes vezére azonban az átírt rekordok ellenére is óvatosan viszonyul az állításához. Wolff szerint egy egész generáción át nyert futamokat kell, hogy egy pilótát generációs tehetségként értékeljék. A hozzáállása alapján Wolff teljesen képesnek tartja Antonellit további sikerek elérésére. Keményen dolgozik és alázatos. Wolff nem hiszi, hogy elragadták volna a sikereket. A világbajnokká váltával nem fog elszállni. Remélhetőleg még több sikert ér el.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/22/olasz-sajto-megis-egyeztet-horner-es-a-ferrari",
+      "title": "Olasz sajtó: mégis egyeztet Horner és a Ferrari?",
+      "published": "2026-12-22T12:39:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Olasz sajtóhírek szerint Christian Horner és a Ferrari között felvehette a kapcsolatot. A Scuderia májusi héten elfogadta Frederic Vasseur csapatfőnök lemondását. Azóta több lehetőséget is jövett szóba az új csapatfőnök kiválasztására, köztük Antonello Coletta és Massimo Rivola. A Motorsport olasz kiadása szerint Coletta visszautasította a lehetőséget. Az Autoracer szerint Horner is képbe került a felek között. Tavaly nyáron a Red Bull küldte el Horner-t. Az F1-es visszatérése többé-kevésbé szóba került, különösen a Ferrarival. A szaklap szerint a csapatfőnöki hatáskörök és a szerződés időtartama is fontos témák lehetnek. A kapcsolatfelvétel konkrét vagy csak tapogatózó lehet, de Horner a Ferrari szempontjából politikai súllyal bírhat. Horner a Formula-1 történetének egyik legnagyobb vezetője, és ezen a területen a vörösök befolyása gyengült az utóbbi időben.",
+      "older": false
+    },
     {
       "url": "https://formula.hu/f1/2026/12/22/egy-szarnynyira-vagyok-a-gyozelemtol-hadjar",
       "title": "„Egy szárnynyira vagyok a győzelemtől” – Hadjar",
@@ -34,116 +56,94 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "Andy Cowell távozik az Aston Martinból, helyére David Rogers kerül a motorintegráció és motorteljesítmény felelőssége mellett. Cowell korábban a Mercedesnél szerepelt a turbókorszak első fázisában. Lawrence Strollék 2024-ben megszereztek őt, amelynek komoly igazolása volt. Cowell a vezérigazgató és rövid ideig csapatfőnök is volt. A távozása nem meglepő, mivel alig 12 hónappal a csatlakozása után áthelyezték a szerepköröket. Cowell december végén hagyja el az idei szezonban szenvedő istállót. David George a Honda és más gyártók mérnöki tapasztalataiból származik. George 2027 januárjától fogja elvégezni a motorintegrációért és motorteljesítményért felelős technikai igazgató szerepét. George közvetlenül Enrico Cardile-nak fog jelenteni, aki a Honda együttműködését és a hajtáslánc optimalizálását fogja vezetni. Az új vezetőségi átalakításokat néhány hete megelőzte egy másik csomag, amelyben Jonathan Wheatley csapatfőnöki kinevezését erősítették meg.",
-      "older": false
-    },
-    {
-      "url": "https://formula.hu/f1/2026/12/21/vigna-elmondta-miben-kell-fejlodnie-a-ferrarinak",
-      "title": "Vigna elmondta, miben kell fejlődnie a Ferrarinak",
-      "published": "2026-12-21T10:05:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "Benedetto Vigna a Ferrari vezérigazgatójaként fegyelmet, egységes csapatmunkát és magabiztos alázatot nevezett meg a csapat fejlődésének kulcsaiként. A vezérigazgató hangsúlyozta, hogy a versenyzők is részei a csapatnak, és a siker az emberek együttműködéséből származik. A csapatmunka fontosabb, mint az egyéni teljesítmények. A csapatmunka alapján értékelik az eredményeket, nem pedig egyéni teljesítmények alapján. A csapatmunka az alapja a sikernek, és ez a csapatmunka a legfontosabb tényező. Vigna hangsúlyozta, hogy a csapatmunka a siker feltétele.",
       "older": true
     },
     {
-      "url": "https://formula.hu/f1/2026/12/21/megnyitotta-f1-es-motorgyarat-a-cadillac",
-      "title": "Megnyitotta F1-es motorgyárát a Cadillac",
-      "published": "2026-12-21T07:39:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "General Motors megnyitotta az első amerikai F1-es motorközpontját a Defender Wayen. A központban kilenc fékpadi tesztcella és több komponensvizsgáló állomás működik. A létesítményben jelenleg több mint 325 szakember dolgozik, január elején tovább bővül a létszám. A központ munkáját egy meglévő létesítmény is támogatja, amely a 3D-nyomtatást és anyagtudományi kutatásokat szolgálja. A vezérigazgató szerint a központ nem csak egy gyár, hanem egy teljes képesség és csapat alapja. A Cadillac F1-es projekt 2030-ra változott az új V8-as éra kezdete után, és a jelenlegi szabályrendszerre már nem épít motort.",
-      "older": true
-    },
-    {
-      "url": "https://index.hu/gazdasag/2026/12/22/suranyi-gyorgy-makrogazdasag-magyar-peter-orban-viktor-kormany-novekedes-gdp-inflacio-kormanyvaltas/",
-      "title": "Surányi György: Magyar Péter hiába mondja, hogy nincs megszorítás, van, és helyesen",
-      "published": "2026-12-22T08:00:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/22/maganyos-ferfiak-karacsony-leder-laszlo-pszichologus/",
+      "title": "Négyszer annyi férfi lesz öngyilkos, mint nő – a morcos ember nem biztos, hogy a karácsonyt akarja elrontani",
+      "published": "2026-12-22T17:09:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "A magyar gazdaságnak szüksége van még nagyobb költségvetési kiigazításra. A monetáris politika az elmúlt negyedszázadban több kárt okozott, mint hasznot hozott. A forint túlzott erősödése és a jegybank szigorú kamatpolitikája veszélyezti a növekedést. A rezsicsökkentés és a nyugdíjkiegészítések rendszere átalakítaná, valamint két magasabb szja-kulcsot vezetnének be. Az Orbán-rendszer egyik legnehezebben orvosolható öröksége az állami gondoskodásról való függőség. A kormányváltás jó érzéssel történt, mivel a társadalom változásai jelentőséggel bírtak.",
+      "summary": "Négyszer annyi férfi öngyilkos lesz, mint nő, a nemzetközi adatok szerint. A férfiak depressziója gyakran kevésbé felismerhető, mivel a szakemberi viselkedésük inkább konfliktuskeresővé válik. A férfiak sokszor nem kérnek segítséget, mert a társadalmi elvárások szerint erősnek kell lenniük, és nem mutathatnak gyengeséget. A Superman-illúzió alapján a férfiak azt hiszik, hogy mindent el kell bírniuk, és nem engedhetik meg maguknak, hogy összeroppanjanak. A válás után a férfiak gyakran elveszítik a családi és mindennapi kapcsolatait, ami komoly lelki veszteséget okoz. A családokban a gyermekvállalás gyakran vezet erőteljes anyagi nyomásokhoz, amelyek hosszú távú kiszolgáltatást okoznak.",
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/22/magyarorszag-orszagos-nepegyeszsegugyi-intezet-covid-19-influenza-jarvany-figyelmeztetes/",
-      "title": "Rohamosan terjed a Covid és az influenza Magyarországon, figyelmeztetést küldött az ONI",
-      "published": "2026-12-22T10:19:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/22/hadhazy-akos-vitezy-david-vasutfejlesztes-meszaros-lorinc/",
+      "title": "„Sehol nem neveztem lódoktornak, kérem, ne hazudjon” – egymásnak esett Vitézy Dávid és Hadházy Ákos",
+      "published": "2026-12-22T12:07:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Magyarországon rohamosan terjed a Covid-19 és az influenza. A légúti figyelőszolgálat 50. héten 273 ezer beteg jelentkezett akut légúti fertőzés tüneteivel. A kórházakban 253 beteget vettek fel súlyos fertőzés miatt. A légúti minták 23,9 százalékában a SARS-CoV-2, 16,9 százalékában az influenzavírus volt észrevehető. A vírusok járványos terjedését a kórházak és szociális intézményekben is figyelik. Az ONI figyelmeztet, hogy az oltás csökkenti a súlyos megbetegedés kockázatát.",
+      "summary": "Vitézy Dávid a vasúti közbeszerzés körül felvetett kérdéseket válaszolta meg, és kifejezte, hogy sehol nem használta a „lódoktorozás” kifejezést. Hadházy Ákos a kormányváltás utáni közbeszerzési eljárást kritikai szempontból értelmezte, hangsúlyozva, hogy a pályázati feltételek korlátozták a versenyt. A kiírt követelmények szerint automatizált vasútépítő gépsorra volt szükség, amelyet Magyarországon csak két vállalat használ. A Mészáros Lőrinc vállalat kizárása a közbeszerzésből a Tisza-kormány szigorú eljárásának köszönhetően történt. Vitézy Dávid megjegyezte, hogy a pályázók bérelhetik a gépsort vagy alvállalkozók segítségével teljesíthetik a követelményt. Hadházy egy állítólagos megállapodást is említett, amely szerint a választások előtt a vállalatok megállapodtak a győztes kormányra vonatkozóan.",
       "older": false
     },
     {
-      "url": "https://index.hu/kultur/2026/12/22/okovacs-szilveszter-premium-fozo-virag-operahaz/",
-      "title": "NSZO: 43 millió forint célprémiumot kapott Ókovács Szilveszter és helyettese, a volt főigazgató reagált az Indexnek",
-      "published": "2026-12-22T11:36:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/22/szucs-kornel-miskolc-lakasvasarlas-tulajdonjog-csalas/",
+      "title": "Csaknem százmillióért vett lakást a magyar válogatott focista, majd törölték a tulajdonjogát",
+      "published": "2026-12-22T12:53:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Ókovács Szilveszter és helyettese összesen 43 millió forintot kapott célprémiumként. A kifizetések a főzeneigazgatói feladatok és közösségi médiás tevékenység ellátásához kapcsolódtak. 2023–2026 között összesen 55,05 millió forintot fizettek ki az intézmény, amelyet az érintett vezetők között osztottak szét. A célprémiumok alapján az érintettek havi bruttó bére 500 ezer forintból 690 ezer forintig nőtt. Ókovács szerint minden kifizetés konkrét munkavégzéshez kapcsolódott, nem jutalmazás. A dokumentumok szerint az intézmény nem állítja elő olyan jogdíjas döntést, amely igazolná a célprémiumok fenntartójának jóváhagyását.",
+      "summary": "Szűcs Kornél, a magyar válogatott focista, április 24-én Miskolcon írta alá egy lakás vásárlását. A lakás 95 millió forintba került, ebből 65 millió forint a lakás, 10 millió a parkolóhely, 20 millió a bútorok és berendezés. A földhivatal öt nap alatt bejegyezte az új tulajdonost, és a tulajdoni lap rendben volt. Július 17-én a földhivatal törölte a futballista tulajdonjogát, bár az adásvételkor nem volt jogvitával a tulajdoni lapon. A korábbi tulajdonos perrel indult, amelyet a Miskolci Törvényszék 2025 júliusában elutasított. A Kúriához fordult, amely januárban új eljárásra utasította a bíróságot, amely már nem volt nyoma az ingatlan-nyilvántartásban.",
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/22/nesterseges-intelligencia-karacsony-ajandek-termekfelelosseg-karokozas/",
-      "title": "Rábízná a karácsonyi vásárlást az AI-ra? Mutatjuk, ki felel, ha az asszisztens hibázik",
-      "published": "2026-12-22T11:23:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/22/orszaggyules-hazszabaly-napirend-elotti-videozas/",
+      "title": "Mostantól csak heti egyszer lehet napirend előtt beszélni, az országházi videózásnak pedig vége",
+      "published": "2026-12-22T16:17:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Az AI-asszisztens egyes esetekben hibákat okozhat, például várólistákat törölhet vagy rendeléseket hibásan kezeli. A rendszer nem jogalany, így a felhasználó is felelhet a károkért, ha az elvárható óvintézkedéseket elhagyta. A kár az AI hibájából nem következhet ki, ha a döntés az elvárható szabályozás vagy a felhasználó jogosultságai ellenére történik. Az AI-rendszer terméknek minősül, és a gyártója felelhet a hibás működésért, ha a biztonság elvárható szintjét nem biztosítja. A károk megelőzésére javasolt pénzügyi korlátok, emberi jóváhagyás, jogosultságok elkülönítése, visszakövethetőség és biztonsági mentések bevezetése. A felelősség megállapítása nehézséget okoz, ha több szolgáltató AI-rendszere közösen működik, és a döntések a kereskedők érdekei mellett történnek.",
+      "summary": "A parlament jövőben csak heti egyszer engedélyezhet napirend előtt felszólalást. A kormánytagok és a képviselők számára különféle időtartamokat határoznak meg az ülések során. A parlamenti ülések során tilos mozgókép vagy élő videó közvetítése. Az Országgyűlés Hivatalának zárt audiovizuális rendszere kivételként engedélyezett. A képviselők és a kormánytagok személyes érintettségével összefüggő felszólalás lehetősége kiterjesztve. A képviselők hiányzásáért nem csökkentik a tiszteletdíjukat. A frakciók átvállalják a képviselők üzemanyag- és áramtöltési költségeit.",
       "older": false
     },
     {
-      "url": "https://index.hu/kultur/degusztator/2026/12/22/eszkimo-sutemeny-recept-dio-karacsony-unnep-keszulodes/",
-      "title": "Ezt a süteményt kapkodják el először az ünnepi asztalról, még a bejglit is letaszítja a trónról",
-      "published": "2026-12-22T06:16:00+01:00",
+      "url": "https://index.hu/kulfold/2026/12/22/karol-nawrocki-donald-tusk-george-orwell-veto-orosz-dezinformacios-torveny/",
+      "title": "Nem Orwell 1984-ében élünk: megvétózta az orosz dezinformációs törvényt a lengyel elnök",
+      "published": "2026-12-22T17:20:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Az eszkimó sütemény egy mutatós, édes és savanykás étele, amely jól illeszkedik az ünnepi asztalra. A recept alapanyagai szinte minden házi kamrában elérhetők, így könnyen elkészíthetők. A tészta elkészítéséhez szükséges tojás, cukor, dió, liszt és víz, a krémhez pedig tej, liszt, vaj és porcukor. A sütemény elkészítéséhez szükséges egy 25x30 centiméteres tepsire, ahol 20–24 szelet készíthető. A kész süteményt legalább négy órára hűtőben kell pihenni, hogy megdermedjen, és csak akkor szeleteljük, amikor már teljesen hűvös. Az eszkimó nem hivalkodó, de az elsők között fogy el a tálcáról, és az ünnepi asztalra tett eszkimó biztosan sikerrel jár.",
+      "summary": "Lengyelország elnöke megvétózta az orosz dezinformációs törvényt. Az elnök állítja, hogy ez nem Orwelli 1984-ében élünk. A törvény lehetővé tette volna a kormány szankciókat a médiumok ellen. A belügyminiszter előzetes bírósági jóváhagyás nélkül is befagyaszthatott volna médiumok bankszámláit. A miniszterelnök elítélte a vétót, és hangsúlyozta, hogy a nemzeti küzdelem elkerülhetetlen ára objektíven korlátozni kell bizonyos jogokat. A vétó azonnal uniós pénzbírság kockázatát is hozza. A kormány hosszabb ideig dolgozott a jogszabályon. Az Európai Bizottság júliusban bírósági eljárást és pénzü- bűntetést fenyegetett. Az elnök támogatja az uniós szabályok eredeti célját, de elfogadhatatlannak tartja a kormány túlterjeszkedését.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/pcw/valami-miatt-a-google-kiszedi-az-sms-funkciok-egy-reszet-az-uzenetekbol-392278.html",
-      "title": "Valami miatt a Google kiszed egy SMS-funkciót az Üzenetekből",
-      "published": "2026-12-22T11:39:15+01:00",
+      "url": "https://www.gsplus.hu/puli/digitalisan-visszatert-a-pecsi-magashaz-a-tvtorony-pedig-a-foterre-koltozott-392299.html",
+      "title": "Digitálisan visszatért a pécsi Magasház, a TV-torony pedig a főtérre költözött",
+      "published": "2026-12-22T17:56:50+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A Google Üzenetekben egy beállítás eltűnik, amivel egy beszélgetésben kizárólag SMS vagy MMS küldés lehet. Ez a funkció korábban előnyben volt, még akkor is, ha az RCS elérhető volt. A Google nem közölte, hogy pontosan mikor és miért történik meg a változás. A változás sok felhasználónak kellemetlen, mert az RCS-üzenetek néhány esetben nem érkeznek meg. Az SMS és az MMS nem szűnik meg, de az így küldött üzenetek nem rendelkeznek végpontok közötti titkosítással. A sikertelenül kézbesített üzenetek újraküldése kézzel is lehetséges.",
+      "summary": "A pécsi Széchenyi téren most egy digitális képen látható a székesegyház, a TV-torony és a Magasház. A kép az idén tízéves Greypixel Geometrics munkáján alapul. A cég a Mecsekről hozta le a TV-tornyot, amelyet GTA 6 színeiben világítottak meg. A Magasházat is visszatérítették a városba, bár az épület már tíz éve lebontott volt. A térbeli pontokat a cég korábbi lézeres felmérései adták, ezekből a pontfelhőből állították össze a látványt. A homlokzatokat nem újrarajzolták, a város elrendezését viszont szabadon módosították. A Magasház visszatérésével az emberek érzékenyen érezhetik a legfurcsább időutazás hatását.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/elhunyt-richard-portnow-a-maffiozok-szinesze-392284.html",
-      "title": "Elhunyt Richard Portnow, a Maffiózók színésze",
-      "published": "2026-12-22T10:40:31+01:00",
+      "url": "https://www.gsplus.hu/puli/magyar-csapat-keze-munkajat-dicseri-a-legujabb-animacios-warhammerfilm-amit-mar-meg-is-nezhettek-392301.html",
+      "title": "Magyar csapat keze munkáját dicséri a legújabb animációs Warhammer 40K-film, amit már meg is nézhettek",
+      "published": "2026-12-22T17:30:25+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "79 éves Richard Portnow elhunyt Los Angelesben december 20-án. A halálhírét elsőként a TMZ hírportál közölte. A család közleményében megemlítették a veszteséget, de a halál hivatalos okát nem közölték. Portnow saját kezével végezte meg az élet végét nyugat-hollywoodi otthonában. A színész több mint öt évtizedes színészi pályafutásának részleteit a Maffiózók sorozatban is mutatja be. A szerepét Harold „Mel” Melvoin ügyvédként a sorozatban több mint száz televíziós produkcióban is szerepelt.",
+      "summary": "2026. december 18-án bemutatkozott az Astartes II című animációs film. A film teljes animációs munkáját a budapesti Puppetworks csapat végezte. A film az eredeti Syama Pedersen animációjának folytatása. A történetben egy Deathwatch Terminator osztag küzdelmeit követjük. A csapat egy rejtélyes ereklyét szállít a hiperűrön át, majd balesetet szenved. A hajótest beleragad egy hatalmas űrhajóroncs-halmazba, amit Space Hulk-nak neveznek. A túlélők eljuttatják az ereklyét a célállomásra, át kell vágniuk magukat a sötét folyosókon, ahol Genestealer hordák hemzsegnek.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/a-the-witcher-4-tovabbra-is-a-tokeletes-mellekkuldetesekrol-szol-majd-az-is-szamithat-hogyan-ertelmezzuk-a-nyomokat-392255.html",
-      "title": "A The Witcher 4 is a tökéletes mellékküldetésekről szól majd, és bőven lesz detektívmeló is",
-      "published": "2026-12-22T10:11:15+01:00",
+      "url": "https://www.gsplus.hu/gs/epic-games-store-ingyen-jatek-dungeon-clawler-392314.html",
+      "title": "Máris felmarkolhatod az Epic Games Store legújabb ingyenes játékát, de ne feledd, hogy csak egy napod van rá",
+      "published": "2026-12-22T17:03:24+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A The Witcher 4-ben a mellékküldetések továbbra is fontosak lesznek. A CD Projekt RED a nyomozásokat újrafejleszti, és a kimenetel is függ a játékos következtetéseitől. Philipp Weber szerint a nyomok alapján történő értelmezés befolyásolja a küldetés végét. A mellékküldetések szabadabban lehetnek, mert a főcselekmény kötöttsége nélkül bármilyen témát is el tudnak mesélni. A vaják világában a szörnyekről való kutatás is része lesz a játéknak. A játékosnak aktívan kell értelmeznie a megtalált bizonyítékokat, nem csak megjelölt nyomokra kellene rákattintania.",
+      "summary": "Az Epic Games Store 24 órán át ingyenesen kínálja a Dungeon Clawler játékot. A játék egy automatából és roguelike-kokból született. A Stray Fawn Studio készítette. A játékban fegyvereket és tárgyakat gyűjthetsz. A gyűjtött eszközökkel saját stratégiát lehet építeni. Az aranyból fejleszthetők és módosíthatók az eszközök. A cél az, hogy eljussunk a kazamata mélyén tanyázó gonosz úrhoz. A játékot december 23-án 17:00 óráig lehet ingyenesen letölteni. A játék december 23-án után 5350 forintba kerül.",
       "older": false
     },
     {
@@ -158,14 +158,14 @@
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/tudtad-azt-a-nehai-lance-henriksenrol-hogy-30-evesen-tanult-meg-olvasni-es-az-addigi-szerepeit-hallas-utan-tanulta-meg-392272.html",
-      "title": "Tudtad azt a néhai Lance Henriksenről, hogy 30 évesen tanult meg olvasni és az addigi szerepeit hallás után tanulta meg?",
-      "published": "2026-12-21T19:31:47+01:00",
+      "url": "https://vox.hu/kritikak/zsakos-telapo-itt-van-de-nem-mindig-elvezi/",
+      "title": "Zsákos - Télapó itt van, de nem mindig élvezi - VOX.hu",
+      "published": "2026-12-22T12:51:47+01:00",
       "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Lance Henriksen, aki 30 évesen tanult meg olvasni, kezdett színészként az iskolában való tanulmányozás helyett. Gyermekkorában szülői elválás után édesanyja egyedül tartotta a családot, ő pedig ötévesen megszökött otthonról. Tizenkét évesen végleg megszakította az iskolai tanulmányokat és az utcán élt, több alkalmi munkában is dolgozott, beleértve a cipőpucoló munkát. A mozikban megtalálta a menedékét, és többször is megnézte ugyanazt a filmet egymás után. A színészet felé való váltását az olvasás hiányával számos akadályt jelentett, de a szerep előkészítése során megtanulta olvasni és a szövegek értelmezését. A szerepét előkészítő folyamatok során megtanulta a szöveg értelmezését, mint egy megfejtésre váró rejtvényt.",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Amazon Prime Video-en kínál egy 113 perces filmet, amelyet Arnold Schwarzenegger színészi. A film egy egyszerű, tét nélküli karácsonyi rohangálásról szól. A Zsákos szereplője egy sablonos vígjátékot mutat be, ahol a szeretet ünnepét kell megmenteni. A szereplők között Awkwafina, Ken Jeong és Jane Krakowski is szerepel, amelyek többnyire túljátszott őrültködést ígérnek. Alan Ritchson szerepe néha ellentmondásos, de Arnold Schwarzeneg. A film egyáltalán nem kínál új dolgokat, csak ismétlődő paneleket és CGI elemeket. A film fő értéke az, hogy Schwarzenegger már önmagában is felszabadultan jelenik meg. A film egy álmos délutánon könnyedén elérhető, és utána el is vesz az emlékezetből. A film értékelése a VOX-O-METER-en történik.",
       "older": false
     },
     {
@@ -177,7 +177,7 @@
       "publisherHome": "https://vox.hu/",
       "source": "vox",
       "summary": "Megyeri Balázs a Dűne harmadik részében újra felvett a Jason Momoával kapcsolatos sztorit. Momoa dublőre exkluzív történeteket mesélt a forgatásról és a színészek viselkedéséről. A Dűne 2021-es első részében Balázs volt Jason Momoa dublőre, és ezt a szerepet nagy élménynek számítja. A harmadik részben Duncan Idaho visszatér a halálból, de nem úgy, mint ahogyan sokan várják. Balázs szerint a film vizuális hangulata sokkal sötétebb és izgalmasabb, mint az előzőeknél. A forgatás során többször összecsapott Timothée Chalamet által játszott Paul Atreidesszel, vagy a dublőrével, és több látványos harci jelenet is van a két szereplő között.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://vox.hu/kritikak/harom-nap-szeptemberben/",
@@ -213,17 +213,6 @@
       "older": true
     },
     {
-      "url": "https://vox.hu/mikecz-estilla-nem-kell-felni-a-sotetsegtol/",
-      "title": "Mikecz Estilla: Nem kell félni a sötétségtől - VOX.hu",
-      "published": "2026-12-18T10:15:56+01:00",
-      "datePrecision": "time",
-      "publisher": "VOX",
-      "publisherHome": "https://vox.hu/",
-      "source": "vox",
-      "summary": "Mikecz Estilla szinkronizálta Florence Pugh színésznő által alakított Irulan hercegnő szerepét a Dűne harmadik részében. A szinkronálás során nem csak a hangját, hanem a tartását is meghatározta, és előre megtervezte a ruhát, amit felvett. Estilla hangsúlyozza, hogy a munka nagyon megtiszteltető, mivel az első alkalom, amikor meghallotta Bozai Józsit, felugrott a székből. A színésznő szerint a filmben nem szerepel olyan szerethető figura, hanem inkább sorsok, amelyek a személyek életét megváltoztatják. A világ működésének megértésével nő a szabad akarat, de ez egy „üvegbúra” alakul, amelyben a világ előre eldöntött. Estilla szerint a sötétséget nem kell félni, hanem integrálni, és a saját belső értékeket kell használni a boldogság eléréséhez.",
-      "older": true
-    },
-    {
       "url": "https://fuzovelkifele.com/2026/12/touchdown-15-a-chiefs-is-keves-a-super-bowlhoz/",
       "title": "Touchdown #15 – A Chiefs is kevés a Super Bowlhoz – Fűzővel kifelé!",
       "published": "2026-12-22T08:49:46+01:00",
@@ -246,17 +235,6 @@
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/masodik-olvasas-15-ettol-a-pantherstol-rettegni-kell/",
-      "title": "Második olvasás #15 – Ettől a Pantherstől rettegni kell! – Fűzővel kifelé!",
-      "published": "2026-12-21T14:19:33+01:00",
-      "datePrecision": "time",
-      "publisher": "Fűzővel kifelé!",
-      "publisherHome": "https://fuzovelkifele.com/",
-      "source": "fk",
-      "summary": "A Carolina Panthers másodszor nyerte meg az NFC Southt, és az elmúlt két héten 97 pontot szerzett, ami franchise-rekord. A támadósor átlagos pontszámát 24,9-ről 34,5-re növelte, az utolsó öt mérkőzésében négyszer is legalább 35 pontot ért el. Bryce Young négy touchdownt passzolt a Bengals ellen, és a passzjáték EPA mutatója +0,24-re emelkedett, miközben a futójátéké +0,11-re javult. A rövid passzok aránya 65,4-ről 70,9 százalékra nőtt, és a play-action aránya a ligában a második legmagasabb lett. Young átlagosan 2,43 másodperc alatt engedte el a labdát, az ötödik leggyorsabb irányítók között. A passzblokkolás viszont nem javult, bár a támadósor több szállított 20 yardos passzjátékot és a kapcsolatok után több yardot is szerzett.",
-      "older": false
-    },
-    {
       "url": "https://fuzovelkifele.com/2026/12/igy-nez-ki-a-harc-a-rajatszasert-3-korrel-a-vege-elott/",
       "title": "Így néz ki a harc a rájátszásért 3 körrel a vége előtt – Fűzővel kifelé!",
       "published": "2026-12-22T10:24:03+01:00",
@@ -276,6 +254,17 @@
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
       "summary": "Miami Dolphins 1-13, 0.601 helyen maradnak az első helyen. A Tennessee Titans 3-11-es eredményével 3. helyre csúszott. A Colts helyén a Jets húz, a Cowboys helyén is a Jets húz. A Rams helyén a Browns húz, a Packers helyén a Cowboys húz. A Ravensnek a döntetlen hiánya miatt nem jött jól. A Jets győzelmével öt helyet esett hátra. A Dolphins és a Chargers között vasárnap zajlik a tank bowl. A Dolphins helyzete nem változott.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/nehezebb-lehet-kirugni-mccarthyt-mint-gondoltuk/",
+      "title": "Nehezebb lehet kirúgni McCarthyt, mint gondoltuk – Fűzővel kifelé!",
+      "published": "2026-12-22T09:52:01+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "Mike McCarthy ötéves, több mint 60 millió dolláros szerződésével a Pittsburgh Steelersben. A játékosok és szurkolók egyre inkább elégedetlenek a vezetőedző munkájával. A klub jelenleg nem tervezi az edzőváltást, bár az öltözőben nő a kritikus hang. Jaylen Warren és T.J. Watt közvetlenül kritizálták a támadójátékot és a csapatkultúrát. McCarthy elismerte, hogy túl konzervatívan vezetett a döntetlen utolsó támadását. A szerződés pénzügyi akadályt jelenthet a menesztés előtt. A klub vezetői türelmesek, de a támadójáték és az öltözői problémák egyre nehezebben hagyhatók figyelmen kívül.",
       "older": false
     }
   ],
@@ -312,9 +301,9 @@
       "name": "GS Plus",
       "category": "Gaming és tech",
       "home": "https://www.gsplus.hu/",
-      "count": 5,
+      "count": 4,
       "status": "ok",
-      "detail": ""
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "vox",
