@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-23T06:01:39+01:00",
+  "generatedAt": "2026-12-23T12:00:21+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
+    {
+      "url": "https://formula.hu/f1/2026/12/23/uj-jelolt-horner-mellett-rivola-jegelve",
+      "title": "Olasz sajtó: Új jelölt Horner mellett, Rivola jegelve?",
+      "published": "2026-12-23T08:41:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "A Ferrari csapatfőnöki pozícióján újra felmerül a Horner és Rivola neve. A Red Bull egykori vezére hétfőn egyeztetést tartott a Ferrari felsővezetésével. A cél az, hogy Horner a visszatérés esetén milyen jogköröket és feltételeket várna el a csapatfőnöki pozíción. Rivola is szerepel a lehetőségek között, aki jelenleg az Aprilia vezérigazgatójaként tevékenykedik. A Ferrari vezetői koncepciója szerint a csapatfőnöki szerep egy olyan vezérigazgató legyen, aki a vállalati struktúrát is megfelelően kezeli. Modlinger is jelölt, aki a Porsche Formula-E programját vezeti, és tapasztalata van a DTM-ben és ralikrosszból is. Modlingernek nincs F1-es tapasztalata, ez a legnagyobb hátránya a másik két jelölttel szemben. A döntés és hivatalos bejelentés már nem várható a karácsony után.",
+      "older": false
+    },
     {
       "url": "https://formula.hu/f1/2026/12/22/wolff-meg-nem-nevezne-generacios-tehetsegnek-antonellit",
       "title": "Wolff még nem nevezné generációs tehetségnek Antonellit",
@@ -34,7 +45,7 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "Hadjar egyetlen első szárnynyira van az első F1-es győzelmétől. A Las Vegas-i futam során csak 20 körig szállt be, és ezt az időt elvették az első szárnytől. A dobogós helyeken harcolva tört le az első légterelője. A pilóta szerint a következő lépcsőfok a francia számára az első győzelmek megszerzése lesz. Hadjar egyetért a technikai igazgatóval, hogy a győzelmek közelednek. A pilóta szerint a futamokban már az is kiváltság, hogy ott lehet a harcban, mert ezt álmodta. A győzelmek után nem gondolja, hogy az lesz életem legszebb pillanata. A jövőben nyerni akar, és a 2027-es célkitűzésre is említette.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://formula.hu/f1/2026/12/22/imolaban-unnepelt-majd-a-papanal-jart-antonelli",
@@ -45,127 +56,127 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "Imolában 20 ezer rajongó előtt járatta meg Kimi Antonelli a W17-es autóját. A hétvégén az Imolai autóversenyhelyen történt ünnepelt rendezvényen a pilóta szerepelt. Hétfőn a XIV. Leó pápa is fogadta Antonellit. A Vatikán tájékoztatása szerint a pilóta elvitte megáldani az első győzelme alkalmával viselt bukósisakját. A pápa és Antonelli többek között az olasz edzésrutinjáról és azokról a városokról beszélgetett, amelyekre az F1 ellátogat. A pápa ki is fejezte sajnálatát, hogy az „ő Chicagójában” nem rendeznek nagydíjat.",
-      "older": false
-    },
-    {
-      "url": "https://formula.hu/f1/2026/12/21/cowell-tavozik-uj-motorfonok-az-astonnal",
-      "title": "Cowell távozik, új motorfőnök az Astonnál",
-      "published": "2026-12-21T15:32:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "Andy Cowell távozik az Aston Martinból, helyére David Rogers kerül a motorintegráció és motorteljesítmény felelőssége mellett. Cowell korábban a Mercedesnél szerepelt a turbókorszak első fázisában. Lawrence Strollék 2024-ben megszereztek őt, amelynek komoly igazolása volt. Cowell a vezérigazgató és rövid ideig csapatfőnök is volt. A távozása nem meglepő, mivel alig 12 hónappal a csatlakozása után áthelyezték a szerepköröket. Cowell december végén hagyja el az idei szezonban szenvedő istállót. David George a Honda és más gyártók mérnöki tapasztalataiból származik. George 2027 januárjától fogja elvégezni a motorintegrációért és motorteljesítményért felelős technikai igazgató szerepét. George közvetlenül Enrico Cardile-nak fog jelenteni, aki a Honda együttműködését és a hajtáslánc optimalizálását fogja vezetni. Az új vezetőségi átalakításokat néhány hete megelőzte egy másik csomag, amelyben Jonathan Wheatley csapatfőnöki kinevezését erősítették meg.",
       "older": true
     },
     {
-      "url": "https://index.hu/kultur/2026/12/23/clint-eastwood-film-szinesz-rendezo-halalhir-hollywood/",
-      "title": "Meghalt Clint Eastwood",
-      "published": "2026-12-23T05:58:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/23/papp-lajos-szivsebesz-szivklinika-meghalt-elhunyt-pecs-professzor/",
+      "title": "Meghalt Papp Lajos Széchenyi-díjas szívsebész",
+      "published": "2026-12-23T11:24:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Clint Eastwood, 96 évesen, békében hunyt el kaliforniai birtokán. 1930-ban született San Franciscóban, és a filmvilágba az 1950-es években lépett be. A Rawhide sorozatban alakított Rowdy Yates karaktere figyelmeztette rá Sergio Leone rendezőjét. Egyik legismertebb szerepe a Piszkos Harry, ahol egy rendőr szolgál igazságot, ha a rendszer kudarcot vall. A rendezőként való tevékenysége az 1970-es évek elején kezdődött, a Játszd le nekem a Misty filmmel. A későbbi művei egyre inkább a hősök erkölcsi bizonytalanságát vizsgálták, és az élet komplexitását tükrözték.",
+      "summary": "Papp Lajos szívsebész halálát a család és a pécsi Szívgyógyászati Klinika igazgatója közölte. Hetvennyolc éves korában halt meg a Baranya megyei Aranyosgadányban született orvos. Gyermekkora nehéz volt, de felnőttként fizikai munkát végezett, majd a pécsi uránbányákban dolgozott. Orvosi diplomát szerezett a Pécsi Orvostudományi Egyetemen, és kutatómunkát végezett a Harvard Egyetemen is. A pécsi Szívgyógyáset Központ létrehozásában és fejlesztésében közreműködött, amelyet a szívgyógyászat meghatározó központjává alakított. Munkatársaival fejlesztett betegfelismerési és továbbküldési rendszert, amely a korai kiszűrését és az infarktus megelőzését szolgálta.",
       "older": false
     },
     {
-      "url": "https://index.hu/kultur/2026/12/22/zalatnay-sarolta-sztrok-korhaz-szuletesnap/",
-      "title": "Két nappal a születésnapja után sztrókot kapott Zalatnay Sarolta",
-      "published": "2026-12-22T18:02:00+01:00",
+      "url": "https://index.hu/gazdasag/2026/12/23/pedagogus-beremeles-bertabla-2027-tanarok-fizetes-oktatas/",
+      "title": "Itt az új bértábla, kétmillió forint fölé is nőhet egyes tanárok fizetése",
+      "published": "2026-12-23T09:33:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Két nappal a születésnapja után Zalatnay Sarolta sztrókot kapott. Az énekesnő elmondta, hogy korábban soha nem volt problémája a vérnyomásával. A történtekkel szemben az énekesnő szerint a halál szele már megszellentett 2002-ben. A sztrók után sürgősségi ellátásra szorult, és már a kórházban feküdt, amikor a közönség a filmről szóló videót nézte. A közönség pozitív visszajelzéseinek köszönhetően az énekesnő erőt kapott a gyógyulásban. A sztrók után az énekesnő nem mondta le a színpadra való visszatérését, és szeretne mielőbb újra koncertet csinálni. A születésnapjára kapott üzeneteket, virágokat és ajándékokat megköszönte, hangsúlyozva, hogy most nagyobb szüksége van a közönsége szeretetére. Az énekesnő boldog, békés karácsonyt és egészségben gazdag új évet kívánt mindenkinek. Az állapotáról és a sztrók következményeiről további részleteket nem közölt.",
+      "summary": "Az új bértábla január 1-jétől érvényesül, amikor a pedagógusok fizetése legalább 44 ezer forinttal nő. A béremelés mértéke 5,5 százaléknál is nagyobb lehet, ha a munkáltató indokoltnak látja. A tervezet érinti a pedagógusvégzettséggel rendelkező dolgozókat, az oktatókat és a gyermeknevelőket is. A szakképzésben dolgozó oktatók alapbére bruttó 820 800 forintra nőne, a technikai munkakörben dolgozóké valamint a középfokú végzettséggel rendelkezőké is. A minisztérium számításai szerint a béremelés 15 százalékos, azonban a költségvetés 241,1 milliárd forinttal csökkenthető. A tervezetet december 30-ig lehet véleményezni, és a munkáltatók 2027. február 19-ig át kell adniuk a dokumentumokat.",
       "older": false
     },
     {
-      "url": "https://index.hu/kulfold/2026/12/22/hadgyakorlat-kuba-karib-tenger-amerikai-egyesult-allamok/",
-      "title": "Már Kuba közelében hadgyakorlatozik az amerikai haderő",
-      "published": "2026-12-22T21:50:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "A sziget közelében a Karib-tengeren amerikai hadgyakorlatot végeznek. A manőver célja a tengeri elfogások és sebesültek evakuálása gyakorlása. A Southcom szerint a gyakorlat a kábítószer-terrorizmus elleni műveletek képességét vizsgálja. Az AP hírportál szerint Trump elnök tervez egy újabb katonai bevonást Guantánamón. A csapattelepítés nem biztos, hogy kapcsolódik a Havanna elleni fellépésekhez. Washington és Havanna között rossz a viszony, amelyet a kormányzati változások miatt mélyítettek. Trump nyilatkozta, hogy Kubával valami történik az elkövetkező két évben. Marco Rubio azt mondta, hogy a sziget változásai időbe fognak telni.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/kulfold/2026/12/22/eszak-amerikai-teli-vihar-jarattorles-aramszunet-karacsony/",
-      "title": "Százával törlik a járatokat, pillanatok alatt vált pokollá az idei karácsony",
-      "published": "2026-12-22T18:55:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Százával törlik a járatokat, a karácsony előtt már óriási fennakadások jelentek meg a közlekedésben. A téli viharrendszer az Egyesült Államokban kiterjedt területeken érkezett, több mint 200 ezer fogyasztó maradt áram nélkül. A vihar három irányból támad, Texasban, Illinoisban és a keleti parton különböző formában. A hőmérsékleti változások között szokatlanul enyhe idők után rövid idő alatt zuhant -7 °C-ig. A vihar hatására Seattle-ban és Kanadában is jelentős áramkimaradások és éjszakai kitelepítések történtek. A közlekedési miniszter szerint szerdától péntekig a közép-atlanti térségtől Új-Angliáig komoly viharokra kell készülni.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/belfold/2026/12/22/szucs-kornel-miskolc-lakasvasarlas-tulajdonjog-csalas/",
-      "title": "Csaknem százmillióért vett lakást a magyar válogatott focista, majd törölték a tulajdonjogát",
-      "published": "2026-12-22T12:53:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Szűcs Kornél, a magyar válogatott focista, április 24-én Miskolcon írta alá egy lakás vásárlását. A lakás 95 millió forintba került, ebből 65 millió forint a lakás, 10 millió a parkolóhely, 20 millió a bútorok és berendezés. A földhivatal öt nap alatt bejegyezte az új tulajdonost, és a tulajdoni lap rendben volt. Július 17-én a földhivatal törölte a futballista tulajdonjogát, bár az adásvételkor nem volt jogvitával a tulajdoni lapon. A korábbi tulajdonos perrel indult, amelyet a Miskolci Törvényszék 2025 júliusában elutasított. A Kúriához fordult, amely januárban új eljárásra utasította a bíróságot, amely már nem volt nyoma az ingatlan-nyilvántartásban.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/after/2026/12/23/clint-eastwood-nemcsak-filmsztar-volt-o-maga-volt-hollywood",
-      "title": "Clint Eastwood nemcsak filmsztár volt, ő maga volt Hollywood",
-      "published": "2026-12-23T05:48:34+01:00",
+      "url": "https://telex.hu/after/2026/12/22/zalatnay-sarolta-stroke-korhaz-mento-surgossegi",
+      "title": "Stroke-ot kapott Zalatnay Sarolta",
+      "published": "2026-12-22T18:17:12+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Clint Eastwood nemcsak filmsztár volt, ő maga volt Hollywood. Arnold Schwarzenegger emlékezett vissza arra, hogy gyermekkorában westernjeit nézte, és azt mondta, ő akar lenni a következő Eastwood. Spielberg hangsúlyozta, hogy Eastwood rendezői döntései mindig az ösztöneire épültek, és kevés szóval elég volt a forgatás végére. Dustin Lance Black megemlítette, hogy Eastwood támogatta a házassági egyenlőséget, bár politikailag nem egyezett meg vele. Morgan Freeman és Lori McCreary méltatták a közös film elkészítését, amely életük egyik legbecsesebb élménye volt. Viola Davis és Emmy Rossum hangsúlyozták, hogy East's neve egybeforrt magával a filmkészítéssel, és kedvességgel, humort is adott a forgatások során. Joe Russo állította, hogy mindenki ismerte Eastwood nevét, és nemcsak színészként, hanem számos film zenéjét is ő szerezte.",
+      "summary": "Zalatnay Sarolta két nappal a 79. születésnapja után stroke-ot kapott. Az énekesnő maga számolt be a Facebook-oldalán a történtekről. Mentővel szállították kórházba, sürgősségi ellátásra volt szüksége. Időben felismerték a betegségét, és szerdán talán már haza is engedhetik. Az énekesnő szerint a halál szele 2002-ben megszellentett, amikor rákkal küzdött. A kórházban a közönség pozitív visszajelzéseinek köszönhetően erőt kapott. Az énekesnő szerint az idei évre tervezett munkáit még be tudta fejezni. A családja és barátai támogatják a felépülésben. Az énekesnő szerint a törhetetlen nem jelenti azt, hogy érinthetetlen. Boldog karácsonyt kívánt a követőinek, és visszajönni, jövőre nagy koncerteket tervezni.",
       "older": false
     },
     {
-      "url": "https://telex.hu/techtud/2026/12/23/spacex-starship-hordozoraketa-sikeres-befogas-tesztrepules-soran",
-      "title": "Új mérföldkő: először sikerült a SpaceX-nek befognia a Starship mindkét fokozatát egyetlen tesztrepülés során",
-      "published": "2026-12-23T04:50:02+01:00",
+      "url": "https://telex.hu/belfold/2026/12/23/ellenorzest-rendelt-el-a-hortobagyi-termeszetvedelmi-es-genmegorzo-kft-telephelyen-a-miniszter",
+      "title": "Ellenőrzést rendelt el a Hortobágyi Természetvédelmi és Génmegőrző Kft. telephelyén a miniszter",
+      "published": "2026-12-23T11:53:56+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A SpaceX a Starship tizenhatodik tesztrepülésén először sikerült mindkét fokozatát egyetlen indítás során befogni. A Super Heavy hordozórakéta néhány perccel a felszállás után visszatért a Földre. A felső fokozat, a Starship, Föld körüli pályára állt, majd 22 órás repülés után visszatért az indítóhelyre. A rakéta függőleges helyzetbe fordult, majd hajtóművei segítségével lelassult. Az indítótorony mechanikus karjai befogták a rakétarendszert. A cél az volt, hogy egyetlen küldetés során valamennyi komponens visszatérjen és befogódjon.",
+      "summary": "A Hortobágyi Természetvédelmi és Génmegőrző Nonprofit Kft. telephelyén elrendelt ellenőrzést a miniszter. A miniszter az Élő Környezetért Felelős Minisztériumot vezeti. A tárca elkötelezett az őshonos magyar háziállatfajták genetikai értékeinek megőrzésében. A telep a magyar állam tulajdonában álló közhasznú társaság. A társaság a Hortobágyi Nemzeti Park Igazgatóság vagyonkezelésében dolgozik. A cél a természetvédelmi célú gazdálkodás és a háziállatfajták génmegőrzése. A miniszter a tárca Facebookján közölte az ellenőrzést.",
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/22/hanko-balazs-uzent-a-bortonbol-azt-keri-hagyjunk-ki-egy-helyet-a-fan-nezzunk-oda-es-talalkozzunk-vele-a-csoda-altal",
-      "title": "Hankó Balázs üzent a börtönből, azt kéri, hagyjunk ki egy helyet a fán, nézzünk oda, és találkozzunk vele a csoda által",
-      "published": "2026-12-22T22:04:35+01:00",
+      "url": "https://telex.hu/karakter/kultura/2026/12/23/nka-5-1-milliard-forint-visszaerkezes-tarr-zoltan",
+      "title": "Visszaérkezett 5 milliárd forint az NKA-hoz",
+      "published": "2026-12-23T11:43:42+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Hankó Balázs börtönből üzent, hogy a karácsonyfán hagyjunk ki egy helyet, és nézzünk oda. A szövegben arra hívja fel a figyelmet, hogy a csoda által találkozunk vele. A szöveg szerint a karácsonykor született szeretet mindent legyőz. Bóka János a posztjában írta, hogy vele vagyunk, Balázs. Hankó a lelki megtörést célzó koncepció miatt hangsúlyozza, hogy az ölelés nem jön hamar. Az NKA-ügyben a NAV nyomoz, és több személyt őrizetbe vettek. Bús Balázs és Ughy Attila letartóztatásra került. Krucsainé Herter Anikó és egy másik NKTK vezető is felfüggesztett. Varga-Bajuszt előzetes letartóztatásra helyezték. Az ügyben a nyomozás hűtlen kezelés gyanújával foglalkozik.",
+      "summary": "Visszaérkezett 5 milliárd forint az NKA-hoz. A támogatások kamataiból és a támogatásokból származó összeg több mint 5,1 milliárd forint. A szeptemberben kinevezett öttagú kollégium kezdte az ellenőrzést. Három hónap alatt több mint 200 módosítási kérelmet bírált el. A vizsgálatok során jelentkezett kulturális tartalom hiánya, magas költségek, párhuzamos finanszírozás és politikai célú felhasználás gyanúja. Az NKA Bizottsága december 22-i ülésén elfogadta a kollégium kiegészített beszámolóját. A kollégium tagjait Hankó Balázs állította össze. A kollégium a 17 milliárd forintos keret pályázatairól döntött. Az ügyészség gyanúja szerint 1079 esetben ítélt meg támogatást az NKA döntéshozó testülete. A botrány 2026-ban volt az egyik legforróbb közéleti téma.",
       "older": false
     },
     {
-      "url": "https://telex.hu/after/2026/12/22/michael-jackson-michael-eletrajzi-film-mesterseges-intelligencia-deadline",
-      "title": "Mesterséges intelligenciával módosították a Michael Jackson-filmet, miután ki kellett vágni belőle a molesztálási vádakat",
-      "published": "2026-12-22T22:29:15+01:00",
+      "url": "https://telex.hu/kulfold/2026/12/23/javier-milei-sirast-imitalva-mutogatott-az-ellenzeknek-az-argentin-koltsegvetes-elfogadasa-utan",
+      "title": "Javier Milei sírást imitálva gúnyolódott az ellenzéki képviselőkön, miután elfogadták az argentin költségvetést",
+      "published": "2026-12-23T11:41:22+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Mesterséges intelligencia segítségével módosították a Michael Jackson-film első két felvonását. A film harmadik felvonása ki kellett vágni, mert tartalmazta gyerekek molesztálására vonatkozó vádokat. A rendező Antoine Fuqua eredetileg gyerekmolesztálási vádokat is szándékozott bemutatni a filmben. A film készítéséhez a Jackson hagyatékát kezelő szervezet és Jordan Chandler közötti megállapodás tiltja Chandlert a filmben ábrázolni. A színészek teljes körű beleegyezésével a Flawless nevű cég alkalmazta az AI-alapú szinkronizálást. A Flawless cég megszűnt, de a Deadline értesülése szerint a munkáját több száz hollywoodi film is használta.",
+      "summary": "Argentin elnök Javier Milei az ellenzéki képviselők kiabálására sírást imitálva gúnyolódott az ülésteremben. A képviselőház 144 igen, 6 nem és 85 tartózkodással fogadta el a 2027-es költségvetést. A költségvetés 4 százalékos növekedést és 18 százet inflációt számol. Milei kezeit a szemeihez emelte, és úgy tett, mintha könnyeit törölgetné. A 20minutos szerint Milei csatlakozott a pártjának rigmusokához. Az ellenzéki képviselők közül többen bekiabáltak, egyikük gyávának nevezte Mileit. Juan Grabois szerint Milei csak azért jelent meg, hogy elterelje a figyelmet a szenátusban folyó vitát. Az El Economista szerint a költségvetés többlettel számol.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/egy-premium-kezmuves-hamburger-araert-a-tied-red-dead-redemption-2-392306.html",
-      "title": "Egy prémium kézműves hamburger áráért a tiéd Red Dead Redemption 2",
-      "published": "2026-12-23T06:01:27+01:00",
+      "url": "https://telex.hu/gasztro/2026/12/23/nagyon-unnepi-karacsonyi-zoldsegek",
+      "title": "Mutatunk egy működő képletet zöldségek karácsonyi főétellé avatásához",
+      "published": "2026-12-23T10:49:12+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Zöldségek segítségével készíthetők karácsonyi főételként izgalmas, változatos fogások. A karfiol egészben sütve már maga is különleges étel lehet, bármilyen alakban. A sütőtök sütésekor édes ízét szépen kiemelik, de ezt szükséges párosítani savas vagy sós mártással. A cékla íze, bár földes, hatékonyan párosítható savas és sós anyagokkal, például narancsos mártással. A zeller egészben megsült alakja mély, erős ízű, amely hatékonyan kiegészíti a karácsonyi asztalt. A sült káposzta miszóval kenegetve morzsás, külsőre is álcázott fogás lesz, amely nem hozzávaló húsra épül. A répa csípős paprikakrémmel és mogyoróval kiegészítve sokkal izgalmasabb, mint a hagyományos főzés. A főzési módszerek egyre inkább a zöldségek központjában helyezkednek el.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/a-007-first-light-folytatasanak-nem-lesz-koze-a-robert-pattinsonfele-bondhoz-392324.html",
+      "title": "A 007 First Light folytatásának nem lesz köze a Robert Pattinson-féle Bondhoz",
+      "published": "2026-12-23T11:30:32+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Steam-en 19,99 euróért érhető el a Red Dead Redemption 2 Ultimate Edition, ami általános árát 99,99 euróra csökkenti. Az alapjáték 14,99 euróért érhető el 75 százalékos kedvezménnyel. Az Ultimate Edition egy extra bankrablós küldetést és egy bandatanya felszámolását tartalmazza. A játékban szereplő lovak és felszerelések különlegesek, és a Red Dead Online-hoz is számos ruhát és bónuszt kínál. A teljes történet és az online mód az alapjátékban is jelen van. A kedvezmény 2027. január 4-ig érvényes.",
+      "summary": "A 007 First Light folytatása Patrick Gibson szereplésével készül. Az IO Interactive a dán stúdió vezérigazgatója, Hakan Abrak, tisztázta, hogy a játék és a film univerzumok különállóak. A játékban Bond nem rendelkezik 00-s besorolással. A stúdió saját történetet akart bemutatni, nem csak a filmes formát. A döntés azért fontos, mert a különválasztás lehetőséget ad a médiumoknak, hogy ne igazodjanak egymás történetéhez. Abrak kifejezetten lelkes Robert Pattinson szerepeltetése miatt. A játék és a film különálló univerzumokat alkotnak. A döntés megkönnyebbíti a rajongókat, akik korábban nem tudták, hogy a következő részben Amazon a dán stúdióra bízza-e a fejlesztést.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/masvilag/tom-holland-szerint-borzalmas-volt-a-tesztvetites-utan-a-kozonseg-igenyei-szerint-ujravagott-pokember-vadonatuj-nap-392305.html",
+      "title": "Tom Holland szerint borzalmas volt a tesztvetítés után a közönség igényei szerint újravágott Pókember: Vadonatúj nap",
+      "published": "2026-12-23T11:02:21+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Pókember: Vadonatúj nap rendezői változata a Sony és a Marvel vezetői számára álló tapssal fogadott. A tesztvetítések után a közönség észrevételei alapján a filmet újravágták. Tom Holland szerint az új változat borzalmas volt, amikor a közönség igényei alapján módosították a filmet. A rendezői változatot egy százfős tesztközönség értékelte, és kérdőíven gyűjtöttek össze a visszajelzéseket. Holland szerint a szigorúan a válaszok alapján történt átdolgozás az eredeti rendezési gondolatokat teljesen megváltoztatta. A rendező, Destin Daniel Cretton, másként értelmezte a közönség észrevételeit, szerinte a csapat elsőre rosszul kezelte a valós problémákat. A film átdolgozása során tíz-tizenkét vágatban dolgoztak, hogy az észrevételeket megfelelően beépítsék a filmbe.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/masvilag/igy-bucsuzik-hollywood-clint-eastwoodtol-392336.html",
+      "title": "Így búcsúzik Hollywood Clint Eastwoodtól",
+      "published": "2026-12-23T10:40:00+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Clint Eastwood halálhíre után Hollywoodban sokan említették a személyes kapcsolatait és munkáit. Arnold Schwarzenegger arra emlékezett, hogy Eastwood már akkor példakép volt neki, amikor tinédzserként nézte a westernjeit. A két személy között barátság alakult, és Eastwood még kilencvenéves korában is együtt síelt. Steven Spielberg azt mondta, hogy 1971 óta barátok voltak, és csodálta Eastwood rendezői megközelítését. Spielberg hangsúlyozta, hogy Eastwood kevés szóval értette meg a színészeket és a stabbal. A vele folytatott beszélgetések a leginkább hiányoznak neki. James Gunn fiatalkorában nagy rajongója volt Eastwoodnak, és évekkel később felajánlotta neki, hogy rendezzen meg egy jelenetet.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/pcw/nvidia-gpu-videokartya-berbeadas-jensen-huang-adatkozpont-392279.html",
+      "title": "Az Nvidia 5 dollár per óráért akarja bérbe adni a chipjeit",
+      "published": "2026-12-23T10:35:50+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Az Nvidia egy új GPU bérlési rendszert készít, amely óránként 5 dollárért szolgáltatja a hardverkapacitást. Az adatközpontok képesek lesznek a számítási erőforrásokat óránkénti alapon bérbe adni. A cég óránként 5 dollárt tart el minden bevételből, az adatközpont pedig az összeg 8 dollárig kapja meg. A két fél további díjakat is osztozni fog. A Vera Rubin chipekkel kezdenek a tengeren túli piacokon bevezetni a rendszert. Később az Egyesült Államokra is kiterjeszthetik a megoldást. Jensen Huang szerint a hardver bérbe adása hatékonyabb, mint a chipek exportja, és segíthet a csempészet ellen.",
       "older": false
     },
     {
@@ -178,39 +189,6 @@
       "source": "gsplus",
       "summary": "96 éves korában hunyt el Clint Eastwood, aki számos ikonikus szerepet játszott a színjátszásban. A halálát otthonában, békés körülmények között érte el a színész szóvivője. Gyerekkorában számos helyen megfordult, mivel édesapja gyakran váltott munkahelyet. 1951-ben belépett a seregbe, ahol találkozott számos feltörekvő színészel. A katonai karrierjét követően 1953-ban kezdett színjátszani, ahol a katonaságban szerzett kapcsolatai segítettek. A Rawhide sorozatban vált ismertté, majd Sergio Leone filmjei hatására világsztárrá vált.",
       "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/masvilag/pentek-13-friday-the-13th-jason-kepek-betekintes-forgatas-392276.html",
-      "title": "Ismét életjelet adott magáról az új Péntek 13, kaptunk pár képet is",
-      "published": "2026-12-22T22:29:30+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Az új Péntek 13 című film 2027. augusztus 13-án indul meg a mozikban. A film Jason címével érkezik a közönség számára. A rendezést Steve Miner végzi, aki az előző két részt is irányította. Robbie Barsamian producer szerint a film nem szokásos újragondolás, hanem a franchise és a slasher műfaj gyökereihez való visszatérés. Az Entertainment Weekly által közölt információk alapján életjelet adtak a filmről. A cikkben szereplő adatok alapján a film a franchise alapjait ismételheti meg.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/gs/epic-games-store-ingyen-jatek-dungeon-clawler-392314.html",
-      "title": "Máris felmarkolhatod az Epic Games Store legújabb ingyenes játékát, de ne feledd, hogy csak egy napod van rá",
-      "published": "2026-12-22T17:03:24+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Az Epic Games Store 24 órán át ingyenesen kínálja a Dungeon Clawler játékot. A játék egy automatából és roguelike-kokból született. A Stray Fawn Studio készítette. A játékban fegyvereket és tárgyakat gyűjthetsz. A gyűjtött eszközökkel saját stratégiát lehet építeni. Az aranyból fejleszthetők és módosíthatók az eszközök. A cél az, hogy eljussunk a kazamata mélyén tanyázó gonosz úrhoz. A játékot december 23-án 17:00 óráig lehet ingyenesen letölteni. A játék december 23-án után 5350 forintba kerül.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/masvilag/titkos-haboru-magyarazo-a-2015os-kepregenyben-doctor-doom-uj-vilagot-epitett-a-marvel-romjaibol-392235.html",
-      "title": "TITKOS HÁBORÚ MAGYARÁZÓ: A képregény, amiben Doctor Doom új világot épített a Marvel romjaiból",
-      "published": "2026-12-21T20:57:41+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Két univerzum, a 616-os és az Ultimate, közeledik egymáshoz, és az ütközés hatására mindkettő pusztul. A Fantasztikus Négyes vezetője, Reed Richards, épít egy mentőbárkát, hogy valaki életben maradhasson a pusztulás után. A bárkán azonban csak egy maroknyi ember jut helyet, és a családok közül sokan választanak a menekülés helyett. A bárkán az utazók között szerepelnek Peter Parker, Jane Foster és a Fekete Párduc, aki a mentést vezeti. A bárka kibontakozik, és a leszakadt részben Sue Storm és két gyerek, Franklin és Valeria, az utolsó pillanatban veszítik életüket. A csatavilág, Battleworld, egy korábbi térfúzióból maradt meg, ahol különböző univerzumok lakóinak részei élnek együtt. A bolygón Doom felesége, aki egy másik világban él, és ahol a családja életét megmentette.",
-      "older": true
     },
     {
       "url": "https://vox.hu/a-gyilkos-a-sajat-arcat-viseli-maszkkent-a-folyo-cimu-horrorban/",
@@ -268,25 +246,25 @@
       "older": true
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/touchdown-15-a-chiefs-is-keves-a-super-bowlhoz/",
-      "title": "Touchdown #15 – A Chiefs is kevés a Super Bowlhoz – Fűzővel kifelé!",
-      "published": "2026-12-22T08:49:46+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/brissett-marad-a-ravens-kezdoiranyitoja/",
+      "title": "Brissett marad a Ravens kezdőirányítója – Fűzővel kifelé!",
+      "published": "2026-12-23T09:21:27+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "A Chiefs nem jutnak a Super Bowlba, mert a támadósoruk gyengén működik. A védelem, bár jó, nem elegendő a Super Bowlhoz, mert a támadás alapján nem tudnak hatékonyan játszani. Mahomes személyes teljesítménye nem biztosítja a szükséges erőt, különösen fontos helyzetekben. A tackle-ök rosszak, ezek a játékosok nem tudnak megfelelően védni a passzjátékokat. A passzjáték korlátozott, mert az elkapók nem hatékonyak és a dropback-játékok gyorsan megtörténnek. A csapat a szezon kezdetétől 3-13 a mérlegük a pozitív mérlegű csapatok ellen, ami jelentős gyengeséget mutat. A csapat nem szerez pontot a negyedik negyedekben, és a vereségeikkel együtt 48 pontot értek el, ami a játékukat erősen csökkenti.",
+      "summary": "Jacoby Brissett továbbra is a Baltimore Ravens kezdőirányítója. A csapat vezetőedzője, Jesse Minter, nem zárta ki a fiatal Joe Fagnanó kipróbálását a hátralévő mérkőzéseken. Minter hangsúlyozza, hogy nehéz az egyensúlyt megteremteni a játékosok kipróbálása és a győzelmek között. A Ravens nem nyert semmilyen mérkőzésen Brissett vezetésével. Brissett öt mérkőzésen lépett pályára, 63 százaléka passzainak volt pontos. A játékost öt touchdownt és négy interception jelentette. A csapat a szezonban elérte a győzelmeket, de a Brissett vezetésével nem.",
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/a-patriots-megviccelte-a-chiefst/",
-      "title": "A Patriots megviccelte a Chiefst! – Fűzővel kifelé!",
-      "published": "2026-12-22T06:52:55+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/megvan-az-eagles-uj-kezdo-iranyitoja/",
+      "title": "Megvan az Eagles új kezdő irányítója – Fűzővel kifelé!",
+      "published": "2026-12-23T09:14:58+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "A Patriots az utolsó pillanatban legyőzte a Chiefs-t, amikor Eli Raridon egy touchdownot szerzett. A mérkőzés elején a Patriots hatékonyan kezdett, és az első félpályán két mezőnygólt is elértek. A Chiefs azonban végigmaradt a pályán, és Kenneth Walker két hatpontos átmenetet is elértek. A félidő végén a Patriots bírói ítéletekkel nem voltak elégedettek, mivel egy szigorúan megítélt turnover és egy pass interference miatt vesztették a célterületet. A második félpályán a Chiefs két sackot hozott, amelyekkel két mezőnygólt is elértek, és a játék végére közelítették a végjátékot. A Patriots az utolsó negyedben egy sikeres passzal, amit Tommy DeVito osztott ki Hunter Henrynek, nyertek, és 23-20-re zárták a mérkőzést. A Patriots játékosai több yardot és jobb sikerességi rátát értek el, és a védelem is hatékonyan tartotta a Chiefs-t.",
+      "summary": "Tanner McKee lesz a Philadelphia Eagles kezdőirányítója a Houston Texans elleni mérkőzésen. Nick Sirianni vezetőedző kedden megerősítette McKee kezdőbe kerülését. Joe Milton a szombati mérkőzés után hírek szerint sérült, de Sirianni nem adott részleteket a sérüléséről. A vezetőedző az elmúlt időszakban Milton mellett választotta McKee-t, mivel az első három mérkőzésen a támadó elvesztette. McKee idén öt mérkőzésen 63,3 százalékos passzpontossággal 704 yardot ér el, két touchdownt és három interceptiont is jegyzett. Cole Payton az egyetlen másik egészséges irányító a csapatban.",
       "older": false
     },
     {
@@ -338,18 +316,18 @@
       "name": "Index",
       "category": "Közélet",
       "home": "https://index.hu/",
-      "count": 5,
+      "count": 2,
       "status": "ok",
-      "detail": ""
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "telex",
       "name": "Telex",
       "category": "Közélet",
       "home": "https://telex.hu/",
-      "count": 4,
+      "count": 5,
       "status": "ok",
-      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+      "detail": ""
     },
     {
       "id": "gsplus",
