@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-24T12:05:44+01:00",
+  "generatedAt": "2026-12-24T18:04:52+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
+    {
+      "url": "https://formula.hu/f1/2026/12/24/boldog-karacsonyt-kivan-a-formula-szerkesztosege",
+      "title": "Boldog karácsonyt kíván a Formula szerkesztősége!",
+      "published": "2026-12-24T15:00:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "A karácsony idején az Autósport és Formula Magazin szerkesztősége boldog karácsonyt kíván. A cikk a karácsonyi időszakot emeli, amikor az olvasók kikapcsolódnak és értékelik az elmúlt időszakot. Az autósport is szerepelhet a karácsony során, ha a szerkesztőség ezt megteszi. A weboldalról számos fontos témáról szóló tartalom elérhető. Az évösszefoglaló kiadványokat olvasgatni lehet. A közösségi médiafelületeken és a YouTube-csatornán is elérhetők a legfrissebb adatok. Karácsony után évbúcsúztató adás lesz. A szerkesztőség kívánja, hogy az olvasók folytassák a kapcsolatot.",
+      "older": false
+    },
     {
       "url": "https://formula.hu/f1/2026/12/24/matol-kotelezo-leallas-van-az-f1-es-gyarakban-mit-csinalnak-ezekben-a-napokban",
       "title": "Mától kötelező leállás van az F1-es gyárakban: mit csinálnak ezekben a napokban?",
@@ -23,7 +34,7 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "Az FIA közzétevette a 2027-es F1-es nevezési listát. Minden csapat és versenyző szerepel benne. Az Alpine csapatának szponzorja most már a Gucci. A Cadillac csapatnak nincs névadó támogatója. Kimi Antonelli nem használja a #1-es rajtszámot. Lando Norris újra a #4-es rajtszámot fogja viselni. Az #1-es rajtszám 2021-es évad óta elsőként hiányzik a rajtrácsról. Az új névvel és rajtszámokkal a csapatok 2027-ben indulnak.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://formula.hu/f1/2026/12/23/kirugtam-volna-az-egyikuket-es-nem-lewist",
@@ -34,7 +45,7 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "Jody Scheckter megállapította, hogy kirúgna az egyik Ferrari pilótát a folyamatos összeütközések miatt. Azt mondta, hogy nem Lewis Hamilton lenne az, akit kirúgna. Scheckter hangsúlyozta, hogy nagyon tiszteli Hamiltonot, aki szerint soha nem követte volna piszkos manővert. A férfi megemlítette, hogy sosem szorította volna le csapattársát. A Ferrari vezetői közötti feszültség alapján az egyik pilóta kiválasztása az egyértelművé tett kérdés. Scheckter szerint a vezetőváltás nem történhetett volna meg, ha a csapat nem harcolna. A csapat vezetője, Frederic Vasseur, próbálta keményebben kezelni a helyzetet, de sokak szerint nem tartotta kézben a dolgokat.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://formula.hu/f1/2026/12/23/uj-jelolt-horner-mellett-rivola-jegelve",
@@ -48,15 +59,15 @@
       "older": true
     },
     {
-      "url": "https://formula.hu/f1/2026/12/22/wolff-meg-nem-nevezne-generacios-tehetsegnek-antonellit",
-      "title": "Wolff még nem nevezné generációs tehetségnek Antonellit",
-      "published": "2026-12-22T13:51:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/24/hegedus-zsolt-bajcsy-zsilinszkiy-korhaz-tragedia-vizsgalat-egeszsegugy/",
+      "title": "Hegedűs Zsolt újabb részleteket közölt a Bajcsy-Zsilinszky Kórházban történt tragédiáról",
+      "published": "2026-12-24T16:22:00+01:00",
       "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "Toto Wolff nem nevezné Kimi Antonellit generációs tehetségnek. Ezért hosszabb időn át kell, hogy egy pilótának sikeres legyen. Antonelli idén legyőzte George Russell-t és vált világbajnokává. A Mercedes vezére azonban az átírt rekordok ellenére is óvatosan viszonyul az állításához. Wolff szerint egy egész generáción át nyert futamokat kell, hogy egy pilótát generációs tehetségként értékeljék. A hozzáállása alapján Wolff teljesen képesnek tartja Antonellit további sikerek elérésére. Keményen dolgozik és alázatos. Wolff nem hiszi, hogy elragadták volna a sikereket. A világbajnokká váltával nem fog elszállni. Remélhetőleg még több sikert ér el.",
-      "older": true
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "A Bajcsy-Zsilinszky Kórház sürgősségi osztályán történt tragédiában egy 47 éves nő halálával érkezett a figyelem. A nő súlyos fájdalmakkal és légzési nehézségekkel szemben több mint egy fél órán át nem kapott ellátást. A kórház és az Országos Mentőszolgálat együttműködve vizsgálja az esetet. Hegedűs Zsolt az elhunyt család érdeklődését is kifejezi, és hangsúlyozza, hogy a részvétnyilvánítás nem zárja le a történetet. A vizsgálatok során kiderült, hogy a mentés és a kórházi ellátásban egyéni hibák, de ismétlődő rendszerhibák is jelen vannak. A miniszter hangsúlyozza, hogy a rendszer hibáinak javítása szükséges, mert egyéni felelősség nem elég a biztonság megteremtéséhez.",
+      "older": false
     },
     {
       "url": "https://index.hu/belfold/2026/12/24/magyar-orvosi-kamara-bajcsy-zsilinszky-korhaz-tragedia/",
@@ -92,180 +103,70 @@
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/24/magyar-kozlony-januar-nyugdijemeles-harom-szazalek/",
-      "title": "Megjelent a rendelet, így emelkednek a nyugdíjak januártól",
-      "published": "2026-12-24T08:38:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/24/kapitany-istvan-orban-viktor-reakcio-karacsony/",
+      "title": "Kapitány István reagált Orbán Viktor kijelentéseire, szerinte erősen indította a szentestét a volt miniszterelnök",
+      "published": "2026-12-24T12:05:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "A kormány megjelent rendelete szerint január 1-jétől emelkednek a nyugdíjak. A 3 százalékos növekedés a társadalombiztosítási törvény előírásai alapján hatályos. A 2027. januárjára járó nyugdíjakat már az emelkedett összegben kell folyósítani. Az öregségi nyugdíj mellett több más ellátás is érintett, beleértve az özvegyi és szülői nyugdíjat. A változás hatással van a baleseti hozzátartozói nyugellátásra és a mezőgazdasági járadékra is. A rokkantsági járadék havi 65 835 forint lesz a 2027. január 1-jétől.",
+      "summary": "Kapitány István Orbán Viktor kijelentéseit reagálták, és állították, hogy erősen indította a szentestét. Azt hozta fel, hogy Orbán korábban „Shell-miniszterezett” és „lekommunistázta” a kormányt. A gazdasági miniszter szerint ezért a magyarok választottak más irányt. Orbán Viktor szerint a Tisza hazugságokkal nyerte meg a választásokat. A kormány és az ellenzék között zárul az olló, mint a főbb jellemző. Kapitány hozzátette, hogy Karácsonyi üzenetében Orbán a feszültségek feloldását reméli.",
       "older": false
     },
     {
-      "url": "https://telex.hu/kulfold/2026/12/24/volodimir-zelenszkij-ukrajna-haboru-oroszorszag-kethetes-tuzszunet",
-      "title": "Megszakítás nélküli, kéthetes tűzszünetet javasol Zelenszkij",
-      "published": "2026-12-24T11:59:53+01:00",
+      "url": "https://telex.hu/gazdasag/2026/12/24/paks-ii-atomeromu-epites-roszatom-oroszorszag-alekszej-lihacsov-2027",
+      "title": "A Roszatom szerint határidő előtt teljesítették a 2026-ra tervezett paksi munkálatokat",
+      "published": "2026-12-24T17:16:57+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Zelenszkij kéthetes, megszakítás nélküli tűzszünetet javasolt Oroszország és Ukrajna között. A karácsonyi tűzszünet december 25-ig tartott, majd két hétre bővült. Az Egyesült Államok közvetítésével létrejött három tűzszünet közül az első hatályba lépett. Oroszország állítja, hogy Ukrajna megszegte a fegyverszünetet több száz támadással. Az orosz védelmi minisztérium 346 alkalommal említi a sértést. Zelenszkij hangsúlyozta, hogy a háború minden órája az emberek életének védelmére szolgál. A két fél egy új fogolycserét is dolgozik ki. Donald Trump jelentette be, hogy Zelenszkij és Putyin telefonon egyeztetett a tűzszünetekkel. Trump reméli, hogy a következő tűzszünetekkel tovább haladhatnak az előrelépésben.",
+      "summary": "A Roszatom szerint a 2026-ra tervezett Paks II. munkálatokat határidő előtt teljesítették. A magyar fél elfogadta és kifizette a munkát, ami az orosz oldal számára teljes körű teljesítést jelent. A VVER-1200-as reaktor első blokkjának reaktorszigete alapjának betonozása már átvették. A magyar oldalról és az orosz oldalról írt dokumentum aláírásával zárták le a munka átvételét. A munka várhatóan jövő év második felében kezdődhet. A Paks II. építése a magyar történelem egyik legnagyobb beruházása, amelynek megvalósítása 2009-ben döntötték el a parlament.",
       "older": false
     },
     {
-      "url": "https://telex.hu/kulfold/2026/12/24/a-spacex-azt-allitja-hogy-engedely-nelkuli-drontevekenyseg-miatt-korlatozta-a-starlinket-ukrajnaban",
-      "title": "A SpaceX azt állítja, hogy engedély nélküli dróntevékenység miatt korlátozta a Starlinket Ukrajnában",
-      "published": "2026-12-24T11:09:25+01:00",
+      "url": "https://telex.hu/after/2026/12/24/cliff-booth-ujabb-zuros-kalandjai-netflix-david-fincher-brad-pitt-quentin-tarantino",
+      "title": "Egyértelműen rosszabb az elődjénél a netflixes Tarantino-folytatás, de nincs minden érdem nélkül",
+      "published": "2026-12-24T16:43:08+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A SpaceX azt állítja, hogy Ukrajnában engedély nélküli dróntevékenység miatt korlátozta a Starlink műholdas internetes szolgáltatás sebességét. A korlátozás az Oroszország által megszállt ukrán területeken továbbra is érvényben van. A vállalat szerint a drónok használata sérti a szolgáltatás szolgáltatási feltételeit, amelyek katonai célú felhasználást tiltanak. Az amerikai légierő megerősítette, hogy a korlátozás a szerződési kötelezettségekkel összhangban van. Ukrajna szerint a szerződés megengedi a Starlink használatát a drónokon, és több alkalommal is megkérte a két fél értelmezését. A korlátozás bevezetése előtt nem volt semmilyen jelzés arról, hogy a rendszert nem megfelelően használnák.",
+      "summary": "A Netflixen bemutatott Tarantino-folytatás rosszabb az elődénél, de nem teljesen értelmetlen. A film a hetvenes évek Hollywoodját rekreálja, de a színészek és a szerepek kiválasztása nem tükrözi a korábbi kultúrát. Brad Pitt és Elizabeth Debicki szerepe színes, de a színészek közötti interakciók kevésbé érzékenyek. A Cliff Booth karaktere a korábbi verzióban veszélyesebb volt, most már szinte minden szerepét beírja az önéletrajzába. A film technikai elemekkel is ellátva, de a digitális felvételek szöszösítése és a generatív AI használata ellentmond a nosztalgiai szándékának. A hosszú kocsikázások és a hirtelen erőszakos jelenetek nem hoznak érzékeny hatást, a történet egyszerűen csak egy út megjelenítésére szolgál.",
       "older": false
     },
     {
-      "url": "https://telex.hu/techtud/2026/12/24/a-kozos-etkezesek-pszichologiaja",
-      "title": "A közös étkezések boldoggá és egészségesebbé tesznek minket, ha közben békén hagyjuk egymást",
-      "published": "2026-12-24T10:53:49+01:00",
+      "url": "https://telex.hu/belfold/2026/12/24/hegedus-zsolt-egeszsegugyi-miniszter-bajcsy-zsilinszky-korhaz-surgossegi-halaleset-47-eves-no-vizsgalat",
+      "title": "Hegedűs Zsolt a Bajcsy-Zsilinszky Kórházban történt halálesetről: Egyértelműen voltak egyéni szakmai hibák és mulasztások",
+      "published": "2026-12-24T16:25:56+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A közös étkezések segítenek az emberek közötti kapcsolatok megerősítésében. Az evés egy alapvető társadalmi szertartás, amely az emberi evolúcióban is szerepet játszik. A közös étkezés lehetőséget ad arra, hogy valódi figyelmet szenteljenek egymásnak. Azonban nem minden esetben örömöt és egészséget hoz, mivel a kapcsolódás szintjén is lehet káros hatás. A közös étkezés egy olyan rituálé, amely lehetőséget ad a gyerekek számára arra, hogy megtanulják az étkezési szokásokat és az érzelmi szabályozást. Az étkezés során tanulhatók az ételek értéke, az étkezési szokások és az érzelmi válaszok közötti kapcsolatok.",
+      "summary": "A Bajcsy-Zsilinszky Kórházban történt halálesetben egyértelműen voltak egyéni szakmai hibák és mulasztások. A mentőszolgálat és a kórházi ellátás szintjén történtek hibák, amelyek vizsgálatban vannak. Hegedűs Zsolt miniszter a kórházban egyeztetett a miniszteri biztoskal, és megvizsgálta a dokumentációt és a váróban rögzített felvételeket. A miniszter hangsúlyozta, hogy a diagnosztikai lépések nem történtek meg minden esetben, és a mentő kiérkezése két órát vett igénybe. A triázs vizsgálat negatívan befolyásolta a beteg állapotának alakulását, amit a kórházi protokoll sértésének tekintenek. A miniszter hangsúlyozta, hogy a hibák nem csak egyéni, hanem rendszeres jelenségek, amelyeket a sürgősségi ellátásban fennálló problémák jelentenek. A Magyar Orvosi Kamara elvárja, hogy az eset minden lépését pontosan tárják fel, és konkrét megoldásokat nevezzenek meg a hibák korrigálására.",
       "older": false
     },
     {
-      "url": "https://telex.hu/gazdasag/2026/12/24/nyugdijemeles-rendelet-magyar-kozlony-2027",
-      "title": "Megjelent a nyugdíjemelésről szóló rendelet",
-      "published": "2026-12-24T10:52:46+01:00",
+      "url": "https://telex.hu/kulfold/2026/12/24/del-korea-per-700-ezer-dollar-karterites-fellebezes",
+      "title": "Dél-Koreában lezárult az évszázad válópere, a bíróság 700 millió dolláros kártérítést hagyott jóvá",
+      "published": "2026-12-24T15:29:47+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A kormány 2027. január 1-jén hatályba lépő rendelettel megjelent a nyugdíjemelésről szóló szabályozás. A rendelet több mint 20 különböző nyugellátásra vonatkozik, beleértve a rokkantsági járadékot is. A rokkantsági járadék havi összege január 1-jétől 65 835 forint lesz. A 2027-es emelésnél a fogyasztói árak 3 százalékos növekedését veszik alapul. A járadék összeghatárok a kétszeresükre nőnek az időskorúak esetében. A 2027-es években a nyugdíjminimum 120 ezer forint lesz, és évente tovább nő.",
+      "summary": "Dél-Koreában lezárult az évszázad válópere, a bíróság 70. millió dolláros kártérítést hagyott jóvá. Chey Tae-won, az SK Group elnöke, 700 millió dollárt fizetni kénytelen a volt feleségének. A per három éve tartott, és a házasság 1988-ban alakult. Chey hűtlensége 2017-ben derült ki. A per főként a céges részvények közös házastársi vagyonként való minősítésére épült. Roh Soh-yeong, Chey volt felesége, Roh Tae-woo lánya volt. A bíróság csütörtökön elutasította a fellebbezést, és helybenhagyta a korábbi ítéletet. Az SK Group 1953-ban indult, és az elmúlt évtizedekben a telekommunikációban és az energetikában nőtt. A vállalat mesterséges intelligencia fellendülése után ismertté vált.",
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/24/hegedus-zsolt-es-az-egeszsegugyi-miniszterium-reagalt-a-bajcsy-zsilinszky-korhazban-tortent-halalesetre",
-      "title": "Hegedűs Zsolt reagált arra, hogy meghalt egy 47 éves nő a Bajcsy-Zsilinszky Kórház sürgősségi osztályának várójában",
-      "published": "2026-12-24T08:41:26+01:00",
+      "url": "https://telex.hu/belfold/2026/12/24/kapitany-istvan-a-volt-miniszterelnok-erosen-inditotta-a-szentesti-keszulodest",
+      "title": "Kapitány István szerint a volt miniszterelnök erősen indította a szentesti készülődést",
+      "published": "2026-12-24T14:55:32+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Egy 47 éves nő meghalt a Bajcsy-Zsilinszky Kórház sürgősségi osztályának várójában. Hegedűs Zsolt egészségügyi miniszter reagált a történtekre és közzétette az egészségügyi minisztérium közleményét. A minisztérium megjelent, hogy mély megrendüléssel értesült a tragédia miatt és kifejezi a család részvételét. Folyamatban van egy teljes körű vizsgálat, amely a beteg ellátásának minden lépését és körülményét feltárja. A vizsgálat során átmenetileg a nő hozzátartozóit, szemtanúit és ellátó szakembereit is meghallgatják. A miniszter hangsúlyozta, hogy minden esetben felelősséget kell vizsgálni, és a hibák tanulságait országos szinten kell hasznosítani.",
+      "summary": "A volt miniszterelnök erősen indította a szentesti készülődést. A Tisza választásnyerését hazugságokkal magyarázza meg. Orbán Viktor karácsonyi gondolatai szerint az ellenfél fenyeget, önkényes, és a magyar vállalkozókat veszíti el. A volt kormányfő szerint a külföldi vállalkozások az idegen szép, a magyarak pedig maradnak. A kormányfő újra említi a természetes életmód és a szomszédság fontosságát. A Miniszterelnökség még nem válaszolt a korábbi miniszterelnök állításaira.",
       "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/masvilag/a-28-evvel-kesobb-folytatasanak-forgatokonyve-mar-keszen-van-de-a-sony-nem-sieti-el-a-dolgot-392369.html",
-      "title": "A 28 évvel később folytatásának forgatókönyve már készen van, de a Sony nem sieti el a dolgot",
-      "published": "2026-12-24T11:54:59+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Alex Garland már megírta a 28 évvel később trilógia harmadik részének forgatókönyvét. Danny Boyle szerint a szkript csodálatos, de a Sony nem szeretné elsietni a folytatást. A stúdió úgy látta, hogy a Csonttemplom túl hamar következett az előző film után. A film egyfajta cliffhangerrel zárult, és bekacsintott egy régi ismerősre. A harmadik rész forgatása még nem kezdődött. Cillian Murphy szerepet kap a történetben. Boyle bízik abban, hogy a trilógia lezárható.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/gs/streamer-bottle-to-the-sky-ai-generativ-mesterseges-intelligencia-masolat-stream-xqc-20261224-392387.html",
-      "title": "„Haver, szedd össze magad“ – végre reagált a streamer, aki AI segítségével másolta le egy indie fejlesztő játékát",
-      "published": "2026-12-24T11:34:32+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Félix Lengyel, ismertebb néven xQc, egy Kick-streamen bemutatta, hogy generatív AI segítségével lemásolta egy indie játékot. A játékot a June nevű fejlesztő készítette, aki az esetben nem válaszolt e-mailre. xQc először a Twitch-chaten válaszolt a fejlesztő megkeresésére. A streamer kritizálta June hozzáállását és az őt támogató közösséget. xQc megjegyezte, hogy az interneten sokan másolnak játékokat, és az AI segítségével ez gyorsan terjed. A streamer egy másik fejlesztőre is hivatkozott, aki a játékot másolva nyerészkedett. xQc azt állította, hogy a promptját új mechanikákkal és elemekkel bővítette, és a játék nem jelent meg. A streamer újra felhívta a figyelmet arra, hogy az AI segítségével készített klónok jelentős problémát okoznak a fejlesztőknek. A helyzet továbbra is feszültséget okoz, és a játékosok és fejlesztők közötti bizalom csökken.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/pcw/a-met-vegleg-ki-akarja-venni-a-kozossegi-mediabol-a-kozosseget-392371.html",
-      "title": "A Meta végleg ki akarja venni a közösségi médiából a közösséget",
-      "published": "2026-12-24T11:01:24+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "A Meta a Muse Network segítségével új funkciót vezet be, amely lehetővé teszi, hogy az AI-ügynökök együttműködjenek barátokkal. Az ügynökök közös tereket is megoszthatnak, például egy bevásárlólistán. A felhasználók adatmegosztását csak akkor engedik meg, ha az előzetesen beállított határok között marad. Az ügynökök titkosított csatornán kommunikálnak, és a beszélgetéseiket nyomon lehet követni. A Meta elismert, hogy egy másik felhasználó vagy ügynök félrevezethet az asszisztent, és ez időnként sikerülhet. A Muse segítségével a hirdetések célzottabbak lehetnek. A funkció Magyarországon is elérhető lesz.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/gs/tim-sweeney-szerint-nem-lehet-ot-kepmutatassal-vadolni-hiszen-csak-a-fortniteot-vedi-392319.html",
-      "title": "Tim Sweeney szerint nem lehet őt képmutatással vádolni, hiszen csak a Fortnite-ot védi",
-      "published": "2026-12-24T10:32:53+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Tim Sweeney a Fortnite programkódjának és tartalmainak felhasználásának tiltását értelmezi, mint az alkotók jogainak védelmét. Az Epic Games azonban nyilvánosan hozzáférhető munkáit, például az Unreal Engine forráskódját, felhasználhatja mesterséges intelligencia tanítására. A Fortnite esetében a vállalat a játékban szereplő kultúra és alkotásokat védi, mivel ezek a közösségi munkákból származnak. A GTA 6 esetében Vogel arra gondolt, hogy az AI segítségével létrehozható játék méreteiben és minőségében meghaladhatja a GTA-t. Sweeney azonban hangsúlyozza, hogy az AI segítségével létrehozott művek csak inspirációt, nem eredeti alkotást jelentenek. A vállalat szerint a művészeknek és alkotóknak szüksége van az eredeti munkájuk engedélyére, ha azokat más munkájuk alapján átalakítják.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/masvilag/gs-awards-gs-awards-2026-az-ev-legjobb-filmjei-toplista-391603.html",
-      "title": "GS Awards 2026: Ezek az év legjobb filmjei szerintünk",
-      "published": "2026-12-23T14:02:25+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "2026 legjobb filmjei között szerepel egy történet, amely egy szürreális világban kifejezi az elnyomás érzését. Ryan Gosling egy filmben keresztülszelte az univerzumot, hogy megmentse a Földet. Matt Damon pedig egy poklai utazás során próbál hazatérni. A Laika tizenöt éve tartó projektje 2026-ban ért véget. Curry Barker egy YouTube-ra feltöltött filméből származik a Megszállottság világszenzációja. A Marty Supreme egy New Yorki asztaliteniszező életének önpusztító spirálját mutatja be. A Vadló kilences egy cinikus kormányügynök szerepét mutatja be John Malkovichnak.",
-      "older": false
-    },
-    {
-      "url": "https://vox.hu/marton-andras-marv-a-mai-napig-megnevettet/",
-      "title": "Márton András: Marv a mai napig megnevettet - VOX.hu",
-      "published": "2026-12-24T10:00:00+01:00",
-      "datePrecision": "time",
-      "publisher": "VOX",
-      "publisherHome": "https://vox.hu/",
-      "source": "vox",
-      "summary": "A Reszkessetek, betörők! 1991-ben déli először mutatkozott be Magyarországon. A film eredetileg könnyed vígjáték volt, de ma már hírhedt karácsonyi ünnepi szimbólum. Márton András szinkronizálta a kétbalkezes Marv színészt, aki Daniel Stern által alakított. András szerint senki sem számított arra, hogy a film ilyen hosszú ideje után továbbra is népszerű legyen. A filmben szereplő karakterek hangjai egy harmadik, önálló entitásba egyesülnek, amelyben András és a színész együtt jelen vannak. A karácsony évek során változott, de a napjainkban még mindig megőrzi a saját szép hangulatát. A karácsony most már inkább emlék, nem az, amit korábban élt.",
-      "older": false
-    },
-    {
-      "url": "https://vox.hu/megyeri-balazs-timothee-chalamet-egy-fura-fiu/",
-      "title": "Megyeri Balázs: Timothée Chalamet egy fura fiú - VOX.hu",
-      "published": "2026-12-23T15:47:05+01:00",
-      "datePrecision": "time",
-      "publisher": "VOX",
-      "publisherHome": "https://vox.hu/",
-      "source": "vox",
-      "summary": "Timothée Chalamet egy fura fiúnak tűnt Megyeri Balázs számára, aki azt gondolta, hogy magányos és nem tud kapcsolódni a többi színészekkel. A forgatás során szigorú szabályok élték, amelyek megakadályozták, hogy a színészek szembe nézzenek a díszletben. Chalamet gyakran magányosan járkált a díszletben, és nem találta meg a helyét a csoportban. Egy P.A. a díszlet zárását végzi, de a rendező, Denis Villeneuve, nem engedték be a díszletbe, mert a forgatás folyamatban volt. A rendező visszatérve megállt, és várta, míg a P.A. nem engedte be. A csoport tagjai hallották, hogy a rendező már 20 percig várják, és végül bejutott. A rendező bejutása után a csoport nevetett, mert a szigorú protokoll egyfajta zavart okozott. A Dűne forgatásának egyik élménye a számára felejthetetlen volt, mivel a rendező és a színészek közötti kapcsolatok érdekesek voltak.",
-      "older": false
-    },
-    {
-      "url": "https://vox.hu/clint-eastwood-mesterkurzusunalmas-lenne-mindent-latni/",
-      "title": "Clint Eastwood: „Soha nem állok le!” - VOX.hu",
-      "published": "2026-12-23T08:53:23+01:00",
-      "datePrecision": "time",
-      "publisher": "VOX",
-      "publisherHome": "https://vox.hu/",
-      "source": "vox",
-      "summary": "Clint Eastwood a Cannes-i filmfesztiválán bemutatta a 25 éves „Nincs bocsánat” című westernjét, amelyet az önmagában is nagyra értékel. A művet egy szakmai interjúban ismertette meg, ahol a rendezési módszereit és érzelmi alapjait ismertette. A film forgatását 1980-ban kezdték, de tíz évig tárolták, mivel az alapanyag akkor is remek volt. Eastwood hangsúlyozta, hogy a rendezésben nem mutatja meg a szereplők szemét, mert a kalapok árnyéka kitakarja, így a néző jobban azonosul a helyzettel. A film kritikusok által nagyra értékelték, de Amerikában pénzügyi veszteséget okozott, amit az önmagában is megfigyelt.",
-      "older": true
-    },
-    {
-      "url": "https://vox.hu/a-gyilkos-a-sajat-arcat-viseli-maszkkent-a-folyo-cimu-horrorban/",
-      "title": "A gyilkos a saját arcát viseli maszkként A folyó című horrorban - VOX.hu",
-      "published": "2026-12-22T18:30:00+01:00",
-      "datePrecision": "time",
-      "publisher": "VOX",
-      "publisherHome": "https://vox.hu/",
-      "source": "vox",
-      "summary": "A gyilkos arcát egy maszkban viseli, amely az ő arcvonásait idézi. A maszk az ő arcvonásait tükrözi, de a haját és szemöldökét eltüntette. A színész arcvonásai alapján alakult ki a maszk, ami zavarba ejti a nézőt. A néző nem tudja biztosan, hogy valódi arcot lát-e vagy egy másik ember arcát. Ez a bizonytalanság hozza a félelmet, amely a hatást erősíti. A gyilkos alig beszél, de a mozdulataiból ki lehet deríteni, hogy pontosan tudja, mit csinál. A film egy család családi búcsúját alakítja át élethalálharccá. A folyó partján egy mozdulatlanul figyelő alak jelent meg a csónak lerobbanása után. A film január 21-től bemutatkozik a mozikban.",
-      "older": true
-    },
-    {
-      "url": "https://vox.hu/kritikak/zsakos-telapo-itt-van-de-nem-mindig-elvezi/",
-      "title": "Zsákos - Télapó itt van, de nem mindig élvezi - VOX.hu",
-      "published": "2026-12-22T12:51:47+01:00",
-      "datePrecision": "time",
-      "publisher": "VOX",
-      "publisherHome": "https://vox.hu/",
-      "source": "vox",
-      "summary": "Amazon Prime Video-en kínál egy 113 perces filmet, amelyet Arnold Schwarzenegger színészi. A film egy egyszerű, tét nélküli karácsonyi rohangálásról szól. A Zsákos szereplője egy sablonos vígjátékot mutat be, ahol a szeretet ünnepét kell megmenteni. A szereplők között Awkwafina, Ken Jeong és Jane Krakowski is szerepel, amelyek többnyire túljátszott őrültködést ígérnek. Alan Ritchson szerepe néha ellentmondásos, de Arnold Schwarzeneg. A film egyáltalán nem kínál új dolgokat, csak ismétlődő paneleket és CGI elemeket. A film fő értéke az, hogy Schwarzenegger már önmagában is felszabadultan jelenik meg. A film egy álmos délutánon könnyedén elérhető, és utána el is vesz az emlékezetből. A film értékelése a VOX-O-METER-en történik.",
-      "older": true
     },
     {
       "url": "https://fuzovelkifele.com/2026/12/mock-draft-az-alapszakasz-vegehez-kozeledve/",
@@ -290,14 +191,25 @@
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/playoff-ranking-15-10/",
-      "title": "Playoff Ranking #15 – Fűzővel kifelé!",
-      "published": "2026-12-23T15:14:54+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/davante-adams-megsem-ter-vissza-a-seahawks-ellen/",
+      "title": "Davante Adams mégsem tér vissza a Seahawks ellen – Fűzővel kifelé!",
+      "published": "2026-12-24T16:31:20+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "A Playoff Ranking 15. helyen a Los Angeles Rams áll, 8-6 eredménnyel. A csoportgyőztesek között a San Francisco 49ers 13-1, a Buffalo Bills 12-2, a Chicago Bears 11-3, a Denver Broncos 11-3, a Jacksonville Jaguars 10-4, a Carolina Panthers 8-6, a Cincinnati Bengals 9-5, a New York Giants 8-5-1. A wild card helyeken a Detroit Lions 11-3, a Seattle Seahawks 9-5, a Minnesota Vikings 10-4, a Kansas City Chiefs 9-5, a Pittsburgh Steelers 8-5-1, a New England Patriots 8-6. A Rams 8-6 eredménnyel vannak az 15. helyen, a Green Bay Packers és a Cleveland Browns is 8-6. A Washington Commanders 6-7-1, a Tampa Bay Buccaneers, Dallas Cowboys, Las Vegas Raiders és New York Jets 5-9. A Baltimore Ravens 4-9-1, az Atlanta Falcons, Indianapolis Colts, Houston Texans és Philadelphia Eagles 4-10. A Tennessee Titans 3-11, a Los Angeles Chargers 2-12, a Miami Dolphins 1-13. Két quarterback kapott elismerést: Mayfield, aki a Saintstől kikapta a játékot, és Sanders, aki a playoff ellen harcolva 10-0-s félidei előnyről kikapta a Giantstől.",
+      "summary": "Davante Adams kedden és szerdán korlátozott edzésmunkát végzett. A Rams nem kockáztatják a visszatérését a pénteki mérkőzésre. Sérülése előtt 30 elkapásból 480 yardot és négy touchdownt szerzett. A Rams ezen hiányában szinte biztosan lemarad a rájátszásról. Myles Garrett szerdán sem edzett, de ez kisebb probléma. Garrett az egész szezonban csak egy teljes értékű edzésen vett részt. Jó eséllyel játszani fog.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/bryce-young-es-tommy-devito-is-a-het-jatekosai-kozt/",
+      "title": "Bryce Young és Tommy DeVito is a hét játékosai közt – Fűzővel kifelé!",
+      "published": "2026-12-24T16:29:14+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "Bryce Young a Carolina Panthers támadójátékosa volt a hét legjobbja, aki a Bengals elleni mérkőzésen 340 yardot és négy touchdownt passzolt. Young 149,2-es irányítómutatóval ért el a forduló legjobb eredményét, és ezt követően másodszor kapta meg az elismerést. Chase Young a New Orleans Saints edge rushere volt, aki egy mérkőzésen sacket, két összeszedett és egy kierőszakolt fumble-t is jegyzett. 2000 óta az első játékos, aki ezen a mérkőségen összesen négy fumble-t és egy sacket is felmutatott. Young idén 14 találkozón tíz sacket és 19 QB-hitet szerzett, ezzel egyre erősebb játékosként mutatkozott be. Travis Hunter a Jacksonville Jaguars cornerbackje volt, aki a Texans elleni mérkőzésen hét szerelést és egy interceptiont is jegyzett. Hunter idén öt interceptionnél jár, és 12 futásból 45 yardot is elérhetett.",
       "older": false
     },
     {
@@ -309,17 +221,6 @@
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
       "summary": "A Detroit Lions 2023-ban 12-5-ös mérleggel zárta az alapszakaszt. Az idényben 11 győzelmet eredményezett, és továbbra is versenyben van az NFC North elsőségéért. A csapat az elmúlt négy szezonban háromszor érte el az 11 győzelmét. A franchise fennállásának első 93 idényében összesen négyszer sikerült ezt a határt elérni. Campbell vezetésével öt győztes idényt eredményeztek a Lions történetében. A csapat 2024-ben franchise-rekordot jelentő 15 győzelmét aratta. A Lions négy éven belül harmadszor nyeri meg a csoportját, amire Campbell előtt példa nincs az NFC North-ban.",
-      "older": false
-    },
-    {
-      "url": "https://fuzovelkifele.com/2026/12/harom-heten-belul-masodszor-okozott-hatalmas-meglepetest-a-patriots/",
-      "title": "Három héten belül másodszor okozott hatalmas meglepetést a Patriots – Fűzővel kifelé!",
-      "published": "2026-12-24T01:02:07+01:00",
-      "datePrecision": "time",
-      "publisher": "Fűzővel kifelé!",
-      "publisherHome": "https://fuzovelkifele.com/",
-      "source": "fk",
-      "summary": "A New England Patriots három héten belül másodszor okozott meglepetést a Kansas City Chiefs ellen. A mérkőzést Tommy DeVito nyolc másodperccel a vége előtt adott TD-passzal döntötte el. A Chiefs fogadóirodái előzetesen legalább tízpontos favoritként értékelték a Patriots ellen. A Patriots 2001 óta először nyertek egy szezonban két mérkőzést, amikor az ellenfelét előzetesen legalább nyolcpontos favoritnak tartották. Doug Clawson szerint ez az elmúlt hónap két legnagyobb meglepetése az NFL-ben volt. A Patriots a 13. fordulóban is legyőzték a Buffalo Billst, amikor kilencpontos underdogként várta a találkozót. A Patriots ebben az idényben kétszer is legyőzték az Indianapolis Colts-ot hasonló körülmények között.",
       "older": false
     }
   ],
@@ -338,9 +239,9 @@
       "name": "Index",
       "category": "Közélet",
       "home": "https://index.hu/",
-      "count": 4,
+      "count": 5,
       "status": "ok",
-      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+      "detail": ""
     },
     {
       "id": "telex",
@@ -356,18 +257,18 @@
       "name": "GS Plus",
       "category": "Gaming és tech",
       "home": "https://www.gsplus.hu/",
-      "count": 5,
-      "status": "ok",
-      "detail": ""
+      "count": 0,
+      "status": "quiet",
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "vox",
       "name": "VOX",
       "category": "Film és sorozat",
       "home": "https://vox.hu/",
-      "count": 5,
-      "status": "ok",
-      "detail": ""
+      "count": 0,
+      "status": "quiet",
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "fk",
