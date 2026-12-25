@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:04:52+01:00",
+  "generatedAt": "2026-12-25T06:00:20+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
@@ -15,8 +15,19 @@
       "older": false
     },
     {
+      "url": "https://formula.hu/f1/2026/12/24/sajto-vasseur-csak-harom-napot-dolgozott",
+      "title": "Sajtó: Vasseur csak három napot dolgozott hetente",
+      "published": "2026-12-24T13:19:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Fred Vasseur hetente három napot töltött a Ferrari istállójában, a többi napot saját üzleti érdekeltségeinek szentelte. A Motorsport.com szerint a Ferrari az ilyen munkaállományban elégtelennek tartja ezt a munkaidőt. A csapat azt állítja, hogy új csapatfőnökként keresnek olyan személyt, aki teljes munkaidőben dolgozik és napi szinten irányítja a szervezetet. A keresést Benedetto Vigna vezérigazgató irányítja, aki ideiglenesen is ellátja a csapatfőnöki feladatokat. Vigna többször is megkérdezte, ki lehet a következő csapatfőnök, de nem adott konkrét választ. A két döntéshozó, Vigna és John Elkann, nem ért egyet abban, hogy ki legyen a következő csapatfőnök. A Porsche FE-csapatát irányító Florian Modlinger neve is felmerült, de a döntés egyelőre nincs.",
+      "older": false
+    },
+    {
       "url": "https://formula.hu/f1/2026/12/24/matol-kotelezo-leallas-van-az-f1-es-gyarakban-mit-csinalnak-ezekben-a-napokban",
-      "title": "Mától kötelező leállás van az F1-es gyárakban: mit csinálnak ezekben a napokban?",
+      "title": "Kötelező leállás van az F1-es gyárakban: mit csinálnak ezekben a napokban?",
       "published": "2026-12-24T10:18:00+01:00",
       "datePrecision": "time",
       "publisher": "Formula.hu",
@@ -48,15 +59,15 @@
       "older": true
     },
     {
-      "url": "https://formula.hu/f1/2026/12/23/uj-jelolt-horner-mellett-rivola-jegelve",
-      "title": "Olasz sajtó: Új jelölt Horner mellett, Rivola jegelve?",
-      "published": "2026-12-23T08:41:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/24/krasznahorkai-laszlo-nobel-dij-orban-viktor-gratulacio-levelezes/",
+      "title": "Nyilvánosságra került Krasznahorkai László és Orbán Viktor levélváltása",
+      "published": "2026-12-24T18:37:00+01:00",
       "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "A Ferrari csapatfőnöki pozícióján újra felmerül a Horner és Rivola neve. A Red Bull egykori vezére hétfőn egyeztetést tartott a Ferrari felsővezetésével. A cél az, hogy Horner a visszatérés esetén milyen jogköröket és feltételeket várna el a csapatfőnöki pozíción. Rivola is szerepel a lehetőségek között, aki jelenleg az Aprilia vezérigazgatójaként tevékenykedik. A Ferrari vezetői koncepciója szerint a csapatfőnöki szerep egy olyan vezérigazgató legyen, aki a vállalati struktúrát is megfelelően kezeli. Modlinger is jelölt, aki a Porsche Formula-E programját vezeti, és tapasztalata van a DTM-ben és ralikrosszból is. Modlingernek nincs F1-es tapasztalata, ez a legnagyobb hátránya a másik két jelölttel szemben. A döntés és hivatalos bejelentés már nem várható a karácsony után.",
-      "older": true
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Krasznahorkai László és Orbán Viktor között nyilvánosságra került levélváltás történt. Orbán Viktor gratulált Krasznahorkainak a Nobel-díj kapcsán, és hangsúlyozta, hogy a díj a magyar nép büszkeségét éri. A válaszban Krasznahorkai hangsúlyozta, hogy a díj a művészi szépség méltányolását jelenti az emberiség számára. A válaszban szerepel a szív és a szépség közötti kapcsolat, valamint a magasban való élet, amely nincs harcban, de van érzelmi érték. Orbán Viktor válaszában a lenti világ érdekei, harcok és a művészi szépség közötti kapcsolatot hangsúlyozza. A válaszban a szépség hatását a lenti világban is említi, és arra hívja fel a figyelmet, hogy a szépség lassítja a szívek kérgesedését. A levélváltás formális jellegű, és a két fél között nem történt személyes értékelés.",
+      "older": false
     },
     {
       "url": "https://index.hu/belfold/2026/12/24/hegedus-zsolt-bajcsy-zsilinszkiy-korhaz-tragedia-vizsgalat-egeszsegugy/",
@@ -92,17 +103,6 @@
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/24/orban-viktor-fidesz-evertekelo-tisza-kormany-hazugsag-kozvelemeny-kutatas/",
-      "title": "„Zárul az olló” – Orbán Viktor hosszú karácsonyi posztban elemezte a politikai helyzetet",
-      "published": "2026-12-24T09:17:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Orbán Viktor hosszú karácsonyi posztjában értékelte az évet, amelyet politikai földrengésnek nevezett. A választás után a párt szervezete kibővült és átalakult, 17 ezer tag és 750 csoportot állítottak meg. Az ellenfél karakterét és célt beazonosítva, a „újkommunisták” önkényes, fenyegető és hatósági elvárásokat mutatnak be. A Tisza-kormányra hivatkozva említette, hogy a választás hazugságokkal került megnyerésre, különösen az afrikai katonai misszió, a gazdasági tervek és a rendőrség működése terén. A „kamu Zsolti bácsi ügy” szerint súlyos bűncselekményeket követeltek el, amelyek a KDNP elnökét és a nemzeti kormányt fenyegetik. A politikai és gazdasági helyzetet a volt kormányfő szerint folyamatosan romlik, és a kormánypárt és az ellenzék között zárul az olló.",
-      "older": false
-    },
-    {
       "url": "https://index.hu/belfold/2026/12/24/kapitany-istvan-orban-viktor-reakcio-karacsony/",
       "title": "Kapitány István reagált Orbán Viktor kijelentéseire, szerinte erősen indította a szentestét a volt miniszterelnök",
       "published": "2026-12-24T12:05:00+01:00",
@@ -114,59 +114,114 @@
       "older": false
     },
     {
-      "url": "https://telex.hu/gazdasag/2026/12/24/paks-ii-atomeromu-epites-roszatom-oroszorszag-alekszej-lihacsov-2027",
-      "title": "A Roszatom szerint határidő előtt teljesítették a 2026-ra tervezett paksi munkálatokat",
-      "published": "2026-12-24T17:16:57+01:00",
+      "url": "https://www.gsplus.hu/pcw/aprilistol-eltunhetnek-a-regi-marketplacebeszelgetesek-392361.html",
+      "title": "Áprilistól eltűnhetnek a régi Marketplace-beszélgetések",
+      "published": "2026-12-24T22:13:04+01:00",
       "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "A Roszatom szerint a 2026-ra tervezett Paks II. munkálatokat határidő előtt teljesítették. A magyar fél elfogadta és kifizette a munkát, ami az orosz oldal számára teljes körű teljesítést jelent. A VVER-1200-as reaktor első blokkjának reaktorszigete alapjának betonozása már átvették. A magyar oldalról és az orosz oldalról írt dokumentum aláírásával zárták le a munka átvételét. A munka várhatóan jövő év második felében kezdődhet. A Paks II. építése a magyar történelem egyik legnagyobb beruházása, amelynek megvalósítása 2009-ben döntötték el a parlament.",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Facebook 2027. április 5-től törölheti a hat hónap alatt inaktív Marketplace-beszélgetéseket. A határidő a legutóbbi üzenet küldésétől számol. Az ismerősökkel folytatott Messenger-beszélgetések nem érintettek meg. Ha vevő és eladó újra üzenetet vált, a beszélgetés új határidőt kap. A régóta megválaszolatlan kérelmek eltűnhetnek a törlés során. A törlés nem garantálja, hogy minden üzenet egyszerre eltűnik. A felhasználók előre készíthetnek másolatot, ha az adásvételi részletei később is szükségesek lesznek.",
       "older": false
     },
     {
-      "url": "https://telex.hu/after/2026/12/24/cliff-booth-ujabb-zuros-kalandjai-netflix-david-fincher-brad-pitt-quentin-tarantino",
-      "title": "Egyértelműen rosszabb az elődjénél a netflixes Tarantino-folytatás, de nincs minden érdem nélkül",
-      "published": "2026-12-24T16:43:08+01:00",
+      "url": "https://www.gsplus.hu/gs/a-saber-vezetoje-szerint-tul-nagy-falatnak-bizonyult-az-aspyr-szamara-a-star-wars-knights-of-the-old-republic-remake-ezert-kellett-lecserelni-a-fejlesztostudiot-392401.html",
+      "title": "A Saber vezetője szerint túl nagy falatnak bizonyult az Aspyr számára a Star Wars: Knights of the Old Republic Remake, ezért kellett lecserélni a fejlesztőstúdiót",
+      "published": "2026-12-24T21:49:12+01:00",
       "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "A Netflixen bemutatott Tarantino-folytatás rosszabb az elődénél, de nem teljesen értelmetlen. A film a hetvenes évek Hollywoodját rekreálja, de a színészek és a szerepek kiválasztása nem tükrözi a korábbi kultúrát. Brad Pitt és Elizabeth Debicki szerepe színes, de a színészek közötti interakciók kevésbé érzékenyek. A Cliff Booth karaktere a korábbi verzióban veszélyesebb volt, most már szinte minden szerepét beírja az önéletrajzába. A film technikai elemekkel is ellátva, de a digitális felvételek szöszösítése és a generatív AI használata ellentmond a nosztalgiai szándékának. A hosszú kocsikázások és a hirtelen erőszakos jelenetek nem hoznak érzékeny hatást, a történet egyszerűen csak egy út megjelenítésére szolgál.",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Star Wars: Knights of the Old Republic Remake fejlesztése az Aspyrtől a Saber Interactive-hoz került. Matthew Karch, a Saber vezetője, szerint az Aspyr csapat túl nagy fába vágta a fejszéjét. A projekt meghaladta a belső képességeit és falba ütközött. Karch hangsúlyozta, hogy a fejlesztés nem haladt jól, és a licencjogok tulajdonosának helyében nagyon aggódná. A fejlesztés 2022-ben kezdett gyülekezni a viharfelhőkkel. Egy gyengén sikerült bemutató után a fejlesztés átkerült a Saberhez. A projekt most már nem zavarja a vezetőt, és kívánja, hogy holnap megjelenjen. A játék a Saber történetének legdrágább projektét képviseli. Karch felvetette, hogy a Knights of the Old Told Republic 2 felújítása valószínűbb, mint az ellenkezője.",
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/24/hegedus-zsolt-egeszsegugyi-miniszter-bajcsy-zsilinszky-korhaz-surgossegi-halaleset-47-eves-no-vizsgalat",
-      "title": "Hegedűs Zsolt a Bajcsy-Zsilinszky Kórházban történt halálesetről: Egyértelműen voltak egyéni szakmai hibák és mulasztások",
-      "published": "2026-12-24T16:25:56+01:00",
+      "url": "https://www.gsplus.hu/masvilag/a-yellowstone-alkotoja-a-sajat-los-angelesi-premierjeire-sem-jar-el-392360.html",
+      "title": "A Yellowstone alkotója a saját Los Angeles-i premierjeire sem jár el",
+      "published": "2026-12-24T21:24:29+01:00",
       "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "A Bajcsy-Zsilinszky Kórházban történt halálesetben egyértelműen voltak egyéni szakmai hibák és mulasztások. A mentőszolgálat és a kórházi ellátás szintjén történtek hibák, amelyek vizsgálatban vannak. Hegedűs Zsolt miniszter a kórházban egyeztetett a miniszteri biztoskal, és megvizsgálta a dokumentációt és a váróban rögzített felvételeket. A miniszter hangsúlyozta, hogy a diagnosztikai lépések nem történtek meg minden esetben, és a mentő kiérkezése két órát vett igénybe. A triázs vizsgálat negatívan befolyásolta a beteg állapotának alakulását, amit a kórházi protokoll sértésének tekintenek. A miniszter hangsúlyozta, hogy a hibák nem csak egyéni, hanem rendszeres jelenségek, amelyeket a sürgősségi ellátásban fennálló problémák jelentenek. A Magyar Orvosi Kamara elvárja, hogy az eset minden lépését pontosan tárják fel, és konkrét megoldásokat nevezzenek meg a hibák korrigálására.",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Taylor Sheridan nem jár el a Los Angeles-i premierjeire. A Hollywood közegének szerint a hírnév értékmérővé vált, miközben sok sikeres személy a figyelemről lemondana. Sheridan a saját házasságát is kockáztatja, amikor Los Angelesben él. Azt mondta, hogy a feleségével Wyomingba költöztek, és ezt az ügynökeit sem értesítette. A bemutatónak csak egyetlen látogatását összevonta, hogy elhagyja a várost. Azóta Texasban él, és a Hollywoodtól való távolság a pályáját is kíséri.",
       "older": false
     },
     {
-      "url": "https://telex.hu/kulfold/2026/12/24/del-korea-per-700-ezer-dollar-karterites-fellebezes",
-      "title": "Dél-Koreában lezárult az évszázad válópere, a bíróság 700 millió dolláros kártérítést hagyott jóvá",
-      "published": "2026-12-24T15:29:47+01:00",
+      "url": "https://www.gsplus.hu/masvilag/tobb-mint-otven-evnyi-rozsomaktortenelem-egyetlen-konyvben-de-tenyleg-minden-belefert-392368.html",
+      "title": "Több mint ötven évnyi Rozsomák-történelem egyetlen könyvben – de tényleg minden belefért?",
+      "published": "2026-12-24T21:00:19+01:00",
       "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Dél-Koreában lezárult az évszázad válópere, a bíróság 70. millió dolláros kártérítést hagyott jóvá. Chey Tae-won, az SK Group elnöke, 700 millió dollárt fizetni kénytelen a volt feleségének. A per három éve tartott, és a házasság 1988-ban alakult. Chey hűtlensége 2017-ben derült ki. A per főként a céges részvények közös házastársi vagyonként való minősítésére épült. Roh Soh-yeong, Chey volt felesége, Roh Tae-woo lánya volt. A bíróság csütörtökön elutasította a fellebbezést, és helybenhagyta a korábbi ítéletet. Az SK Group 1953-ban indult, és az elmúlt évtizedekben a telekommunikációban és az energetikában nőtt. A vállalat mesterséges intelligencia fellendülése után ismertté vált.",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Rozsomák több mint ötven éves képregénytörténete egyetlen könyvben összefoglalva, de nem minden részletet sikerült teljes mértékben bemutatni. A könyv az eredeti történeteket és fejlődéseket ismerteti, különösen a karakter személyiségének alakulását. Logan korai élete, a traumák és az ellenfelek hatása alapján alakult ki, amelyek alapján a karaktert értékesítik. A szerzők az X-Men tagjai és a fiatal mutánsok kapcsolatait is bemutatják, különösen Laura Kinney esetében. A könyv a karakter különböző korszakokban történt változásait is tükrözi, a rajzok által is érzékelhetően mutatják be a fejlődést. A könyv nem csak történeteket, hanem a képregények általános fejlődését is bemutatja, ami az olvasó számára hasznos információt ad.",
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/24/kapitany-istvan-a-volt-miniszterelnok-erosen-inditotta-a-szentesti-keszulodest",
-      "title": "Kapitány István szerint a volt miniszterelnök erősen indította a szentesti készülődést",
-      "published": "2026-12-24T14:55:32+01:00",
+      "url": "https://www.gsplus.hu/masvilag/a-harry-potter-es-a-bolcsek-kove-nem-veletlenul-lett-tobb-generacio-meghatarozo-konyve-392262.html",
+      "title": "A Harry Potter és a bölcsek köve nem véletlenül lett több generáció meghatározó könyve",
+      "published": "2026-12-24T19:47:39+01:00",
       "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "A volt miniszterelnök erősen indította a szentesti készülődést. A Tisza választásnyerését hazugságokkal magyarázza meg. Orbán Viktor karácsonyi gondolatai szerint az ellenfél fenyeget, önkényes, és a magyar vállalkozókat veszíti el. A volt kormányfő szerint a külföldi vállalkozások az idegen szép, a magyarak pedig maradnak. A kormányfő újra említi a természetes életmód és a szomszédság fontosságát. A Miniszterelnökség még nem válaszolt a korábbi miniszterelnök állításaira.",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Harry Potter és a bölcsek köve 1990-es években alakult ki, amikor J.K. Rowling egy vonaton ült és a képzeletében kialakította a varázsvilág alapjait. Az első könyv 12 kiadó által visszautasításra került, majd a Bloomsbury Publishing meglátta benne a potenciált. A kiadó a J. K. Rowling név használata helyett választotta, mert a fiú olvasók szívesebben választanak olyan könyvet, amelyről nem derül ki azonnal, hogy nő írta. A történetben Harry egyedül kezd, majd a Roxfortban találja be magát, ahol barátokat szerez, és a múltjával is egyre többet ismer meg. A sorozat nemcsak gyermekként, hanem felnőttként is érdekes és motiváló, mert a barátság és a bátorság központi témája. A történet értékét a magánélet is igazolja, mert egy 22 éves ember elsőként olvasta el a regényeket és azután már nem tudta abbahagyni az olvasást.",
       "older": false
+    },
+    {
+      "url": "https://vox.hu/marton-andras-marv-a-mai-napig-megnevettet/",
+      "title": "Márton András: Marv a mai napig megnevettet - VOX.hu",
+      "published": "2026-12-24T10:00:00+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "A Reszkessetek, betörők! 1991-ben déli előadásának első részét mutatták be Magyarországon. A film eredetileg könnyed vígjáték volt, de ma már hosszú ideje a karácsony ünnepének része. Márton András szinkronizálta a kétbalkezes Marv színészt, aki Daniel Stern által alakított. András szerint senki sem számított arra, hogy a film ilyen sokáig marad. A filmben szereplő karakterek hangjai egy harmadik, önálló entitás létrehozását okozzák, amelyben András és a színész együtt jelen vannak. A karácsony évek során változott, de a mai napig megőrzi a saját szép hangulatát. Az ünnep varázsából az évek során egyre inkább csak emlék lett, és a szépsége már nem az ajándék, hanem a fenyőág illata.",
+      "older": false
+    },
+    {
+      "url": "https://vox.hu/megyeri-balazs-timothee-chalamet-egy-fura-fiu/",
+      "title": "Megyeri Balázs: Timothée Chalamet egy fura fiú - VOX.hu",
+      "published": "2026-12-23T15:47:05+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Timothée Chalamet egy fura fiúnak tűnt Megyeri Balázs számára, aki azt gondolta, hogy magányos és nem tud kapcsolódni a többi színészekkel. A forgatás során szigorú szabályok élték, amelyek megakadályozták, hogy a színészek szembe nézzenek a díszletben. Chalamet gyakran magányosan járkált a díszletben, és nem találta meg a helyét a csoportban. Egy P.A. a díszlet zárását végzi, de a rendező, Denis Villeneuve, nem engedték be a díszletbe, mert a forgatás folyamatban volt. A rendező visszatérve megállt, és várta, míg a P.A. nem engedte be. A csoport tagjai hallották, hogy a rendező már 20 percig várják, és végül bejutott. A rendező bejutása után a csoport nevetett, mert a szigorú protokoll egyfajta zavart okozott. A Dűne forgatásának egyik élménye a számára felejthetetlen volt, mivel a rendező és a színészek közötti kapcsolatok érdekesek voltak.",
+      "older": true
+    },
+    {
+      "url": "https://vox.hu/clint-eastwood-mesterkurzusunalmas-lenne-mindent-latni/",
+      "title": "Clint Eastwood: „Soha nem állok le!” - VOX.hu",
+      "published": "2026-12-23T08:53:23+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Clint Eastwood a Cannes-i filmfesztiválán bemutatta a 25 éves „Nincs bocsánat” című westernjét, amelyet az önmagában is nagyra értékel. A művet egy szakmai interjúban ismertette meg, ahol a rendezési módszereit és érzelmi alapjait ismertette. A film forgatását 1980-ban kezdték, de tíz évig tárolták, mivel az alapanyag akkor is remek volt. Eastwood hangsúlyozta, hogy a rendezésben nem mutatja meg a szereplők szemét, mert a kalapok árnyéka kitakarja, így a néző jobban azonosul a helyzettel. A film kritikusok által nagyra értékelték, de Amerikában pénzügyi veszteséget okozott, amit az önmagában is megfigyelt.",
+      "older": true
+    },
+    {
+      "url": "https://vox.hu/a-gyilkos-a-sajat-arcat-viseli-maszkkent-a-folyo-cimu-horrorban/",
+      "title": "A gyilkos a saját arcát viseli maszkként A folyó című horrorban - VOX.hu",
+      "published": "2026-12-22T18:30:00+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "A gyilkos arcát egy maszkban viseli, amely az ő arcvonásait idézi. A maszk az ő arcvonásait tükrözi, de a haját és szemöldökét eltüntette. A színész arcvonásai alapján alakult ki a maszk, ami zavarba ejti a nézőt. A néző nem tudja biztosan, hogy valódi arcot lát-e vagy egy másik ember arcát. Ez a bizonytalanság hozza a félelmet, amely a hatást erősíti. A gyilkos alig beszél, de a mozdulataiból ki lehet deríteni, hogy pontosan tudja, mit csinál. A film egy család családi búcsúját alakítja át élethalálharccá. A folyó partján egy mozdulatlanul figyelő alak jelent meg a csónak lerobbanása után. A film január 21-től bemutatkozik a mozikban.",
+      "older": true
+    },
+    {
+      "url": "https://vox.hu/kritikak/zsakos-telapo-itt-van-de-nem-mindig-elvezi/",
+      "title": "Zsákos - Télapó itt van, de nem mindig élvezi - VOX.hu",
+      "published": "2026-12-22T12:51:47+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Amazon Prime Video-en kínál egy 113 perces filmet, amelyet Arnold Schwarzenegger színészi. A film egy egyszerű, tét nélküli karácsonyi rohangálásról szól. A Zsákos szereplője egy sablonos vígjátékot mutat be, ahol a szeretet ünnepét kell megmenteni. A szereplők között Awkwafina, Ken Jeong és Jane Krakowski is szerepel, amelyek többnyire túljátszott őrültködést ígérnek. Alan Ritchson szerepe néha ellentmondásos, de Arnold Schwarzeneg. A film egyáltalán nem kínál új dolgokat, csak ismétlődő paneleket és CGI elemeket. A film fő értéke az, hogy Schwarzenegger már önmagában is felszabadultan jelenik meg. A film egy álmos délutánon könnyedén elérhető, és utána el is vesz az emlékezetből. A film értékelése a VOX-O-METER-en történik.",
+      "older": true
     },
     {
       "url": "https://fuzovelkifele.com/2026/12/mock-draft-az-alapszakasz-vegehez-kozeledve/",
@@ -213,15 +268,15 @@
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/dan-campbell-csodat-muvelt-a-lionsszal/",
-      "title": "Dan Campbell csodát művelt a Lionsszal – Fűzővel kifelé!",
-      "published": "2026-12-24T01:45:13+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/brissett-marad-a-ravens-kezdoiranyitoja/",
+      "title": "Brissett marad a Ravens kezdőirányítója – Fűzővel kifelé!",
+      "published": "2026-12-23T09:21:27+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "A Detroit Lions 2023-ban 12-5-ös mérleggel zárta az alapszakaszt. Az idényben 11 győzelmet eredményezett, és továbbra is versenyben van az NFC North elsőségéért. A csapat az elmúlt négy szezonban háromszor érte el az 11 győzelmét. A franchise fennállásának első 93 idényében összesen négyszer sikerült ezt a határt elérni. Campbell vezetésével öt győztes idényt eredményeztek a Lions történetében. A csapat 2024-ben franchise-rekordot jelentő 15 győzelmét aratta. A Lions négy éven belül harmadszor nyeri meg a csoportját, amire Campbell előtt példa nincs az NFC North-ban.",
-      "older": false
+      "summary": "Jacoby Brissett továbbra is a Baltimore Ravens kezdőirányítója. A csapat vezetőedzője, Jesse Minter, nem zárta ki a fiatal Joe Fagnanó kipróbálását a hátralévő mérkőzéseken. Minter hangsúlyozza, hogy nehéz az egyensúlyt megteremteni a játékosok kipróbálása és a győzelmek között. A Ravens nem nyert semmilyen mérkőzésen Brissett vezetésével. Brissett öt mérkőzésen lépett pályára, 63 százaléka passzainak volt pontos. A játékost öt touchdownt és négy interception jelentette. A csapat a szezonban elérte a győzelmeket, de a Brissett vezetésével nem.",
+      "older": true
     }
   ],
   "sources": [
@@ -248,27 +303,27 @@
       "name": "Telex",
       "category": "Közélet",
       "home": "https://telex.hu/",
-      "count": 5,
-      "status": "ok",
-      "detail": ""
+      "count": 0,
+      "status": "error",
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "gsplus",
       "name": "GS Plus",
       "category": "Gaming és tech",
       "home": "https://www.gsplus.hu/",
-      "count": 0,
-      "status": "quiet",
-      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+      "count": 5,
+      "status": "ok",
+      "detail": ""
     },
     {
       "id": "vox",
       "name": "VOX",
       "category": "Film és sorozat",
       "home": "https://vox.hu/",
-      "count": 0,
-      "status": "quiet",
-      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+      "count": 5,
+      "status": "ok",
+      "detail": ""
     },
     {
       "id": "fk",
