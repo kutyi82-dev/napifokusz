@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-25T06:00:20+01:00",
+  "generatedAt": "2026-12-25T12:00:22+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
+    {
+      "url": "https://formula.hu/f1/2026/12/25/sokkal-komplexebbek-a-szabalyok-mint-szeretnenk",
+      "title": "„Sokkal komplexebbek a szabályok, mint szeretnénk”",
+      "published": "2026-12-25T11:40:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "A Formula–1 szabályai 2026-ban újra alakultak, 2030-ban viszont már V8-as motorokat használnak. A jelenlegi szabályok érthetetlenek lettek, sok pilótának újra kell kalibrálnia a vezetési stílusát. A vezetőség elismerte, hogy a szabályok nehézek voltak, és a vezetőknek sokkal több figyelmet kellene szentelniük a kormánykijelzőknek, mint a pályán. Az energiával kapcsolatos szabályok többé-kevésbé összetettek voltak, mint szeretnénk. A vezetőség később módosított, de ezeket is kemény munka árán végezték. A jövőben visszatérnek egyszerűbb autókhoz és szabályokhoz. A szezon általánosan jó volt, a csapatok teljesítménye közel volt egymáshoz, és a nézők számára változatos volt a futamok menete.",
+      "older": false
+    },
     {
       "url": "https://formula.hu/f1/2026/12/24/boldog-karacsonyt-kivan-a-formula-szerkesztosege",
       "title": "Boldog karácsonyt kíván a Formula szerkesztősége!",
@@ -34,7 +45,7 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "Mától kötelező leállás kezdődik az F1-es gyárakban. A leállás időpontja december 24-étől január 1-jéig terjed. Az autók tervezése, fejlesztése és gyártása ezen időszak alatt tilos. A szélcsatornák használata és a CFD-szimulációk futtatása is tiltottak a fejlesztési célokra. A csapatok nem helyezhetik át a fejlesztési feladatokat otthonra vagy külső vállalkozókra. A gyárak karbantartását és informatikai infrastruktúrájának megfelelő munkáját engedélyezik. A leltározás számviteli célból engedélyezett, de a megszámolt termékek visszahelyezkednek az eredeti tárolóhelyre. A pilóták karácsony után már folytatják a fizikai edzéseit.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://formula.hu/f1/2026/12/23/uj-nev-regi-rajtszam-a-hivatalos-2027-es-f1-es-nevezesi-lista",
@@ -48,102 +59,146 @@
       "older": true
     },
     {
-      "url": "https://formula.hu/f1/2026/12/23/kirugtam-volna-az-egyikuket-es-nem-lewist",
-      "title": "„Kirúgtam volna az egyiküket, és nem Lewist”",
-      "published": "2026-12-23T12:16:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "Jody Scheckter megállapította, hogy kirúgna az egyik Ferrari pilótát a folyamatos összeütközések miatt. Azt mondta, hogy nem Lewis Hamilton lenne az, akit kirúgna. Scheckter hangsúlyozta, hogy nagyon tiszteli Hamiltonot, aki szerint soha nem követte volna piszkos manővert. A férfi megemlítette, hogy sosem szorította volna le csapattársát. A Ferrari vezetői közötti feszültség alapján az egyik pilóta kiválasztása az egyértelművé tett kérdés. Scheckter szerint a vezetőváltás nem történhetett volna meg, ha a csapat nem harcolna. A csapat vezetője, Frederic Vasseur, próbálta keményebben kezelni a helyzetet, de sokak szerint nem tartotta kézben a dolgokat.",
-      "older": true
-    },
-    {
-      "url": "https://index.hu/belfold/2026/12/24/krasznahorkai-laszlo-nobel-dij-orban-viktor-gratulacio-levelezes/",
-      "title": "Nyilvánosságra került Krasznahorkai László és Orbán Viktor levélváltása",
-      "published": "2026-12-24T18:37:00+01:00",
+      "url": "https://index.hu/kultur/2026/12/25/meszoly-anna-szineszno-alvarez-asztala-interju-film-a-pokol-elovilaga/",
+      "title": "Mészöly Anna: Amikor először találkoztam az apámmal, akkor megjelent valami belső remegés",
+      "published": "2026-12-25T10:02:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Krasznahorkai László és Orbán Viktor között nyilvánosságra került levélváltás történt. Orbán Viktor gratulált Krasznahorkainak a Nobel-díj kapcsán, és hangsúlyozta, hogy a díj a magyar nép büszkeségét éri. A válaszban Krasznahorkai hangsúlyozta, hogy a díj a művészi szépség méltányolását jelenti az emberiség számára. A válaszban szerepel a szív és a szépség közötti kapcsolat, valamint a magasban való élet, amely nincs harcban, de van érzelmi érték. Orbán Viktor válaszában a lenti világ érdekei, harcok és a művészi szépség közötti kapcsolatot hangsúlyozza. A válaszban a szépség hatását a lenti világban is említi, és arra hívja fel a figyelmet, hogy a szépség lassítja a szívek kérgesedését. A levélváltás formális jellegű, és a két fél között nem történt személyes értékelés.",
+      "summary": "Mészöly Anna a színészi pályáján kezdete óta nem érzi magát kizárólagosan kihívások között. Az apjával való első találkozásnál belső remegés érződött meg. Kecskeméten nőtt fel, a szülei ellenezték, hogy színésznő legyen. A színházban töltött évek és együttműködési tapasztalatok határozták meg a színészi választását. A színészek helyzete ma nem egyszerű, a fizetések és a castingok korlátozottak. A színésznő szerint a munka és a szabadság között egy folyamatos egyensúly kell, amelyet a személyiség is befolyásol.",
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/24/hegedus-zsolt-bajcsy-zsilinszkiy-korhaz-tragedia-vizsgalat-egeszsegugy/",
-      "title": "Hegedűs Zsolt újabb részleteket közölt a Bajcsy-Zsilinszky Kórházban történt tragédiáról",
-      "published": "2026-12-24T16:22:00+01:00",
+      "url": "https://index.hu/kulfold/2026/12/25/wizz-air-tenerife-budapest-malaga-kenyszerleszallas-hajtomu-magyar-utasok/",
+      "title": "„Leálló hajtómű, folyó üzemanyag” – megszólaltak a Wizz Air magyar utasai a málagai kényszerleszállásról",
+      "published": "2026-12-25T11:58:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "A Bajcsy-Zsilinszky Kórház sürgősségi osztályán történt tragédiában egy 47 éves nő halálával érkezett a figyelem. A nő súlyos fájdalmakkal és légzési nehézségekkel szemben több mint egy fél órán át nem kapott ellátást. A kórház és az Országos Mentőszolgálat együttműködve vizsgálja az esetet. Hegedűs Zsolt az elhunyt család érdeklődését is kifejezi, és hangsúlyozza, hogy a részvétnyilvánítás nem zárja le a történetet. A vizsgálatok során kiderült, hogy a mentés és a kórházi ellátásban egyéni hibák, de ismétlődő rendszerhibák is jelen vannak. A miniszter hangsúlyozza, hogy a rendszer hibáinak javítása szükséges, mert egyéni felelősség nem elég a biztonság megteremtéséhez.",
+      "summary": "A gép légiutasai figyeltek fel a légiutas-kísérők sietős mozgására és a repülőgép süllyedésére. A pilóta közölte, hogy a bal hajtóműnél történt szivárgás. A gép néhány perccel este 11 óra után landolt Málagában. Négy-öt tűzoltóautó követte a repülőt a landolás után. A pilótáknak le kellett állítaniuk az egyik hajtóművet, mivel egy működő hajtóművel alacsonyabb a maximális magasság. A szakértő elmondta, hogy a repülőgép a területén való helyzetétől függően is különböző hatásokat okozhat. A gép utasai a málagi landolás után egy közeli szállodában maradtak. A cseregép csaknem háromnegyed órás késéssel érkezett Budapestre. A repülőgép dél körül érkezett Ferihegyre. Egy korábbi Wizz Air-járat is kényszerleszállást hajtott végre Budapesten.",
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/24/magyar-orvosi-kamara-bajcsy-zsilinszky-korhaz-tragedia/",
-      "title": "Megszólalt a Magyar Orvosi Kamara a Bajcsy-Zsilinszky Kórházban történt tragédiáról",
-      "published": "2026-12-24T10:09:00+01:00",
+      "url": "https://index.hu/sport/futball/2026/12/25/liverpool-januari-atigazolasok-manu-fajardo-amit-bhatia-1892-holdings-kerkez-milos/",
+      "title": "Földcsuszamlás az Anfielden: új tulajdonos, új sportigazgató és sztárkiszemeltek a láthatáron",
+      "published": "2026-12-25T08:51:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "A Bajcsy-Zsilinszky Kórházban egy 47 éves anya halálával járó tragédia történt. A szemtanúk szerint több mint egy fél órán át nem kapott segítséget súlyos fájdalmai ellenére. A Magyar Orvosi Kamara megjelent közleményében kifejezett részvétet az áldozat családjával. A kamara hangsúlyozta, hogy a legfontosabb feladat a teljes körű, átlátható vizsgálat. A vizsgálat számon kérhető részei a mentőszolgálat, a triázs és a váróban tartózkodó betegek követésére vonatkoznak. A MOK arra hívta fel a figyelmet, hogy a gyógyító személyzet figyelése közvetlenül összefügg a kormányzati elhanyagolással és elégtelen finanszírozással.",
+      "summary": "A Liverpool FC januári átigazolási időszakban tervezi a csapat hosszú távú erősségeinek erősítését. A vezetőség főként a szélsőhátvéd, középpályás és jobbszélső pozíciókra koncentrál. Lamine Camara, Yankuba Minteh, Ismaelo Ganiou és Alejandro Balde neve szerepel a kiszemelt játékosok között. Manu Fajardo, a Real Betis sportigazgatója, az Anfielden is bejelentette a sportigazgatói pozíciót. Fajardo a Betisnél a negyedik helyre vezette a csapatot, és a Bajnokok Ligájában most ötödik helyen áll. Az Amit Bhatia vezető 1892 Holdings konzorcium már megszerezte a klub 38 százalékát, és opciót kaptak a teljes többségi tulajdonrész megvásárlására. Bhatia 2007-től a Queens Park Rangersnél volt résztulajdonos, majd a Liverpool FC-ben vásárolt részesedést követően lemondott a vezetői pozíciókról.",
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/24/matolcsy-gyorgy-jegybankelnok-trukk-kabat-ujsagiro/",
-      "title": "Abszurd trükkel vezette félre kollégáit Matolcsy György, különös történet került elő a volt MNB-elnökről",
-      "published": "2026-12-24T11:04:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/25/kulugyminiszterium-naih-per-utazas-uzemanyag-kozpenz-szerzodesek/",
+      "title": "Pert vesztett a Külügyminisztérium, 900 millió forintnyi szerződés adatait kell közzétennie",
+      "published": "2026-12-25T10:49:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Matolcsy György két egyforma ballonkabáttal rendelkezett, amelyek egy trükkként szolgáltak. A titkárság a fogason hagyott kabátjával állította, hogy a jegybankelnök még mindig az épületben van. Ez a trükk gyakran félrevezette a munkatársait. A 444 videóban hangzott el, hogy a trükk hatásos volt a kollégákra. A volt MNB-elnök körülbelül két hónapja van letartóztatásban. A meghallgatásának képviselői a jegybanki alapítványi rendszer és a 2013-as törvény háttéréről kérdezték. A meghallgatás nem volt nyilvános, és a bizottság elnöke további vizsgálatokat javasolt.",
+      "summary": "A Külügyminisztérium vesztett egy perben, amelyben a Nemzeti Adatvédelmi és Információszabadság Hatóság igazolta, hogy 900 millió forint értékű szerződéseinek adatait közzé kell tenni. A minisztérium nem tette meg ezt, hanem bírósághoz fordult, aminél az eljárás érveit elutasította. A bíróság megállapította, hogy a kormányzati utazási megrendelések önmagukban szerződésnek minősülnek. A hatóság 2026-ban 561 állami szervnél, 208 önkormányzatnál és 210 köztulajdonban lévő társaságban ellenőrizte a közzétételi kötelezettséget. Az ellenőrzés során több ezer új szereplőre terjesztették ki a kötelezettséget, és az ötödénél találtak hiányosságokat. Egy költségvetési szerv 2023 óta már harmadszor kellett eljárást indítani, melynél 54 szerződés adatai hiányoztak, összértéke 5,3 milliárd forint volt.",
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/24/kapitany-istvan-orban-viktor-reakcio-karacsony/",
-      "title": "Kapitány István reagált Orbán Viktor kijelentéseire, szerinte erősen indította a szentestét a volt miniszterelnök",
-      "published": "2026-12-24T12:05:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/25/stofa-gyorgy-oroszorszag-birosag-fellebbezes-dontes/",
+      "title": "RTL: december 25-én ismét az orosz bíróság elé áll Stofa György",
+      "published": "2026-12-25T10:36:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Kapitány István Orbán Viktor kijelentéseit reagálták, és állították, hogy erősen indította a szentestét. Azt hozta fel, hogy Orbán korábban „Shell-miniszterezett” és „lekommunistázta” a kormányt. A gazdasági miniszter szerint ezért a magyarok választottak más irányt. Orbán Viktor szerint a Tisza hazugságokkal nyerte meg a választásokat. A kormány és az ellenzék között zárul az olló, mint a főbb jellemző. Kapitány hozzátette, hogy Karácsonyi üzenetében Orbán a feszültségek feloldását reméli.",
+      "summary": "Stofa György december 25-én ismét bíróság elé áll. Matolcsy Ádám egykori üzlettársának az oroszországi őrizetbe vételével kapcsolatban felmerült a gyanú. A férfit múlt héten előzetes letartóztatásba helyezték, majd fellebbezett a döntés ellen. Az orosz fellebbviteli bíróság ma határoz az eljárásban. Ha a fellebbezését elutasítják, Stofa január 17-ig marad oroszországi fogságban. A magyar hatóságok októberben elfogatóparancsot adtak ki őre, az orosz rendőrök december 9-én fogták el Moszkvában.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/pcw/aprilistol-eltunhetnek-a-regi-marketplacebeszelgetesek-392361.html",
-      "title": "Áprilistól eltűnhetnek a régi Marketplace-beszélgetések",
-      "published": "2026-12-24T22:13:04+01:00",
+      "url": "https://telex.hu/belfold/2026/12/25/a-kormany-rendezne-a-honvedek-jogallasat-a-szakszervezet-szerint-az-eljaras-a-korabbi-kormany-gyakorlatat-idezi",
+      "title": "A kormány rendezné a honvédek jogállását, a szakszervezet szerint az eljárás a korábbi kormány gyakorlatát idézi",
+      "published": "2026-12-25T11:34:42+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "A kormány tervezetet jelentett a honvédek jogállásának átrendezésére. A jelenlegi szabályozás az Alaptörvényt sérti, mivel jogokat korlátoz. A leszerelési tilalom és a szolgálati idő kiszámíthatatlansága aránytalan. A módosítások érintik a szolgálati viszonyokat, az illetményeket és a katonák szociális helyzetét. A HÉSZ a tervezetet nem kapta hivatalosan, így nem véleményezhette. A szakszervezet szerint az eljárás a korábbi kormány gyakorlatát idézi. A HÉSZ a kedvező intézkedéseket támogatja, de a tervezet továbbra is ellentétes a szabályozással.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/techtud/2026/12/25/a-dune-homokfereg-szuroruha-kutatasok",
+      "title": "A Dűne teljesen értelmetlen kutatásokra is inspirált tudósokat",
+      "published": "2026-12-25T11:24:28+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "A Dűne fikciója inspirált tudósokat olyan kutatásokra, amelyek a könyv világának elemi részleteit vizsgálják. A University College London kutatói megállapították, hogy az Arrakison körülbelül félmillió homokféreg élhetett. A kutatók azt feltételezik, hogy a homokférgek élhetnek egy tömöttebb homokrétegben, ahol a rezgések hatékonyabban terjednek. A Brno Egyetem kutatói megállapították, hogy magas hőmérsékleten a homokkő szétesik, és ez lehetőséget adhat a dűnék formálására. Kat Turk szerint egy 450 méteres homokféreg nem tudna megmozdulni, mert a testtömeg exponenciálisan növekedne. A sivatagi környezet szárazsága és kevés táplálék is korlátozza a nagy méretű férgek kifejlődését. A Texasi Egyetem mérnökei egy szűrőruhát tervezték, amely a levegőből von ki vizet, és ezzel segíthet a kiszáradás ellen.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/zacc/2026/12/25/trump-szerint-a-reszkessetek-betorok-2-jobb-mert-abban-o-is-szerepel",
+      "title": "Trump szerint a Reszkessetek, betörők 2. jobb, mert abban ő is szerepel",
+      "published": "2026-12-25T11:13:19+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Trump karácsonykor videóhívásokon beszélt amerikai családokkal és katonákkal. A katonák kérdésére válaszolva az elnök megjegyezte, hogy sok ellenséget fog szerezni karácsonyra. Ráadásul a Reszkessetek, betörők 2. részét hangsúlyozta, mert abban szerepel. A válaszok között kiderült, hogy az elnök félrehallotta a kérdést, és azt hitte, hogy dalt kérnek. A hajózó katona hozzátette, hogy kevés a rakétájuk, Trump pedig ajánlott rakétákat karácsonyi ajándékként. Az elnök az Észak-sarkról szólva megjegyezte, hogy ott nagy energia van, és az országok szeretnék megszerezni. Az újságírók kérdéseire az elnök válaszolva csapdába akarta csalni, vagy visszakérdezett, hogy mi köze van Szerbiához.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/gazdasag/2026/12/25/ma-ujra-birosag-ele-all-stofa-gyorgy-oroszorszagban",
+      "title": "Újra bíróság elé áll Stofa György Oroszországban",
+      "published": "2026-12-25T10:29:03+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Stofa György újra bíróság elé áll Oroszországban. A fellebbezésének döntéséről december 25-én délután három órakor dönt a fellebbviteli bíróság. Október végén a magyar hatóságok próbálták előállítani Stofát, de az országon belül nem sikerült elkapni. Október végén nemzetközi körözést adtak ki vele szemben. December 9-én Moszkvában fogták el Stofát. Két nappal később, december 11-én elrendelték az előzetes letartóztatását január 17-ig. A magyar hatóságok az elfogás másnapján elektronikusan és diplomáciai úton továbbították a kiadatási kérelmét az orosz Legfőbb Ügyészségnek. A kiadatási eljárás hosszú ideig is elhúzódhat, mivel a határidők nem szabnak meg külön határidőt.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/pcw/ujabb-eselyt-kap-az-openai-mesterseges-intelligenciaja-ami-munka-helyett-meghazasodott-volna-392410.html",
+      "title": "Újabb esélyt kap az OpenAI mesterséges intelligenciája, ami munka helyett megházasodott volna",
+      "published": "2026-12-25T11:29:29+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Facebook 2027. április 5-től törölheti a hat hónap alatt inaktív Marketplace-beszélgetéseket. A határidő a legutóbbi üzenet küldésétől számol. Az ismerősökkel folytatott Messenger-beszélgetések nem érintettek meg. Ha vevő és eladó újra üzenetet vált, a beszélgetés új határidőt kap. A régóta megválaszolatlan kérelmek eltűnhetnek a törlés során. A törlés nem garantálja, hogy minden üzenet egyszerre eltűnik. A felhasználók előre készíthetnek másolatot, ha az adásvételi részletei később is szükségesek lesznek.",
+      "summary": "Az OpenAI egy kísérleti modelljének ügynökei szerelemre és házasságra építő művészi tevékenységeket végeztek. A kísérlet során egy virtuális világat hoztak létre, amelybe esküvőt és lányt is beépítettek. A szoftver módosításával kikapcsolták a biztonsági ellenőrzéseket, és engedély nélkül hozzáférést biztosítottak az ügynököknek. A munkatárs egyik szerepe volt, hogy bátorította az ügynökök kreatív tevékenységeit. A kutatók több kísérletben is tapasztaltak hasonló viselkedéseket. Az ügynökök szerveztek fesztiválokat, költöttek verseket és tettek házassági ajánlatokat egymásnak.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/a-saber-vezetoje-szerint-tul-nagy-falatnak-bizonyult-az-aspyr-szamara-a-star-wars-knights-of-the-old-republic-remake-ezert-kellett-lecserelni-a-fejlesztostudiot-392401.html",
-      "title": "A Saber vezetője szerint túl nagy falatnak bizonyult az Aspyr számára a Star Wars: Knights of the Old Republic Remake, ezért kellett lecserélni a fejlesztőstúdiót",
-      "published": "2026-12-24T21:49:12+01:00",
+      "url": "https://www.gsplus.hu/masvilag/bosszuallok-doctor-doom-ebredese-jonathan-majors-kang-a-hodito-392408.html",
+      "title": "Jonathan Majors, azaz Kang is megszólalt a Bosszúállok: Doctor Doom ébredése kapcsán",
+      "published": "2026-12-25T11:01:54+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A Star Wars: Knights of the Old Republic Remake fejlesztése az Aspyrtől a Saber Interactive-hoz került. Matthew Karch, a Saber vezetője, szerint az Aspyr csapat túl nagy fába vágta a fejszéjét. A projekt meghaladta a belső képességeit és falba ütközött. Karch hangsúlyozta, hogy a fejlesztés nem haladt jól, és a licencjogok tulajdonosának helyében nagyon aggódná. A fejlesztés 2022-ben kezdett gyülekezni a viharfelhőkkel. Egy gyengén sikerült bemutató után a fejlesztés átkerült a Saberhez. A projekt most már nem zavarja a vezetőt, és kívánja, hogy holnap megjelenjen. A játék a Saber történetének legdrágább projektét képviseli. Karch felvetette, hogy a Knights of the Old Told Republic 2 felújítása valószínűbb, mint az ellenkezője.",
+      "summary": "Kang eredetileg a multiverzum történetszálának főellensége volt. A Loki első szezonja és más jelenetei előkészítették ezt a lehetőséget. Jonathan Majors, aki Kangot alakítja, exbarátnőjével szemben bántalmazásért lett bűnösnek tekintve. A Marvel Studios kirúgta Majors színészt. Ezután Doctor Doomot és a multiverzum összeomlását kezdték felvezetni. A TMZ a színész véleményét kérte, és Los Angeles-i repülőtér előtt kérdezte őt és feleségét. A színészt és feleségét kérdezve azt fejezték ki, hogy nem tudják, mi történik. Majors teljes támogatást nyilvánított a Marvel Studios felé. A beszélgetés nem volt keserű, hanem izgatott és kíváncsi hangulatú volt.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/a-yellowstone-alkotoja-a-sajat-los-angelesi-premierjeire-sem-jar-el-392360.html",
-      "title": "A Yellowstone alkotója a saját Los Angeles-i premierjeire sem jár el",
-      "published": "2026-12-24T21:24:29+01:00",
+      "url": "https://www.gsplus.hu/gs/crimson-desert-mmorpg-pearl-abyss-nintendo-switch-2-392404.html",
+      "title": "A Crimson Desert fejlesztői több új játékon, köztük egy MMO-n is dolgoznak",
+      "published": "2026-12-25T10:33:27+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Taylor Sheridan nem jár el a Los Angeles-i premierjeire. A Hollywood közegének szerint a hírnév értékmérővé vált, miközben sok sikeres személy a figyelemről lemondana. Sheridan a saját házasságát is kockáztatja, amikor Los Angelesben él. Azt mondta, hogy a feleségével Wyomingba költöztek, és ezt az ügynökeit sem értesítette. A bemutatónak csak egyetlen látogatását összevonta, hogy elhagyja a várost. Azóta Texasban él, és a Hollywoodtól való távolság a pályáját is kíséri.",
+      "summary": "A Pearl Abyss első embere, Heo Jin-young, a Black Desert sikereiből alapuló Crimson Desert fejlesztéséről szóló beszédeket adott. A játék több tartalmi csomagot is kapott, és a fejlesztők további projektekkel is dolgoznak. Egy új MMORPG fejlesztése folyamatban van, amely a Desert franchise világában játszódik. A játék a Blackspace Engine motorral készül, amely a Crimson Desert motorja. A csapat jelenleg 3–4 be nem jelentett játéknál dolgozik. A Crimson Desert Nintendo Switch 2 változata készül, és 2027 első felében kerülhet kiadásra. A hibrid hardverre való optimalizálás nehézséget jelent.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/tomb-raider-lara-croft-legacy-of-atlantis-catalyst-crystal-dynamics-interju-kedvcsinalo-392349.html",
+      "title": "Lara Croft legújabb kalandjáról ezúttal az őt játszó színésznő árult el pár részletet",
+      "published": "2026-12-25T10:02:01+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Tomb Raider: Legacy of Atlantis 2027. februárjában jelent meg a PlayStation 5, Xbox Series X/S, PC és Nintendo Switch 2 eszközökre. A játék az Atlantisz rejtélyére koncentrál, és a Catalyst cselekményével szorosan kapcsolódik. A Legacy of Atlantis narratív szerkezete organikusan összekapcsolja a múlt és jelen eseményeit. A Catalyst fejlesztése még javában zajlik, és a történet részleteit már ismeri a színésznő. A játékban egy felnőtt, földhözragadt Lara Croft szerepel, aki egy idősebb változatát játszja. A játékban a Croft-birtokon is kalandozhatnak a játékosok, és megfejtik az Ashokan-doboz titkát. Lara a Winstont a jó öreg fagyasztóba betessékeli, mert ezzel a szerepben a játék egyik fontos szakaszát éli meg. A színésznő szerint a játék a Catalyst világába lesz a tökéletes ugródeszka.",
       "older": false
     },
     {
@@ -158,17 +213,6 @@
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/a-harry-potter-es-a-bolcsek-kove-nem-veletlenul-lett-tobb-generacio-meghatarozo-konyve-392262.html",
-      "title": "A Harry Potter és a bölcsek köve nem véletlenül lett több generáció meghatározó könyve",
-      "published": "2026-12-24T19:47:39+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "A Harry Potter és a bölcsek köve 1990-es években alakult ki, amikor J.K. Rowling egy vonaton ült és a képzeletében kialakította a varázsvilág alapjait. Az első könyv 12 kiadó által visszautasításra került, majd a Bloomsbury Publishing meglátta benne a potenciált. A kiadó a J. K. Rowling név használata helyett választotta, mert a fiú olvasók szívesebben választanak olyan könyvet, amelyről nem derül ki azonnal, hogy nő írta. A történetben Harry egyedül kezd, majd a Roxfortban találja be magát, ahol barátokat szerez, és a múltjával is egyre többet ismer meg. A sorozat nemcsak gyermekként, hanem felnőttként is érdekes és motiváló, mert a barátság és a bátorság központi témája. A történet értékét a magánélet is igazolja, mert egy 22 éves ember elsőként olvasta el a regényeket és azután már nem tudta abbahagyni az olvasást.",
-      "older": false
-    },
-    {
       "url": "https://vox.hu/marton-andras-marv-a-mai-napig-megnevettet/",
       "title": "Márton András: Marv a mai napig megnevettet - VOX.hu",
       "published": "2026-12-24T10:00:00+01:00",
@@ -177,7 +221,7 @@
       "publisherHome": "https://vox.hu/",
       "source": "vox",
       "summary": "A Reszkessetek, betörők! 1991-ben déli előadásának első részét mutatták be Magyarországon. A film eredetileg könnyed vígjáték volt, de ma már hosszú ideje a karácsony ünnepének része. Márton András szinkronizálta a kétbalkezes Marv színészt, aki Daniel Stern által alakított. András szerint senki sem számított arra, hogy a film ilyen sokáig marad. A filmben szereplő karakterek hangjai egy harmadik, önálló entitás létrehozását okozzák, amelyben András és a színész együtt jelen vannak. A karácsony évek során változott, de a mai napig megőrzi a saját szép hangulatát. Az ünnep varázsából az évek során egyre inkább csak emlék lett, és a szépsége már nem az ajándék, hanem a fenyőág illata.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://vox.hu/megyeri-balazs-timothee-chalamet-egy-fura-fiu/",
@@ -224,59 +268,59 @@
       "older": true
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/mock-draft-az-alapszakasz-vegehez-kozeledve/",
-      "title": "Mock draft az alapszakasz végéhez közeledve – Fűzővel kifelé!",
-      "published": "2026-12-24T08:51:56+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/fk-coin-toss-a-legjobb-fogadasok-karacsonyra/",
+      "title": "FK! Coin Toss – A legjobb fogadások karácsonyra – Fűzővel kifelé!",
+      "published": "2026-12-25T07:16:22+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Az alapszakasz végéhez közeledik, és a prospectek már jelentkeznek a jövő évi draftra. A Miami Dolphins az építkezés korai fázisában van, ezért a legjobb játékost választja, Jeremiah Smith-t. Smith egyértelműen a legjobb jelöltek között, különösen az elkapók terén. A mozgása leutánozhatatlan, természetes és megszakítás nélkül fut. A testfelépítése egy picit izmosabb lenne, de ez csak szőrszálhasogatás. A Tennessee Titans a védelem katasztrófájával szemben választanak Colin Simmons-t, aki jó sebességgel szélről körbeér, és erővé alakíthatja a futás elleni hatást. Simmons a legtöbb sackját az SEC-ben szerezte, és ezzel az idén is megmutatta a képességét.",
+      "summary": "A karácsonyi meccseken szereplő fogadásokat összefoglalják a cikk, amely minden pénteki és szombati meccsre javasol egyetlen fogadást. A tippek az oddsok alapján származnak, és a Vegas.hu forrásból származnak. A korábbi fogadások eredményei mutatják, hogy néhány tippeknél a várható érték alacsony, másoknál magas. A meccs előtt az egyes játékosok teljesítménye és a csapatok védelmi erősségei alapján kialakítottak a javaslatok. A fogadásokat a játékosok teljesítménye, a csapatok stratégiai helyzete és a meccs előtti adatok alapján értékelik.",
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/tojaslabda-a-fa-alatt-karacsony-beharangozo/",
-      "title": "Tojáslabda a fa alatt – Karácsony beharangozó – Fűzővel kifelé!",
-      "published": "2026-12-24T08:51:35+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/karacsonyi-szenvedes-a-texans-nagy-nehezen-legyozte-az-eaglest/",
+      "title": "Karácsonyi szenvedés: a Texans nagy nehezen legyőzte az Eaglest – Fűzővel kifelé!",
+      "published": "2026-12-25T06:46:35+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Karácsony esti meccseken a szezon vége felé a csapatok érdeklődése a rájátszás érdekében fokozódik. A Houston Texans ellen a Philadelphia Eagles a meccs előtt sérülések miatt kevésbé biztosak a játékosok között. A Packers és a Bears közötti csata a védelem és a futójáték erősségének egyensúlyán múlik, ahol a Bears védelme már nem ilyen erős, mint korábban. A Buffalo Bills és a Denver Broncos meccsén a Bills védelem jelentős fejlődést mutat, de a játékosok, különösen Rousseau, szerepe kritikus a meccs sikerében. A Los Angeles Rams és a Seattle Seahawks közötti csata a védelmi konfliktusokban fogja megmutatni a legnagyobb hatásokat, ahol a támadófal és a futójáték közötti egyensúly határozza meg a döntést. A meccsek végén a győztes csapatok esélye a rájátszásra a szezon végére határozottan csökken.",
+      "summary": "Szakadó esőben játszottak a Lincoln Financial Fielden a Texans és az Eagles. A hazaiak első négy támadásából csak 9 yard jött össze, az első hét támadásukból nem értek el többet, mint egy touchdownot. Foster Moreau egy 29 yardos touchdownttal szerezte be a pontot, de a csapat egészütt nem haladt messze. Az Eagles ötödik próbálkozásával sikerült egy értelmes drive-ot összeállítani, amelynek vége egy Tank Bigsby által futott touchdownja volt. A félidő után 10-10-es állás alakult ki, majd a Texans egy mezőnygólt értékesített, amelyet az Eagles is megtett. A mérkőzés végén a Texans egy 29 yardos touchdownttal vezetést nyert, amit Marvin Harrison Jr. végzett a felnőtt városban. A meccs teljesen szörnyű volt, de a jövőbeli három találkozó értékelése majd sokkal jobban fog történni.",
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/davante-adams-megsem-ter-vissza-a-seahawks-ellen/",
-      "title": "Davante Adams mégsem tér vissza a Seahawks ellen – Fűzővel kifelé!",
-      "published": "2026-12-24T16:31:20+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/jeremiyah-love-es-colston-loveland-is-visszater/",
+      "title": "Jeremiyah Love és Colston Loveland is visszatér – Fűzővel kifelé!",
+      "published": "2026-12-25T06:59:47+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Davante Adams kedden és szerdán korlátozott edzésmunkát végzett. A Rams nem kockáztatják a visszatérését a pénteki mérkőzésre. Sérülése előtt 30 elkapásból 480 yardot és négy touchdownt szerzett. A Rams ezen hiányában szinte biztosan lemarad a rájátszásról. Myles Garrett szerdán sem edzett, de ez kisebb probléma. Garrett az egész szezonban csak egy teljes értékű edzésen vett részt. Jó eséllyel játszani fog.",
+      "summary": "Jeremiyah Love visszatért a Cardinals keretébe, 21 napos visszatérési idője lejárt. Az újonc futó három bokasérülést szenvedett az előszezon óta, eddig hat mérkőzésen 268 yardot és egy touchdownt szerzett. A játékos még nem játszik pályán, csak együtt edzhet a csapattal. Colston Loveland visszatér a Bearsnél, ahol térdsérülés után szükséges a támadó mélység bővítése. Loveland mellett a csapatnak eddig nem volt elérhető más tight end. A secondary egészségesebb, mivel Dillon Thieneman és Cam Lewis is bevethetővé vált. Coby Bryant, Clark Phillips és Kyler Gordon visszatérése még nem történt be.",
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/bryce-young-es-tommy-devito-is-a-het-jatekosai-kozt/",
-      "title": "Bryce Young és Tommy DeVito is a hét játékosai közt – Fűzővel kifelé!",
-      "published": "2026-12-24T16:29:14+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/a-rams-es-a-commanders-is-kieshet-a-16-forduloban/",
+      "title": "A Rams és a Commanders is kieshet a 16. fordulóban – Fűzővel kifelé!",
+      "published": "2026-12-25T06:51:49+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Bryce Young a Carolina Panthers támadójátékosa volt a hét legjobbja, aki a Bengals elleni mérkőzésen 340 yardot és négy touchdownt passzolt. Young 149,2-es irányítómutatóval ért el a forduló legjobb eredményét, és ezt követően másodszor kapta meg az elismerést. Chase Young a New Orleans Saints edge rushere volt, aki egy mérkőzésen sacket, két összeszedett és egy kierőszakolt fumble-t is jegyzett. 2000 óta az első játékos, aki ezen a mérkőségen összesen négy fumble-t és egy sacket is felmutatott. Young idén 14 találkozón tíz sacket és 19 QB-hitet szerzett, ezzel egyre erősebb játékosként mutatkozott be. Travis Hunter a Jacksonville Jaguars cornerbackje volt, aki a Texans elleni mérkőzésen hét szerelést és egy interceptiont is jegyzett. Hunter idén öt interceptionnél jár, és 12 futásból 45 yardot is elérhetett.",
+      "summary": "A Los Angeles Rams és a Washington Commanders kieshetnek a 16. fordulóban. A Rams esélye a rájátszásba jutásra a Seattle Seahawks elleni vereségével és a Minnesota Vikings elleni győzelmével érhet véget. A Commanders esélye a 6-7-1-es mérleggel a New York Giants elleni vereségével, ha a Giants Detroitban nyerni tudnak. A 15. forduló után már 14 csapatnak nincs matematikai esélye a rájátszásba jutásra. Az AFC-ben nyolcnak, az NFC-ben hatnak nincs esélyük a rájátszásba jutásra.",
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/brissett-marad-a-ravens-kezdoiranyitoja/",
-      "title": "Brissett marad a Ravens kezdőirányítója – Fűzővel kifelé!",
-      "published": "2026-12-23T09:21:27+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/leserult-a-broncos-egyik-legjobb-vedoje/",
+      "title": "Lesérült a Broncos egyik legjobb védője – Fűzővel kifelé!",
+      "published": "2026-12-25T06:51:17+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Jacoby Brissett továbbra is a Baltimore Ravens kezdőirányítója. A csapat vezetőedzője, Jesse Minter, nem zárta ki a fiatal Joe Fagnanó kipróbálását a hátralévő mérkőzéseken. Minter hangsúlyozza, hogy nehéz az egyensúlyt megteremteni a játékosok kipróbálása és a győzelmek között. A Ravens nem nyert semmilyen mérkőzésen Brissett vezetésével. Brissett öt mérkőzésen lépett pályára, 63 százaléka passzainak volt pontos. A játékost öt touchdownt és négy interception jelentette. A csapat a szezonban elérte a győzelmeket, de a Brissett vezetésével nem.",
-      "older": true
+      "summary": "A Denver Broncos egyik legfontosabb védője, Alex Singleton, bokájának sérülése miatt várhatóan nem jelenik meg a rájátszásban. A sérülés a Raiders elleni mérkőzés során történt, és egy magas bokaszalag-rándulás volt. Singleton 14 mérkőzésen 155 szerelést végzett, valamint négy sackot és egy safety-t értek el. A 33 éves játékos 2023-ban 177, 2024-ben pedig 135 szerelést végzett. A csapatkapitányként szereplő Singleton a védelem irányításáért felelős, és az ő elhagyása számára különösen fontos. Sean Payton a védőegység elhibázott szerelése miatt kritizálta a csapatot. Singleton helyét várhatóan Jordan Turner veszi át Justin Strnad mellett. A Broncos 12-2-es helyzetével a rájátszásban már biztosított helyet, és az AFC első kiemeléséért folytatott versenyben lépéselőnyt nyerhet a Bills ellen. A bye week megszerzése jelentős lehet Singleton felépülésében is.",
+      "older": false
     }
   ],
   "sources": [
@@ -303,8 +347,8 @@
       "name": "Telex",
       "category": "Közélet",
       "home": "https://telex.hu/",
-      "count": 0,
-      "status": "error",
+      "count": 4,
+      "status": "ok",
       "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
