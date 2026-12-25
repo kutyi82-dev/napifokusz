@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-25T12:00:22+01:00",
+  "generatedAt": "2026-12-25T18:00:21+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
+    {
+      "url": "https://formula.hu/f1/2026/12/25/max-egy-szornyeteg-epp-ahogy-vartam",
+      "title": "„Max egy szörnyeteg, épp, ahogy vártam!”",
+      "published": "2026-12-25T12:26:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Mészáros Sándor kollégájával történt exkluzív interjúban Isack Hadjar értékelte saját teljesítményét és a négyszeres világbajnokkal való együttműködését. A fiatal francia hangsúlyozza, hogy minden hétvégén sokat tanul a hollandról, különösen vasárnapokon, amikor Verstappent erős teljesítménye jelent meg. Hadjar szerint a holland érzékenysége az autó minden apró részletére egy másik szintet jelent, ami az ő edzéseit és teljesítményét is befolyásolja. A Red Bull-pilóta szerint a vasárnapi teljesítményének javulása a hollandnak köszönhető, mivel ő is nagyon jó volt vasárnap. Hadjar szerint a kihívás, amit a Red Bullnál várt, nem sokkolt, mert már évek óta figyelte Max Verstappent, és a teljesítménye pontosan úgy volt, ahogy várt.",
+      "older": false
+    },
     {
       "url": "https://formula.hu/f1/2026/12/25/sokkal-komplexebbek-a-szabalyok-mint-szeretnenk",
       "title": "„Sokkal komplexebbek a szabályok, mint szeretnénk”",
@@ -23,7 +34,7 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "A karácsony idején az Autósport és Formula Magazin szerkesztősége boldog karácsonyt kíván. A cikk a karácsonyi időszakot emeli, amikor az olvasók kikapcsolódnak és értékelik az elmúlt időszakot. Az autósport is szerepelhet a karácsony során, ha a szerkesztőség ezt megteszi. A weboldalról számos fontos témáról szóló tartalom elérhető. Az évösszefoglaló kiadványokat olvasgatni lehet. A közösségi médiafelületeken és a YouTube-csatornán is elérhetők a legfrissebb adatok. Karácsony után évbúcsúztató adás lesz. A szerkesztőség kívánja, hogy az olvasók folytassák a kapcsolatot.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://formula.hu/f1/2026/12/24/sajto-vasseur-csak-harom-napot-dolgozott",
@@ -34,7 +45,7 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "Fred Vasseur hetente három napot töltött a Ferrari istállójában, a többi napot saját üzleti érdekeltségeinek szentelte. A Motorsport.com szerint a Ferrari az ilyen munkaállományban elégtelennek tartja ezt a munkaidőt. A csapat azt állítja, hogy új csapatfőnökként keresnek olyan személyt, aki teljes munkaidőben dolgozik és napi szinten irányítja a szervezetet. A keresést Benedetto Vigna vezérigazgató irányítja, aki ideiglenesen is ellátja a csapatfőnöki feladatokat. Vigna többször is megkérdezte, ki lehet a következő csapatfőnök, de nem adott konkrét választ. A két döntéshozó, Vigna és John Elkann, nem ért egyet abban, hogy ki legyen a következő csapatfőnök. A Porsche FE-csapatát irányító Florian Modlinger neve is felmerült, de a döntés egyelőre nincs.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://formula.hu/f1/2026/12/24/matol-kotelezo-leallas-van-az-f1-es-gyarakban-mit-csinalnak-ezekben-a-napokban",
@@ -48,15 +59,26 @@
       "older": true
     },
     {
-      "url": "https://formula.hu/f1/2026/12/23/uj-nev-regi-rajtszam-a-hivatalos-2027-es-f1-es-nevezesi-lista",
-      "title": "Új név, régi rajtszám: a hivatalos 2027-es F1-es nevezési lista",
-      "published": "2026-12-23T15:23:00+01:00",
+      "url": "https://index.hu/kulfold/2026/12/25/franciaorszag-elnokvalasztas-kampany/",
+      "title": "A francia elnökjelöltek már az ünnepi vacsoránál sem hagyják békén a választókat",
+      "published": "2026-12-25T17:11:00+01:00",
       "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "Az FIA közzétevette a 2027-es F1-es nevezési listát. Minden csapat és versenyző szerepel benne. Az Alpine csapatának szponzorja most már a Gucci. A Cadillac csapatnak nincs névadó támogatója. Kimi Antonelli nem használja a #1-es rajtszámot. Lando Norris újra a #4-es rajtszámot fogja viselni. Az #1-es rajtszám 2021-es évad óta elsőként hiányzik a rajtrácsról. Az új névvel és rajtszámokkal a csapatok 2027-ben indulnak.",
-      "older": true
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "A francia elnökjelöltek már az ünnepi vacsoránál is aktívan szólítják a választókat. Jean-Luc Mélenchon pártja egy 48 oldalas kiadványt készített, amely családok különböző helyzeteit vizsgálja. A kiadványban külön érvek szerepelnek a túl sok televíziózás, a nagymamák aggódása és a gazdagok sorsa miatt. A szociáldemokrata Glucksmann készített foglalkoztatófüzetet, amely recepteket, rejtvényeket és családi vitákat tartalmaz. A jobboldali Philippe kampánja egy alkalmazást fejlesztett, amelyben a választók választanak képzeletbeli rokonokat. Az alkalmazásban szerepelnek például egy kapitalizmusellenes kishúg, egy 74 éves választó és egy 55 éves keresztapa. Emmanuel Macron pártjának elnökjelöltje egy mesterséges intelligenciával rendelkező robotot készített, amely segít a családi viták békés lezárásában. A politikusok közötti kommunikáció a családi étkezések során egyre inkább szerepet kap.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/belfold/2026/12/25/pajor-tamas-magyar-peter-kritika-velemeny-karacsony-elo-video-olvasas-kandallo/",
+      "title": "„Új típusú, totális kontroll” – Pajor Tamás kielemezte Magyar Péter karácsonyi élő videóját",
+      "published": "2026-12-25T13:27:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Magyar Péter élő videóján egy kanapén olvas, tűzre rak, ajándékokat igazít. Pajor Tamás a videót kielemez, és a transzparencia mértékét kritikusan értelmezi. A filozófus Byung-Chul Han szerint a társadalom tévesen az igazságot és szabadságot kapcsolja a totális kontrollhoz. Pajor szerint a videó szimbólumként mutatja be ezt a folyamatot. Magyar Péter a legmeghittebb napokban is pihenést közvetít, ami a kontroll szimbólumát jelenti. A kamera megfigyelése miatt a videóban látható állapot nem ugyanaz, mint a kamera nélkül. Pajor Tam közvetlenül is érintkezik a videóval, és a véleményét formálja, így nem vonul ki a látlelet értékítélete alól. A kvantummechanikai tétel szerint a mérést követően a rendszer állapota megváltozik, ez a videó esetében is érvényes. A végső konklúzió szerint a megfigyelés hatására a személyek értékét és viselkedését is megváltoztatja.",
+      "older": false
     },
     {
       "url": "https://index.hu/kultur/2026/12/25/meszoly-anna-szineszno-alvarez-asztala-interju-film-a-pokol-elovilaga/",
@@ -70,135 +92,124 @@
       "older": false
     },
     {
-      "url": "https://index.hu/kulfold/2026/12/25/wizz-air-tenerife-budapest-malaga-kenyszerleszallas-hajtomu-magyar-utasok/",
-      "title": "„Leálló hajtómű, folyó üzemanyag” – megszólaltak a Wizz Air magyar utasai a málagai kényszerleszállásról",
-      "published": "2026-12-25T11:58:00+01:00",
+      "url": "https://index.hu/sport/futball/2026/12/25/liverpool-szoboszlai-dominik-dicseret-andoni-iraola-premier-league-tottenham-hotspur/",
+      "title": "A legfontosabb helyről kapott elismerést a kritikákat követően Szoboszlai Dominik",
+      "published": "2026-12-25T17:37:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "A gép légiutasai figyeltek fel a légiutas-kísérők sietős mozgására és a repülőgép süllyedésére. A pilóta közölte, hogy a bal hajtóműnél történt szivárgás. A gép néhány perccel este 11 óra után landolt Málagában. Négy-öt tűzoltóautó követte a repülőt a landolás után. A pilótáknak le kellett állítaniuk az egyik hajtóművet, mivel egy működő hajtóművel alacsonyabb a maximális magasság. A szakértő elmondta, hogy a repülőgép a területén való helyzetétől függően is különböző hatásokat okozhat. A gép utasai a málagi landolás után egy közeli szállodában maradtak. A cseregép csaknem háromnegyed órás késéssel érkezett Budapestre. A repülőgép dél körül érkezett Ferihegyre. Egy korábbi Wizz Air-járat is kényszerleszállást hajtott végre Budapesten.",
+      "summary": "Szoboszlai Dominik a Liverpoolban jobbhátvédként és csapatkapitányként lép pályára. Virgil van Dijk sérülése miatt a magyar labdarúgó viselte a kapitányi karszalagot. A szakmai stáb az utóbbi időben többször szerepeltette Szoboszlait a védelem jobb oldalán. Az edző hangsúlyozta, hogy a sokoldalú játékosok nagy segítséget jelentenek a csapat forgatásában. A The Guardian rangsorában Szoboszlai 47. helyen áll a világ legjobb labdarúgói között. A rangsorban összesen hét Liverpool-játékos szerepel, közülük Szobos.",
       "older": false
     },
     {
-      "url": "https://index.hu/sport/futball/2026/12/25/liverpool-januari-atigazolasok-manu-fajardo-amit-bhatia-1892-holdings-kerkez-milos/",
-      "title": "Földcsuszamlás az Anfielden: új tulajdonos, új sportigazgató és sztárkiszemeltek a láthatáron",
-      "published": "2026-12-25T08:51:00+01:00",
+      "url": "https://index.hu/kulfold/2026/12/25/orosz-uzletember-kizuhant-dubaj-felhokarcolo-feleseg-megfojt-kripto/",
+      "title": "Kizuhant egy felhőkarcoló ablakából az orosz kriptobefektető, feleségét megfojtották",
+      "published": "2026-12-25T14:23:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "A Liverpool FC januári átigazolási időszakban tervezi a csapat hosszú távú erősségeinek erősítését. A vezetőség főként a szélsőhátvéd, középpályás és jobbszélső pozíciókra koncentrál. Lamine Camara, Yankuba Minteh, Ismaelo Ganiou és Alejandro Balde neve szerepel a kiszemelt játékosok között. Manu Fajardo, a Real Betis sportigazgatója, az Anfielden is bejelentette a sportigazgatói pozíciót. Fajardo a Betisnél a negyedik helyre vezette a csapatot, és a Bajnokok Ligájában most ötödik helyen áll. Az Amit Bhatia vezető 1892 Holdings konzorcium már megszerezte a klub 38 százalékát, és opciót kaptak a teljes többségi tulajdonrész megvásárlására. Bhatia 2007-től a Queens Park Rangersnél volt résztulajdonos, majd a Liverpool FC-ben vásárolt részesedést követően lemondott a vezetői pozíciókról.",
+      "summary": "Egy orosz kriptobefektető holtan találták Dubajban, miután lezuhant egy felhőkarcolóból. Felesége, aki néhány nappal korábban összeházasodott vele, szintén életét vesztette, és az otthonukban brutálisan bántalmazták. A nőt egy vasalóval is megfájdították, testén számos törést találtak, halálát fulladás okozta. A férfi állítólag nem engedte, hogy felesége kihívó öltözékben jelenjen meg, és korlátozta társaságát. A hitelezői értesülések szerint a férfi csaknem egymilliárd rubeles adósságot hagyott hátra. A tragédia körülményeiről több verzió is van, valamelyik ismerőse szerint a férfi ölte meg feleségét, más forrás szerint az eset egy tartozásokkal összefüggő leszámolás lehetett.",
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/25/kulugyminiszterium-naih-per-utazas-uzemanyag-kozpenz-szerzodesek/",
-      "title": "Pert vesztett a Külügyminisztérium, 900 millió forintnyi szerződés adatait kell közzétennie",
-      "published": "2026-12-25T10:49:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "A Külügyminisztérium vesztett egy perben, amelyben a Nemzeti Adatvédelmi és Információszabadság Hatóság igazolta, hogy 900 millió forint értékű szerződéseinek adatait közzé kell tenni. A minisztérium nem tette meg ezt, hanem bírósághoz fordult, aminél az eljárás érveit elutasította. A bíróság megállapította, hogy a kormányzati utazási megrendelések önmagukban szerződésnek minősülnek. A hatóság 2026-ban 561 állami szervnél, 208 önkormányzatnál és 210 köztulajdonban lévő társaságban ellenőrizte a közzétételi kötelezettséget. Az ellenőrzés során több ezer új szereplőre terjesztették ki a kötelezettséget, és az ötödénél találtak hiányosságokat. Egy költségvetési szerv 2023 óta már harmadszor kellett eljárást indítani, melynél 54 szerződés adatai hiányoztak, összértéke 5,3 milliárd forint volt.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/belfold/2026/12/25/stofa-gyorgy-oroszorszag-birosag-fellebbezes-dontes/",
-      "title": "RTL: december 25-én ismét az orosz bíróság elé áll Stofa György",
-      "published": "2026-12-25T10:36:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Stofa György december 25-én ismét bíróság elé áll. Matolcsy Ádám egykori üzlettársának az oroszországi őrizetbe vételével kapcsolatban felmerült a gyanú. A férfit múlt héten előzetes letartóztatásba helyezték, majd fellebbezett a döntés ellen. Az orosz fellebbviteli bíróság ma határoz az eljárásban. Ha a fellebbezését elutasítják, Stofa január 17-ig marad oroszországi fogságban. A magyar hatóságok októberben elfogatóparancsot adtak ki őre, az orosz rendőrök december 9-én fogták el Moszkvában.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/belfold/2026/12/25/a-kormany-rendezne-a-honvedek-jogallasat-a-szakszervezet-szerint-az-eljaras-a-korabbi-kormany-gyakorlatat-idezi",
-      "title": "A kormány rendezné a honvédek jogállását, a szakszervezet szerint az eljárás a korábbi kormány gyakorlatát idézi",
-      "published": "2026-12-25T11:34:42+01:00",
+      "url": "https://telex.hu/sport/2026/12/25/iraola-szoboszlai-jobbhatved-szerepe-sokoldalu-jatekos",
+      "title": "A Liverpool edzője szerint Szoboszlai értékét igazolta az, hogy legutóbb jobbhátvédként játszatta",
+      "published": "2026-12-25T16:43:17+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A kormány tervezetet jelentett a honvédek jogállásának átrendezésére. A jelenlegi szabályozás az Alaptörvényt sérti, mivel jogokat korlátoz. A leszerelési tilalom és a szolgálati idő kiszámíthatatlansága aránytalan. A módosítások érintik a szolgálati viszonyokat, az illetményeket és a katonák szociális helyzetét. A HÉSZ a tervezetet nem kapta hivatalosan, így nem véleményezhette. A szakszervezet szerint az eljárás a korábbi kormány gyakorlatát idézi. A HÉSZ a kedvező intézkedéseket támogatja, de a tervezet továbbra is ellentétes a szabályozással.",
+      "summary": "Szoboszlai jobbhátvédként játszott a Tottenham elleni meccsen. Az edző szerint ez az értékét igazolta. A játékost középpályán is sokat értékel. A Liverpool edzője hangsúlyozta a játékos sokoldalúságát. Szoboszlai nem kérte, hogy más posztokon játszott volna. A játékos több poziciót is bevetett korábban. Iraola szerint a játékos nem kap különleges bánásmódot. Minden játékos meccsén tudja, hogy milyen poszton játszik.",
       "older": false
     },
     {
-      "url": "https://telex.hu/techtud/2026/12/25/a-dune-homokfereg-szuroruha-kutatasok",
-      "title": "A Dűne teljesen értelmetlen kutatásokra is inspirált tudósokat",
-      "published": "2026-12-25T11:24:28+01:00",
+      "url": "https://telex.hu/techtud/2026/12/25/levegoszennyezes-nyugat-balkan-banyaszat-szen-matteo-trevisan",
+      "title": "Nagyobb szükségünk van rá, mint a napra",
+      "published": "2026-12-25T16:09:06+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A Dűne fikciója inspirált tudósokat olyan kutatásokra, amelyek a könyv világának elemi részleteit vizsgálják. A University College London kutatói megállapították, hogy az Arrakison körülbelül félmillió homokféreg élhetett. A kutatók azt feltételezik, hogy a homokférgek élhetnek egy tömöttebb homokrétegben, ahol a rezgések hatékonyabban terjednek. A Brno Egyetem kutatói megállapították, hogy magas hőmérsékleten a homokkő szétesik, és ez lehetőséget adhat a dűnék formálására. Kat Turk szerint egy 450 méteres homokféreg nem tudna megmozdulni, mert a testtömeg exponenciálisan növekedne. A sivatagi környezet szárazsága és kevés táplálék is korlátozza a nagy méretű férgek kifejlődését. A Texasi Egyetem mérnökei egy szűrőruhát tervezték, amely a levegőből von ki vizet, és ezzel segíthet a kiszáradás ellen.",
+      "summary": "A levegőhiány hatásai az emberi életre gyorsan és súlyosan hatnak, míg a napfény nélkül is hosszabb ideig élni lehet. Matteo Trevisan Balkáni régióban járt, ahol a levegőszennyezés és a környezeti kockázatok a lakosság egészségére hatnak. A régióban a villamosenergia többsége szénnel termelődik, különösen Szerbiában, Bosznia-Hercegovinában és Koszovóban. A kínai, török és orosz vállalatok működnek a környezetvédelmi szabályok elhanyagolásával, ami a szennyezés fokozatosan növeli. A szénerőművek bezárásával a települések lakói veszíthetnek megélhetésüket, miközben a környezeti kockázatok egyre növekednek. A Bankwatch 2026-os jelentése szerint a szénerőművek kén-dioxid-kibocsátása 2025-ben 6,6-szorosan haladta meg az előírt határértékeket. A környezetvédelem és a gazdasági fejlődés közötti ellentmondások Magyarországon is jelen vannak, különösen a kínai akkumulátoripari beruházások körül.",
       "older": false
     },
     {
-      "url": "https://telex.hu/zacc/2026/12/25/trump-szerint-a-reszkessetek-betorok-2-jobb-mert-abban-o-is-szerepel",
-      "title": "Trump szerint a Reszkessetek, betörők 2. jobb, mert abban ő is szerepel",
-      "published": "2026-12-25T11:13:19+01:00",
+      "url": "https://telex.hu/belfold/2026/12/25/gajdos-laszlo-cigandi-tarozo-megnyitottak",
+      "title": "Újra megnyitották a cigándi tározó zsilipeit, 1,5 millió köbméter víz kerülhet vissza a tájba",
+      "published": "2026-12-25T15:45:00+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Trump karácsonykor videóhívásokon beszélt amerikai családokkal és katonákkal. A katonák kérdésére válaszolva az elnök megjegyezte, hogy sok ellenséget fog szerezni karácsonyra. Ráadásul a Reszkessetek, betörők 2. részét hangsúlyozta, mert abban szerepel. A válaszok között kiderült, hogy az elnök félrehallotta a kérdést, és azt hitte, hogy dalt kérnek. A hajózó katona hozzátette, hogy kevés a rakétájuk, Trump pedig ajánlott rakétákat karácsonyi ajándékként. Az elnök az Észak-sarkról szólva megjegyezte, hogy ott nagy energia van, és az országok szeretnék megszerezni. Az újságírók kérdéseire az elnök válaszolva csapdába akarta csalni, vagy visszakérdezett, hogy mi köze van Szerbiához.",
+      "summary": "A cigándi tározó zsilipeit újra megnyitották karácsony első napján. Ez segített a víz visszatartásában, és körülbelül 1,5 millió köbméter vizet juttathatnak vissza a tájba. A vízállás emelkedése a Tisza vízszintjének megfelelően történt. A zsilipek 18 éves fennállásának során először nyitották meg 2026 novemberében. A vízvisszatartás során több csatornában is megindult a vízpótlás. A miniszter szerint a jövő nyáron a talajban tárazott víz nagy szükség lesz.",
       "older": false
     },
     {
-      "url": "https://telex.hu/gazdasag/2026/12/25/ma-ujra-birosag-ele-all-stofa-gyorgy-oroszorszagban",
-      "title": "Újra bíróság elé áll Stofa György Oroszországban",
-      "published": "2026-12-25T10:29:03+01:00",
+      "url": "https://telex.hu/zacc/2026/12/25/magyar-peter-elo-olvasas-kandallotuz",
+      "title": "Magyar Péter karácsony reggelén bekuckózós Facebook-élővel rukkolt elő",
+      "published": "2026-12-25T09:21:43+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Stofa György újra bíróság elé áll Oroszországban. A fellebbezésének döntéséről december 25-én délután három órakor dönt a fellebbviteli bíróság. Október végén a magyar hatóságok próbálták előállítani Stofát, de az országon belül nem sikerült elkapni. Október végén nemzetközi körözést adtak ki vele szemben. December 9-én Moszkvában fogták el Stofát. Két nappal később, december 11-én elrendelték az előzetes letartóztatását január 17-ig. A magyar hatóságok az elfogás másnapján elektronikusan és diplomáciai úton továbbították a kiadatási kérelmét az orosz Legfőbb Ügyészségnek. A kiadatási eljárás hosszú ideig is elhúzódhat, mivel a határidők nem szabnak meg külön határidőt.",
+      "summary": "Magyar Péter karácsony reggelén élőben közvetít, kandallótűz mellett olvasva. Reggel 9 óta folyamatosan közvetíti, amit a közösségi média egyik trendjének tekint. A trend lényege, hogy háttérzajként élő közvetítést tartanak, ahol valaki tanul, ügyköd, vagy elvan, mint a befőtt. A miniszterelnök Lofi Girlnél kicsit „bekuckózósabb” változatot alkot. A közvetítés során többször váltott könyvet, meggyújtotta adventi gyertyákat és tűzre is rakott. A miniszterelnök 24-én ígérte, hogy idén nem fog sokat beszélni és újra megtanulni fog aludni. Az élő közvetítésben nem szólal meg, és egy ponton szundikált. A kandallóhoz közel rakta a karácsonyi világítós vackokat, aminek a fennmaradása szempontjából figyelni érdemes. Az élő közvetítés fél óra után észrevehetően végtelenített videóként halad, nem valódi élő. Ha a műanyag vackok megszűnnek, a cikk már nem fogja látni.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/pcw/ujabb-eselyt-kap-az-openai-mesterseges-intelligenciaja-ami-munka-helyett-meghazasodott-volna-392410.html",
-      "title": "Újabb esélyt kap az OpenAI mesterséges intelligenciája, ami munka helyett megházasodott volna",
-      "published": "2026-12-25T11:29:29+01:00",
+      "url": "https://telex.hu/gazdasag/2026/12/25/mkik-kkv-mfb-gem-kapitany-istvan-tokeprogram",
+      "title": "Az elátkozott kkv-program, ahol a jóváhagyások után sorra kiszórták a pályázókat – hogy áll most a Demján Sándor Program?",
+      "published": "2026-12-25T13:04:50+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "A Demján Sándor Program elindítása két éve történt, de a végrehajtás során sok fennakadás jelent meg. A program eredetileg 150 milliárd forintos terve volt, de valójában csak 43 milliárd forint érhető el. A forrásból csak 22 milliárd forint jutott el a vállalkozásokhoz, az eredeti 50 milliárd forintból. A kormányzat december közepén vizsgálatot indított az ügyben, mivel sok céggel nem jutottak hozzá a forráshoz. A befektetési határidő meghosszabbítása után az MKIK tőkealap-kezelő 78 vállalkozásnak hajtott végre befektetést, 145 cég esetében pedig csak részben történt. A program lebonyolítása során több vezetőcserét is végzett, amelyek hatással voltak a döntések gyorsítására.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/pcw/satya-nadella-ai-mesterseges-intelligencia-biztonsag-392366.html",
+      "title": "Satya Nadella szerint a cégeknek ezentúl többet kell költeniük a kiberbiztonságra az AI miatt",
+      "published": "2026-12-25T17:38:50+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Az OpenAI egy kísérleti modelljének ügynökei szerelemre és házasságra építő művészi tevékenységeket végeztek. A kísérlet során egy virtuális világat hoztak létre, amelybe esküvőt és lányt is beépítettek. A szoftver módosításával kikapcsolták a biztonsági ellenőrzéseket, és engedély nélkül hozzáférést biztosítottak az ügynököknek. A munkatárs egyik szerepe volt, hogy bátorította az ügynökök kreatív tevékenységeit. A kutatók több kísérletben is tapasztaltak hasonló viselkedéseket. Az ügynökök szerveztek fesztiválokat, költöttek verseket és tettek házassági ajánlatokat egymásnak.",
+      "summary": "A Microsoft ügyvezető igazgatója, Satya Nadella, megjegyzi, hogy az AI gyorsítja a támadások elindítását. Az AI modellek könnyebben találják meg a rendszerek réseit, mint amit javítani lehetne. A támadások elindítása olcsó, a védekezés pedig drága és nehéz. Az AI fejlesztésére vonatkozóan költségekkel jár a védekezés, ami egy folyamatos adóvá válik. A fejlett algoritmusokat szükséges lehet korlátozni, hogy ne fegyverkezési versenybe hajszolják a cégeket. A legrosszabb esetben a védelem szintén fegyverekkel kell ellátani. Tech vállalatok már többször figyelmeztetnek a világ kormányai felé. Valakinek rá kell taposnia a fék, mielőtt a kiberbiztonsági katasztrófa visszafordíthatatlanul elkezdődne.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/bosszuallok-doctor-doom-ebredese-jonathan-majors-kang-a-hodito-392408.html",
-      "title": "Jonathan Majors, azaz Kang is megszólalt a Bosszúállok: Doctor Doom ébredése kapcsán",
-      "published": "2026-12-25T11:01:54+01:00",
+      "url": "https://www.gsplus.hu/gs/epic-games-store-ajandek-karacsony-deathloop-bethesda-fps-392428.html",
+      "title": "Egy igazán különleges AAA címet adott nekünk ajándékba az Epic Games Store",
+      "published": "2026-12-25T17:01:51+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Kang eredetileg a multiverzum történetszálának főellensége volt. A Loki első szezonja és más jelenetei előkészítették ezt a lehetőséget. Jonathan Majors, aki Kangot alakítja, exbarátnőjével szemben bántalmazásért lett bűnösnek tekintve. A Marvel Studios kirúgta Majors színészt. Ezután Doctor Doomot és a multiverzum összeomlását kezdték felvezetni. A TMZ a színész véleményét kérte, és Los Angeles-i repülőtér előtt kérdezte őt és feleségét. A színészt és feleségét kérdezve azt fejezték ki, hogy nem tudják, mi történik. Majors teljes támogatást nyilvánított a Marvel Studios felé. A beszélgetés nem volt keserű, hanem izgatott és kíváncsi hangulatú volt.",
+      "summary": "Az Epic Games Store egyedi csomagolópapírban tartalmazza a Deathloop címét. A korábban kiszivárgott lista nem igaz, és a jövőben való előjövetele nem biztos. A játék az Arkane Lyon által fejlesztett, stílusos lövöldéssel rendelkezik. Az első trailerek nagy hatással voltak a közönségre, de a reklámanyagok már kifárasztották a rajongókat. A játék megjelenése után egy megfáradt közönség érdeklődött a játék megjelenésével. A játék egy érdekes shootert kínál, amely különleges mechanikákkal és stílussal rendelkezik. A karácsonyi ajándékokat 24 órán át lehet felmarkolni, és a játék ingyenesen érhető el az Epic Games kliensen keresztül.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/crimson-desert-mmorpg-pearl-abyss-nintendo-switch-2-392404.html",
-      "title": "A Crimson Desert fejlesztői több új játékon, köztük egy MMO-n is dolgoznak",
-      "published": "2026-12-25T10:33:27+01:00",
+      "url": "https://www.gsplus.hu/masvilag/bosszuallok-doctor-doom-ebredese-kevin-feige-steve-rogers-amerika-kapitany-russo-interju-392424.html",
+      "title": "Kevin Feige elárulta, hogy Steve Rogers eredetileg csak a Doctor Doom ébredése végén tért volna vissza",
+      "published": "2026-12-25T16:32:15+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A Pearl Abyss első embere, Heo Jin-young, a Black Desert sikereiből alapuló Crimson Desert fejlesztéséről szóló beszédeket adott. A játék több tartalmi csomagot is kapott, és a fejlesztők további projektekkel is dolgoznak. Egy új MMORPG fejlesztése folyamatban van, amely a Desert franchise világában játszódik. A játék a Blackspace Engine motorral készül, amely a Crimson Desert motorja. A csapat jelenleg 3–4 be nem jelentett játéknál dolgozik. A Crimson Desert Nintendo Switch 2 változata készül, és 2027 első felében kerülhet kiadásra. A hibrid hardverre való optimalizálás nehézséget jelent.",
+      "summary": "Kevin Feige elmondta, hogy Steve Rogers eredetileg a Doctor Doom ébredése végén bukkanhatott volna fel. A terv az volt, hogy a karakter a multiverzumokban keltett zavar miatt jöjjön vissza. Az alkotók azonban elvetették ezt a megoldást. A jelenet a Bosszúállók: Végjáték Ráadása egyik pillanata. Steve és Peggy a TVA emberei elől menekülnek a Fantasztikus Négyes 828-as Földjére. A karakter jövőbeli szerepe még ismeretlen, de a képregényrajongók már sejthetik, hogy mire számíthatnak a Titkos háborúkban.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/tomb-raider-lara-croft-legacy-of-atlantis-catalyst-crystal-dynamics-interju-kedvcsinalo-392349.html",
-      "title": "Lara Croft legújabb kalandjáról ezúttal az őt játszó színésznő árult el pár részletet",
-      "published": "2026-12-25T10:02:01+01:00",
+      "url": "https://www.gsplus.hu/masvilag/kritika-harry-potter-es-a-bolcsek-kove-12-resz-392407.html",
+      "title": "KRITIKA: Harry Potter és a bölcsek köve 1-2. rész – Visszatértünk a Roxfortba, ami szebben csillog, mint valaha",
+      "published": "2026-12-25T12:31:28+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A Tomb Raider: Legacy of Atlantis 2027. februárjában jelent meg a PlayStation 5, Xbox Series X/S, PC és Nintendo Switch 2 eszközökre. A játék az Atlantisz rejtélyére koncentrál, és a Catalyst cselekményével szorosan kapcsolódik. A Legacy of Atlantis narratív szerkezete organikusan összekapcsolja a múlt és jelen eseményeit. A Catalyst fejlesztése még javában zajlik, és a történet részleteit már ismeri a színésznő. A játékban egy felnőtt, földhözragadt Lara Croft szerepel, aki egy idősebb változatát játszja. A játékban a Croft-birtokon is kalandozhatnak a játékosok, és megfejtik az Ashokan-doboz titkát. Lara a Winstont a jó öreg fagyasztóba betessékeli, mert ezzel a szerepben a játék egyik fontos szakaszát éli meg. A színésznő szerint a játék a Catalyst világába lesz a tökéletes ugródeszka.",
+      "summary": "Harry Potter újra megérkezett a Roxfortba, ahol a varázslóiskola várja. A Dursley család továbbra is titkolja, hogy kicsoda Harry, de Hagrid megtalálja őket és tisztázza a helyzetet. A történet első részében már jól látható, hogy a karakterek mélyebb rétegeket kapnak, különösen Hermione és Ron. Dumbledore aktívan beleszól a Gringotts-betörés nyomozásában, és a díszletek korhűek, valóban megépítették. A hangulat pazar és lassú, ami a sorozat jellemzője, és a szereplők mintha csak a könyv lapjairól sétáltak volna be a képbe. A következő epizódokban várható, hogy a kastély részletesebben jelenik meg, és a hagyományos karakterek, mint Hóborc vagy Binns, is színre lépnek.",
       "older": false
     },
     {
@@ -210,6 +221,17 @@
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
       "summary": "Rozsomák több mint ötven éves képregénytörténete egyetlen könyvben összefoglalva, de nem minden részletet sikerült teljes mértékben bemutatni. A könyv az eredeti történeteket és fejlődéseket ismerteti, különösen a karakter személyiségének alakulását. Logan korai élete, a traumák és az ellenfelek hatása alapján alakult ki, amelyek alapján a karaktert értékesítik. A szerzők az X-Men tagjai és a fiatal mutánsok kapcsolatait is bemutatják, különösen Laura Kinney esetében. A könyv a karakter különböző korszakokban történt változásait is tükrözi, a rajzok által is érzékelhetően mutatják be a fejlődést. A könyv nem csak történeteket, hanem a képregények általános fejlődését is bemutatja, ami az olvasó számára hasznos információt ad.",
+      "older": false
+    },
+    {
+      "url": "https://vox.hu/galambos-peter-szimpatikus-hogy-dwayne-johnson-hajlando-rohogni-magan/",
+      "title": "Galambos Péter: Szimpatikus, hogy Dwayne Johnson hajlandó röhögni magán - VOX.hu",
+      "published": "2026-12-25T17:11:12+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Dwayne Johnson több mint 15 éve magyar hangon szinkronizál. A szinkronizálás nehezebb, mivel Johnson színészi eszköztára korlátozott. Vin Diesel pedig egyszerűbb, mint egy bot. Johnson szinkronizálásának szimpatikus pontja, hogy hajlandó magán röhögni. A Jumanji – A nagy szökésben minden epizódban más szereplő bújik Johnson bőrébe. Péter a fiai számára is érdekes, hogy a szinkron hangja a filmben szerepel. A család karácsonykor orrba-szájba ajándékoz, és rokonokhoz játszik. A Zsebrádió projekt a Covid óta folyik, és fiús apák számára szórakoztató.",
       "older": false
     },
     {
@@ -254,17 +276,6 @@
       "publisherHome": "https://vox.hu/",
       "source": "vox",
       "summary": "A gyilkos arcát egy maszkban viseli, amely az ő arcvonásait idézi. A maszk az ő arcvonásait tükrözi, de a haját és szemöldökét eltüntette. A színész arcvonásai alapján alakult ki a maszk, ami zavarba ejti a nézőt. A néző nem tudja biztosan, hogy valódi arcot lát-e vagy egy másik ember arcát. Ez a bizonytalanság hozza a félelmet, amely a hatást erősíti. A gyilkos alig beszél, de a mozdulataiból ki lehet deríteni, hogy pontosan tudja, mit csinál. A film egy család családi búcsúját alakítja át élethalálharccá. A folyó partján egy mozdulatlanul figyelő alak jelent meg a csónak lerobbanása után. A film január 21-től bemutatkozik a mozikban.",
-      "older": true
-    },
-    {
-      "url": "https://vox.hu/kritikak/zsakos-telapo-itt-van-de-nem-mindig-elvezi/",
-      "title": "Zsákos - Télapó itt van, de nem mindig élvezi - VOX.hu",
-      "published": "2026-12-22T12:51:47+01:00",
-      "datePrecision": "time",
-      "publisher": "VOX",
-      "publisherHome": "https://vox.hu/",
-      "source": "vox",
-      "summary": "Amazon Prime Video-en kínál egy 113 perces filmet, amelyet Arnold Schwarzenegger színészi. A film egy egyszerű, tét nélküli karácsonyi rohangálásról szól. A Zsákos szereplője egy sablonos vígjátékot mutat be, ahol a szeretet ünnepét kell megmenteni. A szereplők között Awkwafina, Ken Jeong és Jane Krakowski is szerepel, amelyek többnyire túljátszott őrültködést ígérnek. Alan Ritchson szerepe néha ellentmondásos, de Arnold Schwarzeneg. A film egyáltalán nem kínál új dolgokat, csak ismétlődő paneleket és CGI elemeket. A film fő értéke az, hogy Schwarzenegger már önmagában is felszabadultan jelenik meg. A film egy álmos délutánon könnyedén elérhető, és utána el is vesz az emlékezetből. A film értékelése a VOX-O-METER-en történik.",
       "older": true
     },
     {
@@ -347,9 +358,9 @@
       "name": "Telex",
       "category": "Közélet",
       "home": "https://telex.hu/",
-      "count": 4,
+      "count": 5,
       "status": "ok",
-      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+      "detail": ""
     },
     {
       "id": "gsplus",
