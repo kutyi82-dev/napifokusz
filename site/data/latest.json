@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-27T12:03:59+01:00",
+  "generatedAt": "2026-12-27T18:04:34+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
+    {
+      "url": "https://formula.hu/f1/2026/12/27/mar-felkeszultem-arra-hogy-ez-az-utolso-szezonom",
+      "title": "„Már felkészültem arra, hogy ez az utolsó szezonom”",
+      "published": "2026-12-27T13:52:32+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Max Verstappen a szezon elején már gondolkodott a visszavonulás lehetőségéről. A családja ebben az időszakban is támogatta őt. A holland szerint a döntés nem ők, hanem ő maga hozza meg. Hónapokig gondolkozott, mielőtt döntött volna. A csapat is tudta erről a gondolatáról. A szezon közben néha belső megbeszéléseket tartott a jövővel kapcsolatban. A szabályokat értékelte rosszaknak, és a FIA-val is beszélt a módosítások szükségességéről. A változtatásokat a sportág érdekeit szolgálta, nem saját előnyét. A 1990-es és 2000-es években szerette volna versenyezni, de akkor a szüleinek már 12 évesekkel kellett volna gyereket vállalniuk.",
+      "older": false
+    },
     {
       "url": "https://formula.hu/f1/2026/12/27/ezt-kedvelte-a-legjobban-vettelben-ricciardo",
       "title": "Ezt kedvelte a legjobban Vettelben Ricciardo",
@@ -34,7 +45,7 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "A Honda 2026-ban súlyos nehézségekkel szembesül az új szabályrendszer miatt. Az előző szabályzatban használt gyors égés technológiája korábban előnyt adott nekik. A mostani szabályváltozások miatt a gyors égés kisebb üzemanyag-átfolyás és csökkent sűrítési viszony miatt nehezebb elérni a szükséges hőmérsékletet. A hengernyomás-érzékelő használata már nem lehetséges, ami tovább megváltoztatja az égési jellemzőket. A gyártók most egy másik égési stílust vizsgálnak, amit szimulációkban és egy hengeren tesztelnek. A megoldás kiterjed a V6-os motorek is. A nehézségek nem csak az égési folyamattól függnek, az akkumulátorok megbízhatóságával is kapcsolatban vannak. A fejlesztések azonban nem garantálják az előrelépést, mivel a riválisok is elérhetik a fejlődést.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://formula.hu/f1/2026/12/26/igy-toltik-a-karacsonyt-az-f1-es-pilotak-2",
@@ -45,22 +56,55 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "F1-es pilóták karácsonykor közös bejegyzéseket osztanak meg személyes médiaoldalukon. A bejegyzések számos pilótával szerepelnek, köztük Kimi Antonelli, Arvid Lindblad, Nico Hulkenberg, Carlos Sainz, Valtteri Bottas és Yuki Tsunoda. A megosztások egyeseknél személyes, egyeseknél pedig különleges karácsonyi ünneplőként szolgáló tartalmakat tartalmaznak. A közös tevékenység az F1-es pilóták közötti kapcsolatokat és együttérzésüket tükrözi. A bejegyzések száma és tartalma a karácsony ünneplésének részét képezi. A megosztások általánosan érdeklődést váltanak ki a közösségi média között.",
+      "older": true
+    },
+    {
+      "url": "https://index.hu/kulfold/2026/12/27/kuba-florida-donald-trump-amerikai-legiero-tamadas/",
+      "title": "Egyre feszültebb a helyzet, több mint húsz amerikai katonai gép szállt fel, és indult el Florida felé",
+      "published": "2026-12-27T14:22:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Több mint húsz amerikai katonai repülőgép szállt fel és indult el Florida felé. A gépek többsége Kubától 145 kilométerre fekvő területen haladt át. A repülőgépek között voltak levegőben történő üzemanyag-töltő gépek, mint a KC–135 és KC–46A típusú. Egyes gépek Washington államból indulva keresztülrepültek az Egyesült Államokon. A szigetlánc felé útnak indult három kutató-mentő repülőgép is, közülük legalább egy kétszer megtette az utat oda-vissza. Az amerikai haditengerészet egy óceánjáró utasai szúrták ki a USS Hershel „Woody” Williams nevű hajót, amelyen legalább négy helikopter volt. Az amerikai vezetés nem ismert meg az eszközök mozgását vagy a műveletek részvételét, de a hét elején kubai területen is tartottak hadgyakorlatot.",
       "older": false
     },
     {
-      "url": "https://formula.hu/f1/2026/12/26/wolff-mar-most-is-aggaszto-palyan-vagyunk",
-      "title": "Wolff: Már most is aggasztó pályán vagyunk",
-      "published": "2026-12-26T14:29:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/27/bajcsy-zsilinszky-korhaz-tragedia-magyarorszagi-mentodolgozok-szovetsege/",
+      "title": "„A maszatolásnak, mismásolásnak helye tovább nincs” – a MOMSZ is megszólalt a háromgyermekes édesanya halála után",
+      "published": "2026-12-27T12:17:00+01:00",
       "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "A Mercedes csapatvezetője szerint az idei Formula-1 szezon különleges volt, mivel négy-öt év után visszatért a csúcsra. A csapat a konstruktőri és egyénit is megnyerte, így újra elérte a világbajnoki címeket. Wolff hangsúlyozza, hogy a szezon utolsó részében az eredmények nem egyértelműek voltak, és a csapat nem mindig értette meg a versenyeket. A Red Bull csapat felzárkózott a Mercedesre, és a Sepangban bevetett újítások hatását a csapat nem teljesen értette meg. A csapatvezető szerint a jövőben is folytatódik az aggasztó helyzet, mivel a különböző versenyek eredményei nem egyenletesek voltak. A csapat vezetője úgy véli, hogy a szezonban nem volt idő a hátradőlésre, mivel az F1-ben az eredmények gyorsan változhatnak.",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "A háromgyermekes édesanya halála után a Mentőszolgálat szakmai tagjai közösségi oldalukon kiírták, hogy a maszatolásnak és mismásolásnak helye tovább nincs. A mentők között vannak olyanok, akik nem alkalmasak a feladatokra, és ezeket kiszűrni kívánják. A szakma figyelmeztet, hogy a mentés és a sürgősségi ellátásban fennálló problémák hosszú ideje észrevehetőek. A kórházban a nő legalább másfél órán át nem kapott segítséget, bár súlyos fájdalmakat és légzési nehézségeket tapasztalt. A férje feljelentést tett, és a kórház, az Országos Mentőszolgálat és a Nemzeti Védelmi Szolgáthan is vizsgálják az esetet. A férj szerint a nővér elmondta, hogy ilyen esetet soha nem látott. A férj most már a végső búcsút tervezi, és a gyerekeihez megígérte, hogy soha nem lesz mostohaanyukájuk. A mentőszolgálatnak írta, de válaszra sem méltatták.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/belfold/2026/12/27/onos-eso-havazas-meteorologia-elorejelzes-radar-hungaromet/",
+      "title": "Jön az ónos eső és a havazás, jó lesz felkészülni az előttünk álló éjszakára",
+      "published": "2026-12-27T15:21:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Az ország északkeleti és keleti részein havazás, havas eső, ónos eső előfordulhat. A csapadékzóna nyugati szélén esőre, Északi-középhegységben pedig fagyott vagy ónos esőre lehet számítani. A Zempléni-hegységben 2–3 centiméter hótakaró lehet a maximum. A csapadékzóna hétfőn kelet felé hagyja az országot. Újabb frontok érkeznek, amelyek több ponton ismét csapadékot okoznak. A hőmérséklet jelentős lehűlésre nem mutat, kedden, szerdán és csütörtökön pedig helyenként 10 fok fölötti maximumok is lehetnek. Az Index időjárás-aloldala mostantól az Index-applikációban is elérhető. Az alkalmazás 24–48 órás riasztási térképet és előrejelzéseket kínál.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/gazdasag/2026/12/27/kgfb-kotelezo-biztositas-autosok-hatarido-fedezetlensegi-dij/",
+      "title": "Autósok ezreinek ketyeg az óra, szilveszter éjfélig kell intézkedniük vagy a pénzük bánja",
+      "published": "2026-12-27T12:05:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Autósok ezreinek ketyeg az óra, szilveszter éjfélig kell intézkedniük. Aki novemberben felmondta a kötelező gépjármű-felelősségbiztosítását, annak érdemes ellenőriznie az új szerződését. A Független Biztosítási Alkuszok Magyarországi Szövetségének becslése szerint 70 ezer autós élt a december elsejei határidővel. Többségük rögtön gondoskodott az új biztosításról, de sokan decemberre halasztják az ügyintézést. Ha december 31-én éjfélig nem kötik meg az új szerződést, január elsejétől biztosítási fedezet nélkül maradnak.",
       "older": false
     },
     {
       "url": "https://index.hu/belfold/2026/12/27/koronavirus-influenza-jarvany-korhaz-fertozes-magyarorszag/",
-      "title": "Berobbant a koronavírus, ráadásul egyszerre két járvány is hatalmas sebességgel terjed Magyarországon",
+      "title": "Egyszerre két járvány is gyorsan terjed Magyarországon",
       "published": "2026-12-27T10:12:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
@@ -70,113 +114,91 @@
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/27/schmidt-peter-alkotmanybiro-mszmp-allampart-bokros-csomag/",
-      "title": "Hazafelé robbanószerkezetre lépett, elvesztette a bal szemét, ez mentette meg a 100 éve született magyar bírót",
-      "published": "2026-12-27T10:25:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Száz éve született Schmidt Péter a mezőberényi tanyán nőtt fel, ahol elsőként magyarul tanult. A második világháború utolsó hónapjában baleset érte, amikor robbanószerkezetre lépett, és a bal szeme elvesztése következett. A sebesülése miatt nem került kényszermunkára, és a békéscsabai kórházban hosszú ideig kezeltek. A népi kollégiumokat követően egyetemi tanulmányokat folytatott, ahol a közigazgatási szakot választott, és véletlenül lett jogász. A politikai életben a szocializmus mellett maradt, de később a párttal szakadatlanul ellentétes álláspontot vett fel. Az alkotmánybírói tisztségét csak 1990-ben vállalta, amikor a szabad választások kezdődtek.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/belfold/2026/12/27/balatincz-peter-ajka-korhaz-onkentes-ugyelet/",
-      "title": "Félreteszi a parlamenti munkát, önkéntesként tért vissza korábbi munkahelyére a tiszás képviselő",
-      "published": "2026-12-27T09:00:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Balatincz Péter a Tisza kép- viselője félreteszi a parlamenti munkáját, és önkéntesként tér vissza az ajkai kórházba. A kórházban szakemberhiány van, amelyet az ország többi egészségügyi intézményében is tapasztalnak. A képviselő azt mondta, hogy ha nem tér vissza, akkor a volt kollegáim nem tudnák megoldani az ügyeleti beosztást. A karácsony és szilveszter napján is visszamegy az ajkai kórházba, hogy biztosítva legyen az ellátás. A képviselője kiemelte, hogy az egészségügyi bértáblának van mozgástére, de az összegek nem teljesen fairek, mivel sokan nem kaptak béremelést. A kisebb és irányítókórházaknál is jelentős béremelési különbségek vannak. A képviselő szerint a bértáblán megjelölt összegek garantáltak lennének, ha az igazgatónak megadja őket.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/sport/futball/2026/12/27/szoboszlai-dominik-kerkez-milos-golorom-haj-liverpool/",
-      "title": "Úgy tűnik, Kerkez Milos főbenjáró bűnt követett el Szoboszlai Dominik ellen",
-      "published": "2026-12-27T07:11:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Kerkez Milos érintett Szoboszlai Dominik haját a gólt követően. A játékosok összeölelkeztek, miután Mac Allister gólját szerezte. Szoboszlai elrántotta a fejét, amikor Kerkez hozzáért hajához. Szoboszlai meglehetősen durván félrelökte Kerkez kezét. Szoboszlai egy taslit is kiosztott neki. A cselekmény után az egyik játékos szólt: „Ne érintsd a hajamat!” A gól után Szoboszlai még azt is elnézte volna, ha Kerkez tönkreteszi a frizurát. John Egan a 60. percben kiegyenlítette a meccset. A Hull City maradt hazai veretlensége a szezonban.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/belfold/2026/12/26/kigyulladt-hajo-tuz-duna-ujpest-katasztrofavedelem/",
-      "title": "Mesterlövész lőtte ki a gázpalackokat a hajón, amely teljes egészében égett a Dunán Budapestnél",
-      "published": "2026-12-26T23:40:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "A Dunán Budapestnél égő hajó teljes egészében lángol. A hajó a IV. kerületi Üdülő sornál helyezkedik el. A terület szárazföldön és hajóról is oltják a lángokat. A gyulladás okát egyelőre nem ismerik meg. A katasztrófavédelem hírét szerint egy mesterlövész lőtte ki a hajón lévő gázpalackokat. A tűzoltók két vízsugárral oltották a hajót. A hajó egyik terében két gázpalackot találtak. A mesterlövész a gázpalackokat lőtte ki. Utómunkálatokat indítottak a hajóra.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/after/2026/12/27/doctor-doom-ebredese-rendezo-joe-russo-vedekezes-gyerekfilmek",
-      "title": "Az új Bosszúállók-film rendezője a negatív kritikákra reagált: Ezek gyerekfilmek",
-      "published": "2026-12-27T11:02:55+01:00",
+      "url": "https://telex.hu/g7/penz/2026/12/27/magyarorszag-tortenelmi-ev-2026-elorejelzes-makrogazdasag-2027",
+      "title": "Nehéz, történelmi év végére értünk Magyarországon, most jönnek a dolgos hétköznapok",
+      "published": "2026-12-27T17:47:01+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A Bosszúállók: Doctor Doom ébredése rendezője, Joe Russo, a negatív kritikákra válaszolva azt mondta, hogy a film gyerekfilmek. A rendező szerint a történet alapvetően egy tízéves gyereket szólít meg. A film a Rotten Tomatoes-on 39 százalékos kritikával értékelt. Az Entertainment Weekly szerint a film világszerte 1,171 milliárd dolláros bevételt termelt. Az Egyesült Államokban a film nyitóhétvégéje 365 millió dollárt ért el. Robert Downey Jr. szerepe Doctor Doomként a kritikák szerint elsősorban a nosztalgiára épít. A rendező elismerte, hogy kezdetben szkeptikus volt az ötlettel. A film dramaturgiailag is érdekes lehetőséget mutat be. A rendező megemlítette, hogy a világ minden táján készítenek filmeket, amelyek érthetőek tízévesek számára. A rendező egy héttel korábban azt mondta, hogy a film a legintenzívebb és a legfelnőttesebb Marvel-film.",
+      "summary": "Magyarországon nehéz, történelmi év végére értünk, amikor a hétköznapok már dolgosak lesznek. Az elmúlt évben sok váratlan esemény történt, amelyek nem voltak megjósolhatók. A gazdaság alakulása eltérő volt az előrejelzésekétől, mivel az infláció növekedése vezetett kamatemelésre, nem kamatvágásra. A mesterséges intelligencia által vezérelt vállalatok beruházási igényeinek finanszírozása a piacok számára nagy terhelést jelent. A hosszú kötvények hozama jelentősen nőtt, ami az államok finanszírozását komolyan megterhelte. Európában a politikai folyamatok, különösen Franciaországban és Németországban, fontosak lesznek a jövőbeli fejlődés szempontjából. A 2027-es költségvetési hiánycél megvalósítása nehéz lesz, mivel a GDP növekedési célok is kihívásokat jelentenek. A magyar euróárfolyam további csökkenése valószínű, ha a nemzetközi vagy hazai piacok romlani kezdenek.",
       "older": false
     },
     {
-      "url": "https://telex.hu/kulfold/2026/12/27/auto-automatikus-segelyhivo-rendszer-megmenekult-folyoba-zuhant-no-ausztria",
-      "title": "Autója automatikus segélyhívó rendszerének köszönhetően menekült meg egy folyóba zuhant nő Ausztriában",
-      "published": "2026-12-27T10:36:18+01:00",
+      "url": "https://telex.hu/kulfold/2026/12/27/kuba-mike-waltz-ensz-nagykovet-nyilatkozat",
+      "title": "Mike Waltz szerint inog a kubai rezsim",
+      "published": "2026-12-27T17:46:33+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A Lunz am See-ben élő 30 éves nő autójával egy megáradt folyóba zuhant. A balesetet az időjárási körülmények okozták. Az autó automatikus segélyhívó rendszerének működése riasztotta a mentőegységeket. A nő a hívás során elmondta, hogy víz került az autó belsejébe. A kapcsolat megszakadt mielőtt a nő további információkat adhatott volna. A mentés során több szolgálat is részt vett. A járművet a baleset helyszínén talált nyomok alapján sikerült megtalálni. A sofőrt sérülésekkel és kihűléssel szállították kórházba.",
+      "summary": "Kuba diplomatikusan évek óta nem volt ilyen elszigetelt. Mike Waltz szerint a kubai rezsim elveszti a személyes stabilitását. A kubai partok közelében egy amerikai hadihajó észlelését követően az amerikai Déli Parancsnokság kiképzési tevékenységeket hajt végre a kubai terület környezetében. Trump kormánya többször említette, hogy katonai beavatkozás lehetősége lehet Kubában. A Trump-kormányzat szerint a Karib-térségben fekvő Kuba nemzetbiztonsági fenyegetést jelent az Egyesült Államok számára. Kuba elnöke és nagykövete is kifejezetten hangsúlyozza, hogy az ország nem fog adni magát agresszió közvetlen veszélyével szemben.",
       "older": false
     },
     {
-      "url": "https://telex.hu/after/2026/12/27/harry-potter-hbo-sorozat-jk-rowling-botrany-velemeny",
-      "title": "„Ezúttal jól csináltuk” – J. K. Rowling szerint jól sikerült az HBO Harry Potter-sorozata, majd újabb botrányt kavart a megjegyzéseivel",
-      "published": "2026-12-27T08:45:58+01:00",
+      "url": "https://telex.hu/techtud/2026/12/27/urseta-iss-elromlott-szivattyu",
+      "title": "Négy napon belül másodszor is űrsétát kellett tenniük a Nemzetközi Űrállomás űrhajósainak",
+      "published": "2026-12-27T17:14:14+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "J. K. Rowling családjával együtt nézte meg az HBO Harry Potter-sorozat első részeit és azt mondta, hogy ezúttal jól csinálták. A sorozat nézése közben egy transzaktivista paródiafiók azt írta, hogy kétszer meghalt, mire Rowling válaszolt, hogy bárcsak. A megjegyzés kiváltott felháborodást, mivel korábbi álláspontjai miatt néhányan úgy vélték, hogy ízléstelen volt. A sorozat vezető alkotója hangsúlyozta, hogy a sorozat mindenki számára szól, és Roxfort is olyan helyként tekinti, ahol kívülállók is otthonosak. A sorozat több szereplője, köztük John Lithgow és Bel Powley, kifejezte, hogy nem ért egyet Rowling nézeteivel. Rowling azonban kiállt a Perselus Pitont alakító Paapa Essiedu mellett, aki korábban számos támadást kapott.",
+      "summary": "A Nemzetközi Űrállomás űrhajósainak négy napon belül másodszor kellett űrsétát végezniük. Vasárnap a hét elején meghibásodott szivattyú javítására került sor. Az űrhajósok karácsony este megpróbáltak a munkát elvégezni, de négy órával később leállították a műveletet. Fél kettőkor kezdődött a javítás, amikor az amerikai Anil Menon és a kanadai Joshua Kutryk eltávolították a meghibásodott modult. Kutryk a szivattyú modul átalakításával folytatta a munkát, hogy rögzítve legyen egy rúd, amivel a robotkar el tudja mozdítani a szivattyút. A NASA kommentátora szerint a két űrhajós hatékonyan dolgozott.",
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/27/m6-os-autopalya-forgalommal-szemben",
-      "title": "Kilométereken át szembe ment a forgalommal az M6-oson egy ittas sofőr, aki aztán ki sem bírt szállni az autóból",
-      "published": "2026-12-27T09:15:43+01:00",
+      "url": "https://telex.hu/kulfold/2026/12/27/orosz-ukran-haboru-oroszorszag-afrika-katonak-atveres-toborzas",
+      "title": "„Golyófogónak használtak minket” – bepalizott afrikaiak az orosz hadseregben",
+      "published": "2026-12-27T16:59:58+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Egy 60 éves pécsi férfi kilométereken át haladt az M6-os autópályán a forgalommal szemben. Az autópálya üzemmérnökségének munkatársa értesítette a rendőröket a szabálytalan közlekedésről. A férfi behajtott a dunaszentgyörgyi pihenőbe, ahol megállt, de nem tudta kiszállni az autóból. Láthatóan erősen ittas volt, és a jármű bal eleje sérült volt, a bal első kerékről teljesen hiányzott a gumi. A jármű vizsgálata során egy üres vodkásüveg is előkerült. Az alkoholszonda magas értéket mutatott, ezért további mintavételre szükség volt.",
+      "summary": "Az orosz hadseregben harcoló afrikaiak sokszor nem érték meg az ígéretet, hogy frontvonalon kívül maradnak. A jelentkezésük után hetek alatt a kiképzőközpontokban rákényszerítették őket orosz szerződés aláírására. A kiképzés után egyenruhát és fegyvert kaptak, majd azonnal a frontvonalra szállították őket. Az afrikaiakat gyakorlatilag golyófogóként használták, a legveszélyesebb feladatokat vállalták, amikor ukrán drónok lebegtek felettük. Az oroszok a táborban maradtak, a feketéket és a nemzetköziakat pedig a frontra küldték, ahol számos esetben halottak voltak. Az átverésre és a kényszeres toborzásra számos ország, köztük Dél-Afrika és Kenya, hivatalosan tiltakozott, és megtiltotta az állampolgáraik Oroszországba való utazását.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/megerkezett-a-gollamfilm-magyar-elozetese-ami-egyben-leleplezi-milyen-cimmel-kerul-a-hazai-mozikba-392479.html",
-      "title": "Megérkezett a Gollam-film magyar előzetese, ami egyben leleplezi, milyen címmel kerül a hazai mozikba",
-      "published": "2026-12-27T11:49:00+01:00",
+      "url": "https://telex.hu/techtud/2026/12/27/a-z-generacionak-kezd-kollektiv-hanyingere-lenni-az-mi-generalt-hulladektol",
+      "title": "A Z-generációnak kezd kollektív hányingere lenni az MI-generált hulladéktól",
+      "published": "2026-12-27T16:41:09+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "A Z-generációnak nő a kritikája az MI-generált tartalmaknak. A Bain & Co. kutatása szerint 38 százalék elutasítja az ilyen tartalmakat, 13 száz vagyis kedvelik. Az elutasítás a fiatalok között magas, az 18–24 éveseknél 53 százalék. Ez a trend hasonlít a Facebook kihagyására a 2010-es évek végén. A politikai kultúrháború egyik frontja az MI-tartalom értékelése. Donald Trump és Elon Musk jelentős támogatást mutatnak az MI-generált tartalmaknak. Az elutasítás típusonként eltér, a könyvek esetében 52 százalék, a zene esetében 46, a hírek esetében 45. A mobiljátékoknál és rövid videóknál az elutasítás kisebb. Az MI alkotó szerepe hatással van: ha közvetlenül alkot, akkor 50 százalék elutasítja, ha csak háttérkutatásban használja, akkor 30 százalék. A kutatás szerint az MI használata ésszel történjen, és legyen transzparens.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/masvilag/heti-konyvajanlo-gs-konyvklub-john-green-adrian-tchaikovsky-richard-osman-stephen-king-joe-hill-reti-laszlo-leslie-l-lawrence-colleen-hoover-cixin-liu-392437.html",
+      "title": "HETI KÖNYVAJÁNLÓ: Ez volt 2026 tíz legfontosabb könyves megjelenése!",
+      "published": "2026-12-27T17:45:00+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A Gollam-film magyar előzetese megérkezett az InterCom által kiadott hazai változatában. Ez a változat egyetlen fontos pontban különbözik az eredetitől, mivel leleplezi a hivatalos magyar címet. A hivatalos magyar cím A Gyűrűk Ura: Hajsza Gollam. A hazai bemutató dátuma még nem szerepel, de 2027 decemberében tűnik fel az előzetes végén. Amerikában a film december 17-én kerül premierre. A film története az A hobbit és A Gyűrű Szövetsége közötti időszakban helyezkedik el. Ebben az időszakban Aragorn megpróbálja még Gollamot kézre keríteni, hogy az eltorzult testű és elméjű teremtmény ne elárulja Sauronnak az Egy Gyűrű hollétét.",
+      "summary": "2026-ban több fontos könyv is érkezett magyar nyelvű könyvpiacra. John Green első felnőtteknek szóló regénye, Hollywood, vége, egy filmforgatás körül készül. Adrian Tchaikovsky A teremtés anyaga egy börtönkolóniában történő tanulmányozás során vezet el egy rejtélyes életformára. A Murdle egy logikai bűnügyi rejtvény, amelyben az olvasók nyomozóként működhetnek. Richard Osman Árnyakra vetődünk egy újabb krimi sorozat folytatásával, amelyben három karakter egy gyilkossági ügyben vesz részt. Cixin Liu A szupernóva kora egy utópiás világban leírja, ahol a gyerekek a felnőttek helyett vezetik a bolygót. Joe Hill Kín Király egy horrorregény, amelyben egy sárkányt használva egy alku kialakul, amely végzetes következményekkel jár.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/pcw/igy-fognak-kinezni-az-uj-iphoneok-iphone-18-az-iphone-18e-es-az-iphone-air-2-392474.html",
-      "title": "Így fognak kinézni az új iPhone-ok",
-      "published": "2026-12-27T11:29:00+01:00",
+      "url": "https://www.gsplus.hu/gs/egy-sokszor-dijnyertes-szeria-legfrissebb-epizodjat-adja-ingyen-most-az-epic-games-store-392497.html",
+      "title": "Egy sokszor díjnyertes széria legfrissebb epizódját adja ingyen most az Epic Games Store",
+      "published": "2026-12-27T17:00:00+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Apple bemutatta az iPhone 18 Pro és az összehajtható iPhone Duót. Az iPhone 18 Pro modellek már jelen vannak, az Air és az alacsonyabb árú verziók még várhatók 2027 első felében. Sonny Dickson egy fotón mutatott be az iPhone 18, iPhone 18e és iPhone Air 2 makettjét. Az iPhone 18-nél két kamera külön-külön emelkedik ki a hátlapból, nem egy közös kameraszigeten. Ez a megoldás hasonlít a Samsung Galaxy készülékek megvalósítására. Az iPhone Air 2-nél a vízszintes kamerasáv széles marad, mellett egy második kamera is lehet. A pletykák szerint ez a második kamera 48 megapixeles ultraszéles lehet. A vékony iPhone modell is nagyobb akkumulátort kaphat.",
+      "summary": "Az Epic Games Store az elkövetkező 24 órában ingyenesen kínálja a Monument Valley 3-at. A játékot PC-re regisztrált Epic-fiókban lehet felvenni, és az ajándékot 17:00-ig kell hozzáadni, hogy örökre megtarthassa. A Monument Valley 3 az Ustwo stúdió legfrissebb része, amely 2024-ben mobilra, 2025 nyarán pedig PC-re és konzolokra jelent meg. A játék optikai illúziókra épülő logikai kalandjáték, amely M. C. Escher művészete alapján alakult. A játék új része hajós közlekedést és filmesebb környezetet tartalmaz. A játék hossza kb. három óra, és a Steamen jelenleg nagyon pozitív értékeléseket kap. A december 28-án 17:00-ig érhető el, és akik már ott vannak, két horrorjátékot is ingyen kapnak, egyikkel nem kell sietni.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/pcw/tesztaszeru-eheto-akkumulatort-keszitettek-a-kutatok-amivel-implantatumokat-mukodtethetnek-392478.html",
+      "title": "Tésztaszerű, ehető akkumulátort készítettek a kutatók, amivel implantátumokat működtethetnek",
+      "published": "2026-12-27T16:48:00+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Kutatók egy tésztaszálra emlékeztető, lenyelhető akkumulátort fejlesztettek ki. Az akkumulátor öt centiméter hosszú, cinket, aranyat és gélt tartalmaz. Mágnesek segítségével csatlakozik az implantátumhoz az emésztőrendszerben. A folyadékok felhasználásával egy napig szolgál energiát. Ezután leválik és lebomlik. A kutatás szerint kisebb implantátumok is készülhetnének ezzel a módszerrel. Az akkumulátor az emésztőrendszeren keresztül érhető el, így hagyományos szívritmus-szabályozók nem lehetnek egyszerűen feltölteni vele. A technológiát már patkányokon és sertéseken kipróbálták. Embereken még nem történt tesztelés, és további vizsgálatok várják a használatra.",
       "older": false
     },
     {
@@ -191,25 +213,25 @@
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/inde-navarrette-megszallottsag-outlast-the-wolf-among-us-adaptacio-szerep-392418.html",
-      "title": "Ki nem találnátok, mely játékok filmes adaptációjában szeretne szerepelni az év felfedezettje, Inde Navarrette",
-      "published": "2026-12-27T10:03:06+01:00",
+      "url": "https://www.gsplus.hu/masvilag/nezzetek-meg-nalunk-elsokent-a-godzilla-x-kong-szupernova-magyar-szinkronos-elozeteset-392481.html",
+      "title": "Nézzétek meg nálunk elsőként a Godzilla x Kong: Szupernova magyar szinkronos előzetesét!",
+      "published": "2026-12-27T12:44:13+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Inde Navarrette a The Empire Film Podcaston kérdezte, mely játékok filmes adaptációjában szeretné szerepelni. Az első válasz az Outlast, amelyet a színésznő az egyik legjobb háttérsztorija miatt választott. A játék páratlan atmoszféráját és a kórház mögötti rejtélyt emelte ki. A második válasz a The Wolf Among Us, amelyet a színésznő az Egyszer volt, hol nem volt című sorozatra hasonlít. Az Outlast adaptációja már készül, a forgatókönyvét JT Petty írja. A The Wolf Among Us második részének megjelenése jövőre esedékes, de a projekt sorsa hányatott. Navarrette 2028-ban lesz látható az Invertigo című filmben és az MCU-féle X-Men Vadóca színésze lesz.",
+      "summary": "Jövő márciusban moziban bemutatnak Godzilla és King Kong együttműködését egy új fenyegetéssel szemben. A filmben szerepel egy új, kacifántos eredettörténetű szörnyeteg, az ŰrGodzillát. A Godzilla x Kong: Szupernova magyar szinkronos előzetesét az InterCom forgalmazója elsőként mutatja be. A szinkronos változatban szerepelnek a néhai Sam Neill, Delroy Lindo, Jack O'Connell, Kaitlyn Dever és Matthew Modine. A film története nem csupán látványos, hanem tartalmi elemeivel is kiegészített. A magyar előadás elsőként bemutatódik, majd a 2027. március 25-i premierre készülhet lélekben.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/gs-awards-gs-awards-2026-az-ev-legjnagyobb-filmes-csalodasai-toplista-391616.html",
-      "title": "GS Awards 2026: Ezek az év legnagyobb filmes csalódásai szerintünk",
-      "published": "2026-12-26T13:18:58+01:00",
+      "url": "https://vox.hu/kritikak/ray-gunn-a-maltai-jetpack/",
+      "title": "Ray Gunn - A máltai jetpack - VOX.hu",
+      "published": "2026-12-27T16:16:28+01:00",
       "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "A GS Awards 2026 listája az év legnagyobb filmes csalódásait sorolja. A Bálnahullás rendezője túl harsányan váltogat a férfi életének különböző időszakait. Digger egy apokaliptikus sci-fi szatírával próbálja megjelölni a színészek és gazdagok életét, de a témával való kapcsolat hiányzik. A Leleplezés napja egy izgalmas témát klisésen és unalmasan mesél el, bár végül egy kis társadalomkritika jelenik meg. A Mandalóri és Grogu film egy Star Wars-klisék szupercutja, amely nem érdekel a közönséget, és a színészek sem tudtak megmenteni. A Menyasszony! film egy izgalmas szörnyfilmről szól, de a történet fejlődése gyorsan elhagyja a főszereplőket. A Mortal Kombat II egy videójátékos kivégzésgyűjteményből készült film, amely a történetet és a karaktereket érdektelenekre váltja. A Sikoly 7 egy nosztalgiatúra, amely a sorozat legfontosabb jellemzőit elveszíti, és a forgatókönyv erőtlen. Silent Hill: A visszatérés egy halovány adaptáció, amely a játéksorozat legfontosabb elemeit nem érzi el.",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Netflix-en kapható, 119 percig tartó animált film a Ray Gunn című mű, amely Art décó stílusban készült és neo-noir jellegű. A film az egyik legfiatalabb generáció számára nem hatott erőteljesen, mint a Batman rajzfilmjei. A rendező Brad Bird több mint 30 éve próbálta megvalósítani a projektet, és a filmográfiájában jól látható, hogy sohasem hagyta el ezt a témát. Bird jól érti a klasszikus filmnoir jellegét, titokzatosságát és nyelvét. A főhős neve, Ray Gun, szójáték, amely nem sérül a film központi identitásán. A sztori főbb csavarjai előre láthatók, de Bird kreatívan keveri a lapjait és elborult akciójeleneteket. A film a sci-fi környezetből származó lehetőségeket élve, nem oltja ki egymást a kettő. A filmben gyilkosság, xenofóbia és John Carpenter előtti tisztelgése is szerepel. A kisebbeknek nem ajánlott, de a kiskamaszoknak bevezetést jelent a film noir műfajában. Az idősebbek sem unatkoznak.",
       "older": false
     },
     {
@@ -257,15 +279,26 @@
       "older": true
     },
     {
-      "url": "https://vox.hu/megyeri-balazs-timothee-chalamet-egy-fura-fiu/",
-      "title": "Megyeri Balázs: Timothée Chalamet egy fura fiú - VOX.hu",
-      "published": "2026-12-23T15:47:05+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/fk-coin-toss-a-legjobb-fogadasok-a-16-fordulora-3/",
+      "title": "FK! Coin Toss – A legjobb fogadások a 16. fordulóra – Fűzővel kifelé!",
+      "published": "2026-12-27T08:36:44+01:00",
       "datePrecision": "time",
-      "publisher": "VOX",
-      "publisherHome": "https://vox.hu/",
-      "source": "vox",
-      "summary": "Timothée Chalamet egy fura fiúnak tűnt Megyeri Balázs számára, aki azt gondolta, hogy magányos és nem tud kapcsolódni a többi színészekkel. A forgatás során szigorú szabályok élték, amelyek megakadályozták, hogy a színészek szembe nézzenek a díszletben. Chalamet gyakran magányosan járkált a díszletben, és nem találta meg a helyét a csoportban. Egy P.A. a díszlet zárását végzi, de a rendező, Denis Villeneuve, nem engedték be a díszletbe, mert a forgatás folyamatban volt. A rendező visszatérve megállt, és várta, míg a P.A. nem engedte be. A csoport tagjai hallották, hogy a rendező már 20 percig várják, és végül bejutott. A rendező bejutása után a csoport nevetett, mert a szigorú protokoll egyfajta zavart okozott. A Dűne forgatásának egyik élménye a számára felejthetetlen volt, mivel a rendező és a színészek közötti kapcsolatok érdekesek voltak.",
-      "older": true
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A hétvégi fogadási tippek a Vegas.hu forrásból származnak. Kyle Monangai 45,5 yard felett futott, de 70+ yardra nem. Josh Allen 37,5 yard felett futott, de a számítások szerint nem teljesített. RJ Harvey 32,5 yard felett elkapott, és Troy Franklin 30+ yardot is elkapott. Matt Stafford leghosszabb sikeres passzja alatt 31,5 yard volt, és Anthony Richardson 41,5 yard felett futott. A fogadások összegzése +4,09 egység volt a hét első felében.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/a-commanders-meglepetest-hozott-minnesotaba-a-bengals-siman-nyert-indianapolisban/",
+      "title": "A Commanders meglepetést hozott Minnesotába, a Bengals simán nyert Indianapolisban – Fűzővel kifelé!",
+      "published": "2026-12-27T07:05:13+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A Bengals a második félidőben szinte egymaga elintézte a meccset, miközben Anthony Richardson összeomlott. Chase Brown helyett Samaje Perine az első támadásban 58 yardos futást végezett, majd később 137 yardot futott összesen. Perine az első mérkőzésén elérte a 100 yardot, és két touchdownot szerzett. Joe Burrow 17/23-as passzpontossággal 117 yardos átadásokkal elég volt a négy TD-passzhoz. A Bengals a harmadik negyed végén 34-16-ra vezetett, amikor Tee Higgins 3 yardos TD-jével szerezte a pontot. A Commanders Minnesotában meglepetés-győzelmet ért el, miközben a Vikings tökéletesen kezdtek, de a második félidőben elengedték a futást. A Commanders a negyedik negyedben egy zseniális futással bejutott a célterületre, amit Antonio Williams végezett. A meccs végén a Commanders 17-10-re nyert, a Vikings pedig két alkalommal adta el a labdát a red zone-ban.",
+      "older": false
     },
     {
       "url": "https://fuzovelkifele.com/2026/12/jaxon-smith-njigba-231-yardra-a-rekordtol/",
@@ -299,28 +332,6 @@
       "source": "fk",
       "summary": "A Denver Broncos és a Buffalo Bills mérkőzésénél Pat Bryant labdáját elveszítette, de a fotók mutatják, hogy már a fumble előtt a földön volt. A játékvezetők a visszajátszások során nem vették észre ezt a helyzetet. A Broncos 24–20-es veresége után a játék tovább folytatódott, bár a kameraállás a televíziós közvetítésben nem mutatott be ilyen képet. A Bills 23 yardos vonalánál, 28 másodperccel a vége előtt, Amani Hooker megszerezte a fumble-t. A liga visszanézte a játékot, de nem talált olyan bizonyítékot, amely megváltoztathatná az eredeti ítéletet. A játék vége után a Bills már nem hagyott lehetőséget a Broncosnak az egyenlítésre.",
       "older": false
-    },
-    {
-      "url": "https://fuzovelkifele.com/2026/12/justin-jefferson-tovabb-folytatja-a-rekordkonyvek-atirasat/",
-      "title": "Justin Jefferson tovább folytatja a rekordkönyvek átírását – Fűzővel kifelé!",
-      "published": "2026-12-27T07:15:21+01:00",
-      "datePrecision": "time",
-      "publisher": "Fűzővel kifelé!",
-      "publisherHome": "https://fuzovelkifele.com/",
-      "source": "fk",
-      "summary": "Justin Jefferson az NFL első hétjében elérte az 1000 elkapott yardot. A Washington Commanders elleni mérkőzésen két történelmi rekordot ért el. Az első hét szezonjában 9522 yardot gyűjtött elkapott yardként. Ez a szám a legtöbb volt egy elkapó első hét szezonjában. A rekordot Torry Holt után érte el, aki 9487 yardot gyűjtött. Calvin Johnson, Randy Moss és Jerry Rice is szerepel a lista előtt. Jefferson az első hét végén 59 yardot kapott, így az idényben 9522 yardra növelte a számlálót. A szezonban még két meccs van hátra, amelyekkel tovább erősítheti a rekordot.",
-      "older": false
-    },
-    {
-      "url": "https://fuzovelkifele.com/2026/12/bucky-irving-megsem-vonul-vissza/",
-      "title": "Bucky Irving mégsem vonul vissza? – Fűzővel kifelé!",
-      "published": "2026-12-26T02:30:21+01:00",
-      "datePrecision": "time",
-      "publisher": "Fűzővel kifelé!",
-      "publisherHome": "https://fuzovelkifele.com/",
-      "source": "fk",
-      "summary": "Bucky Irving törölte Instagram-ján a visszavonulásról szóló bejegyzését. Újabb bejegyzésében optimistábban nyilatkozott a helyzetről. A nehéz időszak nem tart örökké, írja. A Tampa Bay Buccaneers vezetői és edzői stáb támogatását biztosították neki. Todd Bowles szerdán jelentette, hogy a játékos helyzete javul. A vezetőedző reménye szerint hamarosan ismét csatlakozhat a csapathoz. Az időszakban a játékos támogatása és nem a pályára való visszatérése az elsődleges szempont. Irving elit szinten teljesít idén. Jövőre 15 millió forint feletti szerződést is kaphat, ha megoldja a magánéletbeli problémáit.",
-      "older": true
     }
   ],
   "sources": [
@@ -347,9 +358,9 @@
       "name": "Telex",
       "category": "Közélet",
       "home": "https://telex.hu/",
-      "count": 4,
+      "count": 5,
       "status": "ok",
-      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+      "detail": ""
     },
     {
       "id": "gsplus",
