@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T18:01:42+01:00",
+  "generatedAt": "2026-12-27T06:01:27+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
     {
       "url": "https://formula.hu/f1/2026/12/26/igy-fordult-katasztrofaba-a-honda-korabbi-elonye",
       "title": "Így fordult katasztrófába a Honda korábbi előnye",
-      "published": "2026-12-26T17:15:26+01:00",
+      "published": "2026-12-26T17:15:00+01:00",
       "datePrecision": "time",
       "publisher": "Formula.hu",
       "publisherHome": "https://formula.hu/f1",
@@ -59,6 +59,28 @@
       "older": true
     },
     {
+      "url": "https://index.hu/sport/futball/2026/12/26/hull-city-liverpool-premier-league-17-fordulo-szoboszlai-dominik-golpassz-kerkez-milos/",
+      "title": "Szoboszlai mozdulata után olyan történt, amire már hosszú ideje vártak Liverpoolban",
+      "published": "2026-12-26T19:44:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Szoboszlai Dominik a Liverpool középpályán játszott a Hull City ellen. A mérkőzés első felében a magyar játékos szögletből vezetett a gólpasszal, amelyet Isak a hosszúba lőtt. A Liverpool első gólja a meccs első szögletében történt, és az egyik legnagyobb gólpasszát a bajnokságban a 2026–2027-es szezonban érte el. A szünet után a Hull City megtalálta a hatékonyabb játékot, és John Egan 60. percben szerezte be a gólát. A Liverpool játékosaik reklamáltak a játékvezetőnél, mert a csapat csak tízen volt a pályán, és a sárga kártya keretezett a játékvezető által. A meccs vége előtt a Liverpool csapatának számos játékosának volt lehetősége, de csak egy gólra sikerült elérni.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/belfold/2026/12/27/idojaras-radar-onos-eso-szitalas-kod/",
+      "title": "Több megyére is kiadták a figyelmeztetést Magyarországon, újra lecsap az ónos eső",
+      "published": "2026-12-27T05:52:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Magyarországon több megyére is kiadták a figyelmeztetést tartós és sűrű köd miatt. Vasárnap északnyugat felől a Dunántúlon növekszik a látótávolság. A középső országrészben és keleti területeken előfordulhat sűrű köd. A ködös, fagyos részeken ónos szitálás és zúzmaraképződés is kialakulhat. Az Északi-középhegységben lokálisan átmeneti ónos eső nem kizárható. Éjfélkor északkeleten és keleten kisebb havazás előfordulhat. Az Index-applikációban elérhetővé vált a meteorológiai előrejelzés funkciója. Az alkalmazásban 24–48 órás riasztási térkép és más eszközök is elérhetőek. Az időjárás-aloldalra iratkozhatnak az értesítések érdekében.",
+      "older": false
+    },
+    {
       "url": "https://index.hu/kulfold/2026/12/26/usa-kuba-tamadas-donald-trump-hadihajo-pentagon-tervek/",
       "title": "Kiszivárgott a Pentagon négy forgatókönyve, kezdődhet a Kuba elleni amerikai invázió",
       "published": "2026-12-26T17:23:00+01:00",
@@ -70,14 +92,14 @@
       "older": false
     },
     {
-      "url": "https://index.hu/gazdasag/2026/12/26/etele-plaza-big-shopping-centers-izrael-falvasarlas/",
-      "title": "Izraeli ingatlanóriás vásárolja meg az egyik legnagyobb budapesti pláza felét, a nevét is megváltoztatják",
-      "published": "2026-12-26T11:22:00+01:00",
+      "url": "https://index.hu/sport/futball/2026/12/26/dvtk-diosgyor-godfrey-bitok-stephen-halal-gyaszhir-nb-i-nigeria/",
+      "title": "Karácsony másnapján 26 évesen elhunyt a korábbi NB I-es futballista",
+      "published": "2026-12-26T19:33:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Izraeli ingatlanvállalat vásárolta meg az Etele Plazában egy részét. A tranzakció értéke körülbelül 300 millió euró. A két fél új társaságokat hoz létre, 50-50 százalékos részesedéssel. Az izraeli rész az üzemeltetésbe is beleszállok. A végrehajtás 2027-ig fokozatosan történik, majd 2029-től az izraeli társaság kezdi üzemeltetni a központot. A központ 2029-től BIG Fashion Etele néven működik. A központ éves eredménye várhatóan 21 millió euró, és 2030-ig kiegészítő garancia van ezen szinten.",
+      "summary": "Karácsony másnapján 26 évesen halt meg a korábbi NB I-es futballista Stephen Godfrey Bitok. A nigériai légiós 2023 nyarán érkezett Diósgyőrbe és 31 bajnoki mérkőzésen egy gólt szerzett. Háromszor is játszott a Magyar Kupa mérkőzésein. 2024 nyarán távozott a DVTK-tól, amit a klub oldalán közölt. A halálhírét a Nigériai Labdarúgó Szövetség is megerősítette. A halálozás helye Jos, a szülővárosa, volt.",
       "older": false
     },
     {
@@ -92,102 +114,91 @@
       "older": false
     },
     {
-      "url": "https://index.hu/kulfold/2026/12/26/svajc-tuzvesz-crans-montana-birosag/",
-      "title": "Szilveszteri svájci tűzvész: a szórakozóhely tulajdonosa szinte megjósolta a több tucat halottat követelő tragédiát",
-      "published": "2026-12-26T17:14:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "A Le Constellation bárban történt tűz a szórakozóhely egyik alagsori helyiségében keletkezett. A tüzet egy pezsgősüvegre erősített csillagszóró okozta, amely meggyújtotta a mennyezetén lévő szivacstömböt. A szórakozóhely egyik francia pincérnője, Cyane Panine, a tűz előtt maga is életét vesztette. A tulajdonos, Jessica Moretti, korábban figyelmeztetett az alkalmazottakat a csillagszórók használatának veszélyességéről. A tulajdonos később még kifejezetten utasította az alkalmazottakat, hogy minden pezsgősüveghez adjon csillagszórót. A kihallgatás során látható volt, hogy Jessica Moretti három nappal a tragédiával előtt egy széket helyezett el egy vészkijárat elé. A tulajdonos állítása szerint a figyelmeztetését félig tréfásnak szánta, és nem gondolt arra, hogy emberek is kárt szenvedhetnek.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/sport/futball/2026/12/26/kubatov-gabor-ferencvaros-izrael-interju-magyar-peter-kormany-kritika/",
-      "title": "Kubatov Gábor bosszúról beszélt, kemény üzenetet küldött a kormánynak",
-      "published": "2026-12-26T15:15:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Kubatov Gábor Izraelben adott interjút, ahol a Ferencváros korábbi izraeli játékosairól beszélt. Mohammed Abu Fani 2023-ban Budapestre érkezett, ahol az első idényben jól teljesített, de később nem kapott játéklehetőséget. Ráadásul vezéregyéniség volt, ami a kispadra való átmenetet nehezítette. Abu Fani 2026-ban a Crvena zvezdához távozott. Kubatov szerint folyamatosan figyelnek az izraeli piacra, és elképzelhető, hogy hamarosan új izraeli játékosok is jöhetnek a klubba. A kormány új törvényeinek hatása a labdarúgásra kritikus, mivel az adókedvezmények, szponzorok és közvetítések korlátozása a klubokat érinti. Kubatov szerint a kormány az egyszerű emberek érdekeit veszélyezteti, és a sport szerepének elhanyagolása az ország fejlődésében kárt okozhat.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/kulfold/2026/12/26/maldiv-szigetek-karacsony-betiltasa-amerikai-turistak",
-      "title": "Nem győz visszakozni a karácsonyt betiltó Maldív-szigetek",
-      "published": "2026-12-26T17:56:54+01:00",
+      "url": "https://telex.hu/kulfold/2026/12/26/jonbenet-ramsey-megoldatlan-gyilkossag-rejtely-30-eves-evfordulo-bunugy-vademeles-nyomozas-dns-birosag",
+      "title": "Harminc éve beleégett az emberek emlékezetébe, mégis máig megoldatlan JonBenét Ramsey ügye",
+      "published": "2026-12-26T22:44:09+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A Maldív-szigetek egy minisztériumi utasítással tilalták a karácsony ünnepségeit. A tilalom nem érinti a turistákat, akik szokás szerint tartják meg a karácsonyi ünnepet. A minisztérium később visszakozott, mivel az utasítás nélkülözött jóváhagyást. A hírügynökség felidézte, hogy a tilalom nem iszlám vallási szimbólumok bemutatását érinti. A későbbi visszakozás során vizsgálatot ígért a minisztérium. Az amerikai államtitkár aggodalmat fejezett ki az amerikai turisták érdekében. A konzulok készen állnak a turisták segítésére, ha szükséges.",
+      "summary": "1996. december 25-én a Ramsey család karácsony előtt egy biciklit kapott JonBenét. A család vacsoráztak egy baráti házaspárral, majd hazamentek, ahol a kislány elaludt a gyerekszobában. Patsy Ramsey reggel fél hatkor felkelt, és a lépcső alján talált egy háromoldalas levéllel, amiben elrablásról és 118 ezer dollár váltságdíjról szólt. A levél több szempontból is ellentmondásos volt, különösen a helyesírásban és a számszóhasználatban. A levél Patsy Ramsey jegyzetfüzetének lapjaira íródott, és a család egyik tollával, így valaki a házban készítette. A ház környékén nincs jele betörésnek, de az alagsorban nyitva volt egy ablak, amelyet valaki ki lehetett nyitni. A holttestet John Ramsey találta meg az alagsorban, aki elmozdította, és a karjában vitte fel az emeletre, ami a minták szennyezéséhez vezetett.",
       "older": false
     },
     {
-      "url": "https://telex.hu/kulfold/2026/12/26/csad-56-halott-osszecsapasok-boko-haram",
-      "title": "Iszlamista fegyveresek öltek meg 56 csádi katonát",
-      "published": "2026-12-26T17:53:16+01:00",
+      "url": "https://telex.hu/kulfold/2026/12/26/vonat-kisiklas-tajvan",
+      "title": "A tajvani vonat ablakából videózták le, ahogy kisiklik alattuk a szerelvény",
+      "published": "2026-12-26T22:20:07+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Iszlamista fegyveresek öltek meg 56 csádi katonát. A Boko Haram több mint kétszáz tagja is meghalt a csütörtöki összecsapásokban. A csádi hadsereg további 145 tagja megsérült. A támadás a Csád-tó térségében történt. A vérontás öt órán át tartott. A csádi erők négy magas rangú vezetőjét sikerült megölni. Csád elnöke megfogadta, hogy folytatni fogja a Boko Haram elleni küzdelmet. Az Orbán-kormány hosszú ideje készült arra, hogy magyar katonákat küldjön Csádba. Ez a lépés a kormányváltásig nem valósult meg.",
+      "summary": "Egy tajvani vonat egy utasa videózta, ahogy a saját szerelvénye kisiklik alattuk. A baleset Tajvan délirányú városán, Tajnan történt. A vonat északi irányba haladva ugrott le ismeretlen okból a sínekről. A vonat egyik vécéje gyakorlatilag megsemmisült. Abban a helyiségben a baleset időpontjában nincs senki, aki tartózkodott volna. Egy 65 éves nőt kellett kórházba szállítani az utasok közül.",
       "older": false
     },
     {
-      "url": "https://telex.hu/kulfold/2026/12/26/dachstein-west-apa-es-17-eves-fia-sieles-felmeztelenul",
-      "title": "Egy apa és a fia letért a pályáról a Dachstein West síterepen, lavina sodorta el őket",
-      "published": "2026-12-26T17:01:31+01:00",
+      "url": "https://telex.hu/kulfold/2026/12/26/orosz-dron-lengyel-legter-lezuhant-orosz-ukran-haboru",
+      "title": "Orosz drón hatolt be a lengyel légtérbe, majd lezuhant",
+      "published": "2026-12-26T21:35:27+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Egy 52 éves férfi és 17 éves fia letért a Dachstein West síterepen. A két síelő egész délelőtt együtt síelt a pályán kívül lévő friss hóban. Röviddel 11 óra után lecsúsztak egy 40 fokos meredekségű lejtőn. Valószínűleg ők okozták a lavinát, amely betemette az alsótestüket. A lavina néhány méterrel sodorta el őket, de a felsőtestük maradt szabadon. A felvonóról látszott a páros, ami azonnal értesítette a mentőegységeket. A két síelőt a völgybe szállították, majd átadták a mentőknek.",
+      "summary": "Orosz drón hatolt be a lengyel légterébe és lezuhant. A drón valószínűleg ukrán elektronikus jelzavar miatt tévedt a céltérbe. Keresőcsapatokat küldtek ki Hrubieszów környékére a drón megtalálására. A drón 2,5 perc alatt 20 kilométert repült, majd lezuhant. A légvédelem végig követte a drón mozgását, és riasztást adtak ki az érintett megyék lakosainak. A riasztások több alkalommal is újra jöttek a lakosok telefonjaira.",
       "older": false
     },
     {
-      "url": "https://telex.hu/kulfold/2026/12/26/marilee-burt-1970-es-gyilkossag-pompon-lany-william-lewis-dns-genealogia",
-      "title": "Egy 15 éves coloradói pomponlány 1970-ben eltűnt, a feltételezett gyilkosát most 75 évesen fogták el",
-      "published": "2026-12-26T16:57:52+01:00",
+      "url": "https://telex.hu/belfold/2026/12/26/bajcsy-zsilinszky-korhaz-meghalt-47-eves-no-nvsz",
+      "title": "RTL: A Nemzeti Védelmi Szolgálat intézkedik a sürgősségin meghalt nő ügyében tett gyűlöletkeltő kommentek miatt",
+      "published": "2026-12-26T19:01:29+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Egy 15 éves coloradói lány eltűnt 1970-ben, utoljára látták utoljára egy autó mellett. A család jelentette az eltűnését, és a holttestet nem messze az utolsó látás helyét találták meg. A hatóságok szerint a lány megerőszakolták és megfojtották, de az elkövetőt nem sikerült azonosítani. Most 75 éves William Lewist letartóztatták, aki 18 éves volt a lány halálakor. A holttestről összegyűjtött minták DNS-ével összehasonlítva egyezést találtak. A seriffhivatal már 1998-ban felállította az elkövető genetikai profilját, de az nem vezetett hozzá kötődést. A texasi laboratórium végül javasolta, hogy be kell szerezni Lewis DNS-ét, és ezt a szociális otthonban is ellenőrizték.",
+      "summary": "A Bajcsy-Zsilinszky Kórházban meghalt 47 éves nővel kapcsolatos esetben a rendőrség és a Nemzeti Védelmi Szolgálat is vizsgálja a történteket. A nő otthon két órát várt a mentőkre, majd a sürgősségin hosszú időn keresztül senki nem sietett a segítségére. A tragédiának személyi következménye lett, és több hozzászólásban az érintett osztály dolgozójának adatait terjesztették. Az orvosi kamara jelzése alapján a Nemzeti Védelmi Szolgálat intézkedéseket fog megtenni. Álmos Péter a Magyar Orvosi Kamara elnöke 13 konkrét, életellenes cselekményre buzdító hozzászólásra feljelentést tett a rendőrségen. A hozzászólásokban az orvosellenes gyűlölettel teli, dehumanizáló kijelentések szerepeltek. A kórház és az NVSZ válaszolni fog a híradó kérésére.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/netflix-a-bridgerton-csalad-5-evad-elozetes-premierdatum-392461.html",
-      "title": "Májusban visszatér A Bridgerton család, az 5. évadban Francesca és Michaela szerelme kerül a középpontba",
-      "published": "2026-12-26T17:34:12+01:00",
+      "url": "https://telex.hu/zacc/2026/12/26/bejgli-bejgzilla-bejglinferno-bejgathlon-2026-karacsony-fotok",
+      "title": "Erős a felhozatal a 2026-os Bejgzilla-versenyben, meglepő módszert vetett be a győztes",
+      "published": "2026-12-26T18:42:40+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "A 2026-os Bejgzilla-versenyen erős volt a felhozatal, több család is sikerrel érte el a sütését. Anna egy új módszert használt, amely a bejglit egy ábrává alakította. Tünde egy kis videóképpárt küldött, ahol egy fiatal és egy későbbi személy képe össze van állítva. Márta a mesterséges intelligenciával egyeztette a tészta és töltelék arányát, de a kudarcot a táplálkozás terén vallotta. Anikó egészségesebb változatot készített, xilittel édesítve és fahéjjal főzve. Andrea gluténmentes bejglit készített, de a tészta alja nyers maradt, a töltelék pedig túl sok volt.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/elet/az-emberi-meltosagot-eltette-mikozben-az-ai-veszelyeirol-beszelt-karacsonykor-xiv-leo-papa-392465.html",
+      "title": "Az emberi méltóságot éltette, miközben az AI veszélyeiről beszélt karácsonykor XIV. Leó pápa",
+      "published": "2026-12-26T21:29:17+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Netflix 2027. május 13-án elérhetővé teszi az ötödik évad összes epizódját. Az évad fókuszában Francesca és Michaela szerelme áll. A történet két évvel John Stirling halála után indul. Francesca újra férjkeresésre gondol, de ezt a terveit megváltoztatja Michaela visszatérése Londonba. A két nő között egyre nehezebben elfojtható érzelmek ébrednek. A showrunner szerint az évad meghatározó motívuma a vágyakozás. A készítő hangsúlyozza, hogy a bizonytalanság és a zavarodottság szerepet kapnak. Francesca története kapcsolódik a negyedik évádhoz is. Hannah Dodd szerint a karakter újra képes lesz szeretni, és önmagát is megtanulni elfogadni.",
+      "summary": "XIV. Leó pápa karácsonyi üzenetében hangsúlyozta, hogy az emberi méltóság nem veszít el a technológiai fejlődés közepette. A mesterséges intelligencia növekedése mellett figyelmeztetett arra, hogy az emberiség életének értéke nem szabad alárendelni. A pápa hangsúlyozta, hogy a fejlődés elsődleges célja az emberiséget kell szolgálnia. Számos háborús területen, köztük Ukrajnában, Gázában és Szudánban élő gyermekek szenvedéseire is kitért. A pápa a kiszolgáltatott gyermekek és a városokban terjedő erőszakról is említette. Erdő Péter bíboros szentbeszéde számos hívek számára fontos üzenetet tartogatott, amelyben a szeretet nem csak ajándékokban, hanem munkában és odafigyelésben is kifejezhető.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/epic-games-store-ingyen-jatek-unbeatable-392460.html",
-      "title": "Már töltheted az Epic Games Store mai ingyenes játékát, amely nemrég ünnepelte az első szülinapját",
-      "published": "2026-12-26T17:03:47+01:00",
+      "url": "https://www.gsplus.hu/masvilag/jk-rowling-perselus-piton-paapa-essiedu-harry-potter-sorozat-hbo-392467.html",
+      "title": "J. K. Rowling kommentháborúba bonyolódott Paapa Essiedu Pitonja miatt",
+      "published": "2026-12-26T21:00:24+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Az Epic Games Store most ingyenesen kínál egy indie játékot, az Unbeatable-t. A játék 2025 decemberében jelent meg D-CELL GAMES és Playstack által. Az Unbeatable egy ritmusjáték, amely anime-ihlette látványvilágban játszódik. A világban a zene illegális, és a főszereplő, Beat, szörnyetegekkel is bajban van. A történetben a lány és társai menekülés közben próbálnak érvényt szerezni a zenének. A játékmenet két alapötletre épül: a felfedezésre és a ritmusérzéket próbára tevő zenei szekvenciákra. A játékban csak két gombbal kell követni a dallamokat és legyőzni az ellenfeleket. A játék 6-8 órás történetmód mellett egy árkádmód is érhető el, amely online funkciókkal és többzenei kihívásokkal bővül. A játék december 27-én, 17 órakor lesz elérhető a következő játék helyett.",
+      "summary": "J. K. Rowling a Harry Potter HBO-adaptációjának első epizódjának bemutatását követően különösen pozitívan értékelte Paapa Essiedu alakítását. A színész Perselus Piton szerepét tölti be, amelyet Alan Rickman színészi szerepétől vett át. Rowling szerint Essiedu teljesen hű a könyvbeli karakterhez, különösen az első felbukkanásának módszereivel. A karakter első jelenésénél később érkezik, fenyegető tekintettel méregeti a környezetét, amit Rowling szerinte teljesen igazán a szöveghez illeszkedik. Egy hozzászóló szerint Essiedu túlságosan jóképű és barátságos, ami nem illeszkedik a Piton karakteréhez. Rowling szarkasztikusan válaszolt, hogy ő maga csak 17 évet áldozott a Harry Potterre, és nem tudja megítélni a színészek tehetségét. A családja többsége értékelte a sorozatot, négyen tízből tíz pontra, egyvalaki pedig tizenkettőre.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/south-park-a-rockstar-vezetojenek-egyik-kedvenc-dolga-a-gta-6ban-ami-az-interneten-a-legrosszabb-a-szardobalas-392443.html",
-      "title": "A Rockstar vezetője azt szereti a legjobban a GTA 6-ban, ami az interneten a legrosszabb: a szardobálást",
-      "published": "2026-12-26T16:28:36+01:00",
+      "url": "https://www.gsplus.hu/gs/a-playstation-karacsony-napjan-kozolte-hogy-a-te-adataidon-is-tanithatja-a-mesterseges-intelligenciajat-392466.html",
+      "title": "A PlayStation karácsony napján közölte, hogy a te adataidon is taníthatja a mesterséges intelligenciáját",
+      "published": "2026-12-26T20:31:18+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A GTA 6 tesztelése során sok érdekes apróság jelent meg. A Rockstar North vezetője, Rob Nelson, megemlítette, hogy a kedvenc ilyen része a játékban a szardobálás. A készítők eredetileg nagy durranást vártak a játékban. Nelson szerint a kutyaszarral való megdobás egyik legfontosabb aprósága. A szardobálás bemutatásához a Rockstar több ezer dollárt költött. A jelenetben szerepel a South Park sorozat egyik híres személye, Tish Hicks. A játékban a szardobálás egy része a narratív finomságoknak számít.",
+      "summary": "A PlayStation december 26-án közölte frissített adatvédelmi szabályzatát, amely szeptember 29-én lépett életbe. A szabályzat egy globális dokumentumként lett összeállítva, az országok jogszabályi különbségeit külön kiegészítésekben tükrözik. A változások egyik célja, hogy a felhasználók jobban megértsék a személyes adataik használatát. Az új szabályzatban szerepel, hogy a személyes adatokat mesterséges intelligencia- és gépi tanulási modellek fejlesztéséhez használják. A Sony nem részletezi, milyen adatokat használnak, vagy milyen döntéseink érdekesek lehetnek a modellek tanításában. A felhasználók személyre szabott reklámok kapását szabályozzák, de a mesterséges intelligencia tanításában való adatgyűjtésre külön lehetőséget nem említettek.",
       "older": false
     },
     {
@@ -268,6 +279,17 @@
       "older": true
     },
     {
+      "url": "https://fuzovelkifele.com/2026/12/veget-ert-a-broncos-sorozata-oriasi-bajban-a-rams-es-a-packers/",
+      "title": "Véget ért a Broncos sorozata, óriási bajban a Rams és a Packers – Fűzővel kifelé!",
+      "published": "2026-12-26T07:00:16+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A Packers és a Bears közötti mérkőzésben a Bears végül nyert, bár a játék számos pontján a Packers vezetett. A meccs végén a Bears két touchdownjával elértek, amelyeket a végén szereztek meg. A Broncos sorozata a Bills elleni meccsén véget ért, amikor DJ Moore 46 yardos touchdownja döntött a játékról. A Bills a meccs végén egyenlített, majd a vége előtt újra vezetett, amikor Moore a 46 yardos passzal szerezte a touchdownt. A Broncos 20-13-ra legyőzte a Rams-t, amely a playoffért folyó versenyben óriási bajban volt. A meccs végén a Broncos a 24-20-ra vezetett, de a Bills végül nyert a játékról.",
+      "older": false
+    },
+    {
       "url": "https://fuzovelkifele.com/2026/12/nem-jatszik-a-heten-evans-deebo-bijan-london-es-sokan-masok/",
       "title": "Nem játszik a héten Evans, Deebo, Bijan, London, és sokan mások – Fűzővel kifelé!",
       "published": "2026-12-26T09:01:34+01:00",
@@ -279,48 +301,37 @@
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/bordatoressel-is-palyara-lephet-amon-ra-st-brown/",
-      "title": "Bordatöréssel is pályára léphet Amon-Ra St. Brown – Fűzővel kifelé!",
-      "published": "2026-12-26T03:00:46+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/jeremiyah-love-es-colston-loveland-is-visszater/",
+      "title": "Jeremiyah Love és Colston Loveland is visszatér – Fűzővel kifelé!",
+      "published": "2026-12-25T06:59:47+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Amon-Ra St. Brown a Minnesota Vikings elleni mérkőzésen eltört egy bordáját. A sérülés a második negyedben történt, és az elkapója, Josh Metellus, a sérülést okozta. St. Brown visszatért a játékra, de a második félidőben már nem játszott. A sérülés után érezte, hogy nagyon fáj, és a fájdalom éles volt. A sérülés az idén másodszor következett be, de nem ugyanaz a borda, mint az előző fordulóban. Az elkapó állapota javul, de még nem tudja biztosan, hogy játszhat-e hétfőn. A csapatnak és neki fontos, hogy ott legyen a pályán, mivel a csapat pénzt fizet neki. Az elkapó az idejében 14 mérkőzésen 96 elkapásból 1125 yardot és kilenc touchdownt szerzett.",
-      "older": false
+      "summary": "Jeremiyah Love visszatért a Cardinals keretébe, 21 napos visszatérési idője lejárt. Az újonc futó három bokasérülést szenvedett az előszezon óta, eddig hat mérkőzésen 268 yardot és egy touchdownt szerzett. A játékos még nem játszik pályán, csak együtt edzhet a csapattal. Colston Loveland visszatér a Bearsnél, ahol térdsérülés után szükséges a támadó mélység bővítése. Loveland mellett a csapatnak eddig nem volt elérhető más tight end. A secondary egészségesebb, mivel Dillon Thieneman és Cam Lewis is bevethetővé vált. Coby Bryant, Clark Phillips és Kyler Gordon visszatérése még nem történt be.",
+      "older": true
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/bucky-irving-megsem-vonul-vissza/",
-      "title": "Bucky Irving mégsem vonul vissza? – Fűzővel kifelé!",
-      "published": "2026-12-26T02:30:21+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/a-rams-es-a-commanders-is-kieshet-a-16-forduloban/",
+      "title": "A Rams és a Commanders is kieshet a 16. fordulóban – Fűzővel kifelé!",
+      "published": "2026-12-25T06:51:49+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Bucky Irving törölte Instagram-ján a visszavonulásról szóló bejegyzését. Újabb bejegyzésében optimistábban nyilatkozott a helyzetről. A nehéz időszak nem tart örökké, írja. A Tampa Bay Buccaneers vezetői és edzői stáb támogatását biztosították neki. Todd Bowles szerdán jelentette, hogy a játékos helyzete javul. A vezetőedző reménye szerint hamarosan ismét csatlakozhat a csapathoz. Az időszakban a játékos támogatása és nem a pályára való visszatérése az elsődleges szempont. Irving elit szinten teljesít idén. Jövőre 15 millió forint feletti szerződést is kaphat, ha megoldja a magánéletbeli problémáit.",
-      "older": false
+      "summary": "A Los Angeles Rams és a Washington Commanders kieshetnek a 16. fordulóban. A Rams esélye a rájátszásba jutásra a Seattle Seahawks elleni vereségével és a Minnesota Vikings elleni győzelmével érhet véget. A Commanders esélye a 6-7-1-es mérleggel a New York Giants elleni vereségével, ha a Giants Detroitban nyerni tudnak. A 15. forduló után már 14 csapatnak nincs matematikai esélye a rájátszásba jutásra. Az AFC-ben nyolcnak, az NFC-ben hatnak nincs esélyük a rájátszásba jutásra.",
+      "older": true
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/nehez-fordulo-var-az-afc-utolso-po-helyeiert-kuzdo-csapataira/",
-      "title": "Nehéz forduló vár az AFC utolsó PO-helyeiért küzdő csapataira – Fűzővel kifelé!",
-      "published": "2026-12-26T02:20:17+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/leserult-a-broncos-egyik-legjobb-vedoje/",
+      "title": "Lesérült a Broncos egyik legjobb védője – Fűzővel kifelé!",
+      "published": "2026-12-25T06:51:17+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "A Pittsburgh Steelers fél mérkőzésnyi előnnyel él, de hárompontos underdogként fogadja a Carolina Pantherst. A New England Patriots másfél ponttal hátrányban állnak a New York Jets ellen, és hárompontos underdogként játszanak ellenük. A Cleveland Browns hárompontos underdogként lépnek pályára a Baltimore Ravens ellen. A Jets és a Ravens számára már biztosan elúszott a rájájszásbeli szereplés lehetősége. Mindhárom csapatnak nehéz helyzetet jelent az AFC utolsó két rájátszásért való küzdelme. Ha mindhárom csapat megnyeri a hátralévő alapszakasz-mérkőzéseit, akkor biztosan részt vesz a rájátszásban.",
-      "older": false
-    },
-    {
-      "url": "https://fuzovelkifele.com/2026/12/bill-belichicket-erdekelne-a-cowboys-vezetoedzoi-allasa/",
-      "title": "Bill Belichicket érdekelné a Cowboys vezetőedzői állása – Fűzővel kifelé!",
-      "published": "2026-12-26T02:10:14+01:00",
-      "datePrecision": "time",
-      "publisher": "Fűzővel kifelé!",
-      "publisherHome": "https://fuzovelkifele.com/",
-      "source": "fk",
-      "summary": "Bill Belichick fontolóra venné a Dallas Cowboys vezetőedzői állását, ha a klub megkeresi őt. A The Atlantic újságírója egy North Carolina vezetőedzőjéhez közel álló forrásra hivatkozva számolt be erről. A Cowboys részéről egyelőre nincs jelzés arra, hogy érdeklődés lenne Belichick iránt. Három évvel ezelőtt Belichick már felmerült a Dallasban, amikor a Cowboys hazai pályán szenvedett súlyos vereséget. Jerry Jones korábban ismét elismerően beszélt Belichickről, de nem jelentette ki, hogy őt alkalmazná. A két fél együttműködéséhez komoly kompromisszumokra lenne szükség.",
-      "older": false
+      "summary": "A Denver Broncos egyik legfontosabb védője, Alex Singleton, bokájának sérülése miatt várhatóan nem jelenik meg a rájátszásban. A sérülés a Raiders elleni mérkőzés során történt, és egy magas bokaszalag-rándulás volt. Singleton 14 mérkőzésen 155 szerelést végzett, valamint négy sackot és egy safety-t értek el. A 33 éves játékos 2023-ban 177, 2024-ben pedig 135 szerelést végzett. A csapatkapitányként szereplő Singleton a védelem irányításáért felelős, és az ő elhagyása számára különösen fontos. Sean Payton a védőegység elhibázott szerelése miatt kritizálta a csapatot. Singleton helyét várhatóan Jordan Turner veszi át Justin Strnad mellett. A Broncos 12-2-es helyzetével a rájátszásban már biztosított helyet, és az AFC első kiemeléséért folytatott versenyben lépéselőnyt nyerhet a Bills ellen. A bye week megszerzése jelentős lehet Singleton felépülésében is.",
+      "older": true
     }
   ],
   "sources": [
@@ -347,9 +358,9 @@
       "name": "Telex",
       "category": "Közélet",
       "home": "https://telex.hu/",
-      "count": 4,
+      "count": 5,
       "status": "ok",
-      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+      "detail": ""
     },
     {
       "id": "gsplus",
