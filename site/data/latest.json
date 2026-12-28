@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T12:05:30+01:00",
+  "generatedAt": "2026-12-28T18:03:01+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
@@ -56,11 +56,11 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "Max Verstappen a szezon elején már gondolkodott a visszavonulás lehetőségéről. A családja ebben az időszakban is támogatta őt. A holland szerint a döntés nem ők, hanem ő maga hozza meg. Hónapokig gondolkozott, mielőtt döntött volna. A csapat is tudta erről a gondolatáról. A szezon közben néha belső megbeszéléseket tartott a jövővel kapcsolatban. A szabályokat értékelte rosszaknak, és a FIA-val is beszélt a módosítások szükségességéről. A változtatásokat a sportág érdekeit szolgálta, nem saját előnyét. A 1990-es és 2000-es években szerette volna versenyezni, de akkor a szüleinek már 12 évesekkel kellett volna gyereket vállalniuk.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://index.hu/kulfold/2026/12/28/donald-trump-amerikai-egyesult-allamok-kuba-hadsereg-tamadas/",
-      "title": "Donald Trump: Az amerikai hadsereg precíziós csapást mért Kubára",
+      "title": "Donald Trump megtorlást helyezett kilátásba, Kubát kémek bújtatásával vádolta",
       "published": "2026-12-28T08:23:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
@@ -70,157 +70,91 @@
       "older": false
     },
     {
-      "url": "https://index.hu/kulfold/2026/12/28/kuba-tamadas-amerika-egyesul-allamok-tengereszet-bazis-havanna-donald-trump/",
-      "title": "Füst gomolyog a havannai haditengerészeti bázisról, megérkezett az első fotó a támadás után",
-      "published": "2026-12-28T09:46:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/28/rendorseg-uj-rendorok-budapest-pest-megye-belugyminiszterium-orfk-rendorhiany/",
+      "title": "Budapestre kényszeríti az újoncokat a rendőrség, még ha emiatt kevesebben is jelentkeznek",
+      "published": "2026-12-28T17:40:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Füst gomolyog a havannai kikötő környékén, amelyet a kubai haditengerészeti bázis egyik raktárában észleltek. Az első fotó a támadás után a havannai bázis egyik raktára mutatja be a sűrű füstet. Az Egyesült Államok szerint a támadás négy raktárépületet ért találat. A hadműveletet amerikai F–35-ös vadászgépek hajtották végre, szerintük a kubai légtér kívülről történt. A támadás kezdete hétfő reggel 8 órakor volt, magyar idő szerint. A városban semmilyen jelzés nem mutatja a támadás következményeit.",
+      "summary": "Budapestre kényszeríti a rendőrség az újoncokat, akik tízhónapos képzést végeznek. A szabály 2027. január 1-jétől érvényesül, és a képzés kezdete csak Budapesten vagy Pest megyében történhet. A képzés alatt legalább két évet kell Budapesten vagy Pest megyében tölteni. A döntést nem kellett jogszabály módosításához, a rendőrség saját munkáltatói döntésével hozta meg. A cél a fővárosban való létszámhiány csökkentése és a szervezeti egységek humánerőforrás-utánpótlásának hatékonyabb biztosítása.",
       "older": false
     },
     {
-      "url": "https://index.hu/kulfold/2026/12/28/donald-trump-amerika-egyesult-allamok-usa-kuba-tamadas-dron-interju/",
-      "title": "„Nagyon, nagyon akarnak tárgyalni” – Donald Trump interjút adott a kubai támadás után",
-      "published": "2026-12-28T11:10:00+01:00",
+      "url": "https://index.hu/kulfold/2026/12/28/kuba-donald-trump-amerikai-tamadas-gerillahaboru-horvat-janos/",
+      "title": "Hatvan éve erre készül Kuba, Trump könnyen belesétálhat a csapdába",
+      "published": "2026-12-28T13:10:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Trump hétfő reggelen, alig egy órával a kubai támadás után telefonon azt mondta, hogy a kubai vezetés kész tárgyalni. A támadás célja a fegyverraktárak felszámolása volt, négy raktárépületet ért találat. Trump megemlítette, hogy a havannai kikötőben és hajógyárában a kubai vezetés támadódrónokat épített, szerelt és tesztelt. A támadás után az elnök megjegyezte, hogy már rakétákról is beszélt, és azok erőssége is megemlítette. A kubai oldal nem erősítette meg Trump tárgyalásról szóló állítását, hanem harcias reakciókat adott. A kubai hírközlési minisztérium a nemzetközi jogot sérti, és a szuverenitást kérte tiszteletben tartani. Kuba továbbra is kölcsönös tisztelet alapján keres kapcsolatot Washingtonnal, de megvédjük a szuverenitásunkat. A republikánusok között megosztották a támadás támogatását, míg a demokraták többnyire alkotmányellenes és illegálisnak nevezték.",
+      "summary": "Az Egyesült Államok hatvan éve készül rá Kuba ellen. Trump elnök bejelentette, hogy precíziós csapást mért Kubára. A támadás értékelése szerint a havannai kikötőben megsemmisítették egy katonai létesítményt és egy hajógyárat. A kubai vezetés többször cáfolta a katonai fenyegetést. Horvát János szerint a kubai fegyverzet leginkább az 1960-as években készült, és a légvédelem is régi technológiára épül. A kubaiak nagyon jók a gerilla-hadviselésben, amelyet több mint 60 éve gyakorolnak. Kuba katonai eszközei nem érhetik el az Egyesült Államok kulcsfontosságú területeit, így Washington vagy New York bombázása gyakorlatilag szóba sem jöhet.",
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/28/magyar-peter-fidesz-troll-video-sipalya-komment-szabo-balint-zaklatas/",
-      "title": "„Ön egy beteg ember” – Magyar Péter a sípályáról vitatkozott a fiát zaklató „fideszes trollal”",
-      "published": "2026-12-28T06:19:00+01:00",
+      "url": "https://index.hu/kulfold/2026/12/28/egyesult-allamok-kuba-donald-trump-sajtotajekoztato-tamadas/",
+      "title": "Kiderült, miért támadta meg az Egyesült Államok Kubát",
+      "published": "2026-12-28T16:20:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Magyar Péter három év után elsőként síelni ment Ausztriába két fiával. A miniszterelnök bejelentette, hogy igyekszik olyan magasra eljutni, ahol nincs térerő. A sípályáról látta, hogy a Fidesz odaküldi trolljait a környéken élők zaklatására. Szabó Bálint, az Itt az Idő elnöke, videót posztolt a miniszterelnök háza környékéről, és gúnyosan kérte, hogy ha valaki ott találja Péter Magyart, szóljon hozzá. A videóban a lámpák égve maradtak, és a szomszédok ezt figyelmesen jelentették. Magyar Péter válaszolt, és kérdezte, hogy miért zaklatták az 18 éves fiamot, és hova tudnak még süllyedni. Szabó Bálint visszakérdezett, hogy a miniszterelnök mindig mások mögé bújik, és tanácsolta, hogy figyeljen a kamerákra és a szelfibotra. A vita tovább folytatódott, mivel Szabó Bálint azt állította, hogy a miniszterelnök telefonálgat éj leple alatt, mert be merte tenni a lábát az utcájába.",
+      "summary": "Az Egyesült Államok katonai műveletét Donald Trump elnök a kubai rezsim által telepített támadófegyverek fenyegetésének megelőzésére indokolta. A művelet célja a Havanna kikötőjében található katonai létesítmények és haditengerészeti hajógyárak teljes megsemmisítése volt. Trump állította, hogy minden célpontot eltaláltak, és minden fegyvert megsemmisítettek, egyetlen hiba sem történt. A kubai vezetést vádolta azzal, hogy Oroszországot, Kínát és Iránt is hírszerzési bázisként használta, és pénzügyi támogatást nyújtott az amerikai belpolitikai feszültségek szítására. Az elnök megemlítette, hogy az amerikai haderő készen áll egy további katonai lépésre, ha Kuba megtorlással válaszol.",
       "older": false
     },
     {
-      "url": "https://index.hu/gazdasag/2026/12/28/tevezes-2027-ingyenes-csatornak-mindigtv-max4-rtl-tv2/",
-      "title": "Új világ jön a magyar tévézésben, mutatjuk, mi marad ingyen 2027-ben",
-      "published": "2026-12-28T11:29:00+01:00",
+      "url": "https://index.hu/gazdasag/2026/12/28/nav-nyugta-adatszolgaltatas-hatarido-birsag-vallalkozasok/",
+      "title": "Nagyon figyeljen: napokon belül lejár a határidő, egymilliós bírságot is kiszabhat a NAV",
+      "published": "2026-12-28T10:37:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "2027. január 1-jén a Max4 kizárólag az ingyenes földfelszíni kínálatból távozik. Ezzel tízről kilencre csökken a szabadon fogható csatornák száma. A One Magyarország fizetős szolgáltatása november 30-án megszűnt, de az ingyenes műsorszórás folytatódik. Kilenc csatorna marad ingyen, közöttük az RTL és a TV2 is szerepel. A Max4 megszűnésének hatása csak az ingyenes földfelszíni kínálatra vonatkozik, nem érinti a kábeltévézést. A fizetős televíziózásra 2025-ben átlagosan 5455 forintot költöttek havi átlagban, összesen 65 ezer forintot ért el egy év alatt.",
+      "summary": "Szeptember óta a vállalkozók az adóhivatalnak is nyugtaadást kell tenniük. A változás 270 ezer vállalkozót érint, beleértve a fodrászokat és kozmetikusokat. A NAV adatai szerint több mint 81 ezer adózó már használta a pénztárgép portált. Az első három hónapban 140 milliárd forintnyi nyugtaforgalom lett digitálisan látható. A türelmi időszak december 31-én lejár, utána már nem bírságolnak visszamenőleg. A papírnyugtatömb továbbra is használható, de az adatokat kézzel kell rögzíteni a NAV portálján.",
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/28/auto-uzlethelyiseg-szeged-bevasarlokozpont-uvegajto",
-      "title": "Autójával betörte egy szegedi üzlethelyiség üvegajtaját karácsony este, a pszichiátriára szállították",
-      "published": "2026-12-28T11:52:07+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Szegeden karácsony esti órákban egy férfi autójával betörte egy bevásárlóközpont üzlethelyiség üvegajtaját. A bűntettet 22 óra körül végzették el, amikor a férfi a parkolószintre hajtott fel. A gépkocsi a sorompón átjutva az egyik üzlethelyiség előtti üvegajtóhoz ért és ott ütközött. Az üvegajtó teljesen betört, a gépkocsi pedig teljesen károsult. A kárt értékesítése mintegy 10 millió forint. A férfi kórházi ellátás után pszichiátriai klinikára került. A Szegedi Rendőrkapitányság büntetőeljárást indított a rongálás bűntettére.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/kulfold/2026/12/28/jurij-uszakov-kreml-iran-reakcio-egyesult-allamok-tamadas-kuba",
-      "title": "„Teljesen indokolatlan és jogellenes erőszak” – az orosz külügy is elítélte a Kuba elleni amerikai támadást",
-      "published": "2026-12-28T11:46:37+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Oroszország teljes mértékben elítéli az Egyesült Államok Kubával szemben végzett támadását, amit „indokolatlan és jogellenes erőszak”nak nevez. A külügyminisztérium kijelenti, hogy a támadás megsérti a nemzetközi jog alapvető elveit. Irán is határozottan elítéli az akciót, és a többi ország felhívásával kérte, hogy ítéljék meg a támadást. A kínai hírügynökség állítja, hogy az Egyesült Államok alaptalan ürügyekre hivatkozva indította a támadásokat. Kuba a támadást szuverenitásának és függetlenségének megsértésének tekinti, és hangsúlyozza, hogy nem jelent fenyegetést az Egyesült Államoknak. Donald Trump az amerikai elnök, aki a támadást a kubai drónok fenyegetésének érdekében végezte el, azt hirdette, hogy a kubai katonai létesítményeket és hajógyártó helyeket megszüntetett.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/belfold/2026/12/28/metro-4-6-villamos-szilveszter-bkk",
-      "title": "Szilveszterkor egész éjjel járni fog a metró és a HÉV",
-      "published": "2026-12-28T11:17:43+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Szilveszterkor egész éjjel közlekedik a Budapesti Közlekedési Központ által felülvizsgált metró- és villamosvonalak. Az 1-es, 2-es, 3-as és 4-es metró, valamint a 4-es és 6-os villamos, a 14-es, 47-es, 50-es és 56A járatok is egész éjjel működnek. A 17-es villamos a Bécsi út és a Vörösvári út között, a Városház tér környékén közlekedik. A 72-es és 75-ös trolibusz, valamint az 5-ös, 8E, 16-os, 57-es és 133E autóbusz is egész éjjel jár. A 7-es autóbusz és a 7A járat, valamint a 100E és 200E járatok is egész éjjel közlekednek. A HÉV vonalakon minden vonalon egész éjszaka közlekedik, a munkanapokon iskolaszüneti menetrendet alkalmaznak december 28-tól 31-ig.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/video/2026/12/28/magyarorszag-jovo-idoben-videos-visszaemlekezes-2026",
-      "title": "A műsor, amiben újra és újra rájövünk, mennyi mindent kell még tenni egy élhetőbb országért",
-      "published": "2026-12-28T11:16:54+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "A klímaváltozás hatásai a pénztárcai költségekben is észrevehetőek. Az ország harmada magányosan él, és az egészségügyi infrastruktúra sokszor nem működik megfelelően. A levegőszennyezés évente tízezrek halálát okozhatja, de a megoldásokat nem tennék meg. A közterek szennyezett állapotában az emberek eldobnak, de senki nem fogja összeszedni. A klímaváltozás hatásai nem csak a természetben, hanem a napi életben is jelen vannak, például a kenyér árának növekedésében. Magyarország vízgyűjtői képességei alacsonyak, és az ország nem vízben gazdag. A külföldön élő magyarok kevesebb pénzért is hazajönnének, ha az életkörülmények javulnának.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/kulfold/2026/12/28/donald-trump-egyesult-allamok-tamadas-kuba",
-      "title": "Donald Trump: Az Egyesült Államok precíziós csapást mért Kubára",
-      "published": "2026-12-28T08:30:27+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Az Egyesült Államok hétfőn kora reggel precíziós támadást mért Kubára. A támadás célja a kubai drón- és rakétaprogram felszámolása volt. Donald Trump állította, hogy az összes támadó fegyvert megsemmisítették. A támadásban 32 bombát használtak, amelyek mindegyike eltalálta a célpontját. A kubai vezetőknek a nép szabadságát és jólétét érdemli meg, írta Marco Rubio. A támadás után a kubai külügyminiszter-helyettes azt írta, hogy „Hazánk vagy a halál – győzni fogunk”. Az amerikai elnök szerint a kubai rezsim 68 éve kínoz, bebörtönöz, megöli és éhen hagyja a népet.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/pcw/dobogos-a-magyar-vezetekes-net-a-keleteuropai-feltoltesi-rangsorban-392505.html",
-      "title": "Dobogós a magyar vezetékes net a kelet-európai feltöltési rangsorban",
-      "published": "2026-12-28T11:51:02+01:00",
+      "url": "https://www.gsplus.hu/gs/doja-cat-alaposan-kiosztotta-a-final-fantasy-kiadojat-pedig-valojaban-egy-hamis-linknek-dolt-be-392513.html",
+      "title": "Doja Cat alaposan kiosztotta a Final Fantasy kiadóját, pedig valójában egy hamis linknek dőlt be",
+      "published": "2026-12-28T18:00:55+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Magyarország harmadik helyen áll a kelet-európai országok között a vezetékes internet feltöltési sebességében. Az nPerf 2025-ben végzett felmérése alapján az ország átlagosan 145,3 Mb/s-os feltöltési sebességgel rendelkezik. Románia a rangsor első helyén van, 203,4 Mb/s-os sebességgel, 4,5 Mb/s-mal a moldovai országot megelőzve. Ukrajna a negyedik helyen áll, 15,9 Mb/s alatt van a magyar átlagotól. A feltöltési sebesség fontos akkor, amikor nagy fájlokat küldünk vagy élő adást közvetítünk. A hálózat típusa és az előfizetés hatással van az elérhető sebetességre. A Telekom előfizetőinél a legmagasabb feltöltési átlagot mértek az nPerf felmérése alapján.",
+      "summary": "Doja Cat három bejegyzésben támadta a Square Enix kiadóját az X-en. A vádok között szemétnek nevezte a honlapját és csalással vádolta a céget. Azt állította, hogy egy hamis linkkel csaptak be a fiókjába. A játékot nem nevezte meg, bár a rajongók hamar a Final Fantasy XIV-re gyanakodtak. A Mog Station is szerepelt a vitában, ahol a játékosok vásárlásait és bejelentkezését intézik. A Square Enix korábban figyelmeztette a játékosokat arra, hogy adathalász linkek szerepelhetnek a játékon belüli üzenetekben.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/pcw/egy-modder-kezi-konzolt-epitett-az-xbox-series-sbol-392487.html",
-      "title": "Egy modder kézi konzolt épített az Xbox Series S-ből",
-      "published": "2026-12-28T11:05:00+01:00",
+      "url": "https://www.gsplus.hu/gs/2027-oszen-erkezhet-a-naughty-dog-uj-jateka-az-intergalactic-the-heretic-prophet-392512.html",
+      "title": "2027 őszén érkezhet a Naughty Dog új játéka, az Intergalactic: The Heretic Prophet",
+      "published": "2026-12-28T17:28:47+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Egy modder az Xbox Series S alaplapjából épített kézi konzolt. A konzol kisebbre vágott alaplapján készült, és az eredeti operációs rendszer fut rajta. A gép 1080p-es kijelzővel és két belső NVMe SSD-t kapott. A fő kijelző mellett egy kis érintőképernyő van, amivel a beállításokat és a hőmérsékletet lehet követni. A hűtési rendszert Metro Exodusszal próbálta tesztelni. A GTA 6-játéknak egy töltéssel körülbelül egy órát lehet játszani. A konzol kezelőszervek nélkül 870 grammot nyom, így az akkumulátor mérete is korlátozott. A modder további gombokat és karokat is fejleszt. A vezeték nélküli kapcsolat már működik, így a gép egy külön Xbox Nano kontrollerrel játszható.",
+      "summary": "2027 őszén lehet, hogy bemutatják a Naughty Dog új játékát, az Intergalactic: The Heretic Prophet-t. A játék fejlesztése 2020-ban, a The Last of Us Part II megjelenésének évében kezdődött. A PS5-ra készülő játék hivatalos adatlapján még nincs megadva a megjelenési dátum. A játékmenet mellett a történet és a szereplők részleteiben is többet mutatnak a 2027-es bemutatón. A történet kétezer év múlva játszódik egy világban, amelynek történelme a nyolcvanas évek végén eltűnt a miénktől. A játék egy piros Porsche űrhajóval is szerepel, amelyet Jordan A. Mun, egy fejvadász alakít, aki a The Last of Us sorozatban ismert.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/ket-deszkast-kell-celba-juttatnod-az-epic-games-store-uj-ingyenjatekaban-392507.html",
-      "title": "Két deszkást kell célba juttatnod az Epic Games Store új ingyenjátékában",
-      "published": "2026-12-28T10:45:17+01:00",
+      "url": "https://www.gsplus.hu/gs/egy-klasszikus-tulelohorrort-ad-ma-ingyen-az-epic-games-store-392531.html",
+      "title": "Egy klasszikus túlélőhorrort ad ma ingyen az Epic Games Store",
+      "published": "2026-12-28T17:00:13+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Az Epic Games Store-ban ingyen elérhető a Two Skateboards Driving Simulator játék. A játékban két gördeszkás mozgását kell egymáshoz igazítani, hogy mindketten átjussanak az akadályokon. A játékban új deszkákat, kerekeket és kiegészítőket is fel lehet oldani. A játék kontrollerrel is játszható. A telepítéshez 130 MB szabad hely szükséges. A játék január 10-ről 11-re virradó éjfélkor ér véget. A játék akkor marad az Epic-könyvtárban, ha addig belépsz és végigviszed a nullaforintos rendelést. A forrás szerint a játék az Epic Games Store-ban érhető el.",
+      "summary": "Az Epic Games Store hétfői akciójában ingyenesen kínálja az Alien: Isolation játékot. A játék a Monument Valley 3-at váltja az áruházban. MeguminShiro már a váltás előtt megosztotta a címét. Az Epic november 19-én meghirdette a játékot, de a váltáskor csak a Mark of the Deep került ingyenes kínálatba. A horror játék korábban kétszer is elérhető volt az Epic akcióiban. 2020 karácsonyán vagy 2021 tavaszán játszottak már a játékot. A játék alapvetően 13 ezer forintba kerül, most 3900 forintba. A játék 2014-ben jelent meg, tizenöt évvel a Nyolcadik utas: a Halál után játszódik. Amanda, Ellen Ripley lánya, a Szevasztopol űrállomásra érkezik, ahol xenomorf vadászik rá. A játékban a mozgásérzékelő követheti az idegen útját, és néha egy öltözőszekrényben kell várni. A játékot magyar idő szerint december 29-én, kedden 17 óráig tudják hozzáadni az Epic Games Store-ban.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/egy-sokszor-dijnyertes-szeria-legfrissebb-epizodjat-adja-ingyen-most-az-epic-games-store-392497.html",
-      "title": "Egy sokszor díjnyertes széria legfrissebb epizódját adja ingyen most az Epic Games Store",
-      "published": "2026-12-27T17:00:00+01:00",
+      "url": "https://www.gsplus.hu/masvilag/kritika-cliff-booth-ujabb-zuros-kalandjai-zurosnek-zuros-de-eleg-kalandos-392523.html",
+      "title": "KRITIKA: Cliff Booth újabb zűrös kalandjai - Zűrösnek zűrös, de nagyon kalandos",
+      "published": "2026-12-28T15:10:48+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Az Epic Games Store az elkövetkező 24 órában ingyenesen kínálja a Monument Valley 3-at. A játékot PC-re regisztrált Epic-fiókban lehet felvenni, és az ajándékot 17:00-ig kell hozzáadni, hogy örökre megtarthassa. A Monument Valley 3 az Ustwo stúdió legfrissebb része, amely 2024-ben mobilra, 2025 nyarán pedig PC-re és konzolokra jelent meg. A játék optikai illúziókra épülő logikai kalandjáték, amely M. C. Escher művészete alapján alakult. A játék új része hajós közlekedést és filmesebb környezetet tartalmaz. A játék hossza kb. három óra, és a Steamen jelenleg nagyon pozitív értékeléseket kap. A december 28-án 17:00-ig érhető el, és akik már ott vannak, két horrorjátékot is ingyen kapnak, egyikkel nem kell sietni.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/masvilag/heti-konyvajanlo-gs-konyvklub-john-green-adrian-tchaikovsky-richard-osman-stephen-king-joe-hill-reti-laszlo-leslie-l-lawrence-colleen-hoover-cixin-liu-392437.html",
-      "title": "HETI KÖNYVAJÁNLÓ: Ez volt 2026 tíz legfontosabb könyves megjelenése!",
-      "published": "2026-12-27T17:45:00+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "2026-ban több fontos könyv is érkezett magyar nyelvű könyvpiacra. John Green első felnőtteknek szóló regénye, Hollywood, vége, egy filmforgatás körül készül. Adrian Tchaikovsky A teremtés anyaga egy börtönkolóniában történő tanulmányozás során vezet el egy rejtélyes életformára. A Murdle egy logikai bűnügyi rejtvény, amelyben az olvasók nyomozóként működhetnek. Richard Osman Árnyakra vetődünk egy újabb krimi sorozat folytatásával, amelyben három karakter egy gyilkossági ügyben vesz részt. Cixin Liu A szupernóva kora egy utópiás világban leírja, ahol a gyerekek a felnőttek helyett vezetik a bolygót. Joe Hill Kín Király egy horrorregény, amelyben egy sárkányt használva egy alku kialakul, amely végzetes következményekkel jár.",
+      "summary": "Cliff Booth egy idős, Hollywoodban élt kaszkadőr, aki most már nem dolgozik a szakmában, de számos sztárok ügyeit kezeli. Egy új szereplővel, Charlie Peterszelle és Karen Crosbyval kezdi kapcsolatát, amelyben a szereplők szintén érzékeny és veszélyes életmódot élnek. Brad Pitt színészi jelenlétével a film egyik legfontosabb elemévé válik, de a karakterek között a színészek és a környezet is szerepelnek. A film a 70-es évek Los Angelesének életmódját tükrözi, ahol a színészek és a közösségek között számos érzelmi és szokatlan pillanat történik. A cselekmény gyorsan halad, de az atmoszféra soha nem vesz el, és a karakterek szintén érzékeny, életre keltő módon jelennek meg. A film egy egyszerű, de ízletes kultúrális kifejezés, amely a színészi és a környezeti szinten is érzi a közösségi érzéseket.",
       "older": false
     },
     {
@@ -243,7 +177,7 @@
       "publisherHome": "https://vox.hu/",
       "source": "vox",
       "summary": "Netflix-en kapható, 119 percig tartó animált film a Ray Gunn című mű, amely Art décó stílusban készült és neo-noir jellegű. A film az egyik legfiatalabb generáció számára nem hatott erőteljesen, mint a Batman rajzfilmjei. A rendező Brad Bird több mint 30 éve próbálta megvalósítani a projektet, és a filmográfiájában jól látható, hogy sohasem hagyta el ezt a témát. Bird jól érti a klasszikus filmnoir jellegét, titokzatosságát és nyelvét. A főhős neve, Ray Gun, szójáték, amely nem sérül a film központi identitásán. A sztori főbb csavarjai előre láthatók, de Bird kreatívan keveri a lapjait és elborult akciójeleneteket. A film a sci-fi környezetből származó lehetőségeket élve, nem oltja ki egymást a kettő. A filmben gyilkosság, xenofóbia és John Carpenter előtti tisztelgése is szerepel. A kisebbeknek nem ajánlott, de a kiskamaszoknak bevezetést jelent a film noir műfajában. Az idősebbek sem unatkoznak.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://vox.hu/scarlett-johansson-a-felelmeivel-indult-a-sotetbe/",
@@ -279,6 +213,39 @@
       "older": true
     },
     {
+      "url": "https://fuzovelkifele.com/2026/12/masodik-olvasas-16-az-afc-wild-card-kore-kinzas-lesz/",
+      "title": "Második olvasás #16 – Az AFC Wild Card köre kínzás lesz – Fűzővel kifelé!",
+      "published": "2026-12-28T11:51:54+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "Három csapat küzdött az AFC Wild Card helyezéséért, de mind húzódott. A Pittsburgh Steelers, a New England Patriots és a Cleveland Browns összesen 26 pontot szerzett, ebből 7 a Browns védelmi teljesítményéből. A három csapat átlagosan 19,6 pontot szerez, de 20,3 pontot kap, így a különbségük nagy. A rájátszások átlagos pontszáma 26,5 szereplőként, míg az üldözők 19,6. A különbség a csapatok között és a többi csapatokkal szemben óriási. A hét legnagyobb nyertesei és veszteseire is figyeltek.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/a-steelers-tovabb-szenved-vegre-nyert-a-ravens-a-dolphins-behuzta-az-1-1-et/",
+      "title": "A Steelers tovább szenved, végre nyert a Ravens, a Dolphins behúzta az 1/1-et – Fűzővel kifelé!",
+      "published": "2026-12-28T07:46:27+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A Pittsburgh Steelers támadója tovább szenvedett, a Carolina Panthers 16–6-al nyert. A meccs első negyedében három fumble és két interception történt, különösen Will Howard számára. Howard 10/26-ra dobott, 116 yardot szerezett, és négy alkalommal elkapta a labdát. A Steelers védelem hatékony volt, nem engedték meg a Youngéknak haladni. A Panthers harmadik negyedében egy TD-t szerzett, amit Jalen Coker végzett, majd Drew Allar futott be a célterületre, de a kihagyott extrával nem sikerült a kétpontos. A Steelers végül egy interceptionrel hagyták el a meccset, így megszületett az első hazai veresége.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/a-chiefs-megallitotta-a-49erst-a-jets-lenullazta-a-patriotsot-nyert-a-jaguars-es-a-raiders-is/",
+      "title": "A Chiefs megállította a 49erst, a Jets lenullázta a Patriotsot, nyert a Jaguars és a Raiders is – Fűzővel kifelé!",
+      "published": "2026-12-28T07:17:05+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A San Francisco 49ers hiányzó kezdőjátékosai miatt komoly nehézséget értek el Missouriba. A Chiefs első támadásánál azonnal elértek a meccs első pontját, de a félidő után a játék egyensúlyban maradt. A harmadik negyedben a Chiefs kezdtek hatékonyan futni, és a védelmi teljesítményükkel megszülettek a meccs első cégei. A 49ers védelme az utolsó 15 percben is hatékony volt, de a Chiefs a red zone-ban is sikerrel haladtak, és a meccs végén 20-9-re nyertek. A 49ers offense-jének teljesítménye a meccs során gyengébb volt, és a játékban sok büntetést kapott. A Chiefs győzelmével már van esélyük a csoportgyőzelemre, bár a jövőbeli mérkőzésekhez segítségre is szükség lehet.",
+      "older": false
+    },
+    {
       "url": "https://fuzovelkifele.com/2026/12/dk-metcalf-is-beallt-a-mike-mccarthyt-kritizalok-taboraba/",
       "title": "DK Metcalf is beállt a Mike McCarthyt kritizálók táborába – Fűzővel kifelé!",
       "published": "2026-12-28T10:45:21+01:00",
@@ -299,28 +266,6 @@
       "source": "fk",
       "summary": "Aaron Glenn a 2027-es idényben továbbra is a New York Jets vezetőedzője lehet. Jay Glazer, az NFL-inside, szerint Glenn elég teljesítményt és támogatást mutatott az öltözőben. A Jets játékosai továbbra is megtartják hiteit. A csapat az idény második felére kezdett összeállni. A vezetőedzőjükért folytatott küzdelmet nem adták fel. Glazer szerint valami váratlan esemény kellene ahhoz, hogy Glenn elveszítse az állását. Ez az állítás a Patriots elleni siker előtt történt. A csapat korábban csak öt csapat ellen győzött, azok közül négy a liga négy legrosszabbja. A Broncos elleni vereség és a Patriots elleni 34-0-s siker jobban nézett ki.",
       "older": false
-    },
-    {
-      "url": "https://fuzovelkifele.com/2026/12/a-49ers-kriptonitja-a-chiefs/",
-      "title": "A 49ers kriptonitja: a Chiefs – Fűzővel kifelé!",
-      "published": "2026-12-28T08:44:58+01:00",
-      "datePrecision": "time",
-      "publisher": "Fűzővel kifelé!",
-      "publisherHome": "https://fuzovelkifele.com/",
-      "source": "fk",
-      "summary": "A Kansas City Chiefs legyőzte a San Francisco 49erst, és több támadómutatóban is mélypontra hozták a csapatát. A 49ers 14 egymást követő mérkőzésen több yardot szerzett az ellenfél ellen, de most ezt a sorozatot megszakította. A Chiefs 300 yardot szerzett, míg a 49ers csak 221 yardot ért el. A 49ers támadójátéka teljesen összeomlott: csak 9 pontot szerzett, 4,3 yardos átlagot ért el játékonként, és a harmadik kísérleteinek sikeressége csak 30,8 százalék volt. A futójáték különösen gyengén működött: a tervezett futásokból csak 31 yardot hoztak össze, 2,1 yardos átlaggal. A Chiefs a 49ers támadójátékát teljesen lezárta, és a csapat átlagosan 18,4 pontot ért el ők ellen, miközben más ellenféllel szemben 25,3 pontot ér el.",
-      "older": false
-    },
-    {
-      "url": "https://fuzovelkifele.com/2026/12/fk-coin-toss-a-legjobb-fogadasok-a-16-fordulora-3/",
-      "title": "FK! Coin Toss – A legjobb fogadások a 16. fordulóra – Fűzővel kifelé!",
-      "published": "2026-12-27T08:36:44+01:00",
-      "datePrecision": "time",
-      "publisher": "Fűzővel kifelé!",
-      "publisherHome": "https://fuzovelkifele.com/",
-      "source": "fk",
-      "summary": "A hétvégi fogadási tippek a Vegas.hu forrásból származnak. Kyle Monangai 45,5 yard felett futott, de 70+ yardra nem. Josh Allen 37,5 yard felett futott, de a számítások szerint nem teljesített. RJ Harvey 32,5 yard felett elkapott, és Troy Franklin 30+ yardot is elkapott. Matt Stafford leghosszabb sikeres passzja alatt 31,5 yard volt, és Anthony Richardson 41,5 yard felett futott. A fogadások összegzése +4,09 egység volt a hét első felében.",
-      "older": true
     }
   ],
   "sources": [
@@ -347,18 +292,18 @@
       "name": "Telex",
       "category": "Közélet",
       "home": "https://telex.hu/",
-      "count": 5,
-      "status": "ok",
-      "detail": ""
+      "count": 0,
+      "status": "error",
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "gsplus",
       "name": "GS Plus",
       "category": "Gaming és tech",
       "home": "https://www.gsplus.hu/",
-      "count": 5,
+      "count": 4,
       "status": "ok",
-      "detail": ""
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "vox",
@@ -374,9 +319,9 @@
       "name": "Fűzővel kifelé!",
       "category": "NFL",
       "home": "https://fuzovelkifele.com/",
-      "count": 4,
+      "count": 5,
       "status": "ok",
-      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+      "detail": ""
     }
   ]
 }
