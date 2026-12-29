@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:03:01+01:00",
+  "generatedAt": "2026-12-29T06:00:27+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
@@ -59,17 +59,6 @@
       "older": true
     },
     {
-      "url": "https://index.hu/kulfold/2026/12/28/donald-trump-amerikai-egyesult-allamok-kuba-hadsereg-tamadas/",
-      "title": "Donald Trump megtorlást helyezett kilátásba, Kubát kémek bújtatásával vádolta",
-      "published": "2026-12-28T08:23:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Donald Trump nyilatkozata szerint az amerikai hadsereg precíziós csapást mért Kubára. A támadás célja a kubai támadódrón- és rakétaprogramjának felszámolása volt. A havannai kikötőben lévő katonai létesítmények és hajógyára is megsemmisültek a támadás során. Az elnök állítja, hogy ott építettek és tesztelték kétéltű és légi támadódrónokat, amelyek közvetlenül fenyegethették volna az Egyesült Államokat. A kubai külügyminiszter-helyettes egyetlen mondatban válaszolt a támadásra, és hozzátette, hogy „Haza vagy halál, győzni fogunk!” A kuba hírközlési minisztériuma a nemzetközi jog sértését állítja ki. Irán, Oroszország és Brazília is elítéli a támadást, és hangsúlyozza, hogy a kubai ország nem jelent fenyegetést az Egyesült Államok számára.",
-      "older": false
-    },
-    {
       "url": "https://index.hu/belfold/2026/12/28/rendorseg-uj-rendorok-budapest-pest-megye-belugyminiszterium-orfk-rendorhiany/",
       "title": "Budapestre kényszeríti az újoncokat a rendőrség, még ha emiatt kevesebben is jelentkeznek",
       "published": "2026-12-28T17:40:00+01:00",
@@ -78,17 +67,6 @@
       "publisherHome": "https://index.hu/",
       "source": "index",
       "summary": "Budapestre kényszeríti a rendőrség az újoncokat, akik tízhónapos képzést végeznek. A szabály 2027. január 1-jétől érvényesül, és a képzés kezdete csak Budapesten vagy Pest megyében történhet. A képzés alatt legalább két évet kell Budapesten vagy Pest megyében tölteni. A döntést nem kellett jogszabály módosításához, a rendőrség saját munkáltatói döntésével hozta meg. A cél a fővárosban való létszámhiány csökkentése és a szervezeti egységek humánerőforrás-utánpótlásának hatékonyabb biztosítása.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/kulfold/2026/12/28/kuba-donald-trump-amerikai-tamadas-gerillahaboru-horvat-janos/",
-      "title": "Hatvan éve erre készül Kuba, Trump könnyen belesétálhat a csapdába",
-      "published": "2026-12-28T13:10:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Az Egyesült Államok hatvan éve készül rá Kuba ellen. Trump elnök bejelentette, hogy precíziós csapást mért Kubára. A támadás értékelése szerint a havannai kikötőben megsemmisítették egy katonai létesítményt és egy hajógyárat. A kubai vezetés többször cáfolta a katonai fenyegetést. Horvát János szerint a kubai fegyverzet leginkább az 1960-as években készült, és a légvédelem is régi technológiára épül. A kubaiak nagyon jók a gerilla-hadviselésben, amelyet több mint 60 éve gyakorolnak. Kuba katonai eszközei nem érhetik el az Egyesült Államok kulcsfontosságú területeit, így Washington vagy New York bombázása gyakorlatilag szóba sem jöhet.",
       "older": false
     },
     {
@@ -103,6 +81,28 @@
       "older": false
     },
     {
+      "url": "https://index.hu/kulfold/2026/12/28/mobiltelefon-vita-lany-leszurta-apjat-florida-ajtokamera/",
+      "title": "Vérfagyasztó karácsonyi tragédia: egy mobiltelefon miatt gyilkolta meg apját a 16 éves lány",
+      "published": "2026-12-28T21:19:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Egy 16 éves lány gyanú szerint szúrta meg az apját egy mobiltelefonról származó vita során. A haldokló apa kiáltása és vérömlését rögzítette a szomszéd kamerája. A lányok közül kétan is segítségért kiáltottak, egyikük sírva mondta, hogy a nővérük szúrta meg az apjukat és a kishúgukat. A felesége kezén vágott sérüléssel, a lányok állán is vágással lett sérülve. A rendőrség letartózta Sienna Osoriót gyilkossággal és gyilkossági kísérlettel. A felesége és a lányok állapota stabil. A mentők a házban megtalálták a családtagokat.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/kulfold/2026/12/28/kuba-donald-trump-amerikai-tamadas-gerillahaboru-horvat-janos/",
+      "title": "Hatvan éve erre készül Kuba, Trump könnyen belesétálhat a csapdába",
+      "published": "2026-12-28T13:10:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Az Egyesült Államok hatvan éve készül rá Kuba ellen. Trump elnök bejelentette, hogy precíziós csapást mért Kubára. A támadás értékelése szerint a havannai kikötőben megsemmisítették egy katonai létesítményt és egy hajógyárat. A kubai vezetés többször cáfolta a katonai fenyegetést. Horvát János szerint a kubai fegyverzet leginkább az 1960-as években készült, és a légvédelem is régi technológiára épül. A kubaiak nagyon jók a gerilla-hadviselésben, amelyet több mint 60 éve gyakorolnak. Kuba katonai eszközei nem érhetik el az Egyesült Államok kulcsfontosságú területeit, így Washington vagy New York bombázása gyakorlatilag szóba sem jöhet.",
+      "older": false
+    },
+    {
       "url": "https://index.hu/gazdasag/2026/12/28/nav-nyugta-adatszolgaltatas-hatarido-birsag-vallalkozasok/",
       "title": "Nagyon figyeljen: napokon belül lejár a határidő, egymilliós bírságot is kiszabhat a NAV",
       "published": "2026-12-28T10:37:00+01:00",
@@ -114,25 +114,91 @@
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/doja-cat-alaposan-kiosztotta-a-final-fantasy-kiadojat-pedig-valojaban-egy-hamis-linknek-dolt-be-392513.html",
-      "title": "Doja Cat alaposan kiosztotta a Final Fantasy kiadóját, pedig valójában egy hamis linknek dőlt be",
-      "published": "2026-12-28T18:00:55+01:00",
+      "url": "https://telex.hu/belfold/2026/12/29/szekesfehervar-posta-bezaras-cser-palkovics-andras-kapitany-istvan-magyar-peter",
+      "title": "Év végén bezárt volna egy székesfehérvári posta, Kapitány István és Magyar Péter kommentben léptek közbe",
+      "published": "2026-12-29T05:39:07+01:00",
       "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Doja Cat három bejegyzésben támadta a Square Enix kiadóját az X-en. A vádok között szemétnek nevezte a honlapját és csalással vádolta a céget. Azt állította, hogy egy hamis linkkel csaptak be a fiókjába. A játékot nem nevezte meg, bár a rajongók hamar a Final Fantasy XIV-re gyanakodtak. A Mog Station is szerepelt a vitában, ahol a játékosok vásárlásait és bejelentkezését intézik. A Square Enix korábban figyelmeztette a játékosokat arra, hogy adathalász linkek szerepelhetnek a játékon belüli üzenetekben.",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Székesfehérváron december 31-én bezárni készült volna egy posta. A város polgármestere értesült a Magyar Posta által tett bejelentésről. A helyzetet Magyar Péter és Kapitány István kommentben szemléltette. A miniszterelnök egyeztetett Kapitány miniszterrel és megállapította, hogy a posta nem zárható be. A gazdasági miniszter kérte a Posta Vezérigazgatóját, hogy találjon megoldást. A polgármester megköszönte a miniszterelnök válaszát és kérte a kormányt, hogy vizsgálja meg a posta további üzemeltetésének lehetőségeit. A polgármester hozzátette, hogy a város 2027-ben is támogatni fogja a postát. A Magyar Posta az ingatlanbérlet megszűnésére hivatkozott a bezárás indokolására.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/2027-oszen-erkezhet-a-naughty-dog-uj-jateka-az-intergalactic-the-heretic-prophet-392512.html",
-      "title": "2027 őszén érkezhet a Naughty Dog új játéka, az Intergalactic: The Heretic Prophet",
-      "published": "2026-12-28T17:28:47+01:00",
+      "url": "https://telex.hu/eszkombajn/2026/12/29/humphry-davy-nevetogaz-parti-nitrogen-oxid-erzestelenites",
+      "title": "Az első nevetőgázas partik résztvevői szavakat sem nagyon találták rá, hogy mit éltek át",
+      "published": "2026-12-29T05:07:10+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Az angol Humphry Davy 18. század végén kezdett kísérletezni a dinitrogén-oxid gázzal. 16 éves korában egy patikában kezdett munkát, amitől a kísérletezés kezdett fokozódni. Otthon is kísérletezett, amelyek családja és barátai kárát látták, és savval szétmert ruhák maradtak. A St Bartholomew Kórház laboratóriumában Davy a gáz gyógyászati hatásait vizsgálta, és 1799-ben már a dinitrogén-oxid hatását is kipróbálta. A gáz hatásakor Davy maga is belélegzett, és érzékelte az eufóriát, az érzékszervei kiélesedését és az ugrálást. A laboratóriumban a résztvevők nevetni, sikoltozni és kiabálni kezdtek, miközben furcsa, később elfelejtett mondatokat mondtak.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/g7/adat/2026/12/29/unios-forrasok-kutatas-fejlesztes-kiadasok-videki-vallalatok-1700-milliard",
+      "title": "Nem csak a lopást érdemes elkerülni a megmentett uniós pénzek felhasználásánál",
+      "published": "2026-12-29T04:50:04+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Közel 1700 milliárd forintos uniós támogatás érkezett vidéki vállalatok kutatás-fejlesztési célokra. Azonban a támogatások növekedése nem játszott szerepet a vállalati k+f kiadások növekedésében. A KSH adatai szerint a k+f ráfordítások 16 százalékát adták a vállalati uniós támogatások. A támogatások nagy része a főváros és környezetében érkezett el, a többi régióban kevésbé volt jelen. A vállalati k+f kiadások és az uniós támogatások között negatív kapcsolat van, melyet a statisztika mutat be. A támogatások hatékonysága nem bizonyult erősnek, mivel a vállalatok nem növekedtek innovációs tevékenységeikben. A támogatások hatása nem tűnik meggyőzőnek, mivel a támogatott cégek nem eredményeztek jelentős nemzetközi piaci potenciállal rendelkező technológiákat.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/belfold/2026/12/28/forsthoffer-agnes-620-hektarnyi-balaton-parti-teruletre-rendelt-el-valtoztatasi-tilalmat-a-kormany",
+      "title": "Forsthoffer Ágnes: 620 hektárnyi Balaton-parti területre rendelt el változtatási tilalmat a kormány",
+      "published": "2026-12-28T22:45:04+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "A kormány 620 hektárnyi Balaton-parti területre rendelt el változtatási tilalmat. Ez 130 helyszínen, 784 telepre érintett. A tilalom hatására az érintett területeken megszűnik az építési engedély kiadása. A megvédett területek azok, amelyek nem érik el a beépítési határértéket vagy nem érik el a megengedett legnagyobb mértéket. A tulajdonosok, akik több, mint 7 éve nem éltek változtatási jogukkal, is megvédették. A 7 éves határidő a magyar építészetről szóló törvény alapján számít. A kormányrendelet nem érinti Balatonfőkajárt, Aszófőt, Balatonszentgyörgyöt és Balatonszárszót. Civilek állami beavatkozást sürgetnek a Balaton partján, aki szerint állami birtokbavétellel még megóvhatók a természetes partszakaszok.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/kulfold/2026/12/28/kuba-egyesult-allamok-tamadas-rezsimvaltas",
+      "title": "Havannában arra fogadtak, hogy Trump nem meri megtenni — megtette",
+      "published": "2026-12-28T20:01:13+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Havannában több robbanást hallhattak a kikötőben, ahol amerikai támadásokat végeztek. A támadások célpontjai a hajóépítő és -javító üzemek voltak. A helyi lakosok szerint erős rezgés volt, majd következett csend és temetői hangulat. Az amerikai elnök azt mondta, a kubai drónok veszélyeztették az Egyesült Államokat, de semmi bizonyíték nélkül állította ezt. A kubai vezetés a támadást nemzetközi jog megsértésének nevezte és visszautasította az indoklást. A világ vezetői többségében elítéltek a támadást, és a nemzetközi jog megsértésének nevezték. Az amerikai kormány figyelmeztette, hogy újabb támadások esetén válaszolhatnak, de csak akkor, ha Kuba lép válaszlépést.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/cw/aitanfolyamok-tanusitvany-vagy-hasznalhato-tudas-392165.html",
+      "title": "AI-tanfolyamok: tanúsítvány vagy használható tudás?",
+      "published": "2026-12-28T23:01:55+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "2027 őszén lehet, hogy bemutatják a Naughty Dog új játékát, az Intergalactic: The Heretic Prophet-t. A játék fejlesztése 2020-ban, a The Last of Us Part II megjelenésének évében kezdődött. A PS5-ra készülő játék hivatalos adatlapján még nincs megadva a megjelenési dátum. A játékmenet mellett a történet és a szereplők részleteiben is többet mutatnak a 2027-es bemutatón. A történet kétezer év múlva játszódik egy világban, amelynek történelme a nyolcvanas évek végén eltűnt a miénktől. A játék egy piros Porsche űrhajóval is szerepel, amelyet Jordan A. Mun, egy fejvadász alakít, aki a The Last of Us sorozatban ismert.",
+      "summary": "Több mint kétszer annyian jelentkeztek az AI-tanfolyamra, mint a programozási képzésekre. A jelentkezők leginkább az irodai és vezetői munkájukban kívánják használni az AI-t. A képzések között csak két kifejezetten AI-központú tanfolyam szerepel jelenleg. A kereslet és a kínálat között egyelőre jelentős különbség van, és a következő években a kínálat gyorsan bővülhet. Az AI-képzés nem tanítja az eszközök használatát, hanem egy modellfüggetlen gondolkodásmódot, amely évekig érvényes marad. A tananyag két rétegben épül fel: az időtálló alapok és a gyakorlati eszközök, amelyeket rendszeresen frissítnek.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/pcw/hatalmas-kibertamadas-erte-a-coinbaset-27-milliard-forintnyi-penzt-zsakmanyoltak-a-hekkerek-392518.html",
+      "title": "Hatalmas kibertámadás érte a Coinbase-t, 27 milliárd forintnyi pénzt zsákmányoltak a hekkerek",
+      "published": "2026-12-28T22:31:20+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Coinbase karácsonykor észlelt egy szoftverhibát, amelyet a támadók kihasználtak. A cég a hibát már javította, de az elkövetők felkutatása és a pénz visszaszerzése folyamatban van. A Coinbase nem közölte pontosan az ellopott pénz összegét, csak kis összegként jellemezte. A Lookonchain elemzők megfigyelték több mint 86 millió dollárnyi kiutalást, amelyeket egyetlen szereplő kezelte. A pénzmozgások közül nem tudják még, mennyi kapcsolódik a lopáshoz. A cég korábban is értesített az ügyfeleiről egy másik biztonsági esetről, amelyben az AU10TIX rendszeréből elérhetők személyes adatok voltak. A Binance-tól korábban is 6,3 milliárd dollárnyi kriptotőzsde eszközt loptak el, és a cég már hatmilliárd dollárnyit pótolt saját forrásból.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/medal-of-honor-allied-assault-ea-rajongo-felujitas-remastered-392525.html",
+      "title": "Rajongók támasztják fel a legendás Medal of Honor: Allied Assaultot, modern grafikával, okosabb botokkal és új játékmódokkal térhet vissza a klasszikus FPS",
+      "published": "2026-12-28T21:31:56+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Medal of Honor: Allied Assault Revisited egy újraértelmezett verziója lesz a klasszikus FPS-játéknak. A projekt ingyen érhető el és a korszakalkotó lövöldéjének történetét tiszteletben tartja. A játék új grafikai minőséggel, dinamikus fényekkel és realisztikus árnyékokkal kínálja a játékosokat. A környezet, a tereptárgyak és az égbolt is sokkal kidolgozottabb, mint az eredeti verzió. A harctér reagál a játékosok tevékenységeire, például a gránátok és lövedékek mélyedéseivel. A katonák lépteinek nyomai, a vízbe érkező töltetek is megjelennek a játékmódban. A játék hangulata talán hangulatosabb, mint 24 évvel ezelőtt. A fejlesztők szerint a játék valamikor 2027-ben kerülhet megjelenésre.",
       "older": false
     },
     {
@@ -147,14 +213,14 @@
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/kritika-cliff-booth-ujabb-zuros-kalandjai-zurosnek-zuros-de-eleg-kalandos-392523.html",
-      "title": "KRITIKA: Cliff Booth újabb zűrös kalandjai - Zűrösnek zűrös, de nagyon kalandos",
-      "published": "2026-12-28T15:10:48+01:00",
+      "url": "https://www.gsplus.hu/gs/toplista-10-alkalom-amikor-a-videojatekok-marketingje-alaposan-atvert-minket-392325-o1.html",
+      "title": "TOPLISTA: 10 alkalom, amikor a videójátékok marketingje alaposan átvert minket",
+      "published": "2026-12-28T11:30:00+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Cliff Booth egy idős, Hollywoodban élt kaszkadőr, aki most már nem dolgozik a szakmában, de számos sztárok ügyeit kezeli. Egy új szereplővel, Charlie Peterszelle és Karen Crosbyval kezdi kapcsolatát, amelyben a szereplők szintén érzékeny és veszélyes életmódot élnek. Brad Pitt színészi jelenlétével a film egyik legfontosabb elemévé válik, de a karakterek között a színészek és a környezet is szerepelnek. A film a 70-es évek Los Angelesének életmódját tükrözi, ahol a színészek és a közösségek között számos érzelmi és szokatlan pillanat történik. A cselekmény gyorsan halad, de az atmoszféra soha nem vesz el, és a karakterek szintén érzékeny, életre keltő módon jelennek meg. A film egy egyszerű, de ízletes kultúrális kifejezés, amely a színészi és a környezeti szinten is érzi a közösségi érzéseket.",
+      "summary": "Egy látványos előzetes egy játék történetének legnagyobb csavarját is elrejtheti. A The Last of Us Part II esetében a stúdió a főhősök közötti kapcsolatot trükközve eltűnt egy fontos fordulat. A Metal Gear Solid 2: Sons of Liberty esetében a főhős szerepét átadták egy új karakterre, amit a játékosok nem értének el. Az Assassin's Creed III marketingje egy másik karaktert vezetett be, aki valójában a történet egyik legfontosabb szereplőjének apja. A Clair Obscur: Expedition 33 esetében egy játékosnak szánt főhős elrejtése egy fontos történeti fordulat előtt történt. A Batman: Arkham Knight esetében egy ismert képregényes karaktert rejtenek a maszk alatt, amit a játékosok nem várhatnak el. A marketingek általában nem csak a játékot mutatják be, hanem a történet legnagyobb pontjait is elrejteni próbálják.",
       "older": false
     },
     {
@@ -292,18 +358,18 @@
       "name": "Telex",
       "category": "Közélet",
       "home": "https://telex.hu/",
-      "count": 0,
-      "status": "error",
-      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+      "count": 5,
+      "status": "ok",
+      "detail": ""
     },
     {
       "id": "gsplus",
       "name": "GS Plus",
       "category": "Gaming és tech",
       "home": "https://www.gsplus.hu/",
-      "count": 4,
+      "count": 5,
       "status": "ok",
-      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+      "detail": ""
     },
     {
       "id": "vox",
