@@ -1,8 +1,30 @@
 {
-  "generatedAt": "2026-12-29T12:00:22+01:00",
+  "generatedAt": "2026-12-29T18:00:22+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
+    {
+      "url": "https://formula.hu/f1/2026/12/29/kiket-lattak-a-legjobbnak-2026-ban-az-f1-es-csapatfonokok",
+      "title": "Kiket láttak a legjobbnak 2026-ban az F1-es csapatfőnökök?",
+      "published": "2026-12-29T14:14:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Max Verstappen a csapatfőnökök által leginkább kiemelt pilóta 2026-ban. Kimi Antonelli második helyen áll a listán. Lando Norris a dobogó harmadik helyén van. Lewis Hamilton negyedik helyen szerepel. Liam Lawson ötödik helyen, George Russell hatodik. Fernando Alonso hetedik, Charles Leclerc nyolcadik. Isack Hadjar kilencedik, Pierre Gasly tízedik. A rangsor a csapatfőnökök értékeléséből származik. A pontrendszert az F1 hivatalos honlapja használja felösszegzésére.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/29/megcserelhetik-dzsiddat-es-katart-a-2027-es-f1-es-naptarban",
+      "title": "Megcserélhetik Dzsiddát és Katart a 2027-es F1-es naptárban?",
+      "published": "2026-12-29T12:39:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "A 2027-es F1-es naptárban kérdéses lehet a Szaúd-Arábiai Nagydíj helyzete, mivel a szaúdi ország instabil. Az iráni–amerikai háborús konfliktus és a jemeni támadások feszültségei a közel-keleti régióban továbbra is jelentősek. A Katari és Dzsiddai Nagydíjak időpontjának cseréje fontolgatás alatt áll, amelyet az F1 vezetői az esetleges helyzeti kockázatok figyelembe vételével vizsgálnának. A Katari Nagydíj március 21-re kerülne előre, a Szaúd-Arábiai Nagydíj pedig december 5-ére kerülne. A bahreini Nagydíj és a februári teszt is kérdéses lehet, ha a helyzet tovább feszül. Sepang beugrása a szezon elején logikus lehet, mivel már korábban pótversenyt rendeztek ott. A bahreini teszt áthelyezése is lehetővé válik, vagyis az új helyszín lehet Sepang vagy Barcelona. A Formula-1 nem közölte semmilyen egyeztetést az áthelyezésekkel, és a helyszínre vonatkozó információk csak sajtóértesülések.",
+      "older": false
+    },
     {
       "url": "https://formula.hu/f1/2026/12/29/nincs-egyetertes-horner-kapcsan-a-ferrarinal",
       "title": "Nincs egyetértés Horner kapcsán a Ferrarinál?",
@@ -37,69 +59,25 @@
       "older": false
     },
     {
-      "url": "https://formula.hu/f1/2026/12/28/gyartas-ellenorzes-osszeszereles-alapveto-problemakkal-kuzdott-2026-ban-a-haas",
-      "title": "Gyártás, ellenőrzés, összeszerelés: alapvető problémákkal küzdött 2026-ban a Haas",
-      "published": "2026-12-28T09:27:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "A Haas 2026-ban súlyos problémákat tapasztalt az autók közötti működési eltérések miatt. Az alkatrészek közötti következetlenség az egyik legfontosabb ok, amelyet a gyártás és az ellenőrzés területein találtak fel. A hiba jelentős része az eredeti gyártásból ered, de az összeszerelési pontatlanságok is hozzájárultak a különbségekhez. Egyes esetekben egy napra működő alkatrész másnap már nem teljesített, ami az összeszerelési folyamatokra utalt. Az illesztések és a felületi kidolgozások apró egyenetlenségei akár öt százalékig is csökkenthetik a leszorítóerőt. A csapat a minőség-ellenőrzési folyamatok teljes átalakítását végzi, és több emberi erőt is bevon, hogy pontosan ellenőrizze az alkatrészeket. A probléma az idény második felében csökkent, de a csapat még mindig nem mondhatja ki, hogy teljesen megoldották.",
-      "older": true
-    },
-    {
-      "url": "https://formula.hu/f1/2026/12/28/verstappentol-norrisig-az-f1-es-pilotak-legerdekesebb-mellekprojektjei-2026-ban",
-      "title": "Verstappentől Norrisig – az F1-es pilóták legérdekesebb mellékprojektjei 2026-ban",
-      "published": "2026-12-28T09:10:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "F1-es pilóták 2026-ban különböző vállalkozásokban is aktívak. Lando Norris egy dinnyés-yuzu ízesítésű Monster Energy italát indította el. Valtteri Bottas és Tiffany Cromwell együtt hozta létre az Oath Gin márkát. Pierre Gasly új italát, amelyet „víz, csak jobb”-ként ír le, indított, amely elektrolitokat és vitaminokat tartalmaz. Gasly pole-pozíciót ért el Monzában, és az eseményen lefényképezett egy új italának dobozát. Lewis Hamilton alkoholmentes Almave Mocktails termékcsaládja az Egyesült Államokban elérhetővé vált. Charles Leclerc bővítette LEC fagylaltmárkáját, amelyben egy mogyorófagylalt termék is szerepel. Norris a LN4 Fusion csapatát alapította, amely a fiatal versenyzők utánpótlásának támogatását célozza.",
-      "older": true
-    },
-    {
-      "url": "https://index.hu/belfold/2026/12/29/vegrehajtasi-visszaeleseket-feltaro-vizsgalobizottsag-parlament-toroczkai-laszlo-tisza-part-fidesz-kdnp/",
-      "title": "„Senkinek ne rabolják az idejét ezzel a bullshittel” – a két ünnep között robbant a vita a Parlamentben",
-      "published": "2026-12-29T11:58:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/29/kormany-ellenzek-tisza-part-fidesz-kdnp-mi-hazank-mozgalom-valasztasok-rendszervaltas-kormanyvaltas/",
+      "title": "Magyarországon erre még nem volt példa, de a politológus szerint meghatározhatja Magyar Péterék megítélését",
+      "published": "2026-12-29T16:26:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "A parlamenti vizsgálóbizottság két ünnep közötti ülésein folyt az egyes képviselők közötti vita a végrehajtási rendszerről. A vizsgálóbizottság elnöke hangsúlyozta, hogy a munkája szakmai alapon, minden határidőt betartva történt. A jelentéstervezetben szerepel a jövő emberséges, nonprofit végrehajtási rendszerére vonatkozó javaslat. Gyöngyösi István kritikában tartja, hogy a jelentés nem tartalmazza a meghallgatásokban elhangzott tényeket, és a politikai felelősség bemutatása túl általános. Nacsa Lőrinc szerint a dokumentum tudatosan figyelmen kívül hagyja a meghallgatásokon elhangzott adatokat, és nem említi a végrehajtási reformokat. A KDNP képviselője állítja, hogy a jelentés nem szolgál szakmai javaslatokat, hanem politikai boszorkányüldözést eredményez. A jelentéstervezetet végül támogatta Toroczkai László, de a bizottság többsége és Gyöngyösi István nem szavazta meg.",
+      "summary": "Magyarországon még nem volt példa olyan megítélésre, amely a kormány- vagy rendszerváltás kérdését határozhatná meg. A politológus szerint a választás után a két fogalom – kormányváltás és rendszerváltás – egyaránt túlságosan leegyszerűsítőek. Zsiga Bulcsú szerint a Fidesz által létrehozott rendszer hibrid rezsim, nem zárt diktatúra bukása után alakult ki. A Tisza-kormány az általános ígéretével az ország kormányzásának új irányát jelölte meg, amely a szakértői kormányzás és a politika megújítása közötti egyensúlyt célozza. A kormányzati teljesítmény értékelése több szempontból is komplex, mivel a választók támogatottsága és a politikai kultúra közötti kapcsolatok is szerepet játszanak. A kormány nehéz helyzetben van, mivel sokan várnak gyors és érzékelhető eredményeket, amelyek pozitív változásokat hoznak az életükben.",
       "older": false
     },
     {
-      "url": "https://index.hu/kulfold/2026/12/29/kuba-hadsereg-allapota-usa-fenyegetes-diaz-canel/",
-      "title": "Ökrök vontatják a légvédelmi ágyút, a kubai véderő szánalmas roncsa az egykor félelmetes hadigépezetnek",
-      "published": "2026-12-29T09:24:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/29/bajcsy-zsilinszky-korhaz-orszagos-nepegeszsegugyi-intezet-vizsgalat-meningococcus-fertozes/",
+      "title": "Kiderült, mi okozhatta a Bajcsy-Zsilinszky Kórházban elhunyt nő halálát",
+      "published": "2026-12-29T12:04:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Ökrök vontatják a légvédelmi ágyút, amelyet a kubai hadsereg egy régi gyakorlat keretében használ. A kubai vezető, Miguel Díaz-Canel, harcias nyilatkozatot tett az Egyesült Államok előtt, amelyben a hősi idők szövegére utal. A kubai hadsereg ma már csak szánalmas roncsa az 1990-es években korszerű, szovjet fegyverekkel felszerelt erőknek. A szovjet támogatás megszűnése után a létszám egynegyedére csökkent, és a felszerelés is leépült. A katonák gyakorlataiban gerillataktikákat alkalmaznak, amelyek a hódítás nehézségének csökkentésére szolgálnak. A videók a katonai erők leépült állapotát és a dac kivetítését mutatják be.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/kulfold/2026/12/29/raul-castro-utasitas-csalad-usa-kuba/",
-      "title": "„Inkább öljetek meg!” – Raúl Castro drámai parancsot adott családjának az amerikai elfogástól tartva",
-      "published": "2026-12-29T10:32:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Raúl Castro 95 éves korában elnöki hivatalát követően kijelentette, hogy családjának parancsot adott, ha az amerikaiak elfogják, akkor inkább öljenek meg. Ez a döntés a venezuelai elnök Nicolás Maduro elkapására és az amerikai légicsapásokra vonatkozik, amelyek Havannában történtek. A kubai külügyminiszter, Bruno Rodríguez, hozzátette, hogy Castro és Díaz-Canel itt maradnak és harcolnak, ha szükséges, meghalnak is. Kuba megszakította a diplomáciai kapcsolatokat Washingtonnal, amikor az Egyesült Államok légicsapásokat mért Havannára. Donald Trump elnök azt állította, hogy a csapások megsemmisítették egy katonai létesítményt és egy haditengerészeti hajógyárat. A kubai vezetők azt vádolták, hogy az Egyesült Államok a kubai nép kiirtására és a kommunista örökség eltörlésére törekszik.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/belfold/2026/12/29/taxi-tuntetes-demonstracio-taxisok-erdekvedelmi-szervezete-droszthasznalati-dij/",
-      "title": "Tüntetésre készülnek a budapesti taxisok",
-      "published": "2026-12-29T11:05:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Budapesti taxisok készülnek tüntetésre a droszthasználati díj emelésére. A Fővárosi Közgyűlés decemberi rendeletmódosítása az érintettek értesítése nélkül emelte meg a díjat. A Taxisok Érdekvédelmi Szervezete állítja, hogy a díj emelése nélkül volt társadalmi egyeztetés. A díj emelése az inflációval és a BKK költségeivel indokolt, de a szervezet szerint a mostani díj már 97 százalékát fedzi. A szervezet kérésével az új díjakból évente 170 millió forinttal több bevételre számít, mint amennyibe a terv szerint kerül. A szervezet kifogásolja a taxisok teljes munkaidejére való nyomkövetést és az adatkezelést is, amelyet a hatóság nem várja meg az eredményt.",
+      "summary": "A Bajcsy-Zsilinszky Kórházban elhunyt nő halálával kapcsolatban az Országos Népegészségügyi Intézet hatósági vizsgálatot indított. A boncolás során meningococcus baktériumfertőzést találtak, amely a halálát okozhatta. A fertőzés terjedését szoros, közvetlen érintkezés, légúti váladék által lehetővé tenni. A járványügyi szakemberek a megelőző antibiotikumkezelés és a személyek tájékoztatása terén is működnek, de nem minden esetben szükséges az ilyen intézkedés. Az érintetteknek szükséges, hogy haladéktalanul kapcsolódjanak háziorvosukkal vagy az illetékes hatósággal. A fertőzés azonosítása nem válaszol meg az egészségügyi ellátás megfelelőségére, de fontos az ügy vizsgálatának szempontjában. Az ONI vizsgálja, hogy az egészségügyi szolgáltatók betartották-e a szakmai és jogszabályi előírásokat.",
       "older": false
     },
     {
@@ -114,25 +92,69 @@
       "older": false
     },
     {
-      "url": "https://telex.hu/gazdasag/2026/12/29/nemzeti-ado-es-vamhivatal-nav-csalas-adathalaszat",
-      "title": "Egyre több adathalász üzenet él vissza a NAV arculatával",
-      "published": "2026-12-29T11:59:37+01:00",
+      "url": "https://index.hu/gazdasag/2026/12/29/budapest-akvarium-klub-magyar-nemzeti-vagyonkezelo-mnv-csodvedelmi-eljaras/",
+      "title": "Csődvédelmi eljárást kezdeményezett a népszerű budapesti szórakozóhely",
+      "published": "2026-12-29T17:21:00+01:00",
       "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Egyre több gyanús üzenet él vissza a Nemzeti Adó- és Vámhivatal arculatával. Ezekben az üzenetekben állítják, hogy a címzett 2026-os szja-bevallását már feldolgozták és 140 ezer forint adó-visszatérítést jóváhagytak. A csalók ígérnek, hogy a pénz 3-5 munkanapon belül érkezik, és a bankszámla adatait kérniük szükséges. A NAV arculata hasonlóan jelenik meg, de a 2026-os adóév még véget nem ért. A csalók mindig egy linket használnak, amelyet sosem szabad kattintani. A NAV folyamatosan gyűjti a csalók legújabb módszereit, és az üzenetek felismerésére szempontokat ajánl.",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Az Akvárium Klub csődvédelmi eljárást kezdeményezett az ingatlan tulajdonosa, a Magyar Nemzeti Vagyonkezelő (MNV) és a klub közötti vita miatt. A klub állítja, hogy az MNV irreális mértékű üzemeltetési költséget emeltek az eredeti megállapodásokon felül. Az Akváriumnak közel 300 millió forint bérleti és üzemeltetési költsége van az MNV-vel szemben, továbbá több mint 100 millió forintnyi követelése van. A klub szerint az Erzsébet tér takarítási és kertészeti költségeinek felét is hozzájárulásnak számít, bár a klub nem szól a kiválasztásáról. Az MNV a legutóbbi levelében jogi eljárást kezdeményezett, és az Akvárium szerint ez az eljárás nem azt jelenti, hogy fizetésképtelen lenne. Az eljárás elsődleges célja az MNV-vel folytatandó egyeztetések megteremtése és a követelések rendezése. Az Akvárium kizárólag az MNV felé halmozott fel tartozást hozza fel, más cégekkel szemben nincs ilyen elmaradása.",
       "older": false
     },
     {
-      "url": "https://telex.hu/gazdasag/2026/12/29/legfobb-ugyeszseg-adocsalas-ugy-nyomozas-ujrainditas-gattyan-gyorgy",
-      "title": "Újraindította a nyomozást a Legfőbb Ügyészség Gattyán György cégének adócsalási ügyében",
-      "published": "2026-12-29T11:51:24+01:00",
+      "url": "https://index.hu/gazdasag/2026/12/29/parkolas-potdij-fizetos-ovezetek-mikulascsomag-magyar-kozlony/",
+      "title": "Átírták a fizetős parkolás szabályait, eltűnhetnek a mikuláscsomagok a szélvédőkről",
+      "published": "2026-12-29T14:59:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Átírták a fizetős parkolás szabályait, három tényezőt figyelembe vesznek: a parkolóhelyek foglaltságát, a lakosság érdekeit és a forgalomcsillapítást. A korábbi 70 százalékos határérték teljesen eltűnt a törvényből. A törvény továbbra is hivatkozik egy 70 százalékos előírásra, de az önkormányzatok nem szabadnak bármelyik helyen szabadon bevezetni a fizetősséget. A pótdíj értesítése 2027. április 1-jétől a jármű üzemben tartójának szabályai szerint történik, nem az ablaktörlőn. A pótdíj kiszámítása változatlan marad, a 15 napos határidőn belül a teljes időszak és további két óra díja számít, később az óradíj negyvenszerese kerül számításba. A díjhatáridőn belül a járművégzőknek 19 200 forintot is fizetniük lehet a Budapest belvárosi zónában. A törvény a fizetés elindítását is befizetésnek tekinti, ha az utolsó napra hagyják az átutalást.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/kulfold/2026/12/29/januartol-felfuggeszti-a-honositasi-ugyintezest-az-rmdsz-alapitvanya",
+      "title": "Januártól felfüggeszti a honosítási ügyintézést az RMDSZ Alapítványa",
+      "published": "2026-12-29T17:54:18+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A Legfőbb Ügyészség újraindította a Gattyán György cégének adócsalási ügyében folyó nyomozást. Az ügyről szóló közleményt először egy korábbi NAV-os nyomozó vette észre és osztotta meg. A nyomozás 2024-ben újra került érdeklődés középpontjába, mivel a nyomozó állította, hogy politikai nyomásra sikálták el az elcsalás elismerését. A NAV tagadta, hogy ilyen eset történt volna. Gattyán Györg vagy egyik tagja a Megoldás Mozgalom nevű pártba lépett be 2022-ben, de a választáson csak 1 százalékot ért el. A párt 2024-ben három polgármesterre szervezett, de nem indult el újra választásra. A Legfőbb Ügyészség hatályon kívül helyezte a megszüntetési határozatot és a Csongrád-Csanád Megyei Főügyészséget jelölte ki a nyomozás irányítására.",
+      "summary": "Januártól felfüggeszti a honosítási ügyintézést az RMDSZ Alapítványa. Az Eurotrans Alapítvány nem fogad új honosítási kérelemeket a hónap elejétől. A folyamatban lévő ügyekkel egy rövid átmeneti időszakban foglalkoznak. Az Eurotrans 2015-től segített az állampolgárság igénylésében. Az Erdélyi Magyar Nemzeti Tanács működését 2023-ban bezárták. Az alapítvány 2015-től 3,16 milliárd forintot kapott magyar állami támogatásból. 2024-ben 950 millió forintot, áprilisig 780 millió forintot is kapott. Az RMDSZ és az Eurotrans a választási kampányban több ponton is részt vett. Az RMDSZ nyíltan a Fidesz mellett kampányolt. A levélszavazás során tapasztalt szabálytalanságokat Magyar Péter a Kelemen Hunorral folytatott tárgyalásán vizsgálta. Magyar Péter azt mondta, az RMDSZ elnökétől garanciát kapott a jövőben nem avatkozásról a magyarországi pártpolitikai küzdelmekben.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/karakter/konyvespolc/2026/12/29/bukso-schwab-richard-sutis-moni-nyary-krisztian-karacsony-taplalkozas",
+      "title": "A cukor ugyanazt a dopaminígéretet szabadítja fel, mint a kábítószer vagy a szerencsejáték – Schwab Richárd és Sütis Móni",
+      "published": "2026-12-29T17:52:10+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "A cukor hatókörében ugyanaz a dopaminígéret alakul ki, mint a kábítószer vagy a szerencsejáték. Dr. Schwab Richárd és Kövérné Kalmár Mónika, aki Sütis Móniként is ismert, együttműködve készített könyvet, amely a cukor szerepét és hatásait vizsgálja. A könyv egy szokatlan vállalkozás keretében vezeti be a cukrászati gyakorlatokat. A műben bemutatnak mákos gubát kifli nélkül, vörösbabbi brownie-t és egy családi tortát, amelynek csak történetét közlik. A beszélgetésben megválaszolják, hogyan működik a cukor a süteményben és a szervezetben. A cikk végén felvetik, hogy január másodikán, délután négykor, egy rosszul sikerült munkanap végén is érdemes lehet megfogadni valamit, amit a szilveszterig eljutunk. A következő adás 2 2027. január 12-én lesz, addig az olvasók iratkozhatnak fel a Buksó podcastjaira.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/karakter/konyvespolc/2026/12/29/bukso-nyary-krisztian-schwab-richard-sutis-moni-legfontosabb-gondolatok",
+      "title": "Tudományos tény, hogy kevesebb cukorral is el lehet érni ugyanazt az örömöt",
+      "published": "2026-12-29T17:51:42+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Tudományosan igaz, hogy kevesebb cukorral is el lehet érni ugyanazt az örömöt. A desszertek készítésében a tudatos változtatás az édesség minőségének javítására irányul. Schwab Richárd és Sütis Móni együttműködésében kialakult egy új könyv, amely az egészséges táplálkozás szempontjából ismerteti a desszerteket. A koncepció alapján a kaizen elv szerint mindig egy kicsit jobb lehet a táplálkozás, de nem feltétlenül az édes íz. Az édes íz a japánul értelmezett érzékenység, amelyet a tudomány is támogat. A mitokondriumok az energiatermelés hatékony szintjének kulcsa, és túltöltésük vezethet krónikus betegségekhez. A tudomány szerint a hedonisztikus szabályozás segíthet a cukorcsökkentésben, ha az érzékenységet fejleszti.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/techtud/2026/12/29/karacsonykor-kibertamadas-erte-a-google-gemini-tesztkornyezetet-alphabet-forraskod-mistral-ai-hekker",
+      "title": "Karácsonykor kibertámadás érte a Google Gemini tesztkörnyezetét",
+      "published": "2026-12-29T17:40:37+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Karácsonykor egy kibertámadás érte a Google Gemini tesztkörnyezetét. Az elkövető egy alkalmazotti hozzáférési azonosítót érintő sebezhetőséget használt fel a bejelentésben. A támadás során a Gemini 4 Hydrogen és 4 Carbon forráskódjának másolatai kerültek el. Az Alphabet nem adta meg, hogy milyen mértékben kerültek el az adatok. A hatóságokkal együttműködve vizsgálják az esetet és azonosítják a támadót. A cég hangsúlyozza, hogy a modellek nem voltak manipuláltak, és az ügyfelek adatai nem érintettek.",
       "older": false
     },
     {
@@ -147,25 +169,47 @@
       "older": false
     },
     {
-      "url": "https://telex.hu/techtud/2026/12/29/kibertamadas-springer-nature-tudomany",
-      "title": "Karácsony óta elérhetetlen a világ egyik legjelentősebb tudományos folyóirata",
-      "published": "2026-12-29T11:23:44+01:00",
+      "url": "https://www.gsplus.hu/pcw/iphone-duo-tok-arany-muanyag-392570.html",
+      "title": "4 millió forintba kerül a 100 gramm arannyal súlyosbított, de egyébként műanyag iPhone tok",
+      "published": "2026-12-29T17:47:17+01:00",
       "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Karácsony óta elérhetetlen a Springer Nature digitális rendszere. A cég kiberbiztonsági incidenst észlelt, ezért lekapcsolta az összes hozzá tartozó platformot. A Nature.com weboldala elérhetetlen lett. A BioMed Central is érintett volt, 250 folyóiratának elérhetetlensége is megjelent. A kutatók nem tudnak hozzáférni anyagokhoz vagy új cikkek beküldéséhez. A cég jelentette, hogy még tart a kibertámadás körülményeinek vizsgálata. Külső szakértőket is bevontak a nyomozásba. A rendszerek visszakapcsolása a nyomozás lezárásáig nem történik. A cég nem állítja, hogy a támadás kutatási adatokat is érintett volna.",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Egy arannyal súlyosbított, de műanyag tokot kínai üzletlánc kínál. A tok közepébe becsomagolható aranylapka súlya 10–100 gramm között változhat. A lapka súlyának növekedése hatással van a tok ára és aranytartalma alapján. A 100 grammos aranylapka esetében a tok ára 4 millió forint. A tok ára a súly függvényében növekszik, de a tok külső anyaga és mérete nem változik. A lapka csak a készülék védelmében kevés hatással van, a készülék sérülése még mindig lehetséges. A lapka eladásával lehet visszafordítani a költségeket.",
       "older": false
     },
     {
-      "url": "https://telex.hu/eletmod/2026/12/29/politikus-fashion-szavazas-divat-oltozkodes-forsthoffer-agnes-hallerne-dr-nagy-aniko-orban-anita-szentkiralyi-alexandra-vitalyos-eszter",
-      "title": "A változás évében is döntse el velünk, ki az év legjobban öltözött politikusa!",
-      "published": "2026-12-29T11:19:58+01:00",
+      "url": "https://www.gsplus.hu/elet/31-eves-lett-flossie-a-vilag-legoregebb-elo-macskaja-392575.html",
+      "title": "31 éves lett Flossie, a világ legöregebb élő macskája, aki emberi években számolva már 140 lenne",
+      "published": "2026-12-29T17:27:48+01:00",
       "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Új parlamenti összetételben több nő is jelent meg formális öltözésekkel. Forsthoffer Ágnes alkalmazta a ton-sur-ton technikát, színes kombinációkban mutatkozott be. Hallerné Nagy Anikó különleges szemüvegekkel és formális öltözésekkel hangsúlyozta a szigorú szerepét. Orbán Anita több alkalommal nadrágkosztümöket választott, különösen az 1956-os forradalom 70. évfordulóján. Szentkirályi Alexandra több színű, gyakran kockás és garbós öltözéssel is szerepelt, egyedi nyakláncot is hordott. Juhász Hajnalka egyedi stílusát és sötét színű zakóit a parlamenti közvetítésekben mutatta be. Velkey György slim fit öltönyöket viselt, bohém hajviselettel egészítette ki a megjelenését.",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Flossie, a brit macska, 31 éves lett, ami emberi években 140 évet jelent. A macska 1995-ben született, amikor a Windows 95 megjelent. Kezdetben egy kóbor macskák kolóniájában élte meg a gyermekkorát. Több gazdája volt, majd 2022-ben Cats Protection gondozásába került. Az állatvédelmi szervezet segített új otthont találni neki Orpingtonban. A Guinness Rekordok Könyve 2022-ben hitelesítette 26 éves korát, és azóta évről évre megdönti azt.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/megerkezett-az-epic-games-store-ujabb-ingyenes-jateka-egy-szigeten-probalhatunk-tulelni-392572.html",
+      "title": "Megérkezett az Epic Games Store újabb ingyenes játéka, amiben a barátaiddal egy szigeten próbálhatsz meg túlélni",
+      "published": "2026-12-29T17:00:23+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Az Epic Games Store újra kínálja az The Survivalists játékot ingyen. A játékban egy veszélyes szigeten kell túlélni. Felfedezhető a környezet, nyersanyagokat lehet gyűjteni és eszközöket készíteni. A szigeten élő majmokat is betaníthatják a játékban. A játékot egyedül vagy három baráttal is játszhatják. Az Epic Games Store csak az alapjátékot adja ajánlottan. A játékot a The Survivalists oldalán lehet megszerezni. A lehetőség december 30-án 17:00-ig érvényes. Ha ekkor nem vásárolják meg, a játékot már nem lehet szerezni.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/ingyen-jatekok/ingyen-ad-nektek-az-indiegala-egy-brutalis-verekedos-jatekot-392571.html",
+      "title": "Ingyen ad nektek az IndieGala egy brutális beat 'em upot, amit örökre meg is tarthattok",
+      "published": "2026-12-29T16:24:20+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Az IndieGala oldalán ingyen elérhető a Exit Limbo: Opening PC-s változata. A játék főhőse, Mr. Rhino, egy vonatbaleset után ébred egy rémálomszerű világban. A hazajutás során szörnyekkel kell megküzdenie egy nem lineáris, oldalnézetes kalandban. A harcok során kombókat és különleges mozdulatokat kell összefűzni. A játék végtelenül retró hangulatú, synthwave elemekkel színesen kiegészített. Az ajándék korlátozott ideig érhető el, és a pontos időtartam nem ismert. A játék DRM nélkül letölthető a könyvtárban, az IndieGala oldalán.",
       "older": false
     },
     {
@@ -177,50 +221,6 @@
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
       "summary": "A World of Warcraft: Forever újra kialakítja a klasszikus játék élményét, de nem oldja meg az eredeti verzió hibáit. A játék kicsit bővített, kicsit kicsinosított változata, amely az eredeti tartalmakat megőrzi, de nem hozza be a szükséges mértékben a játékosok közötti kapcsolatokat. A zónák és a küldetések újraépítése segített a közösségi élmények kialakításában, de a játékosok hamarosan már nem várják be egymást a tábortűzeken. A közösségi élmények csökkennek, mivel a célok egyre világosabbak és a játékosok egyre kevesebb időt töltnek a közösségi interakciókban. A játék a végjátékra koncentrál, amely nem segít a játékosok közötti élmények folyamatos fenntartásában. A hardcore játékosoknak csak az arany gyűjtése marad a választásuk között.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/masvilag/kang-clea-es-venom-igy-valtak-semmive-a-marvel-nagy-igeretei-392535.html",
-      "title": "Kang, Clea és Venom – Így váltak semmivé a Marvel nagy ígéretei",
-      "published": "2026-12-29T11:51:21+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "A Marvel korábban nagy hangsúlyt fektetett a stáblistás jelenetekre, amelyek rövid időre érdeklődést váltanak ki. A Kang-tanács tervének végül semmilyen következménye nem alakult ki. A Hangya és a Darázs története egy egész arénányi Kangot hívott fel, de a terv végül lecserélve lett. Doctor Strange és Clea egy térfúzió elleni küzdelme után semmilyen további fejlesztés nem történt. Monica Rambeau az X-Men univerzumába került, de a találkozás utáni események teljesen elmaradtak. A Marvel a Herkules, a Fekete Lovag és a Penge-film különleges jeleneteit semmilyen további fejlesztés nélkül hagyta. Venom egy mexikói bár pultján maradt, de a jelenet után semmilyen további fejlesztés nem következett be.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/masvilag/jk-rowling-kitarto-varazslatanak-testamentuma-a-harry-pottersorozat-elkepeszto-sikere-mondja-a-skydance-vezere-392543.html",
-      "title": "\"J.K. Rowling kitartó varázslatának testamentuma\" a Harry Potter-sorozat elképesztő sikere, mondja a Skydance vezére",
-      "published": "2026-12-29T11:28:54+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "A Skydance vezérigazgatója David Ellison az HBO Max és más cégek dollárpapájának vezére. Ellison gratulált az HBO és az HBO Max csapatának a Harry Potter és a bölcsek köve első bemutatásának sikere miatt. A vezérigazgató szerint a sorozat sikere J.K. Rowling képzelőerejének és a világának kitartó varázslatának testamentuma. Ellison már alig várja, hogy a nézők a sorozat többi részét is megnézni tudják. Az első két epizód három nap alatt 46,8 millió és 43,1 millió nézőt ér el világszerte. A bejelentés után Ellison az X-en közölte a gratulációkat a munkatársainak.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/gs/beperelte-a-rockstart-egy-szinesz-mert-szerinte-az-rola-masoltak-a-gta-6-egyik-karakteret-392541.html",
-      "title": "Beperelte a Rockstart egy színész, mert szerinte róla másolták a GTA 6 egyik karakterét",
-      "published": "2026-12-29T11:01:35+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "George Anthony Richardson pert indított a Rockstar Games ellen. A színész szerint a fejlesztő a megállapodásukban rögzítettek túlára használta fel képmását. Richardson a Boobie Ike karakterében felismerhető vonásait emeli ki. 2022-ben dolgozott a játékon, mozgás- és hangfelvételben. A szerződésben engedélyezett használatot túllépte a fejlesztő szerint. Egy castingvezető korábban tagadta a mintázás lehetőségét. A színész szerint a stáblistát sem módosították a kérésére. Mike Forbs szerepel Boobie Ike megformálójaként, ő is kifejezetten nem boldog. Richardson szerződésszegésre hivatkozva fordult bírósághoz. A Rockstar egyelőre nem kommentálta a pert.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/gs/egy-klasszikus-tulelohorrort-ad-ma-ingyen-az-epic-games-store-392531.html",
-      "title": "Egy klasszikus túlélőhorrort ad ma ingyen az Epic Games Store",
-      "published": "2026-12-28T17:00:13+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Az Epic Games Store hétfői akciójában ingyenesen kínálja az Alien: Isolation játékot. A játék a Monument Valley 3-at váltja az áruházban. MeguminShiro már a váltás előtt megosztotta a címét. Az Epic november 19-én meghirdette a játékot, de a váltáskor csak a Mark of the Deep került ingyenes kínálatba. A horror játék korábban kétszer is elérhető volt az Epic akcióiban. 2020 karácsonyán vagy 2021 tavaszán játszottak már a játékot. A játék alapvetően 13 ezer forintba kerül, most 3900 forintba. A játék 2014-ben jelent meg, tizenöt évvel a Nyolcadik utas: a Halál után játszódik. Amanda, Ellen Ripley lánya, a Szevasztopol űrállomásra érkezik, ahol xenomorf vadászik rá. A játékban a mozgásérzékelő követheti az idegen útját, és néha egy öltözőszekrényben kell várni. A játékot magyar idő szerint december 29-én, kedden 17 óráig tudják hozzáadni az Epic Games Store-ban.",
       "older": false
     },
     {
@@ -290,6 +290,17 @@
       "older": false
     },
     {
+      "url": "https://fuzovelkifele.com/2026/12/behuzta-a-lions-a-hetfo-esti-rangadot/",
+      "title": "Behúzta a Lions a hétfő esti rangadót – Fűzővel kifelé!",
+      "published": "2026-12-29T07:16:59+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A Lions a hétfő esti mérkőzésben behúzta a Giants elleni mérkőzést. Az első öt támadás során a Lions több szállításban is 3-and-outot ért el, és csak két esetben sikerült tovább haladni. A második negyedben a Lions kétszer végigment a pályán, amikor Amon-Ra St. Brown és Jameson Williams együttműködött, és Jahmyr Gibbs hat pontot szerezett. A Giants támadása kezdetben egy kicsit beindult, de a végén nem tudott a célterületre jutni, mivel McCarthy nem értette el a célját, és Likely nem észrevehető volt. A harmadik negyedben a Lions három 3-and-outot és egy 38 yardos támadást végezett, majd Kayvon Thibodeaux fumblével elvágta Gibbs kezét, amit a Giants visszanyert. A Lions a végén egy TD-t szereztek, amikor Jevon Holland stripsackját összeszedezték, és a Giants két lehetőséggel is próbáltak egyenlítőt elérni, de az utolsó próbájuk nem sikerült. A Lions a mérkőzés végén 17-10-re nyertek, és a következő mérkőzésük a Bears elleni derbire készül.",
+      "older": false
+    },
+    {
       "url": "https://fuzovelkifele.com/2026/12/kidolt-linderbaum-nem-tiltjak-el-zaire-franklint/",
       "title": "Kidőlt Linderbaum, nem tiltják el Zaire Franklint – Fűzővel kifelé!",
       "published": "2026-12-29T07:54:49+01:00",
@@ -320,17 +331,6 @@
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
       "summary": "Jeremiah Trotter Jr. és öccse Josiah Trotter a 2026-os NFL-szezon 16. fordulójában sérültek meg. Mindkét játékost a térdszalag szakadása érte, így a szezon vége előtt megszakadt a játékuk. Josiah, aki a Tampa Bay Buccaneersban játszik, sérülte meg a 26–9-es győzelmében Atlanta ellen. Jeremiah, aki az Eaglesnél játszik, sérülte meg a 17–13-es veresége során Houston ellen. Az MRI vizsgálat megerősítette a súlyos sérülést. Josiah első NFL-szezonjában 133 szerelést végezett, Jeremiah harmadik szezonjában 97 szerelést mutatott be. A két játékos édesapja, Jeremiah Trotter, korábban kiváló linebacker volt az Eaglesnél. A sérülések után a két családtag között megosztható lesz a rehabilitációs fáradtság.",
-      "older": false
-    },
-    {
-      "url": "https://fuzovelkifele.com/2026/12/joe-burrow-masfel-percig-raboskodott-egy-oriasi-amerikai-zaszlo-alatt/",
-      "title": "Joe Burrow másfél percig raboskodott egy óriási amerikai zászló alatt – Fűzővel kifelé!",
-      "published": "2026-12-29T07:26:07+01:00",
-      "datePrecision": "time",
-      "publisher": "Fűzővel kifelé!",
-      "publisherHome": "https://fuzovelkifele.com/",
-      "source": "fk",
-      "summary": "Joe Burrow a Cincinnati Bengals Indianapolis Colts elleni mérkőzés előtt egy óriási amerikai zászló alatt maradt. A zászló kifeszítéséért felelős személyzet a pályán maguk alá gyűrte. Burrow megpróbált kimászni, de a zászló tovább húzódott, így nehezebbé vált a szabadulás. Aztán leguggolt és elfogadta a helyzetet, amíg egy kis szabad területet nem látott. A szabadulása után nem kapott sok együttérzést a csapattársaitól. Burrow becslése szerint több mint másfél percet töltött a lobogó alatt. A történtek miatt nem volt boldog. Joe Flacco jót nevetett a jeleneten.",
       "older": false
     }
   ],
