@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:00:22+01:00",
+  "generatedAt": "2026-12-30T06:03:48+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
@@ -59,14 +59,14 @@
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/29/kormany-ellenzek-tisza-part-fidesz-kdnp-mi-hazank-mozgalom-valasztasok-rendszervaltas-kormanyvaltas/",
-      "title": "Magyarországon erre még nem volt példa, de a politológus szerint meghatározhatja Magyar Péterék megítélését",
-      "published": "2026-12-29T16:26:00+01:00",
+      "url": "https://index.hu/belfold/pillanatkep/2026/12/30/pillanatkep-nagy-attila-tibor-evertekelo-magyar-peter-tisza-kormany-fidesz-valasztas-gazdasag/",
+      "title": "Nagy Attila Tibor: Magyar Péter mesterien kommunikál, de a kormányának még bizonyítania kell",
+      "published": "2026-12-30T05:53:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Magyarországon még nem volt példa olyan megítélésre, amely a kormány- vagy rendszerváltás kérdését határozhatná meg. A politológus szerint a választás után a két fogalom – kormányváltás és rendszerváltás – egyaránt túlságosan leegyszerűsítőek. Zsiga Bulcsú szerint a Fidesz által létrehozott rendszer hibrid rezsim, nem zárt diktatúra bukása után alakult ki. A Tisza-kormány az általános ígéretével az ország kormányzásának új irányát jelölte meg, amely a szakértői kormányzás és a politika megújítása közötti egyensúlyt célozza. A kormányzati teljesítmény értékelése több szempontból is komplex, mivel a választók támogatottsága és a politikai kultúra közötti kapcsolatok is szerepet játszanak. A kormány nehéz helyzetben van, mivel sokan várnak gyors és érzékelhető eredményeket, amelyek pozitív változásokat hoznak az életükben.",
+      "summary": "Magyar Péter mesterien kommunikál, de a kormány még nem bizonyította, hogy jobb teljesítményt tud nyújtani. Az új miniszterek többsége csetlett-botlott az állami bürokrácia útvesztőiben. A Fidesz az áprilisi választási vereség óta egyre mélyebb válságba került. A Fidesz márkanév létjogosultsága megkérdőjeleződött, mivel a támogatottsága már csak egymillió szavazóra korlátozódott. A kormányváltás vezetői rendszerváltásként értékelődik, de a közjogi változások mértéke még kérdéses. A kormányváltás nem változtatott a magyar állam egyközpontú jellegén, a települési önkormányzatok hatáskörei továbbra is elvontak maradtak.",
       "older": false
     },
     {
@@ -81,14 +81,14 @@
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/29/kiegeszito-banyajaradek-europai-unio-birosaga-europai-bizottsag/",
-      "title": "Magyar Péter aláírta: 117 milliárd forintot fizet vissza a kormány",
-      "published": "2026-12-29T07:49:00+01:00",
+      "url": "https://index.hu/kulfold/2026/12/30/amerikaiak-tobbsege-ellenzi-kuba-legicsapasok-felmeres/",
+      "title": "Sokkoló közvéleménykutatási eredmény: az amerikaiak többsége így értékeli a „precíziós csapást”",
+      "published": "2026-12-30T05:59:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "A kormány határozata szerint 117,3 milliárd forintot fizet vissza a kiegészítő bányajáradék összegének és kamatainak visszatérítésére. Az Európai Unió Bírósága 2026. január 22-én ítélt, hogy Magyarország nem teljesítette a letelepedés szabadságára vonatkozó kötelezettségeit. A bírósági döntés alapján a kiegészítő bányajáradék bevezetése szabályozásra került. Az intézkedés elsősorban más tagállamokon letelepedett vállalkozásaira vonatkozik. A hatályos rendelkezés az elsősorban nem magyar gazdasági szereplőkre terjed ki. Magyar Péter miniszterelnök októberben jelentette be, hogy a bányajáradék emelkedése 37 milliárd forinttal növeli a bevételt.",
+      "summary": "Az amerikai közvélemény több mint fele ellenzi a Kuba elleni támadást. A Washington Post és a YouGov felmérései szerint a támadás nemtetszését fejezték ki több mint fele a válaszadók között. A demokraták több mint 80 százaléka, a függetlenek pedig 55 százaléka helytelenítette a csapást. A republikánusok 54 százaléka támogatta a műveletet. Az elnök által megállított fenyegetési állításokat több mint fele a közvélemény nem támogatta. A válaszadók többsége úgy véli, hogy a támadás kevésbé biztonságossá teszi az Egyesült Államokat. Tízből hat amerikai támogatná egy olyan jogszabályt, amely korlátozza az elnök katonai akciók kivitelezését más nemzetek ellen. A közvélemény több mint fele támogatja a gazdasági nyomás alkalmazását Kuba vezetőinek elváltása érdekében.",
       "older": false
     },
     {
@@ -103,91 +103,58 @@
       "older": false
     },
     {
-      "url": "https://index.hu/gazdasag/2026/12/29/parkolas-potdij-fizetos-ovezetek-mikulascsomag-magyar-kozlony/",
-      "title": "Átírták a fizetős parkolás szabályait, eltűnhetnek a mikuláscsomagok a szélvédőkről",
-      "published": "2026-12-29T14:59:00+01:00",
+      "url": "https://index.hu/kulfold/2026/12/29/nemetorszag-leverkusen-osszedolt-epulet-robbantas-nyomozas/",
+      "title": "Az egyik lakó miatt dőlhetett össze a négyemeletes lakóház Leverkusenben",
+      "published": "2026-12-29T19:04:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Átírták a fizetős parkolás szabályait, három tényezőt figyelembe vesznek: a parkolóhelyek foglaltságát, a lakosság érdekeit és a forgalomcsillapítást. A korábbi 70 százalékos határérték teljesen eltűnt a törvényből. A törvény továbbra is hivatkozik egy 70 százalékos előírásra, de az önkormányzatok nem szabadnak bármelyik helyen szabadon bevezetni a fizetősséget. A pótdíj értesítése 2027. április 1-jétől a jármű üzemben tartójának szabályai szerint történik, nem az ablaktörlőn. A pótdíj kiszámítása változatlan marad, a 15 napos határidőn belül a teljes időszak és további két óra díja számít, később az óradíj negyvenszerese kerül számításba. A díjhatáridőn belül a járművégzőknek 19 200 forintot is fizetniük lehet a Budapest belvárosi zónában. A törvény a fizetés elindítását is befizetésnek tekinti, ha az utolsó napra hagyják az átutalást.",
+      "summary": "Egy négyemeletes lakóház Leverkusenben dőlt össze hétfőn hajnalban. A nyomozás szerint nem zárható ki, hogy a robbanás szándékos volt, és a gyanúsított egy 56 éves lakó. A ház romjai közül előkerült elektronikai eszközök és videófelvételek vizsgálata folyamatban van. Egy felvételen látható az épület belsejében felvillanó fény, amely az összeomlás előtti időszakban készült. A robbanás pontos okának, valamint a gyanúsított indítékának megállapítása folyamatban van. A gyanúsított súlyos sérüléseket szenvedett és jelenleg kórházban van, így nem lehet kihallgatni.",
       "older": false
     },
     {
-      "url": "https://telex.hu/kulfold/2026/12/29/januartol-felfuggeszti-a-honositasi-ugyintezest-az-rmdsz-alapitvanya",
-      "title": "Januártól felfüggeszti a honosítási ügyintézést az RMDSZ Alapítványa",
-      "published": "2026-12-29T17:54:18+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Januártól felfüggeszti a honosítási ügyintézést az RMDSZ Alapítványa. Az Eurotrans Alapítvány nem fogad új honosítási kérelemeket a hónap elejétől. A folyamatban lévő ügyekkel egy rövid átmeneti időszakban foglalkoznak. Az Eurotrans 2015-től segített az állampolgárság igénylésében. Az Erdélyi Magyar Nemzeti Tanács működését 2023-ban bezárták. Az alapítvány 2015-től 3,16 milliárd forintot kapott magyar állami támogatásból. 2024-ben 950 millió forintot, áprilisig 780 millió forintot is kapott. Az RMDSZ és az Eurotrans a választási kampányban több ponton is részt vett. Az RMDSZ nyíltan a Fidesz mellett kampányolt. A levélszavazás során tapasztalt szabálytalanságokat Magyar Péter a Kelemen Hunorral folytatott tárgyalásán vizsgálta. Magyar Péter azt mondta, az RMDSZ elnökétől garanciát kapott a jövőben nem avatkozásról a magyarországi pártpolitikai küzdelmekben.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/karakter/konyvespolc/2026/12/29/bukso-schwab-richard-sutis-moni-nyary-krisztian-karacsony-taplalkozas",
-      "title": "A cukor ugyanazt a dopaminígéretet szabadítja fel, mint a kábítószer vagy a szerencsejáték – Schwab Richárd és Sütis Móni",
-      "published": "2026-12-29T17:52:10+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "A cukor hatókörében ugyanaz a dopaminígéret alakul ki, mint a kábítószer vagy a szerencsejáték. Dr. Schwab Richárd és Kövérné Kalmár Mónika, aki Sütis Móniként is ismert, együttműködve készített könyvet, amely a cukor szerepét és hatásait vizsgálja. A könyv egy szokatlan vállalkozás keretében vezeti be a cukrászati gyakorlatokat. A műben bemutatnak mákos gubát kifli nélkül, vörösbabbi brownie-t és egy családi tortát, amelynek csak történetét közlik. A beszélgetésben megválaszolják, hogyan működik a cukor a süteményben és a szervezetben. A cikk végén felvetik, hogy január másodikán, délután négykor, egy rosszul sikerült munkanap végén is érdemes lehet megfogadni valamit, amit a szilveszterig eljutunk. A következő adás 2 2027. január 12-én lesz, addig az olvasók iratkozhatnak fel a Buksó podcastjaira.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/karakter/konyvespolc/2026/12/29/bukso-nyary-krisztian-schwab-richard-sutis-moni-legfontosabb-gondolatok",
-      "title": "Tudományos tény, hogy kevesebb cukorral is el lehet érni ugyanazt az örömöt",
-      "published": "2026-12-29T17:51:42+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Tudományosan igaz, hogy kevesebb cukorral is el lehet érni ugyanazt az örömöt. A desszertek készítésében a tudatos változtatás az édesség minőségének javítására irányul. Schwab Richárd és Sütis Móni együttműködésében kialakult egy új könyv, amely az egészséges táplálkozás szempontjából ismerteti a desszerteket. A koncepció alapján a kaizen elv szerint mindig egy kicsit jobb lehet a táplálkozás, de nem feltétlenül az édes íz. Az édes íz a japánul értelmezett érzékenység, amelyet a tudomány is támogat. A mitokondriumok az energiatermelés hatékony szintjének kulcsa, és túltöltésük vezethet krónikus betegségekhez. A tudomány szerint a hedonisztikus szabályozás segíthet a cukorcsökkentésben, ha az érzékenységet fejleszti.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/techtud/2026/12/29/karacsonykor-kibertamadas-erte-a-google-gemini-tesztkornyezetet-alphabet-forraskod-mistral-ai-hekker",
-      "title": "Karácsonykor kibertámadás érte a Google Gemini tesztkörnyezetét",
-      "published": "2026-12-29T17:40:37+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Karácsonykor egy kibertámadás érte a Google Gemini tesztkörnyezetét. Az elkövető egy alkalmazotti hozzáférési azonosítót érintő sebezhetőséget használt fel a bejelentésben. A támadás során a Gemini 4 Hydrogen és 4 Carbon forráskódjának másolatai kerültek el. Az Alphabet nem adta meg, hogy milyen mértékben kerültek el az adatok. A hatóságokkal együttműködve vizsgálják az esetet és azonosítják a támadót. A cég hangsúlyozza, hogy a modellek nem voltak manipuláltak, és az ügyfelek adatai nem érintettek.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/belfold/2026/12/29/bajcsy-zsilinszky-korhaz-fertozes-meningococus-tajekoztatas",
-      "title": "Meningococcus-fertőzés okozhatta a 47 éves nő halálát a Bajcsy-Zsilinszky Kórházban",
-      "published": "2026-12-29T11:38:56+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "A Bajcsy-Zsilinszky Kórházban meghalt 47 éves nő halálának okán a meningococcus-fertőzés lehetett. A fertőzés a nő boncolása során került felismerésre. A fertőzés az érintkezési úton terjedhet, légúti váladékban. A közlemény szerint a nő családja tett feljelentést, a rendőrség gondatlan veszélyeztetés gyanúja miatt nyomoz. Az ONI javaslatot tett az érintettek számára, hogy kapcsolatba lépjenek háziorvosukkal vagy népegészségügyi hatósággal. A baktérium a népesség tíz százalékában tünetmentesen hordozható. Magyarországon a betegséget 1931 óta jelentik, 2022–2023-ban 21 esetet regisztráltak.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/pcw/iphone-duo-tok-arany-muanyag-392570.html",
-      "title": "4 millió forintba kerül a 100 gramm arannyal súlyosbított, de egyébként műanyag iPhone tok",
-      "published": "2026-12-29T17:47:17+01:00",
+      "url": "https://www.gsplus.hu/pcw/a-feltort-ps5-es-ps5-pro-konzolokon-mar-nativan-lehet-futtatni-a-windows-11et-392554.html",
+      "title": "A feltört PS5 és PS5 Pro konzolokon már natívan lehet futtatni a Windows 11-et",
+      "published": "2026-12-29T22:14:22+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Egy arannyal súlyosbított, de műanyag tokot kínai üzletlánc kínál. A tok közepébe becsomagolható aranylapka súlya 10–100 gramm között változhat. A lapka súlyának növekedése hatással van a tok ára és aranytartalma alapján. A 100 grammos aranylapka esetében a tok ára 4 millió forint. A tok ára a súly függvényében növekszik, de a tok külső anyaga és mérete nem változik. A lapka csak a készülék védelmében kevés hatással van, a készülék sérülése még mindig lehetséges. A lapka eladásával lehet visszafordítani a költségeket.",
+      "summary": "A PS5 és PS5 Pro konzolokon sikerült közvetlenül Windows 11-et futtatni egy közösségi fejlesztéssel. A kísérlet teljesítménymérésig is eljutott és tesztekkel támogatott. A PS5 a Vulkan-tesztben 101 048 pontot ért el, ami kevesebb mint egy százalékkal marad el az Nvidia GeForce RTX 4060 átlagától. A PS5 Pro grafikus eredménye 139 409 és 000000 közötti pontok között volt, ami az RTX 3070 Ti szintjén áll. A grafikus feladatokban a Pro eredménye negyven százalékkal volt magasabb, mint a PS5. A két konzol egyedi AMD lapkáit egyenlőképpen lehet összevetni asztali PC-k hardverével. A Windows futtatásához szükséges kompatibilis rendszerszoftver és külön meghajtó.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/elet/31-eves-lett-flossie-a-vilag-legoregebb-elo-macskaja-392575.html",
-      "title": "31 éves lett Flossie, a világ legöregebb élő macskája, aki emberi években számolva már 140 lenne",
-      "published": "2026-12-29T17:27:48+01:00",
+      "url": "https://www.gsplus.hu/elet/budapest-tomegkozlekedes-metro-hev-bkk-mav-menetrend-szilveszter-392561.html",
+      "title": "Egész éjjel járnak a metrók és a HÉV-ek szilveszterkor Budapesten",
+      "published": "2026-12-29T21:50:53+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Flossie, a brit macska, 31 éves lett, ami emberi években 140 évet jelent. A macska 1995-ben született, amikor a Windows 95 megjelent. Kezdetben egy kóbor macskák kolóniájában élte meg a gyermekkorát. Több gazdája volt, majd 2022-ben Cats Protection gondozásába került. Az állatvédelmi szervezet segített új otthont találni neki Orpingtonban. A Guinness Rekordok Könyve 2022-ben hitelesítette 26 éves korát, és azóta évről évre megdönti azt.",
+      "summary": "Budapesten szilveszterkor egész éjjel közlekednek a metrók és a HÉV-vonalak. A négy metróvonalon folyamatosan közlekednek a szerelvények. A 4-es, 6-os, 14-es, 47-es, 50-es és 56A villamos is egész éjjel szolgál. A 72-es és 75-ös trolibuszok, valamint az 5-ös, 8E, 16-os, 57-es és 133E autóbuszok is éjszaka közlekednek. A 7-es busz módosított útvonalon közlekedik, a 100E és 200E járatok sem állnak le éjszakára. A nappali menetrend december 28-31-ig érvényes, a bevásárlóközpontokat kiszolgáló járatok 17 és 18 óra között térnek be utoljára.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/ingyen-kiprobalhatod-a-steam-legujabb-orultetet-amit-egyszerre-tobb-mint-325-ezren-tolnak-392579.html",
+      "title": "Ingyen kipróbálhatod a Steam legújabb őrültetét, amit egyszerre több mint 325 ezren tolnak",
+      "published": "2026-12-29T21:30:24+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Steam-en kapható All Passengers Buckle Up játék egy ingyenes demója december 29-én több mint 325 ezer játékos által használva volt. A játék egy kooperatív, fapados légitársaság járatának szimulációját mutatja be, ahol öt barát együtt dolgozik. A játékosok felügyelik az utasok étkeztetését, az útlevelek ellenőrzését és a csomagok felpakolását. A helyzetet váratlan katasztrófák, például viharok vagy tűz, súlyosan megterhelik. A játékban nem szabad rossz fejű utasokat felvinni, mert ez kockázatot jelenthet. A játék az őrült, agykikapcsolós szórakozás típusát képviseli, amelyet sokan várnak az év végén. A demó ingyenes, nincs kockázat, és a játék kipróbálható mindenki számára.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/masvilag/harry-potter-es-a-bolcsek-kove-harry-potter-sorozat-hbo-max-streaming-easter-egg-rejtett-utalasok-392539.html",
+      "title": "SPOILER: 10 rejtett utalás, amit nem biztos, hogy kiszúrtál a Harry Potter és a bölcsek köve első két részében",
+      "published": "2026-12-29T19:22:34+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A sorozat elején egy patkány jelenik meg Godric's Hollow-ban, amit azonosítanak Peter Pettigrewként. Hermione szobájának falán egy fénykép két vidráról, valamint a falon szarvasok alakjában forogó világítás látható. Dudley egy 1990-es videójátékban játszik, amelyben egy idős varázsló jár egy labirintusban, ami összefügg a Voldemort halhatatlanságával. A gardróbszoba falán egy zöld színű repülő motorbicikli rajza szerepel, ami Harry álmodását tükrözi. A Gringottsban a tolvajok tisztítóvizénél szerepel egy hely, amely a filmekben csak a hetedik részben jelent meg. A shopping után egy vörös hajú fiú jelenik meg, aki Ron Weasleyre emlékeztet, és ezt követően a két karakter nem találkozik.",
       "older": false
     },
     {
@@ -199,28 +166,6 @@
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
       "summary": "Az Epic Games Store újra kínálja az The Survivalists játékot ingyen. A játékban egy veszélyes szigeten kell túlélni. Felfedezhető a környezet, nyersanyagokat lehet gyűjteni és eszközöket készíteni. A szigeten élő majmokat is betaníthatják a játékban. A játékot egyedül vagy három baráttal is játszhatják. Az Epic Games Store csak az alapjátékot adja ajánlottan. A játékot a The Survivalists oldalán lehet megszerezni. A lehetőség december 30-án 17:00-ig érvényes. Ha ekkor nem vásárolják meg, a játékot már nem lehet szerezni.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/ingyen-jatekok/ingyen-ad-nektek-az-indiegala-egy-brutalis-verekedos-jatekot-392571.html",
-      "title": "Ingyen ad nektek az IndieGala egy brutális beat 'em upot, amit örökre meg is tarthattok",
-      "published": "2026-12-29T16:24:20+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "Az IndieGala oldalán ingyen elérhető a Exit Limbo: Opening PC-s változata. A játék főhőse, Mr. Rhino, egy vonatbaleset után ébred egy rémálomszerű világban. A hazajutás során szörnyekkel kell megküzdenie egy nem lineáris, oldalnézetes kalandban. A harcok során kombókat és különleges mozdulatokat kell összefűzni. A játék végtelenül retró hangulatú, synthwave elemekkel színesen kiegészített. Az ajándék korlátozott ideig érhető el, és a pontos időtartam nem ismert. A játék DRM nélkül letölthető a könyvtárban, az IndieGala oldalán.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/gs/world-of-warcraft-forever-teszt-blizzard-mmorpg-392538.html",
-      "title": "TESZT: World of Warcraft: Forever - Értem, értem, de...",
-      "published": "2026-12-29T12:01:38+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "A World of Warcraft: Forever újra kialakítja a klasszikus játék élményét, de nem oldja meg az eredeti verzió hibáit. A játék kicsit bővített, kicsit kicsinosított változata, amely az eredeti tartalmakat megőrzi, de nem hozza be a szükséges mértékben a játékosok közötti kapcsolatokat. A zónák és a küldetések újraépítése segített a közösségi élmények kialakításában, de a játékosok hamarosan már nem várják be egymást a tábortűzeken. A közösségi élmények csökkennek, mivel a célok egyre világosabbak és a játékosok egyre kevesebb időt töltnek a közösségi interakciókban. A játék a végjátékra koncentrál, amely nem segít a játékosok közötti élmények folyamatos fenntartásában. A hardcore játékosoknak csak az arany gyűjtése marad a választásuk között.",
       "older": false
     },
     {
@@ -358,9 +303,9 @@
       "name": "Telex",
       "category": "Közélet",
       "home": "https://telex.hu/",
-      "count": 5,
-      "status": "ok",
-      "detail": ""
+      "count": 0,
+      "status": "error",
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "gsplus",
