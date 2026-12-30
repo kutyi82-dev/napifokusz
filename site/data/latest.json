@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:04:15+01:00",
+  "generatedAt": "2026-12-30T18:02:55+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
@@ -37,6 +37,17 @@
       "older": false
     },
     {
+      "url": "https://formula.hu/f1/2026/12/30/most-kapjak-vissza-a-penzuket-az-f1-es-szurkolok-a-2023-as-las-vegas-i-botrany-utan",
+      "title": "Most kapják vissza a pénzüket az F1-es szurkolók a 2023-as Las Vegas-i botrány után",
+      "published": "2026-12-30T10:07:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Az F1 és a Las Vegas-i Nagydíj szervezői 3 millió dolláros keretből fizetik vissza a 2023-as versenyhétvégére jegyet váltók pénzét. Az első szabadedzés töröltének oka egy meglazult csatornafedél, amelyen Carlos Sainz áthajtott. A második szabadedzés hajnali 3:30-ra tolódott, de a nézők hajnali 1:30-kor kikísérték a területéről és nem engedték vissza. A jegytulajdonosok két szabadedzést tekintettek meg, amelyekre nem kapott visszatérítést, bár a szerződésben ilyen esetekre visszatérítési lehetőséget rögzítettek. A kereset szerint a szervezők hibájából történt a katasztrofális helyzet, és a jegytulajdonosokat megfosztották a szabadedzésektől. A keresetben az LV Paving vállalatot is alperesként nevezték meg, mivel a pálya munkálatokat bízta meg.",
+      "older": false
+    },
+    {
       "url": "https://formula.hu/f1/2026/12/29/kiket-lattak-a-legjobbnak-2026-ban-az-f1-es-csapatfonokok",
       "title": "Kiket láttak a legjobbnak 2026-ban az F1-es csapatfőnökök?",
       "published": "2026-12-29T14:14:00+01:00",
@@ -45,18 +56,7 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "Max Verstappen a csapatfőnökök által leginkább kiemelt pilóta 2026-ban. Kimi Antonelli második helyen áll a listán. Lando Norris a dobogó harmadik helyén van. Lewis Hamilton negyedik helyen szerepel. Liam Lawson ötödik helyen, George Russell hatodik. Fernando Alonso hetedik, Charles Leclerc nyolcadik. Isack Hadjar kilencedik, Pierre Gasly tízedik. A rangsor a csapatfőnökök értékeléséből származik. A pontrendszert az F1 hivatalos honlapja használja felösszegzésére.",
-      "older": false
-    },
-    {
-      "url": "https://formula.hu/f1/2026/12/29/megcserelhetik-dzsiddat-es-katart-a-2027-es-f1-es-naptarban",
-      "title": "Megcserélhetik Dzsiddát és Katart a 2027-es F1-es naptárban?",
-      "published": "2026-12-29T12:39:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "A 2027-es F1-es naptárban kérdéses lehet a Szaúd-Arábiai Nagydíj helyzete, mivel a szaúdi ország instabil. Az iráni–amerikai háborús konfliktus és a jemeni támadások feszültségei a közel-keleti régióban továbbra is jelentősek. A Katari és Dzsiddai Nagydíjak időpontjának cseréje fontolgatás alatt áll, amelyet az F1 vezetői az esetleges helyzeti kockázatok figyelembe vételével vizsgálnának. A Katari Nagydíj március 21-re kerülne előre, a Szaúd-Arábiai Nagydíj pedig december 5-ére kerülne. A bahreini Nagydíj és a februári teszt is kérdéses lehet, ha a helyzet tovább feszül. Sepang beugrása a szezon elején logikus lehet, mivel már korábban pótversenyt rendeztek ott. A bahreini teszt áthelyezése is lehetővé válik, vagyis az új helyszín lehet Sepang vagy Barcelona. A Formula-1 nem közölte semmilyen egyeztetést az áthelyezésekkel, és a helyszínre vonatkozó információk csak sajtóértesülések.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://index.hu/gazdasag/2026/12/30/knezsik-istvan-autoszerelo-szakkepzes-utanpotlas-autos-nagykoalicio/",
@@ -70,36 +70,25 @@
       "older": false
     },
     {
-      "url": "https://index.hu/gazdasag/2026/12/30/jogositvany-allami-tamogatas-gyermekvedelem-javitointezet-magyar-kozlony/",
-      "title": "Akár 2,3 millió forintot is ad az állam jogosítványra, megjelent a rendelet a jogosultakról",
-      "published": "2026-12-30T06:09:00+01:00",
+      "url": "https://index.hu/gazdasag/2026/12/30/karman-andras-penzugyminiszter-interju-koltsegvetes-euro-vagyonado/",
+      "title": "Kiderült, mikor vezethetik be az eurót Magyarországon, Kármán András a dátumot is megnevezte",
+      "published": "2026-12-30T07:56:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Az állam 2,3 millió forintot támogat a jogosítványra. A támogatás 16 éves kortól számít, akik gyermekvédelmi gondoskodásban élnek. A korhatár 25 évesről 30 évesre nőtt. A javítóintézetben nevelt fiatalok is jogosultak a támogatásra. A kikerült fiatalok egy éven belül is elérhetik a támogatást. A támogatás a vizsgára, képzésre és okmánykiállításra terjed ki, de a gyakorlati oktatásban határt húzott. A támogatás mértéke összesen 2,3 millió forint, egy kategóriára kétszer nem érhető el.",
+      "summary": "Magyarországon az euró bevezetése 2032. január elsején történhet, ha a maastrichti kritériumok 2030-ra teljesülnek. A kormány 2027-ben kezdi el a költségvetési alapokat, amelyek az infrastruktúra fejlesztésére szolgálnak. A vagyonadó 2027-ben 200 milliárd forintot hozhat eredményt, főként a luxus-területekkel érintkezők területén. A minimálbér alatti szja-terhelés csökken, és a családi pótlék megduplázódik. A nyugdíjak 3 százalékkal nőnek, és ha az infláció magasabb lesz, akkor novemberben korrigálják. A kormány a hazai kis- és középvállalkozásokat tekinti a legnagyobb növekedési lehetőségének forrásának.",
       "older": false
     },
     {
       "url": "https://index.hu/sport/futball/2026/12/30/hajobaleset-brazilia-tragedia-rio-de-janeiro-santos-diogenes-neymar/",
-      "title": "Eltűnt az élvonalbeli futballista a szörnyű hajóbaleset után, amelyben a 11 hónapos gyermeke is meghalt",
+      "title": "Az élvonalbeli futballista és 11 hónapos gyermeke is meghalt a szörnyű hajóbalesetben",
       "published": "2026-12-30T08:55:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
       "summary": "Eltűnt a Santos futballistája, Diógenes Vinícius da Silva, aki két hajó ütközésében veszítette életét. A baleset Rio de Janeiróhoz közeli Búziosban történt. A tűzoltóság kezdetben 25 sérültről és két halottról számolt be. Később a hatóságok azt közölték, hogy két nő és egy csecsemő halt meg. Diógenes édesanyja, fia és csecsemő dadája meghalt a baleset következtében. A játékos fiát kimentették a vízből, de a sérüléseiben belehalt.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/belfold/2026/12/29/fej-nyaki-daganatok-hpv-szajgaratrak-danos-kornel-semmelweis-egyetem-interju/",
-      "title": "Ledöbbent a sebész: korábban 60 feletti férfiaknál, most 50 alattiaknál is terjed a rejtélyes rákbetegség",
-      "published": "2026-12-29T18:45:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "A sebész megfigyelte, hogy a szájgaratrák most már 50 alatti férfiaknál is előfordul. A daganat első jele gyakran a nyakban való duzzanat lehet, amit a férfiak akár borotválkozás közben érzékelhetnek. A humán papillomavírus (HPV) a leggyakoribb ok a szájgaratrákhoz, különösen a 16-os típusa. A fertőzés hosszú ideig is fennmaradhat, és akár húsz-harminc évvel korábban is megfertőződhetett a beteg. A nyálteszt nem biztosítja a fertőzés kizárását, és a pozitív eredmény nem jelenti meg, hogy később daganat alakul ki. A sebész nem javasolja a nyáltesztet, mivel a diagnózis nem ad biztos választ a fertőzésről vagy a későbbi kockázatról.",
       "older": false
     },
     {
@@ -114,102 +103,124 @@
       "older": false
     },
     {
-      "url": "https://telex.hu/kulfold/2026/12/30/philomena-lee-halalhir-film-irorszag",
-      "title": "Meghalt Philomena Lee, aki évtizedekig kutatott a fia után, és akinek a történetéből Oscar-jelölt film született",
-      "published": "2026-12-30T12:04:37+01:00",
+      "url": "https://telex.hu/belfold/2026/12/30/schummer-orsolya-csezi-erzsebet-egymas-helyett-szavazo-tiszsas-kepviselok-feljelentes-elutasitas-fovarosi-nyomozo-ugyeszseg",
+      "title": "Elutasították az egymás helyett szavazó tiszás képviselők ellen tett fideszes feljelentést",
+      "published": "2026-12-30T17:56:01+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "93 éves korában meghalt Philomena Lee, aki évtizedekig keresett egy fia után. 18 éves korában terhes lett, és Anthony nevű fiát a roscreai anyaotthonban szült. A hároméves fiát az apácák Lee beleegyezése nélkül örökbe adták egy amerikai házaspárnak. Lee Angliába költözött, és évtizedeken keresztül kutatott a fiára, de a férfi 1995-ben AIDS-ben halt meg. A kereséséből 2009-ben könyv született, amit 2-2013-ban filmre is alakítottak. A filmben Judi Dench alakította Lee-t, amiért Oscar-díjra is jelölték. A történetéből kiderült, hogy az ír anyaotthonokban nyolcvan év alatt kilenc ezer gyermek halott.",
+      "summary": "A Fővárosi Nyomozó Ügyészség elutasította a feljelentést Schummer Orsolya és Csézi Erzsébet ellen. A határozat alapján a közokirat-hamisítás nem minősül bűncselekménynek. Az ügyészség szerint a szavazási jegyzőkönyv csak a szavazatok számát, nem a név szerinti adatokat rögzíti. Bóka János a Fidesz frakcióvezetője azt állította, hogy az ügyészség jogértelmezése téves, és a csíny nem lett letudva. A parlamenti jegyzőkönyvben szereplő eredmény érvényes szavazatként tünteti fel a jogellenes szavazatot. Schummer Orsolya és Csézi Erzsébet közreműködtek abban, hogy a szavazat megtörténjen. A házelnök elismerte, hogy videófelvételek szerint Schummer ismét gombot nyomott Csézi készülékén. Csézi megerősítette, hogy a szavazat az akaratával megegyező volt. Az érintett képviselők elismerték hibájukat és sajnálták a történteket.",
       "older": false
     },
     {
-      "url": "https://telex.hu/kulfold/2026/12/30/pisai-ferde-torony-ejtoernyo-ugras-feljelentes",
-      "title": "Ejtőernyővel ugrott le a pisai ferde toronyról egy férfi",
-      "published": "2026-12-30T11:45:14+01:00",
+      "url": "https://telex.hu/g7/kozelet/2026/12/30/kornyezetvedelem-vizmegtartas-m76-kis-balaton-cegauto-ado-dizeltamogatas",
+      "title": "Négy idei döntés, ami meghatározó lehet a környezetvédelemben",
+      "published": "2026-12-30T17:54:01+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Egy 32 éves férfi ejtőernyővel ugrott le a pisai ferde toronyról. Egyszerű turistának adta ki magát, és feljutott a torony tetejére. Átmászott a korláton, majd az ejtőernyőjét kinyitva zuhanás közben leesett. A landolás után összeszedte az ejtőernyőt és gyalog távozott. A rendőrség a város határán találta meg, mielőtt elhagyná a várost. A férfi szabályosan megváltotta a belépőjegyét. A rendőrség a kulturális vagy tájvédelmi értékek jogellenes használata miatt jelentette fel.",
+      "summary": "Négy idei döntés hatékonyan befolyásolhatja a környezetvédelem fejlődését. Az Élő Környezetért Felelős Minisztérium létrehozta a fenntartható vízgazdálkodásról szóló tervet, amely a víz megtartását és természetalapú megoldásokat támogat. Az M76-es út építését a természetvédelem érdekében elvették, ami előírja, hogy a jövőben más útépítések is szemléleti előnyt kapjanak. A cégautóadó emelése a 250 kilowatt feletti autókra értelmezett, melyet a környezetvédelmi hatások tekintetében különlegesnek tekintenek. A dízeltámogatás egy megélhetési jellegű problémát kezel, ahol az érintettek pénzügyi támogatásával kezelték a dráguló gázolaj hatásait. A döntések hatása a jövőben más támogatások átalakítására is lehetőséget adhat. A döntések hatékonyságát az EU-s rendszerekkel összehasonlítva nem lehet teljesen értékelni.",
       "older": false
     },
     {
-      "url": "https://telex.hu/sport/2026/12/30/diogenes-vinicius-eltunt-santos-kapusa-motorcsonak-baleset-edesanyja-kisfia-meghalt",
-      "title": "Eltűnt a Santos futballklub kapusa egy motorcsónak-balesetben, az édesanyja és a kisfia meghaltak",
-      "published": "2026-12-30T11:42:49+01:00",
+      "url": "https://telex.hu/gazdasag/2026/12/30/soros-gyorgy-alex-soros-open-society-foundation",
+      "title": "Soros György az alapítványai mellett vagyonát is a fiára bízza",
+      "published": "2026-12-30T17:51:27+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Diógenes Vinícius, a Santos futballklub kapusa, eltűnt egy motorcsónak-balesetben. A balesetet Rio de Janeiro államban, Búzios üdülőhely partjainál szenvedte. Az édesanyja, a kisfia és a kisfia dadája is meghalt a balesetben. A helyi hatóságok szerint a motorcsónak nem süllyedt el, hanem megdőlt. A fedélzeten lévők a tengerbe zuhantak. Az áldozatokat a tengerből mentették ki, és kórházba szállították. A halálukat a kórházban állapították meg. Diógenes Vinícius az egész pályafutását a Santosnál töltötte, 2026-os szezonban összesen 15 mérkőzésen lépett pályára.",
+      "summary": "Soros György a 28 milliárd dolláros családi vagyonát az Open Society Foundations alá szervezi. A változások márciustól lépnek életbe. A vagyonkezelő cég új neve a Quantum Fund Management. A Quantum Fund Management közvetlenül az Open Society Foundations alá kerül. A cég elnöke Soros György marad. Alex Soros közvetlenül felügyeli a vagyon kezelését. Andrea Soros és Tamiko Bolton is az alapítvány igazgatóságában szerepel. A Soros Fund Management 2011-től csak Soros és családjának vagyonát kezeli. A változások a 96 éves befektető által írt levél alapján történnek.",
       "older": false
     },
     {
-      "url": "https://telex.hu/kulfold/2026/12/30/leverkursen-hazomlas-aldozatok-robbanas",
-      "title": "Nyolcra emelkedett a leverkuseni házomlás áldozatainak száma",
-      "published": "2026-12-30T11:18:42+01:00",
+      "url": "https://telex.hu/transtelex/2026/12/30/tortenelmi-valsag-2026-rmdsz-elveszett-budapesti-befolyas-kormanyvalsag-bukarest",
+      "title": "Ezt nem látták jönni: együtt zuhant a Fidesszel, és történelmi válságba került 2026-ban az RMDSZ",
+      "published": "2026-12-30T17:41:52+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Leverkusenben összeomlott négyemeletes ház romjai között nyolc holttestet találtak. A mentés folytatódik, bár a többi eltűnt személy már nem kerülhetett volna a romok alá. A holttestek között három férfi, egy nő és egy gyermek személye ismert, a nyolcadik áldozat személyazonossága még nem ismert. A házban 15 lakos élt, de három nem volt ott, amikor az épület összeomlott. A robbanás mögötti okat még nem tudják megállapítani, de a ház egyik lakója, 56 éves férfi, gyanúsítva van a robbanás okozásában. A férfi sérüléseit a robbanás nem magyarázza, és a gyanúsított élettársával kapcsolatban párkapcsolati indíték is felmerült.",
+      "summary": "2026-ban az RMDSZ számos fővárosi és helyi szintű hálózatának megbukása következtében válságba került. A székelyföldi adóemelések és a tüntetések januárjában jelentek meg a szövetség első komolyabb döccenőjeként. A Fidesz mellett vezetett választási kampány a kormányzati döntések ellenére folytatódott, de az áprilisi vereség és a Tisza-kormány megalakulása megváltoztatta a helyzetet. A budapesti közvetítői szerep és a milliárdos támogatások kontrollja is elvált az RMDSZ-től. Az egyik legfontosabb alapítványa bejelentette a kettős állampolgársági ügyintézések felfüggesztését. Az RMDSZ vezetői egyre inkább hajlottak arra, hogy a megoldás Bukarestben legyen, mivel ott volt a legnagyobb hatással a helyi adók és a városi fejlesztések döntése.",
       "older": false
     },
     {
-      "url": "https://telex.hu/video/2026/12/30/mibe-fektessunk-penzugy-gazdasag-tunkli-daniel-moricz-daniel",
-      "title": "Mibe érdemes befektetni 2027-ben? Az MI-lufi könnyekben fog véget érni, de nem tudjuk még, mikor",
-      "published": "2026-12-30T11:08:16+01:00",
+      "url": "https://telex.hu/belfold/2026/12/30/mok-gyuloletbeszed-uszitas-egeszsegugyi-dolgozok-agresszio-lekopes",
+      "title": "MOK: Eljutnak hozzánk a jelzések arról, hogy a folyosókon az egészségügyi dolgozókat szidalmazzák",
+      "published": "2026-12-30T17:26:57+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "2027-ben a gazdaság különféle kihívásokkal szembesül, amelyek hatással lesznek a befektetési döntésekre. Iránban és Ukrajnában továbbra is dúl a háború, amelyek a globális pénzügyi környezetet befolyásolják. A mesterséges intelligencia hatásai továbbra is beláthatatlanok maradnak. Az EU-ban sorsdöntő választások várhatóan következnek. Magyarország kilátásai javultak az utóbbi hónapokban. A francia választások eredményei hatással lesznek a magyar gazdasági kilátásokra. Tunkli Dániellel és Móricz Dániellel végzett beszélgetésben a befektetési kilátásokról szóltak. Az MI-lufi könnyekben fog véget érni, de a pontos időpontja még nem ismert.",
+      "summary": "A Magyar Orvosi Kamara jelzi, hogy a sürgősségi osztályokon feszültség van, és több helyen felmondások és nyílt agresszió is tapasztalható. A kórházban meghalt egy 47 éves nő a várójában. A MOK kérni fogja a haláleset vizsgálati eredményeinek teljes nyilvánosságát. A kamara hangsúlyozza, hogy az egészségügyi dolgozók nem hibáztatottak, és a sürgősségin dolgozók nem viselik az évtizedes elhanyagolás következményeit. A MOK zéró toleranciát hirdet az uszító és erőszakos cselekmények ellen. A kórházban történt esetekben a folyosókon szidalmazás és fizikai erőszak is előfordul. A MOK felhívja a figyelmet arra, hogy a kormány ne vezetőcserével, hanem rendszerszintű hibákat kezeljen. A Nemzeti Védelmi Szolgálat vizsgálódik az uszító hozzászólások miatt.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/lehet-videokartyad-egyenesen-az-nvidiatol-papirbol-itt-az-uj-gs-hype-392592.html",
-      "title": "Lehet videókártyád egyenesen az Nvidiától... papírból - Itt az új GS Hype!",
-      "published": "2026-12-30T10:01:38+01:00",
+      "url": "https://www.gsplus.hu/gs/gog-ingyen-jatek-ajandek-giveaway-annas-quest-kalandjatek-392615.html",
+      "title": "Újabb ajándék érkezett a GOG-tól, amit még három napig ingyen behúzhatsz",
+      "published": "2026-12-30T17:45:01+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Az új GS Hype során összegyűjtötték az elmúlt hét legfontosabb videójátékos és filmes híreit. It Takes Two magyar szinkronját ingyenesen lehet letölteni. Steam Replay tanulságait is bemutatták a műsorban. A legrosszabb értékelésű játékokat is felvetették a listán. Az AI-alapú játékklónozás problémáját két indie fejlesztő történetével mutatják be. A Halo és Warcraft filmek, valamint egy új Alien-projekt is szerepel. A Legend of Zelda első előzetese is bemutatkozott. A műsor végén ajánlásokat tettek a játékok és filmek számára.",
+      "summary": "GOG hozzáférhető ajándékot nyújtott a kalandjátékosoknak. Anna's Questet ingyenesen behúzható január másodikáig. A játék főhőse Anna, aki egy fantáziavilágban élő, telekinetikus képességekkel rendelkező személy. A játékmenet a LucasArts klasszikusait idézi, és tartalmaz jóféle humorát. A játék kalandja közel tíz órát vesz igénybe. A játékot a GOG főoldalán a Giveaway szekciónál lehet elérni, az Add to Library gombra kattintva.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/ingyen-kiprobalhatod-a-steam-legujabb-orultetet-amit-egyszerre-tobb-mint-325-ezren-tolnak-392579.html",
-      "title": "Ingyen kipróbálhatod a Steam legújabb őrültetét, amit egyszerre több mint 325 ezren tolnak",
-      "published": "2026-12-29T21:30:24+01:00",
+      "url": "https://www.gsplus.hu/pcw/a-google-korlatozza-a-geminit-hogy-ne-lehessen-feltorni-vele-titkositasokat-392596.html",
+      "title": "A Google korlátozza a Geminit, hogy ne lehessen feltörni vele titkosításokat",
+      "published": "2026-12-30T17:36:06+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A Steam-en kapható All Passengers Buckle Up játék egy ingyenes demója december 29-én több mint 325 ezer játékos által használva volt. A játék egy kooperatív, fapados légitársaság járatának szimulációját mutatja be, ahol öt barát együtt dolgozik. A játékosok felügyelik az utasok étkeztetését, az útlevelek ellenőrzését és a csomagok felpakolását. A helyzetet váratlan katasztrófák, például viharok vagy tűz, súlyosan megterhelik. A játékban nem szabad rossz fejű utasokat felvinni, mert ez kockázatot jelenthet. A játék az őrült, agykikapcsolós szórakozás típusát képviseli, amelyet sokan várnak az év végén. A demó ingyenes, nincs kockázat, és a játék kipróbálható mindenki számára.",
+      "summary": "A Google a Gemininél új korlátozásokat vezet be, amelyek megtiltsák a modell használatát titkosítások feltörésére. A korlátozások csak a Carbon és Neon modelljeinél élnek. A Google frissíti a szabályzatot, hogy egyértelműen szerepeljen a titkosítás biztonságának csökkentésére vonatkozó tilalom. A Gemini továbbra is használható lesz biztonsági ellenőrzésekben, rendszerek védelmében és titkosítással kapcsolatos tanulásban. A korlátozásokban lehet hiba, de a Google megpróbálja csökkenteni a kutatásra és oktatásra gyakorolt hatásokat. A cél az, hogy gyorsan átmenjen a kvantumszámítógépek támadásaival szemben ellenálló titkosításra. Az OpenAI és az Anthropic szerint kutatóik sebezhetőségeket találtak egyes kriptográfiai megoldásokban, de a részleteket nem hozták nyilvánosságra.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/harry-potter-es-a-bolcsek-kove-harry-potter-sorozat-hbo-max-streaming-easter-egg-rejtett-utalasok-392539.html",
-      "title": "SPOILER: 10 rejtett utalás, amit nem biztos, hogy kiszúrtál a Harry Potter és a bölcsek köve első két részében",
-      "published": "2026-12-29T19:22:34+01:00",
+      "url": "https://www.gsplus.hu/gs/befutott-az-epic-games-store-legujabb-ingyenes-jateka-ami-egy-rakos-soulslike-igen-jol-olvastatok-392613.html",
+      "title": "Befutott az Epic Games Store legújabb ingyenes játéka, ami egy rákos soulslike, igen, jól olvastátok",
+      "published": "2026-12-30T17:00:00+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A sorozat elején egy patkány jelenik meg Godric's Hollow-ban, amit azonosítanak Peter Pettigrewként. Hermione szobájának falán egy fénykép két vidráról, valamint a falon szarvasok alakjában forogó világítás látható. Dudley egy 1990-es videójátékban játszik, amelyben egy idős varázsló jár egy labirintusban, ami összefügg a Voldemort halhatatlanságával. A gardróbszoba falán egy zöld színű repülő motorbicikli rajza szerepel, ami Harry álmodását tükrözi. A Gringottsban a tolvajok tisztítóvizénél szerepel egy hely, amely a filmekben csak a hetedik részben jelent meg. A shopping után egy vörös hajú fiú jelenik meg, aki Ron Weasleyre emlékeztet, és ezt követően a két karakter nem találkozik.",
+      "summary": "Az Epic Games Store 2026. december 21-ig ingyenesen húzható be az Another Crab's Treasure játék. Ez egy soulslike játék, amelyben egy rák főhősével játszhatunk. A főhős, Kril, elveszíti szeretett kagylóhéját, és útnak indul, hogy visszaszerezze. A víz alatti világban a műanyag hulladék elosztja a környezetet és az élőlényeket. A játékban Kril különféle eldobott tárgyakat használhat kagylóhéjként, amelyek különböző képességeket is biztosítanak. A játékban szerepel egy környezetvédelmi üzenet, amelyben az óceán lakói a civilizációnk szemetében próbálnak túlélni. A játék színes, bájos és kegyetlen kaland, amely egy apró rák szívébe is beoldalazhat. A játék eredeti ára 10 700 Ft, de 2026. december 21. 16:59-ig ingyenesen érhető el. A játékot az Epic Games Store fiókba belépve lehet bezsákolni.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/megerkezett-az-epic-games-store-ujabb-ingyenes-jateka-egy-szigeten-probalhatunk-tulelni-392572.html",
-      "title": "Megérkezett az Epic Games Store újabb ingyenes játéka, amiben a barátaiddal egy szigeten próbálhatsz meg túlélni",
-      "published": "2026-12-29T17:00:23+01:00",
+      "url": "https://www.gsplus.hu/elet/18-evesen-elhunyt-tara-a-hosi-macska-amely-2014ben-megmentette-4-eves-gazdajat-akire-egy-kutya-tamadt-392602.html",
+      "title": "18 évesen elhunyt Tara, a hősi macska, amely 2014-ben megmentette 4 éves gazdáját, akire egy kutya támadt",
+      "published": "2026-12-30T16:00:38+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Az Epic Games Store újra kínálja az The Survivalists játékot ingyen. A játékban egy veszélyes szigeten kell túlélni. Felfedezhető a környezet, nyersanyagokat lehet gyűjteni és eszközöket készíteni. A szigeten élő majmokat is betaníthatják a játékban. A játékot egyedül vagy három baráttal is játszhatják. Az Epic Games Store csak az alapjátékot adja ajánlottan. A játékot a The Survivalists oldalán lehet megszerezni. A lehetőség december 30-án 17:00-ig érvényes. Ha ekkor nem vásárolják meg, a játékot már nem lehet szerezni.",
+      "summary": "18 évesen elhunyt Tara, a macska, amely 2014-ben megvédte 4 éves gazdáját. A védekezés során egy megvadult kutya támadt a kisfiúra. A biztonsági kamerák rögzítették a történetet, amelyet ma már AI-jal készítettnek tekintenek. Tara beleszállt az ebbe, amely el akarta vonszolni a kisgyereket, majd utána elzavarta, mielőtt visszatért volna a kisemberhez. A Bakersfieldben történt esetnek rettenetes vége is lehetett. A kisfiú lábát tíz öltéssel kellett összevarrni. A kisfiú apja vágott egy montázst, amelyet az internet számosan megtekintett. A videó eredeti változatát azóta eltávolította a YouTube, hivatkozva az erőszakos tartalomra. Tara később saját oldalt is kapott, ahol gazdái azt írták, hogy december 19-én elhunyt. A hőstettrőkkel kapcsolatban a szavak érzékenyek, és a macskák is érzékenyek lehetnek a szükség esetén.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/pcw/mark-zuckerberg-aifonoke-szerint-az-emberek-mind-retardaltak-es-az-ai-teljesen-le-fogja-valtani-oket-392597.html",
+      "title": "Mark Zuckerberg AI-főnöke szerint az emberek mind retardáltak és az AI teljesen le fogja váltani őket",
+      "published": "2026-12-30T14:18:24+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Mark Zuckerberg AI-főnöke egy zártkörű rendezvényen azt állította, hogy az emberek retardáltak és hülyék, az AI pedig hamarosan le fogja váltani őket. A felvételen Wang szerint az AI jobb lesz az embereknél pénztermelésben és adminisztratív munkában. A szóban forgó állításokat az emberiséget számos szóval, mint „retardált”, „hülyé” és „szarkupac” minősítette. Wang a Meta korábbi AI-divízióját „szarkupacnak” nevezte, a Llama 4 modellt pedig „rossz modellnek” és „bad hombre”-nak hívta. A botrány után Wang az X-en kérte a bocsánatot, és megjegyezte, hogy szavait a kontextusból kiragadták. A vezető azt hozzátette, hogy továbbra is derűlátó az AI hatásával kapcsolatban, és ez biztosan megnyugtatja az embereket.",
+      "older": false
+    },
+    {
+      "url": "https://vox.hu/uj-szereplok-a-nema-vilagban-alakul-a-hang-nelkul-3/",
+      "title": "Új szereplők a néma világban – Alakul a Hang nélkül 3 - VOX.hu",
+      "published": "2026-12-30T17:30:00+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Új színészek csatlakoztak a Hang nélkül harmadik részének készítéséhez. John Krasinski ismét rendezőként veszi át a produkciót. Emily Blunt, Cillian Murphy, Millicent Simmonds és Noah Jupe visszatérnek a szereplők közé. Jack O’Connell, Jason Clarke és Katy O’Brian új szereplőként jelentek meg a sorozatban. O’Connell a Bűnösök és a csonttemplom filmjei miatt ismert a horror műfajban. A történet részletei eddig nem közölték az alkotók. A harmadik részben kérdeződik, hogy a földönkívüli lények gyenge pontjának használata mennyire jut el a történetben.",
       "older": false
     },
     {
@@ -257,15 +268,15 @@
       "older": true
     },
     {
-      "url": "https://vox.hu/scarlett-johansson-a-felelmeivel-indult-a-sotetbe/",
-      "title": "Scarlett Johansson a félelmeivel indult a sötétbe - VOX.hu",
-      "published": "2026-12-26T18:26:11+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/playoff-ranking-16-10/",
+      "title": "Playoff Ranking #16 – Fűzővel kifelé!",
+      "published": "2026-12-30T16:12:05+01:00",
       "datePrecision": "time",
-      "publisher": "VOX",
-      "publisherHome": "https://vox.hu/",
-      "source": "vox",
-      "summary": "Scarlett Johansson egy sötét, bűnügyi történetben szerepel, ahol a félelmei központi szerepet kapnak. A filmben egy New York-i nyomozó alakítja, aki tizenhárom évvel ezelőtt elítélt egy sátánista gyilkost. A kivégzés után Julie úgy gondolta, az ügy lezárható, de egy új gyilkosság visszahívja a múltba. Az áldozat vérével a templom kriptájának falára Julie nevét írják fel. A nyomozás során a színésznő egykori börtönkáplán segítségével érzi meg a gyilkos utolsó gyónását. A film a bűnügyi történetet építi fel egy természetfeletti fenyegetés alapján. A Hill-ház szelleme és az Álom doktor után a rendező most egy bűnügyi történetet mutat be.",
-      "older": true
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A rájátszás mezőnye kialakult, a csoportgyőztesek között San Francisco 49ers, Buffalo Bills, Chicago Bears, Denver Broncos, Jacksonville Jaguars, Carolina Panthers, Cincinnati Bengals, New York Giants állnak. A wild card helyezettek között Detroit Lions, Seattle Seahawks, Kansas City Chiefs, Minnesota Vikings, Pittsburgh Steelers, New England Patriots vannak. Cleveland Browns, Washington Commanders és Los Angeles Rams is részt vettek a versenyben. Green Bay Packers és Tampa Bay Buccaneers is félreállítottak a kategóriában. A Chiefs elleni meccsben Will Howard 4 ellenállást érte el, de a Mr. MVP nem szerezett touchdownot, és kétszer eladta a labdát. A Miami Dolphins 1-14-es eredménye alapján az 1/1-ért való harcban az utolsó helyen áll. A csoportban több csapat is szerepel, de a végső helyezésre csak a győztesek és a különleges eredmények hatnak.",
+      "older": false
     },
     {
       "url": "https://fuzovelkifele.com/2026/12/a-legjobb-negy-koze-jutas-a-tet-college-checkdown-16/",
@@ -276,6 +287,17 @@
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
       "summary": "Nyolc csapat versenyez a bajnoki címért, ma éjszaka kezdődnek a negyeddöntők. A Georgia Bulldogs az első kiemelésű csapat, harmadszor lett az SEC legjobbjának. A csapat 2021 és 2022 után több meccsben is nyert, többnyire 17 ponttal többet szereztek az ellenfelektől. A csapat erőssége a kiegyensúlyozottságban, a védelem és támadás egyaránt hatékony. Gunner Stockton az egyetemi foci második legpontosabban passzoló irányítója, és idén sokkal aktívabban játszik. A támadó és védelem közötti egyensúly a csapat legnagyobb erőssége. A defense tömve van jövendőbeli profikkal, különösen a Chris Cole és Raylen Wilson irányítópár.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/breaking-kirugta-general-manageret-a-cardinals/",
+      "title": "BREAKING: Kirúgta general managerét a Cardinals – Fűzővel kifelé!",
+      "published": "2026-12-30T07:58:08+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "Az Arizona Cardinals két fordulóval az alapszakasz vége előtt menesztette general managerjét, Monti Ossenfortot. Ossenfort 2023-ban vette át a klub vezetését, de a várt eredmények elmaradtak. A csapat 2023-ban 19 győzelmet ért el, 47 vereség mellett, a legjobb idényük a 2024-es volt. Az idei szezonban két mérkőzéssel a vége előtt négy győzelemnél járnak. A klub nem érte el az elvárt eredményeket, ezért a tulajdonos közleményében hangsúlyozta, hogy a szurkolók is többet érdemelnek. A keret évek alatt nem mutatott jelentős javulást, az elsőkörös választások sem váltak be, a legjobb pickjük egy jó left tackle, de a legnagyobb sztárt még nem választották.",
       "older": false
     },
     {
@@ -299,28 +321,6 @@
       "source": "fk",
       "summary": "Roger Goodell külön megdicsérte a csapatokat a 16. fordulóban mutatott versenyszellemért. A Los Angeles Chargers és a Miami Dolphins mérkőzésén külön hangsúlyt fektetett. A két csapat az utolsó másodpercekig a győzelemért küzdött, bár a végső eredményük szerint már nem volt esélyük a rájátszásra. A Chargers 22–20-ra nyert, Daniel Carlson 58 yardos mezőnygól-kísérlete segítette ezt a győzelmét. A Dolphins szurkolói reméltek, hogy a rúgás kimarad, így a vereség gyakorlatilag bebiztosította az 1/1-et. Goodell a Ravens és a Browns, valamint a Jets és a Patriots mérkőzését is példaként említette. Mindkét találkozón a csapatok keményen küzdöttek, bár már nem volt esétük a rájátszásra.",
       "older": false
-    },
-    {
-      "url": "https://fuzovelkifele.com/2026/12/ebbol-a-13-jatekosbol-kerulnek-ki-az-idei-hall-of-famerek/",
-      "title": "Ebből a 13 játékosból kerülnek ki a legújabb Hall of Famerek – Fűzővel kifelé!",
-      "published": "2026-12-30T08:27:57+01:00",
-      "datePrecision": "time",
-      "publisher": "Fűzővel kifelé!",
-      "publisherHome": "https://fuzovelkifele.com/",
-      "source": "fk",
-      "summary": "A Pro Football Hall of Fame 2027-es beiktatási osztályának végén 13 játékos kerül a szavazási folyamatba. Egyikük a Pittsburgh Steelers QB-jának, Ben Roethlisberger, aki 18 idényt töltött a csapatban és két Super Bowl-t nyert. Adrian Peterson a liga történetének ötödik legeredményesebb futója, 14 918 yarddal, és 2012-ben MVP lett. Rob Gronkowski négy Super Bowl-győzelmet ért el, ötször szerepelt a Pro Bowlon és a 2010-es évtized álomcsapatába is beválasztották. Richard Sherman háromszoros első csapatos All-Pro és ötszörös Pro Bowler volt, 2013-ban nyolc elkapással vezette a ligát. A továbbjutók között szerepelnek támadófalember, Willie Anderson, Jahri Evans és Marshal Yanda, valamint irányító Ken Anderson, elkapó Torry Holt, tight end Jason Witten, safety Darren Woodson, védőfalember Kevin Williams és pass rusher Terrell Suggs. Eli Manning és Antonio Brown kiesett a folyamatból. A döntés február 13-án lesz közzé Los Angelesben, augusztus 7-én pedig Cantonban rendezik az ünnepséget.",
-      "older": false
-    },
-    {
-      "url": "https://fuzovelkifele.com/2026/12/eltort-j-j-mccarthy-huvelykujja-jameis-winston-veszi-at-a-giants-iranyitasat/",
-      "title": "Eltört J.J. McCarthy hüvelykujja, Jameis Winston veszi át a Giants irányítását – Fűzővel kifelé!",
-      "published": "2026-12-30T08:22:02+01:00",
-      "datePrecision": "time",
-      "publisher": "Fűzővel kifelé!",
-      "publisherHome": "https://fuzovelkifele.com/",
-      "source": "fk",
-      "summary": "J.J. McCarthy törte a jobb hüvelykujját a Detroit Lions elleni mérkőzés során. A sérülés következtében a hétfői mérkőzés utolsó részében nem tudott tovább játszani. A röntgen és a további vizsgálatok alapján a törés megerősítve lett. A New York Giants irányítója, John Harbaugh, azt mondta, hogy műtétre valószínűleg nem lesz szükség. Jameis Winston váltott helyett McCarthy helyett a csapat irányítója. Winston a Dallas Cowboys elleni mérkőzésen vezeti a csapatot.",
-      "older": false
     }
   ],
   "sources": [
@@ -338,9 +338,9 @@
       "name": "Index",
       "category": "Közélet",
       "home": "https://index.hu/",
-      "count": 5,
+      "count": 4,
       "status": "ok",
-      "detail": ""
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "telex",
@@ -356,9 +356,9 @@
       "name": "GS Plus",
       "category": "Gaming és tech",
       "home": "https://www.gsplus.hu/",
-      "count": 4,
+      "count": 5,
       "status": "ok",
-      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+      "detail": ""
     },
     {
       "id": "vox",
