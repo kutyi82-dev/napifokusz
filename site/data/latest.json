@@ -1,8 +1,30 @@
 {
-  "generatedAt": "2026-12-31T12:04:13+01:00",
+  "generatedAt": "2026-12-31T18:01:01+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
+    {
+      "url": "https://formula.hu/f1/2026/12/31/amiben-az-audi-felulmulta-a-red-bull-motort",
+      "title": "Amiben az Audi felülmúlta a Red Bull-motort",
+      "published": "2026-12-31T15:48:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Az új F1-szabályrendszer első éve során három versenyzőnek kellett több erőforrás-komponenst használnia, mint a szabályok maximumát megengedő szint. Az összesen 118 extra alkatrész beszerelése az autókba az év során az egyes csapatok között eltérően oszlott el. A Mercedes csapatnak csak 19 extra alkatrészre volt szüksége, ami autónként 2,38-at jelent. Az Audi csapatnak az elektromos komponensekkel való kapcsolatban 5,5 extra alkatrészre volt szüksége, ami a Red Bull Ford Powertrainsnál lévő 7 alkatrészhez képest kevesebb volt. A Honda csapatnak az elektromos komponensekkel való kapcsolatban jelentős nehézségek voltak, mivel Fernando Alonso és Lance Stroll hét és kilenc akkumulátort használt el, miközben a szabályok csak háromat engedélyeztek. A Red Bullnál a gondok főként a hagyományos motortechnológia alkatrészeiben jelentek meg, míg az Audi esetében az elektromos komponensekkel kapcsolatos adatok is különlegesek voltak.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2026/12/31/max-a-legjobb-szenzor-az-autoban-mekies",
+      "title": "„Max a legjobb szenzor az autóban” – Mekies",
+      "published": "2026-12-31T12:28:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Max Verstappen érzékenysége az autóban az egyik legfontosabb szenzorának számít. A Red Bull vezetője ezt a képességet technikai érzékenységként írja le. Az autóban érzékelhető érzések sokszor nem mérhetők meg a hagyományos módszerekkel. A vezetők érzékelői rendszerei mesterséges intelligenciával segítik, de Verstappen érzékelése különleges. A holland vezető érdeklődése az autó dinamikájával segített a csapat fejlődésében. A szezon végén Verstappen öt győzelmet aratott, és második lett a világbajnoki összetettben.",
+      "older": false
+    },
     {
       "url": "https://formula.hu/f1/2026/12/31/olyan-vagyok-mint-az-f1-pogacarja-verstappen",
       "title": "„Akkor én vagyok az F1 Pogacarja!” – Verstappen",
@@ -37,47 +59,36 @@
       "older": true
     },
     {
-      "url": "https://formula.hu/f1/2026/12/30/elarulta-a-red-bull-mi-okozta-verstappen-rejtelyes-problemajat-2026-ban",
-      "title": "Elárulta a Red Bull, mi okozta Verstappen rejtélyes problémáját 2026-ban",
-      "published": "2026-12-30T11:00:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "Max Verstappen 2026-ban többször említette az RB22-es autó teljesítményének fokozatos csökkenését. A probléma a hátsó részén jelentkezett és a szezon végére kevésbé volt hangsút. Pierre Wache megállapította, hogy a probléma nem múlt el, csak nem panaszkodik rá. A technikai igazgató hangsúlyozta, hogy a csapat több más csapat is hasonló nehézségekkel küzd. A teljesítmény romlása az alkatrészek elhelyezésére és mozgásukra vonatkozó határok miatt alakult ki. A tömegcsökkentés a Red Bull számára a legnagyobb kihívást jelentette, mivel nem garantál köridőnyereséget, hanem függ az elérés módjától.",
-      "older": true
-    },
-    {
-      "url": "https://formula.hu/f1/2026/12/30/most-kapjak-vissza-a-penzuket-az-f1-es-szurkolok-a-2023-as-las-vegas-i-botrany-utan",
-      "title": "Most kapják vissza a pénzüket az F1-es szurkolók a 2023-as Las Vegas-i botrány után",
-      "published": "2026-12-30T10:07:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "Az F1 és a Las Vegas-i Nagydíj szervezői 3 millió dolláros keretből fizetik vissza a 2023-as versenyhétvégére jegyet váltók pénzét. Az első szabadedzés töröltének oka egy meglazult csatornafedél, amelyen Carlos Sainz áthajtott. A második szabadedzés hajnali 3:30-ra tolódott, de a nézők hajnali 1:30-kor kikísérték a területéről és nem engedték vissza. A jegytulajdonosok két szabadedzést tekintettek meg, amelyekre nem kapott visszatérítést, bár a szerződésben ilyen esetekre visszatérítési lehetőséget rögzítettek. A kereset szerint a szervezők hibájából történt a katasztrofális helyzet, és a jegytulajdonosokat megfosztották a szabadedzésektől. A keresetben az LV Paving vállalatot is alperesként nevezték meg, mivel a pálya munkálatokat bízta meg.",
-      "older": true
-    },
-    {
-      "url": "https://index.hu/belfold/2026/12/31/magyar-peter-zalaszentbalazs-gyilkossag-rendorseg-posfai-gabor/",
-      "title": "Magyar Péter Zalaszentbalázson: Négy, engedély nélkül tartott éles lőfegyvert és rengeteg lőszert találtak",
-      "published": "2026-12-31T11:49:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/31/zalaszentbalazs-gyermekgyilkossag-magyar-peter-rendorseg-roma-tragedia/",
+      "title": "„Ez kegyetlenség, ilyen nincs” – a tragédia totálisan letaglózta a helyieket és egész Magyarországot",
+      "published": "2026-12-31T17:12:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Zalaszentbalázson egy 9 éves kislányt halálosan megsebesített egy 56 éves férfi. A férfi engedély nélkül tartott sörétes fegetvert használt a támadásban. A támadás előtt a férfi közösségi médiafelületeken rasszista és fenyegető üzeneteket írt. A rendőrök a család lakásában négy éles lőfegyvert és több lőszert találtak. A kihallgatás során az elkövető nem tett vallomást, de az első eredmények szerint ittas állapotban volt. A kormányfő kérte, hogy a nyomozás átfogóan vizsgálja a rasszista és etnikai indítások lehetőségét.",
+      "summary": "Egy 56 éves férfi lőtte fejbe egy kilencéves lányt a szomszédjában lévő házban. A gyilkosság előtt a család egyik tagja jelentette be, hogy közösségi oldalon rágalmazó kommenteket talált. A rendőrök kedden és szerdán is megpróbáltak előállítani a férfi házában. A járőrök nem észleltek mozgást, de a család szerint a rendőrök dudáltak, és amikor nem jött ki senki, elmentek. A férfi több mint ötven lőszert, továbbá két csövű sörétes puskát és légpuskákat is tartott. A rendőrség szerint a viszony a két család között fokozatosan romlott, de a gyanúsított nem szélsőséges csoport tagja. A helyiek szerint a két család korábban beszélő viszonyban volt, de a viszonyuk egyik napról a másikra romlott meg. A gyilkosság előtt a férfi a vállalkozása Facebook-oldalán a romák kiirtására buzdított.",
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/31/zalaszentbalazs-gyilkossag-kislany-tragedia-magyar-peter-fegyver/",
-      "title": "„Heten élünk ebben a házban, mindannyiunkkal végezni akart” – több töltény is lehetett a zalaszentbalázsi gyilkosnál",
-      "published": "2026-12-31T11:22:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/31/orban-viktor-fidesz-zalaszentbalazs-zala-megye-tragedia-gyilkossag/",
+      "title": "„Te jó ég!” – Orbán Viktor is megszólalt a zalaszentbalázsi tragédiáról",
+      "published": "2026-12-31T12:12:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Zalaszentbalázson egy kilencéves kislányt gyilkolt meg szomszédja szomszédjában. Az 56 éves férfi engedély nélkül tartott sörétes puskával lépett be a házba. A gyermek fejbe lőtte, a sérülései következtében életét vesztette. A férfit a helyszínen elfogták. A gyilkos csövében még egy töltény volt, zsebében pedig öt töltényt találtak. A gyilkos azt mondta, heten élünk ebben a házban, mindannyiunkkal végezni akart. A gyilkosság előtt az 56 éves férfi rasszista bejegyzéseket tett közzé a Facebookon. Az áldozat egyik rokona bejelentette a rendőrséget. A miniszterelnök megszakította szabadságát és visszatért Magyarországra, hogy Zalaszentbalázsra utazik. A szülei még mindig sokkos állapotban vannak.",
+      "summary": "Orbán Viktor Facebook-oldalán „Te jó ég!” kifejezést használt a Zalaszentbalázsi tragédiáról. A kislány halálos megsebesülése után a politikusok között széles körben nyilvánult meg a részvétel. Egy 56 éves férfi engedély nélkül sörétes fegyverrel riasztott meg egy kilencéves kislányt. A férfi korábban rasszista és fenyegető bejegyzéseket tett közzé. A rendőrség megpróbálta előállítani a férfi otthonát, de nem találta ott. A miniszterelnök Ausztriából érkezett a helyszínre, a belügyminiszterrel együtt. Az áldozat édesapja másnap idézte fel a történteket. Január 1-jén a Parlament előtt gyertyás virrasztást tartanak az áldozat emlékére.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/belfold/2026/12/31/zalaszentbalazs-gyilkossag-roma-kislany/",
+      "title": "Rettegett a fenyegetésektől a Zalaszentbalázson meggyilkolt kilencéves kislány",
+      "published": "2026-12-31T15:49:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "A Zalaszentbalázson meggyilkolt kilencéves kislány félt a szomszéd által küldött fenyegetésektől. A család kétszer is a rendőrséghez fordult a fenyegetések miatt. A kislány halála előtt pár órával mondogatta szüleinek, hogy egy bácsi fogja törni a házat, és fegyverrel fog jönni. A rendőrök a ház előtt megálltak, dudáltak, öt percet vártak, majd elhajtottak, nem mentek be a házba. Rácz Béla szerint a tragédia megelőzhető lett volna, ha a rendőrök bementek volna a házba. A miniszterelnök elmondta, hogy a járőrök megállapították, a férfi nincs otthon. Kadét Ernő felvetette, hogy a rendőrök bevitték volna-e egy roma férfi esetében, ha fenyegetőzik. Rácz Béla úgy véli, a gyűlöletkeltés a hétköznapok részévé vált, és a társadalomban fennáll a rasszizmus. A miniszterelnök elmondta, hogy elnézést kért a családnál a magyar állam nevében. A Roma Sajtóközpont átvállalta a temetés és virrasztás költségeit.",
       "older": false
     },
     {
@@ -92,135 +103,113 @@
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/31/zalaszentbalazs-gyilkossag-roma-onkormanyzat-kepernyofoto-rasszista-poszt-gyanusitott/",
-      "title": "Képernyőfotókat gyűjtött a roma önkormányzat a zalaszentbalázsi gyilkosság gyanúsítottjának posztjairól",
-      "published": "2026-12-31T06:18:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "A Zalaszentbalázsi gyilkosságban egy 56 éves férfi lőtte le egy kilencéves roma kislányt. A férfi a tragédiával előző nap rasszista és fenyegető Facebook-bejegyzéseket tett közzé. A kislány hozzátartozója feljelentést tett a rendőröknek. A rendőrök a férfit a szomszédjában élő kislány lőtte le. A Magyarországi Romák Országos Önkormányzata képernyőfotókat gyűjtött a gyanúsított posztjairól. A szervezet kérte a hatóságokat, hogy alaposan vizsgálják az esetet, különös tekintettel a rasszista indítékra.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/belfold/2026/12/31/csernus-imre-ujevi-fogadalmak-valodi-valtozas/",
-      "title": "Csernus Imre: Az emberek félnek a változástól, mert nincs önbizalmuk",
-      "published": "2026-12-31T11:25:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Az emberek félnek a változástól, mert nem bíznak önmagukban. Az új év gyakran ígéretet hoz, de a lelkesedés gyorsan csökken. Csernus Imre pszichiáter szerint a valódi változás nem a naptárfordulóval kezdődik. A megváltoztatás egy őszinte felismerés és egy tudatos döntés során indul. A változás nem az időpont, hanem a belső folyamat következménye. A megígért változások gyakran nem valósulnak meg, mert az ember nem bízik önmagában.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/belfold/2026/12/31/magyar-peter-zalaszentbalazs-emberoles",
-      "title": "Magyar Péter: Ez a veszteség minden magyar vesztesége",
-      "published": "2026-12-31T11:41:51+01:00",
+      "url": "https://telex.hu/ellenorzo/2026/12/31/fact-check-tenyellenorzes-eszkozok-invid-reveye",
+      "title": "Rajtad múlik, hogy immunis vagy-e az álhírekkel szemben, de hadd segítsünk néhány tippel",
+      "published": "2026-12-31T17:50:20+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Zalaszentbalázs egy 56 éves férfi agyonlőtte egy kilencéves, roma származású kislányt. A gyilkosság után a férfi rasszista, fenyegető bejegyzéseket tett közzé közösségi oldalán. Az áldozat egyik rokona bejelentést tett a rendőrségen a bejegyzések miatt. A rendőrség azonnal nyomozást indított, és a gyanúsított kihallgatását folytatja. A férfit nem találták otthon, de a házban illegálisan tartott lőfegyvereket találtak. A miniszterelnök és a belügyminiszter érkezésekor az újságírókat hátraterelték, a helyszínt lezárták. A miniszterelnök szerint a gyilkosság rasszista, etnikai indíttatású lehetett, és kérte minden magyar állampolgár együttműködését.",
+      "summary": "Nincs biztos eszköz az álhírek ellen, de a józan ész és szkepticizmus segít a kiszűrésben. Az álhírterjesztők érdeke az érzelmi reakciók vagy hatalom megszerezése. Az állítások igazságát nem lehet csak egy idézett mondat alapján megítélni. A kontextus és a források ellenőrzése fontos, például a Lancet tanulmányának visszavonása és a szerző elvételének ismerete. A kép- és videók ellenőrzése segíthet, de nincs 100 százalékos bizonyíték a manipulációra. A tényellenőrző oldalak módszertana nyilvános, de a médium megbízhatósága és a források minősége is értékelendő.",
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/31/zalaszentbalazs-emberoles-9-eves-roma-lany-helyszini-riport",
-      "title": "A roma önkormányzat elnöke: Hat töltény volt a zalaszentbalázsi lövöldöző zsebében",
-      "published": "2026-12-31T11:19:27+01:00",
+      "url": "https://telex.hu/belfold/2026/12/31/merkely-bela-sote-rektor-vizsgalat-eredmeny-tavozas",
+      "title": "Megvan a Merkely Béla ellen indított vizsgálat eredménye",
+      "published": "2026-12-31T17:44:42+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Zalaszentbalázsán egy 56 éves férfi engedély nélkül tartott sörétes fegyverrel lőtte fejbe egy 9 éves roma kislányt. A gyilkosság után a rendőrség a helyszínre érkezett és az elkövetőt elfogta. A miniszterelnök korán reggel megszakította szabadságát és Ausztriából Zalaszentbalázsra utazott. A roma önkormányzat elnöke, Dancs Mihály, a helyszínre érkezett a család házában, aki támogatást ígért a család számára. A család elmondása szerint a kislány a szülei ágyában feküdt, és a szomszéd lépett be a szobába, ahol fegyvert rántott és lelőtte a gyermeket. A szomszéd szerint hat töltény volt az elkövetőnél, amit a lakásban találtak meg. A szomszéd a Telexnek elmondta, hogy látta, hogyan reagáltak a gyerekkal kapcsolatban, de nem tudtak segíteni a kislányon.",
+      "summary": "Merkely Béla megszegte a rektori munkaviszonyából eredő kötelezettségeit. Két hozzátartozója egyetemi foglalkoztatása során nem jelentette be haladéktalanul az összeférhetetlenségi helyzetet. Hatáskör hiányában saját érintettsége ellenére egyedi munkáltatói jogkörátruházási intézkedéseket hozott. A Semmelweis Egyetem fenntartója által indított vizsgálat eredménye ezt állapította meg. A kuratórium újabb vizsgálatot is elrendelte, de nem részletezte a hatáskörét. A fenntartó megszüntette a felfüggesztést, és a rektori megbízás 2027. január 1-jével együtt megszűnik.",
       "older": false
     },
     {
-      "url": "https://telex.hu/g7/kozelet/2026/12/31/kozpenz-adatbazis-fejlesztes-koltseg-hasznalhatosag",
-      "title": "Uniós nyomásra fejlesztett közpénzadatbázist a Fidesz-kormány, olyan is lett",
-      "published": "2026-12-31T10:49:59+01:00",
+      "url": "https://telex.hu/belfold/2026/12/31/a-nemzeti-nyomozo-iroda-veszi-at-a-nyomozast-a-zalaszentbalazsi-emberoles-ugyeben",
+      "title": "Rasszista, etnikai alapú motiváció is felmerült, így az NNI veszi át a zalaszentbalázsi emberölés nyomozását",
+      "published": "2026-12-31T17:14:16+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A Fidesz-kormány által létrehozott Központi Információs Közadat-nyilvántartási-portál (KIF) az Európai Unió által előírt átláthatósági elvárásokra válaszol. A portál az állami szervezetek ötmillió forint feletti szerződéseit szolgálja fel, de az adatok tartalmi ellenőrzését az üzemeltető nem végezi. A KIF fejlesztéséhez összességében 349 millió forint költésre került, ebből 26,5 millió forint az idén történt korszerűsítés. A szerződések többször szerepelnek, mert minden részteljesítés után újra megjelennek, így a valódi állomány mérete nem ismert. Az adatok formai kontrolljai hiányoznak, például üres mezőkkel vagy nem egységes nevekkel szerepelnek a szervezetek. A közbeszerzések és szerződések összekapcsolása hiányzik, mert a KIF és az EKR között nincs automatikus adatkapcsolat. A NAVÜ nem ellenőrzi az adatok tartalmát, az ellenőrzési jogkör a Nemzeti Adatvédelmi és Információszabadság Hatóságé.",
+      "summary": "A Zalaszentbalázban egy 56 éves férfi agyonlőtte egy 9 éves, roma származású kislányt. A bűncselekmény helyszínén lefoglaltak egy bajkál típusú sörétes vadász lőfegyvert, amivel a gyilkosság elkövetésére használták. A férfi ruházatának vizsgálata során több mint 50 lőszert találtak. A rendőrök korábban állították, hogy a két család között rossz szomszédi viszony alakult ki, amely eszkalálódott a tragikus bűncselekménnyé. A nyomozás során felmerült, hogy a közösségi médiában rasszista, etnikai jellegű fenyegető üzenetek is jelentek meg. A gyanúsított vallomásában azt mondta, hogy a lövés nem volt emberre irányuló, és nem volt rasszista indítéka. A nyomozás folyamatban van, és az országos hatáskörű Nemzeti Nyomozó Iroda végzi a vizsgálatot.",
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/31/baka-andras-gyertyat-gyujtott-zalaszentbalazs-emberoles-9-eves-kislany",
-      "title": "Baka András gyertyát gyújtott a Zalaszentbalázson megölt kislány otthonánál",
-      "published": "2026-12-31T10:36:06+01:00",
+      "url": "https://telex.hu/gazdasag/2026/12/31/csodeljarast-kezdemenyezett-a-lounge-event-kft",
+      "title": "Csődeljárást kezdeményezett a Lounge Event Kft.",
+      "published": "2026-12-31T16:58:42+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Baka András gyertyát gyújtott a Zalaszentbalázson megölt kislány otthonánál. A kislány szülei kijöttek a házból, és az államfő személyesen fejezte ki részvétét. A köztársasági elnök hangsúlyozta, hogy az ország egészében van együttérzés a gyászban. A tragédiához vezető okok és az indíték feltárása a hatóságok feladata. A feltételezett elkövető egy nappal korábban rasszista bejegyzéseket tett közzé közösségi oldalán. A rendőrök megkísérelték az emberölés elkövetőjét előállítani, de nem találták otthon.",
+      "summary": "A Lounge Event Kft. csődeljárást kezdeményezett a Fővárosi Törvényszékhez. A cég állítja, hogy jogellenes lefoglalások miatt nem érheti el a kötelezettségei teljesítéséhez szükséges pénzeszközöket. Több nagy partner, köztük állami megrendelők, megtagadták az elvégzett munkák ellenértékének kifizetését. A cég hangsúlyozza, hogy jelentős saját tőkéjével rendelkezik, de likviditása csak moratórium esetén biztosítható. A cég átadta a teljes tartozáslistát az NRÜ-nek, amely 12 alvállalkozó részére 350 millió forintot fizetett ki, ami az alvállalkozói tartozások csak 8,5 százalékát jelenti. A cég több milliárd forinttal tartozik az állami rendezvényen dolgozóknak, mivel az állam júniusban felbontotta keretszerződését a Lounge Eventtel.",
       "older": false
     },
     {
-      "url": "https://telex.hu/belfold/2026/12/30/engedely-nelkul-tartott-soretes-fegyverrel-lott-le-egy-kilenceves-roma-lanyt-egy-56-eves-ferfi-zalaszentbalazson",
-      "title": "Engedély nélkül tartott sörétes fegyverrel lőtt le egy kilencéves roma lányt egy 56 éves férfi Zalaszentbalázson",
-      "published": "2026-12-30T21:51:00+01:00",
+      "url": "https://telex.hu/belfold/2026/12/31/budapest-szilveszter-petarda-tuzijatek-szabalyok-idopont",
+      "title": "Ezek a szabályok: tűzijátékozni csak nagyon kevés helyen lehet szilveszterkor Budapesten, petárdázni pedig továbbra is tilos",
+      "published": "2026-12-31T15:37:42+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Egy 56 éves férfi Zalaszentbalázson engedély nélkül tartott sörétes fegyverrel lőtt le egy kilencéves roma lányt. A gyilkosság után a rendőrök az elkövetőt elfogták a helyszínre érkezésük után. Az elkövető korábban rasszista fenyegető bejegyzéseket tett közzé közösségi oldalán. Az áldozat egyik rokona a rendőrségnek bejelentette a bűncselekményt. A miniszterelnök jelentette be, hogy az eset után az első szó a részvét, és minden magyar ember az áldozat családjával van. A helyszínen jelenleg több rendőri egység dolgozik, és a rendőrség folyamatosan jelenti az eset minden körülményét.",
+      "summary": "Budapesten szilveszterkor csak néhány kijelölt területen lehet tűzijátékozni. A petárdázás továbbra is teljes éven át tilos. A tűzijátékok használata korlátozott időszakban történik, 8 órától 2 óráig december 31-én. A 2. és 3. kategóriájú tűzijátékok csak ezen időszakban és kijelölt helyeken használhatók. A petárda bármikor és bármely helyen tilos, mert nagy zajt és tűzveszélyt okoz. Minden pirotechnikai eszközön szerepel a CE-jelölés és a használati utasítás.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/johnny-depp-karibtenger-kalozai-reboot-folytatas-margot-robbie-pletyka-392626.html",
-      "title": "Johnny Depp Jack Sparrow-ként térhet vissza A Karib-tenger kalózai hatodik részében, de nem az övé lesz a főszerep",
-      "published": "2026-12-31T11:55:00+01:00",
+      "url": "https://www.gsplus.hu/pcw/teszt-roborock-saros-20-neo-szivos-seged-392621.html",
+      "title": "TESZT: Roborock Saros 20 Neo – szívós segéd",
+      "published": "2026-12-31T17:43:00+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Johnny Depp visszatérhet a Karib-tenger kalózai sorozatába, de nem fog főszerepet játszani. A hatodik epizód főszereplője Margot Robbie lesz. Depp kalózkapitánya továbbra is kulcsfontosságú a történetben, de a forgatókönyvben fiatalabb férfit képzelnek el. A szkript formálódik, a munka már a végénél jár. Depp csak akkor hajlandó visszatérni, ha az új film méltó lezárást ad a sorozatnak. A franchise visszatérése nem biztos, hogy folytatás, vagy újraindítás. Az előző epizód felemás fogadtatásban volt.",
+      "summary": "A Roborock Saros 20 Neo egy felső kategóriás robotporszívó, amely hasonlít az alapmodellre, de néhány részen kicsit módosítva. A doboz kicsomagolása egyszerű és a belső részek pontosan elválasztva vannak. A beüzemelés során az applikációba regisztrálás és beállítások végrehajtása szükséges, amelyek magyarul is elérhetőek. A robot 36 000 Pa szívóerőt és DuoDivide főkefét kínálja, valamint a FlexiArm Arc oldalkefét is használja. A navigáció hagyományos LiDAR és kamera szenzorokkal működik, ami lassabban és pontatlanabban működik, mint a StarSight 2.0 rendszer. A robot képes akadályokat felismerni, fotókat készíteni és a foltokat többször erősebben tisztítani.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/monster-jam-monster-truck-akcio-delisting-steam-gog-thq-milestone-versenyjatek-392625.html",
-      "title": "Két versenyjáték pár óra múlva végleg eltűnik az áruházakból, fillérekért lehet most megvenni őket",
-      "published": "2026-12-31T11:20:00+01:00",
+      "url": "https://www.gsplus.hu/gs/itt-az-idei-utolso-ingyenes-epic-games-store-ajandek-amiben-kozosen-rabolhatunk-ki-bankokat-392639.html",
+      "title": "Itt az idei utolsó ingyenes Epic Games Store ajándék, amiben közösen rabolhatunk ki bankokat",
+      "published": "2026-12-31T17:00:00+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Két versenyjáték távozik az áruházakból, amelyek a Monster Jam Steel Titans és a Steel Titans 2 nevűek. A játékok már nem érhetők el a PlayStation és az Xbox Store-ból. A GOG figyelmeztetés szerint a vásárlók december 31-én 23:59-ig tudnak behúzni őket. A távozás érdekében nem tisztázott, hogy más platformok is érintettek-e a döntést. A Rainbow Studios a játékok fejlesztésében részt vett az MX vs. ATV sorozat után. A Milestone tulajdonos, aki 2027. február 28-án dobja piacra a Monster Jam Mania játékot, valószínűleg vezette a két játék eltűnését.",
+      "summary": "Az Epic Games Store az idei utolsó ingyenes ajándékát a Payday 3-jának adta. A játék 2023-ban indított, de a felvételkor jelentős csalódás értékelte a játékosokat. A fejlesztők azóta csiszolgatják a játékot, átültették Unreal Engine 5-re, újraírták a kampánymód sztoriját és ingyenessé tették egy részét a fizetős tartalomnak. A Payday 03 egy kooperatív FPS, ahol három játékos együtt végezheti a rablásokat New York különböző helyszínein. A játékban a tervezés és taktika fontos, több megközelítés is elérhető. Az ajándék ingyenes marad 2027. január 1-ig, 17:00 óráig, majd a kínálat frissül.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/heroes-of-might-and-magic-v-unreal-engine-5-remake-mod-rajongoi-projekt-392589.html",
-      "title": "A Heroes of Might & Magic V rajongói remake-je Unreal Engine 5-tel hozza vissza a klasszikust",
-      "published": "2026-12-31T10:57:00+01:00",
+      "url": "https://www.gsplus.hu/masvilag/a-wytches-boszorkanyai-tenyleg-remisztok-de-az-emberek-meg-naluk-is-rosszabbak-392458.html",
+      "title": "A Wytches boszorkányai tényleg rémisztők, de az emberek még náluk is rosszabbak",
+      "published": "2026-12-31T16:10:00+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Heroes of Might & Magic V egy független remake-je közeleg, amelyet a rajongók vezetnek. A fejlesztés az Unreal Engine 5-tel történik. A projekt hosszú ideje tart, és már konkrét terveket készített a megjelenésre és a hosszútávú támogatásra. A legfontosabb cél a többjátékos játékélmény felújítása. A játék dedikált multiplayer szerverekkel rendelkezik, így nem kell külső alkalmazásokat használni LAN kapcsolat létrehozására. Beépített rangsorolási rendszer és Arena mód is szerepel a tervekben. A késleltetés és a szétesés problémáinak orvosolása is cél. A látványos elemek későbbi felülvizsgálata alatt állnak. A pontos megjelenési dátum még nincs, de 2027-ben számíthatók a változat érkezésére.",
+      "summary": "A Wytches című képregény Scott Snyder által készített, ahol boszorkányok helyett emberhússal táplálkozó, természetellenes lények jelennek meg. Ezek a lények az erdők mélyén és a fák belsejében rejtőznek, torz testükkel és idegenszerű mozgásukkal. A boszorkányok nem szokásos mesékből származó alakok, hanem ősi, természetfeletti lények, akik gyógyulást, hosszabb életet és más előnyöket kínálnak. Cserébe azonban emberáldozatokat követelnek, és az áldozatot nem mindig a kérő vállalja. Az emberek szándékosan másokat is felajánlhatnak, ami további áldozatokat hozhat létre. A történet legfontosabb gondolata az, hogy a legkegyetlenebbek között az emberi döntések lehetnek a valódi veszély. A család szereplői, különösen Charlie és Sailor, személyes problémáik és múltjuk miatt érzékenyek és feszültségekkel teli helyzetben vannak.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/pcw/asrock-steam-machine-deskmeet-x600-ces-2027-392587.html",
-      "title": "Az ASRock elkészítette a Steam Machine konkurensét, ami bővíthető és erősebb, mint a Valve kockája",
-      "published": "2026-12-31T10:33:00+01:00",
+      "url": "https://www.gsplus.hu/gs/2027-januari-jatekmegjelenesek-until-dawn-2-titan-quest-2-forza-horizon-6-racers-paradise-metroid-ravenous-tropico-7-stranger-than-heaven-rollercoaster-tycoon-wonderworks-392612-o1.html",
+      "title": "Erősen indul 2027: Januárban folytatódik az Until Dawn és a Titan Quest, és sok nagy széria bővül új megjelenéssel",
+      "published": "2026-12-31T13:01:00+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "ASRock bemutatja a Steam Machine riválisát, amely a DeskMeet X600 alapján épül. A gép 8 literes házban kerül jelenetbe, AM5 alaplapra készül. Négy DDR5 memória-foglalatot tartalmaz, összesen 256 GB-t támogat. Két M.2 SSD-foglalat van, együk PCIe 5.0-s, együk SATA-csatlakozó is. 500 wattos, 80 Plus Bronze minősítésű tápegység biztosítja a tápellátást. A rendszer a Ryzen 7000, 8000 és 9000-es család tagjait támogatja, legfeljebb 65 wattos TDP-ig. AMD Radeon RX 9060 XT Pro (16 GB GDDR6) grafikus kártya szerepel. A grafikus kártya alapján a gép teljesítményénél jelentősen komolyabb, mint a Valve kockája. A Valve gépével összehasonlítva a magas ár egyik legnagyobb problémája. A gép bővíthető, a vásárló választja a hardverkomponensek közül, amelyeket a gépbe helyez. A CES 2027-en minden részlet kiderül.",
+      "summary": "2027. januárban több nagy játék indul meg, beleértve az Until Dawn 2-et és a Titan Quest 2-et. A PlayStation az Until Dawn 2-vel, a Nintendo a Metroid Ravenoussal, az Xbox pedig a Forza Horizon 6-ot hozza a PS5-re. A január 7-én PC, PS5, XSX és Switch-en indul az Armatus, a BrokenLore: ASCEND és az Emberville (Early Access). Január 8-án PC-en indul az Ember and Blade (Early Access). A január 12-én PC-en jelenik meg a Maximum Thunderness. A január 13-án PC-en indul a Guild Wars: Afterlife, a Lucky Luke: The Lonesome Cowboy Collection pedig több platformon is elérhető. A január 14-én PC, Switch és Switch 2-en indul a Danganronpa 2x2. A január 15-én PC, PS5, Android és iOS-en jelenik meg az Ananta, a Stranger Than Heaven pedig a PC, PS5 és XSX-en érhető el. A TankRat is január 15-én indítja meg a PC és PS5-en. A játékok között szerepelnek új történetek, különböző stílusok és különböző játékmódok.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/gog-ingyen-jatek-ajandek-giveaway-annas-quest-kalandjatek-392615.html",
-      "title": "Újabb ajándék érkezett a GOG-tól, amit még három napig ingyen behúzhatsz",
-      "published": "2026-12-30T17:45:01+01:00",
+      "url": "https://www.gsplus.hu/gs/steam-ingyen-jatek-deep-drift-signal-below-392616.html",
+      "title": "Egy igazi mélytengeri kalanddal vár mindenkit a Steam legújabb ingyenes játéka, de csak pár hetünk van behúzni!",
+      "published": "2026-12-30T18:05:02+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "GOG hozzáférhető ajándékot nyújtott a kalandjátékosoknak. Anna's Questet ingyenesen behúzható január másodikáig. A játék főhőse Anna, aki egy fantáziavilágban élő, telekinetikus képességekkel rendelkező személy. A játékmenet a LucasArts klasszikusait idézi, és tartalmaz jóféle humorát. A játék kalandja közel tíz órát vesz igénybe. A játékot a GOG főoldalán a Giveaway szekciónál lehet elérni, az Add to Library gombra kattintva.",
+      "summary": "A Steam legújabb ingyenes játéka a Deep Drift Signal Below. A játék a mélytengeri búvárkodásról szól. A játékmenetben mélyebbre merülünk, hogy értékesebb zsákmányt szerezzünk fel. A tengerfenék lakói folyamatosan megpróbálnak meggyőzni, hogy visszajöjjünk az eredeti helyre. A játék a SteamWorld Dig menetét hasonlítja. A játék január 15. után 3 dollárba fog kerülni. A behúzás a január 15. előtt történhet. A behúzáshoz elegendő a linkre való kattintás és a Könyvtárhoz adás gombra való kattintás.",
       "older": false
     },
     {
@@ -243,7 +232,7 @@
       "publisherHome": "https://vox.hu/",
       "source": "vox",
       "summary": "Új színészek csatlakoztak a Hang nélkül harmadik részének készítéséhez. John Krasinski ismét rendezőként veszi át a produkciót. Emily Blunt, Cillian Murphy, Millicent Simmonds és Noah Jupe visszatérnek a szereplők közé. Jack O’Connell, Jason Clarke és Katy O’Brian új szereplőként jelentek meg a sorozatban. O’Connell a Bűnösök és a csonttemplom filmjei miatt ismert a horror műfajban. A történet részletei eddig nem közölték az alkotók. A harmadik részben kérdeződik, hogy a földönkívüli lények gyenge pontjának használata mennyire jut el a történetben.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://vox.hu/a-magazin-2027-januar/",
@@ -290,17 +279,6 @@
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/playoff-ranking-16-10/",
-      "title": "Playoff Ranking #16 – Fűzővel kifelé!",
-      "published": "2026-12-30T16:12:05+01:00",
-      "datePrecision": "time",
-      "publisher": "Fűzővel kifelé!",
-      "publisherHome": "https://fuzovelkifele.com/",
-      "source": "fk",
-      "summary": "A rájátszás mezőnye kialakult, a csoportgyőztesek között San Francisco 49ers, Buffalo Bills, Chicago Bears, Denver Broncos, Jacksonville Jaguars, Carolina Panthers, Cincinnati Bengals, New York Giants állnak. A wild card helyezettek között Detroit Lions, Seattle Seahawks, Kansas City Chiefs, Minnesota Vikings, Pittsburgh Steelers, New England Patriots vannak. Cleveland Browns, Washington Commanders és Los Angeles Rams is részt vettek a versenyben. Green Bay Packers és Tampa Bay Buccaneers is félreállítottak a kategóriában. A Chiefs elleni meccsben Will Howard 4 ellenállást érte el, de a Mr. MVP nem szerezett touchdownot, és kétszer eladta a labdát. A Miami Dolphins 1-14-es eredménye alapján az 1/1-ért való harcban az utolsó helyen áll. A csoportban több csapat is szerepel, de a végső helyezésre csak a győztesek és a különleges eredmények hatnak.",
-      "older": false
-    },
-    {
       "url": "https://fuzovelkifele.com/2026/12/aaron-rodgers-neve-is-felmerult-a-giantsnel/",
       "title": "Aaron Rodgers neve is felmerült a Giantsnél – Fűzővel kifelé!",
       "published": "2026-12-31T08:30:00+01:00",
@@ -309,6 +287,17 @@
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
       "summary": "Aaron Rodgers neve felmerült a New York Giants irányítóhelyzetének megoldásaként. A klub már előzetes kapcsolatot is felvett vele, de a szerződés jelenleg nem tűnik valószínűnek. Rodgers egy házát még mindig New Jersey-ben tartja, 11 mérföldnyire a MetLife Stadiumtól. A Giants jelenleg Jameis Winstonra bíz, aki az egyetlen egészséges irányító az aktív keretben. John Harbaugh szerint több feltételnek kell teljesülnie ahhoz, hogy Rodgers csatlakozna a klubhoz. Rodgersnak jó kapcsolata van a Giants jelenlegi vezetőedzőjével, John Harbaugh-tal.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2026/12/rekordbirsagot-kapott-george-pickens-mert-nem-all-szoba-a-sajtoval/",
+      "title": "Rekordbírságot kapott George Pickens, mert nem áll szóba a sajtóval – Fűzővel kifelé!",
+      "published": "2026-12-31T08:08:55+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "George Pickens, a Dallas Cowboys elkapója, 100 ezer dollárra büntetett az NFL-től. Ez az összeg az NFL történetében a legmagasabb, amit ilyen vétségért adtak ki. Pickens november 22-én utolsó alkalommal nyilatkozott, a Tennessee Titans elleni mérkőzés után. A liga decemberben értesült a sorozatos szabálysértéseiről, és múlt héten hivatalos figyelmeztetést adott ki neki. Pickens a Jacksonville Jaguars elleni mérkőzés után is nem állt szóba az újságírókkal. A liga további büntetéseket is számíthat, ha Pickens továbbra sem nyilatkozik.",
       "older": false
     },
     {
@@ -349,9 +338,9 @@
       "name": "Index",
       "category": "Közélet",
       "home": "https://index.hu/",
-      "count": 5,
+      "count": 4,
       "status": "ok",
-      "detail": ""
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "telex",
