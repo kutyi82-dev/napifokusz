@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-31T06:04:08+01:00",
+  "generatedAt": "2026-12-31T12:04:13+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
+    {
+      "url": "https://formula.hu/f1/2026/12/31/olyan-vagyok-mint-az-f1-pogacarja-verstappen",
+      "title": "„Akkor én vagyok az F1 Pogacarja!” – Verstappen",
+      "published": "2026-12-31T09:47:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Max Verstappen 2026-ban kritizálta az új motorszabályokat, de alkalmazkodott hozzájuk. Las Vegasban szinte végig vezetve nyert, és Abu Dhabiben a 12-es kanyarban sokat előzött. Pierre Gasly a futamot Tour de France-szakaszokhoz hasonlította, Verstappen pedig ezt „a Formula-1 Pogacarja”-ként említette. A pilóta szerint a versenyzés nem olyan, mint amilyennek szeretné. A motorok működése határozták meg a gázadás érzékét, és a csapatok között is megváltoztak a stratégiák. Verstappen nem gondolja, hogy rosszabb szezon lett, csak más volt. A teljesítményének javulása főként a tapasztalatból származik, nem a tempóban. A világbajnokságot nem érdekel, csak azokat az éveket emeli, amikor megnyert.",
+      "older": false
+    },
     {
       "url": "https://formula.hu/f1/2026/12/30/nyomast-gyakorolt-az-f1-es-pilotakra-az-fia-elnoke",
       "title": "Nyomást gyakorolt az F1-es pilótákra az FIA elnöke",
@@ -12,7 +23,7 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "Mohammed ben Sulayem, az FIA elnöke elismerte, hogy nyomást gyakorolt az F1-es pilótákra a Közel-Keleten való versenyek megrendezésével kapcsolatban. A Katari és az Abu Dhabi Nagydíj november végén, december elején történt, de a mezőny többsége nem akart ott lenni a háborús övezetben. Az FIA és a Liberty Media nem hozott döntést a helyzetről, így a két verseny megtartása nem volt más lehetőség. Az elnök 22 levelet küldött a pilótáknak, aki személyesen kérdezte őket a biztonság kérdéséről. A pilóták válaszolva azt mondta, hogy ha nincs biztonság, akkor ők is otthon hagynák a csalájukat. A kormányok, köztük Abu Dhabi és Katar, azt mondták, nem szeretnék, ha a versenyeket megrendeznék. Az elnök hozzátette, hogy ha a pilóták nem jönnek, akkor a szuperlicenszet a tartalékversenyzőnek vagy egy Formula-2-es pilótának kellene adódni. A döntés után a pilóták hálásak voltak, és a kapcsolatuk jobb lett.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://formula.hu/f1/2026/12/30/az-f1-es-pilotak-is-verstappent-szavaztak-meg-a-legjobbnak",
@@ -23,7 +34,7 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "A pilóták szavazták meg Max Verstappent a 2026-os F1-es legjobbnak. A pontrendszere alapján Verstappen 25 pontot kapott, Antonelli 18-at, és így tovább. A pilóták rangsora hasonlít a csapatfőnökök szavazataihoz, de különbséget mutat a top 10-ben. Csak ketten nem választották az első két helyet Verstappent. Norris harmadik, Hamilton negyedik helyen állt. Leclerc ötödik, Gasly hatodik, Alonso hetedik, Lawson nyolcadik, Bearman kilencedik, Hadjar tízedik. A csapatfőnökök szavazataiban Russell hatodik, Bearman pedig kicsúszott a top10-ből. A pilóták szavazataiban Bearman bekerült a top10-be, Russell pedig kivételként maradt ki.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://formula.hu/f1/2026/12/30/elarulta-a-red-bull-mi-okozta-verstappen-rejtelyes-problemajat-2026-ban",
@@ -34,7 +45,7 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "Max Verstappen 2026-ban többször említette az RB22-es autó teljesítményének fokozatos csökkenését. A probléma a hátsó részén jelentkezett és a szezon végére kevésbé volt hangsút. Pierre Wache megállapította, hogy a probléma nem múlt el, csak nem panaszkodik rá. A technikai igazgató hangsúlyozta, hogy a csapat több más csapat is hasonló nehézségekkel küzd. A teljesítmény romlása az alkatrészek elhelyezésére és mozgásukra vonatkozó határok miatt alakult ki. A tömegcsökkentés a Red Bull számára a legnagyobb kihívást jelentette, mivel nem garantál köridőnyereséget, hanem függ az elérés módjától.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://formula.hu/f1/2026/12/30/most-kapjak-vissza-a-penzuket-az-f1-es-szurkolok-a-2023-as-las-vegas-i-botrany-utan",
@@ -45,105 +56,105 @@
       "publisherHome": "https://formula.hu/f1",
       "source": "boxutca",
       "summary": "Az F1 és a Las Vegas-i Nagydíj szervezői 3 millió dolláros keretből fizetik vissza a 2023-as versenyhétvégére jegyet váltók pénzét. Az első szabadedzés töröltének oka egy meglazult csatornafedél, amelyen Carlos Sainz áthajtott. A második szabadedzés hajnali 3:30-ra tolódott, de a nézők hajnali 1:30-kor kikísérték a területéről és nem engedték vissza. A jegytulajdonosok két szabadedzést tekintettek meg, amelyekre nem kapott visszatérítést, bár a szerződésben ilyen esetekre visszatérítési lehetőséget rögzítettek. A kereset szerint a szervezők hibájából történt a katasztrofális helyzet, és a jegytulajdonosokat megfosztották a szabadedzésektől. A keresetben az LV Paving vállalatot is alperesként nevezték meg, mivel a pálya munkálatokat bízta meg.",
-      "older": false
-    },
-    {
-      "url": "https://formula.hu/f1/2026/12/29/kiket-lattak-a-legjobbnak-2026-ban-az-f1-es-csapatfonokok",
-      "title": "Kiket láttak a legjobbnak 2026-ban az F1-es csapatfőnökök?",
-      "published": "2026-12-29T14:14:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "Max Verstappen a csapatfőnökök által leginkább kiemelt pilóta 2026-ban. Kimi Antonelli második helyen áll a listán. Lando Norris a dobogó harmadik helyén van. Lewis Hamilton negyedik helyen szerepel. Liam Lawson ötödik helyen, George Russell hatodik. Fernando Alonso hetedik, Charles Leclerc nyolcadik. Isack Hadjar kilencedik, Pierre Gasly tízedik. A rangsor a csapatfőnökök értékeléséből származik. A pontrendszert az F1 hivatalos honlapja használja felösszegzésére.",
       "older": true
     },
     {
-      "url": "https://index.hu/techtud/2026/12/30/oled-ipad-mini-a20-pro-teszt/",
-      "title": "Harmadáron futott be az iPhone Duo-alternatíva, ráadásul egyenesen az Apple-től",
-      "published": "2026-12-30T20:37:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/31/magyar-peter-zalaszentbalazs-gyilkossag-rendorseg-posfai-gabor/",
+      "title": "Magyar Péter Zalaszentbalázson: Négy, engedély nélkül tartott éles lőfegyvert és rengeteg lőszert találtak",
+      "published": "2026-12-31T11:49:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Az iPad mini új verziója OLED-kijelzővel érkezik, és az A20 Pro lapkát kapta. A készülék vízállósága IP67, ami az iPad-szinten egyedülálló. A kijelző kávái vékonyodtak, a képernyő mérete 8,5 hüvelykre nőtt. A 120 hertzes ProMotion technológia hiányzik, ami a mozgásérzékenységet csökkenti. A nanotexturált üveg csökkenti a tükröződéseket, de a kép kontrasztját tompítja. Az iPad mini az A20 Pro teljesítményét is megkapta, de az 512 GB-os verzióban több processzormagot és Neural Engine-t kap.",
+      "summary": "Zalaszentbalázson egy 9 éves kislányt halálosan megsebesített egy 56 éves férfi. A férfi engedély nélkül tartott sörétes fegetvert használt a támadásban. A támadás előtt a férfi közösségi médiafelületeken rasszista és fenyegető üzeneteket írt. A rendőrök a család lakásában négy éles lőfegyvert és több lőszert találtak. A kihallgatás során az elkövető nem tett vallomást, de az első eredmények szerint ittas állapotban volt. A kormányfő kérte, hogy a nyomozás átfogóan vizsgálja a rasszista és etnikai indítások lehetőségét.",
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/30/magyar-peter-zalaszentbalazs-gyilkossag-rendorseg-nyomozas/",
-      "title": "Kilencéves kislánnyal végzett egy férfi Zalaszentbalázson, Magyar Péter számolt be a bűncselekményről",
-      "published": "2026-12-30T21:45:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/31/zalaszentbalazs-gyilkossag-kislany-tragedia-magyar-peter-fegyver/",
+      "title": "„Heten élünk ebben a házban, mindannyiunkkal végezni akart” – több töltény is lehetett a zalaszentbalázsi gyilkosnál",
+      "published": "2026-12-31T11:22:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Egy 56 éves férfi Zalaszentbalázson egy kilencéves roma kislányt fejbelőtte. A bűncselekményt egy engedély nélkül tartott sörétes fegyverrel végezte. Az elkövetőt a rendőri egységek elfogták a helyszínén. A kormányfő szerint az elkövető Facebookon rasszista és fenyegető bejegyzéseket tett. Az áldozat egyik rokona ezt alapján bejelentette a rendőrségen. A rendőrök a fenyegetés miatt keresztülmentek az elkövető otthonában, de nem találtak ott. A bűncselekményt este fél hét körül követte a kislány halálának életveszélyes eseménye. A helyszínre most Zala megye rendőrfőkapitány-helyettese tartózkodik.",
+      "summary": "Zalaszentbalázson egy kilencéves kislányt gyilkolt meg szomszédja szomszédjában. Az 56 éves férfi engedély nélkül tartott sörétes puskával lépett be a házba. A gyermek fejbe lőtte, a sérülései következtében életét vesztette. A férfit a helyszínen elfogták. A gyilkos csövében még egy töltény volt, zsebében pedig öt töltényt találtak. A gyilkos azt mondta, heten élünk ebben a házban, mindannyiunkkal végezni akart. A gyilkosság előtt az 56 éves férfi rasszista bejegyzéseket tett közzé a Facebookon. Az áldozat egyik rokona bejelentette a rendőrséget. A miniszterelnök megszakította szabadságát és visszatért Magyarországra, hogy Zalaszentbalázsra utazik. A szülei még mindig sokkos állapotban vannak.",
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/30/magyar-orvosi-kamara-bajcsy-zsilinszky-korhaz-tragedia-surgossegi-felmondas/",
-      "title": "Riasztó fejleményekről számolt be a Magyar Orvosi Kamara a Bajcsy kórházban történt tragédia után",
-      "published": "2026-12-30T17:21:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/31/zalaszentbalazs-gyilkossag-kislany-csalad-szulok/",
+      "title": "„Nem rá célzott, hanem ránk” – megrázó részleteket árultak el a zalaszentbalázsi kislány szülei",
+      "published": "2026-12-31T10:26:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "A Magyar Orvosi Kamara feszült légkörrel számolt be a Bajcsy kórház sürgősségi osztályairól. A kórházban dolgozók felmondásokat és nyílt agressziót tapasztaltak, amelyek nehezítik a működést. A kieső munkásokat csak 48 órás műszakkal lehetett pótolni. A kamara hangsúlyozza, hogy a közvéleményben nem uralkodik radikális szemlélet. A MOK nyilvánosságot kér a tragédia vizsgálati eredményeiről. A kamara állítja, hogy emberi vagy szervezeti mulasztás esetén büntetőjogi következmények következhetnek.",
+      "summary": "Egy 56 éves férfi engedély nélkül lőtt meg egy kilencéves kislányt Zalaszentbalázsban. A gyermek édesapja szerint a szomszéd a házba belopott, a szobájukban volt, és a kislány fejébe lőtte. A szülők nem érték fel, hogy a férfi belépett, mivel az ajtó nem volt zárva. A gyilkos egy szót sem szólt, csak a fegyvert vette el, és a rendőrök érkezése előtt fogva tartotta. A férfi személyes életében többször zavartan viselkedett, és a környéken élők szerint valami furcsa, megmagyarázhatatlan zavartság volt benne. A rendőrök nem tették meg az előállítás előtti intézkedést, amikor a szülők életveszélyes fenyegetést jelentettek be. A miniszterelnök a helyszínre érkezett, és a tragédiát követően gyertyás virrasztást tartanak a Parlament előtt.",
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/30/penzugyminiszterium-kornyezetvedelem-csere-kozigazgatasi-allamtitkar/",
-      "title": "Államtitkárokat cserélnek le a Pénzügyminisztériumban és a környezetvédelmi tárcánál",
-      "published": "2026-12-30T21:19:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/31/zalaszentbalazs-gyilkossag-roma-onkormanyzat-kepernyofoto-rasszista-poszt-gyanusitott/",
+      "title": "Képernyőfotókat gyűjtött a roma önkormányzat a zalaszentbalázsi gyilkosság gyanúsítottjának posztjairól",
+      "published": "2026-12-31T06:18:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "A kormány 2027. január 1-jén cserél le államtitkárokat a pénzügyi és környezetvédelmi minisztériumokban. Szórádi Judit került a pénzügyminisztérium közigazgatási államtitkárává. Tölgyesi Katalin Szilvia az élő környezetért felelős minisztérium államtitkárává vált. Pettkó-Szandtner Judit és Rozinka Zsolt megbízatásuk 2026. december 31-én jár le. Rozinka Zsolt a zöldhatósági rendszer megújításáért felelős miniszteri biztossá lett 2027. január 1-jétől 2027. július 1-ig. A változások a Magyar Közlönyben szerepelnek.",
+      "summary": "A Zalaszentbalázsi gyilkosságban egy 56 éves férfi lőtte le egy kilencéves roma kislányt. A férfi a tragédiával előző nap rasszista és fenyegető Facebook-bejegyzéseket tett közzé. A kislány hozzátartozója feljelentést tett a rendőröknek. A rendőrök a férfit a szomszédjában élő kislány lőtte le. A Magyarországi Romák Országos Önkormányzata képernyőfotókat gyűjtött a gyanúsított posztjairól. A szervezet kérte a hatóságokat, hogy alaposan vizsgálják az esetet, különös tekintettel a rasszista indítékra.",
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/30/losonczy-geza-mekh-lemondott/",
-      "title": "Lemondott a Magyar Energetikai és Közmű-szabályozási Hivatal elnöke",
-      "published": "2026-12-30T19:34:00+01:00",
+      "url": "https://index.hu/belfold/2026/12/31/csernus-imre-ujevi-fogadalmak-valodi-valtozas/",
+      "title": "Csernus Imre: Az emberek félnek a változástól, mert nincs önbizalmuk",
+      "published": "2026-12-31T11:25:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Losonczy Géza lemondott a Magyar Energetikai és Közmű-szabályozási Hivatal elnöki tisztségéről január 7-én hatállyal. A döntését december 23-án közölt közszolgálati határozat alapján tette közzé. A döntés értékelése érdekében a Gazdasági és Energetikai Minisztérium tudomásul vette és tiszteletben tartotta. A minisztérium köszönt a hivatal elnökének munkáját. A vezetőváltást Hidi János, a jelenlegi stratégiai és nemzetközi elnökhelyettes végezte. A MEKH működése és szakmai feladatainak ellátása folyamatos marad. Losonczy Gé-za 2026. október 16-tól kezdve hét évre megbízott elnökének szerepét töltötte be. Juhász Editnek a 2023-ban kinevezett elnökének közszolgálati jogviszonya október 15-én szűnt meg. A lemondás értékelése egészségügyi okokból történt.",
+      "summary": "Az emberek félnek a változástól, mert nem bíznak önmagukban. Az új év gyakran ígéretet hoz, de a lelkesedés gyorsan csökken. Csernus Imre pszichiáter szerint a valódi változás nem a naptárfordulóval kezdődik. A megváltoztatás egy őszinte felismerés és egy tudatos döntés során indul. A változás nem az időpont, hanem a belső folyamat következménye. A megígért változások gyakran nem valósulnak meg, mert az ember nem bízik önmagában.",
       "older": false
     },
     {
-      "url": "https://telex.hu/kulfold/2026/12/31/jeffrey-epstein-uj-mexiko-hatosagi-mulasztas-egyesult-allamok",
-      "title": "Egy új bizottsági jelentés szerint a hatóságok többször is elmulasztották kivizsgálni, mi történt Jeffrey Epstein új-mexikói birtokán",
-      "published": "2026-12-31T00:07:32+01:00",
+      "url": "https://telex.hu/belfold/2026/12/31/magyar-peter-zalaszentbalazs-emberoles",
+      "title": "Magyar Péter: Ez a veszteség minden magyar vesztesége",
+      "published": "2026-12-31T11:41:51+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "Egy új bizottsági jelentés szerint a hatóságok többször elmulasztották a Jeffrey Epstein új-mexikói birtokán történt esetek vizsgálatát. A jelentés kilenc nő beszámolóját tartalmazza, amelyek szerint Epstein bántalmazta őket a Zorro Ranch birtokán. Új-Mexikóban sem indult büntetőeljárás az Epstein ellen vagy bűntársai ellen. Egy nyomozó 2011-ben járt a birtokon és értesítette az FBI-t és felettesét, de a jelzésének sem lett következménye. 2019-ben a szövetségi ügyészek kérésére leállították a tanúk meghallgatását, de az ígéretet nem teljesítették. A birtokat az elmúlt évben márciusban vizsgálták először az állami nyomozók. Az állam nem talált bizonyítékot arra, hogy választott tisztségviselők védték volna Epsteint. A bizottság javasolja, hogy 2027-ben törvénnyel zárják be az Epsteinnek szánt jogi kiskaput.",
+      "summary": "Zalaszentbalázs egy 56 éves férfi agyonlőtte egy kilencéves, roma származású kislányt. A gyilkosság után a férfi rasszista, fenyegető bejegyzéseket tett közzé közösségi oldalán. Az áldozat egyik rokona bejelentést tett a rendőrségen a bejegyzések miatt. A rendőrség azonnal nyomozást indított, és a gyanúsított kihallgatását folytatja. A férfit nem találták otthon, de a házban illegálisan tartott lőfegyvereket találtak. A miniszterelnök és a belügyminiszter érkezésekor az újságírókat hátraterelték, a helyszínt lezárták. A miniszterelnök szerint a gyilkosság rasszista, etnikai indíttatású lehetett, és kérte minden magyar állampolgár együttműködését.",
       "older": false
     },
     {
-      "url": "https://telex.hu/sport/2026/12/30/ketgolos-hatranybol-allt-fel-a-liverpool-szoboszlai-ket-golpasszt-is-kiosztott-az-ev-utolso-meccsen",
-      "title": "Kétgólos hátrányból állt fel a Liverpool, Szoboszlai két gólpasszt is kiosztott az év utolsó meccsén",
-      "published": "2026-12-30T23:28:20+01:00",
+      "url": "https://telex.hu/belfold/2026/12/31/zalaszentbalazs-emberoles-9-eves-roma-lany-helyszini-riport",
+      "title": "A roma önkormányzat elnöke: Hat töltény volt a zalaszentbalázsi lövöldöző zsebében",
+      "published": "2026-12-31T11:19:27+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A Liverpool kétgólos hátrányból állt fel az Aston Villa ellen. Az Aston Villa 21. percben Pau Torres góljával vezetett el. Öt perccel később John McGinn tizenegyesből talált be. Tyrone Mingst a 40. percben azonnali piros lappal kiállították. A Liverpool az első félidőben kihasználta az emberelőnyt. 62. percben Szoboszlai beadása után Alexis Mac Allister közelről talált be. 71. percben Federico Chiesa a kapufa segítségével talált a hálóba. 87. percben Lewis Koumas, 89.-ben pedig Florian Wirtz szerzett gólt. Szoboszlai indítása után Wirtz törhetett kapura. Kerkez Milos eltiltás miatt nem léphetett pályára. A Liverpool 33 ponttal a Premier League 4. helyén áll. Január 2-án Coventry City lesz a következő ellenfelük.",
+      "summary": "Zalaszentbalázsán egy 56 éves férfi engedély nélkül tartott sörétes fegyverrel lőtte fejbe egy 9 éves roma kislányt. A gyilkosság után a rendőrség a helyszínre érkezett és az elkövetőt elfogta. A miniszterelnök korán reggel megszakította szabadságát és Ausztriából Zalaszentbalázsra utazott. A roma önkormányzat elnöke, Dancs Mihály, a helyszínre érkezett a család házában, aki támogatást ígért a család számára. A család elmondása szerint a kislány a szülei ágyában feküdt, és a szomszéd lépett be a szobába, ahol fegyvert rántott és lelőtte a gyermeket. A szomszéd szerint hat töltény volt az elkövetőnél, amit a lakásban találtak meg. A szomszéd a Telexnek elmondta, hogy látta, hogyan reagáltak a gyerekkal kapcsolatban, de nem tudtak segíteni a kislányon.",
       "older": false
     },
     {
-      "url": "https://telex.hu/foto/2026/12/30/julie-joubert-patria-nostra-idegenlegio-foto",
-      "title": "Idegenlégió: megszűnni valaki más hazájáért",
-      "published": "2026-12-30T23:10:01+01:00",
+      "url": "https://telex.hu/g7/kozelet/2026/12/31/kozpenz-adatbazis-fejlesztes-koltseg-hasznalhatosag",
+      "title": "Uniós nyomásra fejlesztett közpénzadatbázist a Fidesz-kormány, olyan is lett",
+      "published": "2026-12-31T10:49:59+01:00",
       "datePrecision": "time",
       "publisher": "Telex",
       "publisherHome": "https://telex.hu/",
       "source": "telex",
-      "summary": "A francia idegenlégió befogadja bármilyen országból érkezett jelentkezőt. A válogatás során túléli a fizikai és mentális próbákat. A katonák teljes személyiségét, beleértve az előző életüket, eltüntetik. A Julia Joubert fotósorozata a légió berkeiben és kiképzőtáborainak vizsgálatát mutatja be. A fotós hosszú ideig követi az egyének életét, és figyel a változásokra. A kiképzés és a bevetés közötti időszakokat is bemutatja. Minden légiósról egy igazolványképet készít. A könyvben szerepelnek a légiósok saját vallomásai a csatlakozásuk okairól. Néhányan satírozták ki a nevüket a szövegből. A szöveg arra utal, hogy az idegenlégióval az egyének életük is megszűnik.",
+      "summary": "A Fidesz-kormány által létrehozott Központi Információs Közadat-nyilvántartási-portál (KIF) az Európai Unió által előírt átláthatósági elvárásokra válaszol. A portál az állami szervezetek ötmillió forint feletti szerződéseit szolgálja fel, de az adatok tartalmi ellenőrzését az üzemeltető nem végezi. A KIF fejlesztéséhez összességében 349 millió forint költésre került, ebből 26,5 millió forint az idén történt korszerűsítés. A szerződések többször szerepelnek, mert minden részteljesítés után újra megjelennek, így a valódi állomány mérete nem ismert. Az adatok formai kontrolljai hiányoznak, például üres mezőkkel vagy nem egységes nevekkel szerepelnek a szervezetek. A közbeszerzések és szerződések összekapcsolása hiányzik, mert a KIF és az EKR között nincs automatikus adatkapcsolat. A NAVÜ nem ellenőrzi az adatok tartalmát, az ellenőrzési jogkör a Nemzeti Adatvédelmi és Információszabadság Hatóságé.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/belfold/2026/12/31/baka-andras-gyertyat-gyujtott-zalaszentbalazs-emberoles-9-eves-kislany",
+      "title": "Baka András gyertyát gyújtott a Zalaszentbalázson megölt kislány otthonánál",
+      "published": "2026-12-31T10:36:06+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Baka András gyertyát gyújtott a Zalaszentbalázson megölt kislány otthonánál. A kislány szülei kijöttek a házból, és az államfő személyesen fejezte ki részvétét. A köztársasági elnök hangsúlyozta, hogy az ország egészében van együttérzés a gyászban. A tragédiához vezető okok és az indíték feltárása a hatóságok feladata. A feltételezett elkövető egy nappal korábban rasszista bejegyzéseket tett közzé közösségi oldalán. A rendőrök megkísérelték az emberölés elkövetőjét előállítani, de nem találták otthon.",
       "older": false
     },
     {
@@ -158,58 +169,69 @@
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/mit-varunk-a-szomoru-2026ot-zaro-sonytol-jovore-ezekkel-a-cimekkel-jatszol-majd-2027ben-psen-392549.html",
-      "title": "Mit várunk a szomorú 2026-ot záró Sonytól jövőre? Ezekkel a címekkel játszol majd 2027-ben PS-en!",
-      "published": "2026-12-31T06:03:29+01:00",
+      "url": "https://www.gsplus.hu/masvilag/johnny-depp-karibtenger-kalozai-reboot-folytatas-margot-robbie-pletyka-392626.html",
+      "title": "Johnny Depp Jack Sparrow-ként térhet vissza A Karib-tenger kalózai hatodik részében, de nem az övé lesz a főszerep",
+      "published": "2026-12-31T11:55:00+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A Fable új része januárban jelenik meg a PS5-en, egyidejűleg az Xbox sorozat egy másik része is ott érkezik. A Forza Horizon 6 Japánban játszódó részét is a PlayStation gépen fogja bemutatni. Az Until Dawn 2 január 28-án érkezik meg, ahol egy trópusi szigeten játszódik a szellemvadász tévéstábla. Május 20-án a God of War Laufey jelenik meg, ahol Kratos felesége ébred az istenek túlvilágán. A Santa Monica Studio a játékban a korai God of War harcokat is használja, és magyar feliratot is készít. A Sony 2027-es kínálatában számos régi játék is szerepel, például Metro 2039, Tomb Raider: Legacy of Atlantis és Persona 4 Revival. A PS5 novemberben lesz hétéves, és a lemezes játékok gyártása 2028 januárjától leáll.",
+      "summary": "Johnny Depp visszatérhet a Karib-tenger kalózai sorozatába, de nem fog főszerepet játszani. A hatodik epizód főszereplője Margot Robbie lesz. Depp kalózkapitánya továbbra is kulcsfontosságú a történetben, de a forgatókönyvben fiatalabb férfit képzelnek el. A szkript formálódik, a munka már a végénél jár. Depp csak akkor hajlandó visszatérni, ha az új film méltó lezárást ad a sorozatnak. A franchise visszatérése nem biztos, hogy folytatás, vagy újraindítás. Az előző epizód felemás fogadtatásban volt.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/eredettortenetet-kapott-symbie-a-pokember-melle-szegodott-kis-szimbiota-392605.html",
-      "title": "Eredettörténetet kapott Symbie, a Pókember mellé szegődött kis szimbióta",
-      "published": "2026-12-30T23:05:15+01:00",
+      "url": "https://www.gsplus.hu/gs/monster-jam-monster-truck-akcio-delisting-steam-gog-thq-milestone-versenyjatek-392625.html",
+      "title": "Két versenyjáték pár óra múlva végleg eltűnik az áruházakból, fillérekért lehet most megvenni őket",
+      "published": "2026-12-31T11:20:00+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Symbie, Pókember egyik szimbióta társa, az Egyesült Államokban december 30-án jelent meg az Amazing Spider-Man: Symbie #1-ben. Peter Parker egy űrkalandban találkozik vele, majd a Földre viszi. A füzet elején Pókember a Belső Démonokkal harcol, akik New York alvilágában bűnöznek. A bűnbanda vezetője Martin Lít, aki a F.E.A.S.T. szervezet vezetője és hajléktalanokat segít. Symbie egy Patches nevű eltűnt macskával kapcsolatban érdeklődik, és a testébe költözik, amit el nem enged. A harc során egy ütés kizökkenti a szimbiótát, és az emlékei előtörnek. A történet a Klyntar faj kezdetéig vezet, ahol az idegen lények szimbiótákhoz kapcsolódnak.",
+      "summary": "Két versenyjáték távozik az áruházakból, amelyek a Monster Jam Steel Titans és a Steel Titans 2 nevűek. A játékok már nem érhetők el a PlayStation és az Xbox Store-ból. A GOG figyelmeztetés szerint a vásárlók december 31-én 23:59-ig tudnak behúzni őket. A távozás érdekében nem tisztázott, hogy más platformok is érintettek-e a döntést. A Rainbow Studios a játékok fejlesztésében részt vett az MX vs. ATV sorozat után. A Milestone tulajdonos, aki 2027. február 28-án dobja piacra a Monster Jam Mania játékot, valószínűleg vezette a két játék eltűnését.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/iron-kingdoms-ttrpg-konyv-szerepjatek-392524.html",
-      "title": "Pisztolyok, robotok és birodalmi korrupció vár az Iron Kingdoms szerepjátékának utcáin",
-      "published": "2026-12-30T22:30:11+01:00",
+      "url": "https://www.gsplus.hu/gs/heroes-of-might-and-magic-v-unreal-engine-5-remake-mod-rajongoi-projekt-392589.html",
+      "title": "A Heroes of Might & Magic V rajongói remake-je Unreal Engine 5-tel hozza vissza a klasszikust",
+      "published": "2026-12-31T10:57:00+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A Vaskirályságok világa már rég elhagyta a középkori falvakat, a városok összezártak, a háborúk következményei alakították a társadalom szövetét. A világban törpék, trollok és elfek élnek, a varázshasználók pedig nem ritkák. A szabálykönyv egy 360 oldalas leírásban részletesen tárgyalja a fajok, istenek és egyházak helyzetét. A karakteralkotás egy hatalmas variációs lehetőséget kínál, melyet négy archetípus és több mint tizenkét életpálya biztosít. A csatákban a karakterek mozgását hüvelykekkel, nem feetekkel mérik, figyelembe veszik a pozíciót és a nézés irányát. A hősök elérhetnek gőzgépeket, amelyek segítségével bővíthetik képességeiket, de a gépek maguk is kockázatot jelentenek, mivel sebzésráccsal rendelkeznek. A szabálykönyv többet szentel a gőzgépek építésére, mint az ellenséges szörnyek leírására, így a játékosoknak külön kötetet kell venniük az ellenfelek megtervezéséhez.",
+      "summary": "Heroes of Might & Magic V egy független remake-je közeleg, amelyet a rajongók vezetnek. A fejlesztés az Unreal Engine 5-tel történik. A projekt hosszú ideje tart, és már konkrét terveket készített a megjelenésre és a hosszútávú támogatásra. A legfontosabb cél a többjátékos játékélmény felújítása. A játék dedikált multiplayer szerverekkel rendelkezik, így nem kell külső alkalmazásokat használni LAN kapcsolat létrehozására. Beépített rangsorolási rendszer és Arena mód is szerepel a tervekben. A késleltetés és a szétesés problémáinak orvosolása is cél. A látványos elemek későbbi felülvizsgálata alatt állnak. A pontos megjelenési dátum még nincs, de 2027-ben számíthatók a változat érkezésére.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/dune-kina-tiltas-mozi-premier-paul-atreides-jelmez-botrany-392608.html",
-      "title": "Az utolsó pillanatban dőlt el, de mégis bemutatják a Dűne 3-at Kínában, melynek premierjét egy apró megjegyzés sodorta veszélybe",
-      "published": "2026-12-30T22:08:56+01:00",
+      "url": "https://www.gsplus.hu/pcw/asrock-steam-machine-deskmeet-x600-ces-2027-392587.html",
+      "title": "Az ASRock elkészítette a Steam Machine konkurensét, ami bővíthető és erősebb, mint a Valve kockája",
+      "published": "2026-12-31T10:33:00+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Kínában betiltották a Dűne 3. filmjét, egy nappal a premier előtt. A film visszavonását egy apró megjegyzés okozta, amit a jelmeztervező szólt. A kínai hatóságok egy nappal a bemutatás előtt visszavonhatták a betiltást. A film december 31-én és január 30-án vetítették, minden formátumban. A trilógia lezárása csak engedélyezés meghosszabbításával maradhat műsoron. A film előzetes visszajelzései vegyesek voltak. A bemutató után kiderült, hogy a lezárás bátor, de nem mutatott ki minden elemeit. A promóciós anyagok az óta nem érhetők el a kínai közösségi médiaiban. A folytatás marketingje újra elindulhat, de valószínűleg a stúdionak sem éri meg.",
+      "summary": "ASRock bemutatja a Steam Machine riválisát, amely a DeskMeet X600 alapján épül. A gép 8 literes házban kerül jelenetbe, AM5 alaplapra készül. Négy DDR5 memória-foglalatot tartalmaz, összesen 256 GB-t támogat. Két M.2 SSD-foglalat van, együk PCIe 5.0-s, együk SATA-csatlakozó is. 500 wattos, 80 Plus Bronze minősítésű tápegység biztosítja a tápellátást. A rendszer a Ryzen 7000, 8000 és 9000-es család tagjait támogatja, legfeljebb 65 wattos TDP-ig. AMD Radeon RX 9060 XT Pro (16 GB GDDR6) grafikus kártya szerepel. A grafikus kártya alapján a gép teljesítményénél jelentősen komolyabb, mint a Valve kockája. A Valve gépével összehasonlítva a magas ár egyik legnagyobb problémája. A gép bővíthető, a vásárló választja a hardverkomponensek közül, amelyeket a gépbe helyez. A CES 2027-en minden részlet kiderül.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/gta-rockstar-lucia-jason-frissites-kapcsolat-patch-392607.html",
-      "title": "Ha nem lenne elég bajunk: A GTA 6 legutóbbi frissítése megnehezítette, hogy együtt tartsuk Jasont és Luciát",
-      "published": "2026-12-30T18:46:11+01:00",
+      "url": "https://www.gsplus.hu/gs/gog-ingyen-jatek-ajandek-giveaway-annas-quest-kalandjatek-392615.html",
+      "title": "Újabb ajándék érkezett a GOG-tól, amit még három napig ingyen behúzhatsz",
+      "published": "2026-12-30T17:45:01+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A GTA 6 legújabb frissítése megváltoztatta a Jason és Lucia közötti kapcsolatot. A játékban a közös tevékenységek erősebbé tették a szerelmet, de most már csak három óra alatt kezdenek egymásból kiszeretni. Ez a határ az alapértelmezett időkorlát helyett egy korláttal történik, amelyet csak a légtérben való tartózkodásban ér el. A Check In lehetőséggel visszatérhetnek az alaphelyzetbe, de ez 15 percig tart, ami pontosan a három óra határának időpontja. A közös tevékenységekért járó pontok is csökkentek, így a játékosok több energiát kell befektetni a kapcsolat fejlesztésébe. A játék mechanikája jelentős változásokat ért el, bár a fejlesztők ezen változásokról nem szólnak. Egy színész azt mondta, hogy videojátékokkal játszani felnőttként időpazarlás. Egy másik színész beperelte a Rockstart, mert egy karaktert róla mintáztak, ő engedélye nélkül.",
+      "summary": "GOG hozzáférhető ajándékot nyújtott a kalandjátékosoknak. Anna's Questet ingyenesen behúzható január másodikáig. A játék főhőse Anna, aki egy fantáziavilágban élő, telekinetikus képességekkel rendelkező személy. A játékmenet a LucasArts klasszikusait idézi, és tartalmaz jóféle humorát. A játék kalandja közel tíz órát vesz igénybe. A játékot a GOG főoldalán a Giveaway szekciónál lehet elérni, az Add to Library gombra kattintva.",
+      "older": false
+    },
+    {
+      "url": "https://vox.hu/oxfordbol-erkezett-segitseg-a-verfarkashoz/",
+      "title": "Oxfordból érkezett segítség a Vérfarkashoz - VOX.hu",
+      "published": "2026-12-31T09:37:27+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Robert Eggers új horrorfilmjében a szereplők középangolul beszélnek. Ez a nyelv a középkorban használt, jelentősen eltér a mai angoltól. Két oxfordi nyelvész, Eleanor Baker és Daniel Wakelin, segített a szöveg kialakításában. A szakértők ellenőrizték a mondatokat, hogy megfeleljenek a szereplők társadalmi helyzetének. A szereplők szavainak választása figyelembe vette a különböző eredetű kifejezések használatát. A mondatokat Wakelin felmondta a feltételezett korabeli kiejtéssel. A rendező végül egy könnyebb, ma is érthető kiejtést hozott létre a nézők számára.",
       "older": false
     },
     {
@@ -232,7 +254,7 @@
       "publisherHome": "https://vox.hu/",
       "source": "vox",
       "summary": "Harry Potter és a bölcsek köve 2001-ben jelent meg. A cikk során felsorolja a 2026 legjobb filmjeit. A folyó, a méhész és a zsákmány témájú művek szerepelnek a listán. A Neurománc és a Vérfarkas Artificial című filmek is szerepelnek a kritikában. A cikk több interjút is idéz, például Nagy Ervin, Elizabeth Debicki és Peter Weller beszédeit. A 14. alkotmánymódosítás és a 3-test-probléma témájú művek is része a felsorolásnak. A Fallout Shelter: The Experiment és A cserbenhagyó című filmek is szerepelnek a kritikában. A kritikában szerepel a Lindsay Lohan botrányának ismertetése. A háborgó mélység és Werk Kaliforniai álom című művek is felsorolódnak. A cikk végén a Pókember – A Pókverzumon túl című művet is említi.",
-      "older": false
+      "older": true
     },
     {
       "url": "https://vox.hu/csuha-bori-az-alkonyat-ota-a-szinkronizalas-a-hivatasom/",
@@ -257,15 +279,15 @@
       "older": true
     },
     {
-      "url": "https://vox.hu/kritikak/ray-gunn-a-maltai-jetpack/",
-      "title": "Ray Gunn - A máltai jetpack - VOX.hu",
-      "published": "2026-12-27T16:16:28+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/madarat-tollarol-tigrist-a-bundajarol-bengals-ravens/",
+      "title": "Madarat tolláról, tigrist a bundájáról – Bengals-Ravens – Fűzővel kifelé!",
+      "published": "2026-12-31T08:09:34+01:00",
       "datePrecision": "time",
-      "publisher": "VOX",
-      "publisherHome": "https://vox.hu/",
-      "source": "vox",
-      "summary": "Netflix-en kapható, 119 percig tartó animált film a Ray Gunn című mű, amely Art décó stílusban készült és neo-noir jellegű. A film az egyik legfiatalabb generáció számára nem hatott erőteljesen, mint a Batman rajzfilmjei. A rendező Brad Bird több mint 30 éve próbálta megvalósítani a projektet, és a filmográfiájában jól látható, hogy sohasem hagyta el ezt a témát. Bird jól érti a klasszikus filmnoir jellegét, titokzatosságát és nyelvét. A főhős neve, Ray Gun, szójáték, amely nem sérül a film központi identitásán. A sztori főbb csavarjai előre láthatók, de Bird kreatívan keveri a lapjait és elborult akciójeleneteket. A film a sci-fi környezetből származó lehetőségeket élve, nem oltja ki egymást a kettő. A filmben gyilkosság, xenofóbia és John Carpenter előtti tisztelgése is szerepel. A kisebbeknek nem ajánlott, de a kiskamaszoknak bevezetést jelent a film noir műfajában. Az idősebbek sem unatkoznak.",
-      "older": true
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A Baltimore Ravens vendégszereplése a Cincinnati Bengals otthonában már nagyjából tét nélkül lesz. A Bengals győzelme 99% eséllyel megtörténik, még a 3. kiemelésért is versenyben lehetnek. A Ravens offense-jának állapota rosszabb, a futójáték is megszűnt, a támadófal pedig sebezhető. A Bengals védelme a szezon elején erős volt, de a második felében a védelem is csökken. A Ravens főbb tagjai sérültek, különösen a secondary, ami komoly hiányzóként jelenik meg. A Bengals futójátékának javítása a szezon végére lehet, de a jelenlegi állapotban nem biztos, hogy elegendő lesz.",
+      "older": false
     },
     {
       "url": "https://fuzovelkifele.com/2026/12/playoff-ranking-16-10/",
@@ -279,47 +301,36 @@
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/a-legjobb-negy-koze-jutas-a-tet-college-checkdown-16/",
-      "title": "A legjobb négy közé jutás a tét – College Checkdown #16 – Fűzővel kifelé!",
-      "published": "2026-12-30T08:16:07+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/aaron-rodgers-neve-is-felmerult-a-giantsnel/",
+      "title": "Aaron Rodgers neve is felmerült a Giantsnél – Fűzővel kifelé!",
+      "published": "2026-12-31T08:30:00+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Nyolc csapat versenyez a bajnoki címért, ma éjszaka kezdődnek a negyeddöntők. A Georgia Bulldogs az első kiemelésű csapat, harmadszor lett az SEC legjobbjának. A csapat 2021 és 2022 után több meccsben is nyert, többnyire 17 ponttal többet szereztek az ellenfelektől. A csapat erőssége a kiegyensúlyozottságban, a védelem és támadás egyaránt hatékony. Gunner Stockton az egyetemi foci második legpontosabban passzoló irányítója, és idén sokkal aktívabban játszik. A támadó és védelem közötti egyensúly a csapat legnagyobb erőssége. A defense tömve van jövendőbeli profikkal, különösen a Chris Cole és Raylen Wilson irányítópár.",
+      "summary": "Aaron Rodgers neve felmerült a New York Giants irányítóhelyzetének megoldásaként. A klub már előzetes kapcsolatot is felvett vele, de a szerződés jelenleg nem tűnik valószínűnek. Rodgers egy házát még mindig New Jersey-ben tartja, 11 mérföldnyire a MetLife Stadiumtól. A Giants jelenleg Jameis Winstonra bíz, aki az egyetlen egészséges irányító az aktív keretben. John Harbaugh szerint több feltételnek kell teljesülnie ahhoz, hogy Rodgers csatlakozna a klubhoz. Rodgersnak jó kapcsolata van a Giants jelenlegi vezetőedzőjével, John Harbaugh-tal.",
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/breaking-kirugta-general-manageret-a-cardinals/",
-      "title": "BREAKING: Kirúgta general managerét a Cardinals – Fűzővel kifelé!",
-      "published": "2026-12-30T07:58:08+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/jaxon-smith-njigba-es-garrett-wilson-a-het-jatekosai-kozt/",
+      "title": "Jaxon Smith-Njigba és Garrett Wilson a hét játékosai közt – Fűzővel kifelé!",
+      "published": "2026-12-31T08:08:48+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Az Arizona Cardinals két fordulóval az alapszakasz vége előtt menesztette general managerjét, Monti Ossenfortot. Ossenfort 2023-ban vette át a klub vezetését, de a várt eredmények elmaradtak. A csapat 2023-ban 19 győzelmet ért el, 47 vereség mellett, a legjobb idényük a 2024-es volt. Az idei szezonban két mérkőzéssel a vége előtt négy győzelemnél járnak. A klub nem érte el az elvárt eredményeket, ezért a tulajdonos közleményében hangsúlyozta, hogy a szurkolók is többet érdemelnek. A keret évek alatt nem mutatott jelentős javulást, az elsőkörös választások sem váltak be, a legjobb pickjük egy jó left tackle, de a legnagyobb sztárt még nem választották.",
+      "summary": "A Seattle Seahawks elkapója, Jaxon Smith-Njigba, az NFL történetének első játékosa, aki egy szezonban tíz mérkőzésen is legalább 100 elkapott yardot és egy touchdownot érte el. Smith-Njigba 109 elkapással, 1734 yarddal és 16 elkapott touchdownnal vezeti a ligát. A Carolina Panthers cornerbackje, Mike Jackson, két interceptiont és három szerelést jegyzett a Pittsburgh Steelers elleni mérkőzésen. A Panthers csapata az 1990 óta csak negyedik esetében szerzett öt interceptiont, miközben az ellenfél kevesebb passzolt és futott yardot engedélyezett. A Washington Commanders puntere, Tress Way, hatodik alkalommal kapta meg a heti elismerést, háromszor pedig az ellenfél 10 yardos vonalán belülre juttatta a labdát. A New York Jets elkapója, Garrett Wilson, második alkalommal lett a hét legjobb AFC-támadója, hét elkapásból 126 yardot és egy touchdownt szerzett.",
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/jaxson-dart-megis-visszaterhet-a-rajatszasra/",
-      "title": "Jaxson Dart mégis visszatérhet a rájátszásra? – Fűzővel kifelé!",
-      "published": "2026-12-30T08:42:57+01:00",
+      "url": "https://fuzovelkifele.com/2026/12/elaludt-ezert-nem-jatszott-a-lions-elkapoja/",
+      "title": "Elaludt, ezért nem játszott a Lions elkapója – Fűzővel kifelé!",
+      "published": "2026-12-31T08:08:10+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Jaxson Dart visszatérésének lehetősége újra felmerült a New York Giants esetében. J.J. McCarthy hüvelykujj-törése miatt a csapat az irányítóhelyzetet ismét Winstonra bírta. A vezetőedző, John Harbaugh, elismerte, hogy a visszatérési beszélgetés most már gyorsulhat. Dart szeptemberben átment térdműtéten, és a rehabilitációja folyamatban van. Dobóedzéseket végez, és jól néz ki a pályán. Az orvosok és az erőnléti stáb még nem tudja biztosan megmondani, mikor állhat készen a játékra. Harbaugh szerint először megfelelő formába kell kerülnie. A csapat a keret mélységét is rendezni fogja, mivel csak Winston és Haener az aktív irányítók között. A vezetőedző nem zárta ki a rutinos irányító szerződését sem.",
-      "older": false
-    },
-    {
-      "url": "https://fuzovelkifele.com/2026/12/roger-goodell-kulon-megdicserte-a-csapatokat-amiert-nem-tankoltak/",
-      "title": "Roger Goodell külön megdicsérte a csapatokat, amiért nem tankoltak – Fűzővel kifelé!",
-      "published": "2026-12-30T08:34:36+01:00",
-      "datePrecision": "time",
-      "publisher": "Fűzővel kifelé!",
-      "publisherHome": "https://fuzovelkifele.com/",
-      "source": "fk",
-      "summary": "Roger Goodell külön megdicsérte a csapatokat a 16. fordulóban mutatott versenyszellemért. A Los Angeles Chargers és a Miami Dolphins mérkőzésén külön hangsúlyt fektetett. A két csapat az utolsó másodpercekig a győzelemért küzdött, bár a végső eredményük szerint már nem volt esélyük a rájátszásra. A Chargers 22–20-ra nyert, Daniel Carlson 58 yardos mezőnygól-kísérlete segítette ezt a győzelmét. A Dolphins szurkolói reméltek, hogy a rúgás kimarad, így a vereség gyakorlatilag bebiztosította az 1/1-et. Goodell a Ravens és a Browns, valamint a Jets és a Patriots mérkőzését is példaként említette. Mindkét találkozón a csapatok keményen küzdöttek, bár már nem volt esétük a rájátszásra.",
+      "summary": "Isaac TeSlaa elaludt az ébresztőórájára, ezért nem léphetett pályára a Detroit Lions elleni mérkőzésen. A játékos bevétele szerint korábban is voltak problémái az ébredéssel. A csapat szabályzatát megsértette, mivel lekéste a csapatértekezletet. Dan Campbell a találkozót követően ezt állította, hogy a játékos megsértette a csapat szabályzatát. TeSlaa bocsánatot kérte a csapattársaitól, és elmondta, hogy 15 ember volt az ébresztőórájával kapcsolatban. A játékosa 2025-ös draft harmadik körében került a csapatba, és az első mérkőzésén hagyta ki a pályát.",
       "older": false
     }
   ],
@@ -347,9 +358,9 @@
       "name": "Telex",
       "category": "Közélet",
       "home": "https://telex.hu/",
-      "count": 4,
+      "count": 5,
       "status": "ok",
-      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+      "detail": ""
     },
     {
       "id": "gsplus",
