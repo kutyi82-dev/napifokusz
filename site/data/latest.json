@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-31T18:01:01+01:00",
+  "generatedAt": "2027-01-01T06:00:17+01:00",
   "windowHours": 24,
   "backfillHours": 168,
   "articles": [
+    {
+      "url": "https://formula.hu/f1/2027/01/01/boldog-uj-evet-kivan-a-formula-hu-2",
+      "title": "Boldog új évet kíván a Formula.hu!",
+      "published": "2027-01-01T00:01:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "2026 az autómotorsport történelmi esztendője volt. A Formula 1 új szabályrendszere több szempontból kritizált volt. Kimi Antonelli világbajnoki címét az esztendő egyik legfontosabb eseménye volt. A Red Bull az idény végén újra erősödött a versenyben. A Cadillac az autómotorsportban debütált, ami jelentős változást hozott. A Formula 1-en kívül is jelentős fejlődés történt, például Marc Marquez és Elfyn Evans esetében.",
+      "older": false
+    },
     {
       "url": "https://formula.hu/f1/2026/12/31/amiben-az-audi-felulmulta-a-red-bull-motort",
       "title": "Amiben az Audi felülmúlta a Red Bull-motort",
@@ -48,25 +59,47 @@
       "older": true
     },
     {
-      "url": "https://formula.hu/f1/2026/12/30/az-f1-es-pilotak-is-verstappent-szavaztak-meg-a-legjobbnak",
-      "title": "Az F1-es pilóták is Verstappent szavazták meg a legjobbnak",
-      "published": "2026-12-30T11:09:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Formula.hu",
-      "publisherHome": "https://formula.hu/f1",
-      "source": "boxutca",
-      "summary": "A pilóták szavazták meg Max Verstappent a 2026-os F1-es legjobbnak. A pontrendszere alapján Verstappen 25 pontot kapott, Antonelli 18-at, és így tovább. A pilóták rangsora hasonlít a csapatfőnökök szavazataihoz, de különbséget mutat a top 10-ben. Csak ketten nem választották az első két helyet Verstappent. Norris harmadik, Hamilton negyedik helyen állt. Leclerc ötödik, Gasly hatodik, Alonso hetedik, Lawson nyolcadik, Bearman kilencedik, Hadjar tízedik. A csapatfőnökök szavazataiban Russell hatodik, Bearman pedig kicsúszott a top10-ből. A pilóták szavazataiban Bearman bekerült a top10-be, Russell pedig kivételként maradt ki.",
-      "older": true
-    },
-    {
-      "url": "https://index.hu/belfold/2026/12/31/zalaszentbalazs-gyermekgyilkossag-magyar-peter-rendorseg-roma-tragedia/",
-      "title": "„Ez kegyetlenség, ilyen nincs” – a tragédia totálisan letaglózta a helyieket és egész Magyarországot",
-      "published": "2026-12-31T17:12:00+01:00",
+      "url": "https://index.hu/belfold/2027/01/01/baka-andras-ujevi-beszed-szilveszter-2027/",
+      "title": "Szomorú tragédia árnyékában köszöntötte Baka András az újévet",
+      "published": "2027-01-01T00:20:00+01:00",
       "datePrecision": "time",
       "publisher": "Index",
       "publisherHome": "https://index.hu/",
       "source": "index",
-      "summary": "Egy 56 éves férfi lőtte fejbe egy kilencéves lányt a szomszédjában lévő házban. A gyilkosság előtt a család egyik tagja jelentette be, hogy közösségi oldalon rágalmazó kommenteket talált. A rendőrök kedden és szerdán is megpróbáltak előállítani a férfi házában. A járőrök nem észleltek mozgást, de a család szerint a rendőrök dudáltak, és amikor nem jött ki senki, elmentek. A férfi több mint ötven lőszert, továbbá két csövű sörétes puskát és légpuskákat is tartott. A rendőrség szerint a viszony a két család között fokozatosan romlott, de a gyanúsított nem szélsőséges csoport tagja. A helyiek szerint a két család korábban beszélő viszonyban volt, de a viszonyuk egyik napról a másikra romlott meg. A gyilkosság előtt a férfi a vállalkozása Facebook-oldalán a romák kiirtására buzdított.",
+      "summary": "Magyarországon egy 56 éves férfi átment a szomszédjába és lőtte meg a családja kilencéves gyermekét. A gyilkosság egész országban megrázta a közösséget. Magyar Péter miniszterelnök és Baka András köztársasági elnök is a helyszínre érkezett. Baka András újévi köszöntőjében nem említette a tragédia részleteit, mivel a beszédet két nappal a gyilkosság előtt vettek fel. A köztársasági elnök hangsúlyozta, hogy a jogállam helyreállítása csak jogállami eszközökkel valósítható meg. A politikai vezetőknek példát kell mutatniuk, mivel a közbeszéd állapota tovább gyűrűzhet a társadalomban.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/belfold/2026/12/31/zalaszentbalazs-gyilkossag-rendorseg-helyszineles-lofegyver/",
+      "title": "Videón, ahogy vezetőszáron, papucsban vezetik el a zalaszentbalázsi gyilkosság gyanúsítottját",
+      "published": "2026-12-31T17:34:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Egy 56 éves férfi engedély nélkül tartott lőfegyverrel megsebesített egy kilencéves kislányt Zalaszentbalázson. A tett előtt a férfi rasszista és fenyegető bejegyzéseket tett közzé közösségi média platformon. Egy 19 éves helyi férfi feljelentést tett a rendőrségnek, aki becsmérelt a családját, és azt feltételezte, hogy a szomszédja írta. A rendőrség házkutatást indított, de a házban nem észlelt mozgást, így a kutatást későbbre halasztották. Az elkövetőt a hozzátartozók fogták le, ők vették el tőle a fegyvert, amelyben csaknem ötven lőszert találtak. A házában egy gipszkarton rejtekhelyen további lőfegyverek és lőszerek is találhatók.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/belfold/2026/12/31/miniszterium-sajtofonok-tavozas-jaksity-kata-merhej-raulla/",
+      "title": "Újabb két minisztérium sajtófőnöke távozik a Magyar-kormányból",
+      "published": "2026-12-31T19:42:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Az Egészségügyi Minisztérium sajtófőnöke három hónap után távozik. Az Igazságügyi Minisztérium sajtófőnöke is távozik 2027 januárjától. A Tudományos és Technológiai Minisztérium sajtófőnöke december 1-jén távozott. A tárca kommunikációját az eddigi operatív vezető, Nemes Tamás, viszi tovább. Nemes Tamás korábban a Magyar Televízió parlamenti tudósítójaként dolgozott. Jaksity Kata és Nemes Tamás szakmai ismeretsége három évtizedre nyúlik vissza. Jaksity Kata távozásának okait nem ismertük. Rényi Balázs nyilvánosan megemlítette, hogy a távozásának háttérét családi okok határozzák meg. Rényi Balázs a karácsony előtt jelentette be, hogy szakembert keresnek a helyére.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/belfold/2026/12/31/magyar-peter-zalaszentbalazs-gyilkossag-beszed/",
+      "title": "Rendkívüli beszédet tart Magyar Péter a zalaszentbalázsi tragédia kapcsán",
+      "published": "2026-12-31T16:03:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Magyar Péter csütörtök délután közösségi oldalán közölte, hogy rendkívüli beszédet tart a Zalaszentbalázsi tragédia kapcsán. A beszédet december 31-én 20:00-kor tartja, és újévi beszédét január elsején, délben mondja el. A Zalaszentbalázson egy 56 éves férfi december 29-én feljelentette egy 19 éves szomszédját közösségi hírlevélben tett becsmérlő bejegyzéseiről. A rendőrség házkutatást végezett, de a házban nem észlelték mozgást, és erőszakkal nem volt jogalapjuk behatolni. Másnap este a férfi a szomszédék nyitott ajtaján belépett és egy kilencéves kislányt fejbe lőtte, aki a helyszínen meghalt. A fegyvereket az elkövető személyes és vagyonőr szakma alapján tartotta, és az elmúlt két évben ilyen szerepet játszott.",
       "older": false
     },
     {
@@ -81,113 +114,47 @@
       "older": false
     },
     {
-      "url": "https://index.hu/belfold/2026/12/31/zalaszentbalazs-gyilkossag-roma-kislany/",
-      "title": "Rettegett a fenyegetésektől a Zalaszentbalázson meggyilkolt kilencéves kislány",
-      "published": "2026-12-31T15:49:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "A Zalaszentbalázson meggyilkolt kilencéves kislány félt a szomszéd által küldött fenyegetésektől. A család kétszer is a rendőrséghez fordult a fenyegetések miatt. A kislány halála előtt pár órával mondogatta szüleinek, hogy egy bácsi fogja törni a házat, és fegyverrel fog jönni. A rendőrök a ház előtt megálltak, dudáltak, öt percet vártak, majd elhajtottak, nem mentek be a házba. Rácz Béla szerint a tragédia megelőzhető lett volna, ha a rendőrök bementek volna a házba. A miniszterelnök elmondta, hogy a járőrök megállapították, a férfi nincs otthon. Kadét Ernő felvetette, hogy a rendőrök bevitték volna-e egy roma férfi esetében, ha fenyegetőzik. Rácz Béla úgy véli, a gyűlöletkeltés a hétköznapok részévé vált, és a társadalomban fennáll a rasszizmus. A miniszterelnök elmondta, hogy elnézést kért a családnál a magyar állam nevében. A Roma Sajtóközpont átvállalta a temetés és virrasztás költségeit.",
-      "older": false
-    },
-    {
-      "url": "https://index.hu/belfold/2026/12/31/zalaszentbalazs-gyilkossag-kislany-csalad-szulok/",
-      "title": "„Nem rá célzott, hanem ránk” – megrázó részleteket árultak el a zalaszentbalázsi kislány szülei",
-      "published": "2026-12-31T10:26:00+01:00",
-      "datePrecision": "time",
-      "publisher": "Index",
-      "publisherHome": "https://index.hu/",
-      "source": "index",
-      "summary": "Egy 56 éves férfi engedély nélkül lőtt meg egy kilencéves kislányt Zalaszentbalázsban. A gyermek édesapja szerint a szomszéd a házba belopott, a szobájukban volt, és a kislány fejébe lőtte. A szülők nem érték fel, hogy a férfi belépett, mivel az ajtó nem volt zárva. A gyilkos egy szót sem szólt, csak a fegyvert vette el, és a rendőrök érkezése előtt fogva tartotta. A férfi személyes életében többször zavartan viselkedett, és a környéken élők szerint valami furcsa, megmagyarázhatatlan zavartság volt benne. A rendőrök nem tették meg az előállítás előtti intézkedést, amikor a szülők életveszélyes fenyegetést jelentettek be. A miniszterelnök a helyszínre érkezett, és a tragédiát követően gyertyás virrasztást tartanak a Parlament előtt.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/ellenorzo/2026/12/31/fact-check-tenyellenorzes-eszkozok-invid-reveye",
-      "title": "Rajtad múlik, hogy immunis vagy-e az álhírekkel szemben, de hadd segítsünk néhány tippel",
-      "published": "2026-12-31T17:50:20+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Nincs biztos eszköz az álhírek ellen, de a józan ész és szkepticizmus segít a kiszűrésben. Az álhírterjesztők érdeke az érzelmi reakciók vagy hatalom megszerezése. Az állítások igazságát nem lehet csak egy idézett mondat alapján megítélni. A kontextus és a források ellenőrzése fontos, például a Lancet tanulmányának visszavonása és a szerző elvételének ismerete. A kép- és videók ellenőrzése segíthet, de nincs 100 százalékos bizonyíték a manipulációra. A tényellenőrző oldalak módszertana nyilvános, de a médium megbízhatósága és a források minősége is értékelendő.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/belfold/2026/12/31/merkely-bela-sote-rektor-vizsgalat-eredmeny-tavozas",
-      "title": "Megvan a Merkely Béla ellen indított vizsgálat eredménye",
-      "published": "2026-12-31T17:44:42+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Merkely Béla megszegte a rektori munkaviszonyából eredő kötelezettségeit. Két hozzátartozója egyetemi foglalkoztatása során nem jelentette be haladéktalanul az összeférhetetlenségi helyzetet. Hatáskör hiányában saját érintettsége ellenére egyedi munkáltatói jogkörátruházási intézkedéseket hozott. A Semmelweis Egyetem fenntartója által indított vizsgálat eredménye ezt állapította meg. A kuratórium újabb vizsgálatot is elrendelte, de nem részletezte a hatáskörét. A fenntartó megszüntette a felfüggesztést, és a rektori megbízás 2027. január 1-jével együtt megszűnik.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/belfold/2026/12/31/a-nemzeti-nyomozo-iroda-veszi-at-a-nyomozast-a-zalaszentbalazsi-emberoles-ugyeben",
-      "title": "Rasszista, etnikai alapú motiváció is felmerült, így az NNI veszi át a zalaszentbalázsi emberölés nyomozását",
-      "published": "2026-12-31T17:14:16+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "A Zalaszentbalázban egy 56 éves férfi agyonlőtte egy 9 éves, roma származású kislányt. A bűncselekmény helyszínén lefoglaltak egy bajkál típusú sörétes vadász lőfegyvert, amivel a gyilkosság elkövetésére használták. A férfi ruházatának vizsgálata során több mint 50 lőszert találtak. A rendőrök korábban állították, hogy a két család között rossz szomszédi viszony alakult ki, amely eszkalálódott a tragikus bűncselekménnyé. A nyomozás során felmerült, hogy a közösségi médiában rasszista, etnikai jellegű fenyegető üzenetek is jelentek meg. A gyanúsított vallomásában azt mondta, hogy a lövés nem volt emberre irányuló, és nem volt rasszista indítéka. A nyomozás folyamatban van, és az országos hatáskörű Nemzeti Nyomozó Iroda végzi a vizsgálatot.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/gazdasag/2026/12/31/csodeljarast-kezdemenyezett-a-lounge-event-kft",
-      "title": "Csődeljárást kezdeményezett a Lounge Event Kft.",
-      "published": "2026-12-31T16:58:42+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "A Lounge Event Kft. csődeljárást kezdeményezett a Fővárosi Törvényszékhez. A cég állítja, hogy jogellenes lefoglalások miatt nem érheti el a kötelezettségei teljesítéséhez szükséges pénzeszközöket. Több nagy partner, köztük állami megrendelők, megtagadták az elvégzett munkák ellenértékének kifizetését. A cég hangsúlyozza, hogy jelentős saját tőkéjével rendelkezik, de likviditása csak moratórium esetén biztosítható. A cég átadta a teljes tartozáslistát az NRÜ-nek, amely 12 alvállalkozó részére 350 millió forintot fizetett ki, ami az alvállalkozói tartozások csak 8,5 százalékát jelenti. A cég több milliárd forinttal tartozik az állami rendezvényen dolgozóknak, mivel az állam júniusban felbontotta keretszerződését a Lounge Eventtel.",
-      "older": false
-    },
-    {
-      "url": "https://telex.hu/belfold/2026/12/31/budapest-szilveszter-petarda-tuzijatek-szabalyok-idopont",
-      "title": "Ezek a szabályok: tűzijátékozni csak nagyon kevés helyen lehet szilveszterkor Budapesten, petárdázni pedig továbbra is tilos",
-      "published": "2026-12-31T15:37:42+01:00",
-      "datePrecision": "time",
-      "publisher": "Telex",
-      "publisherHome": "https://telex.hu/",
-      "source": "telex",
-      "summary": "Budapesten szilveszterkor csak néhány kijelölt területen lehet tűzijátékozni. A petárdázás továbbra is teljes éven át tilos. A tűzijátékok használata korlátozott időszakban történik, 8 órától 2 óráig december 31-én. A 2. és 3. kategóriájú tűzijátékok csak ezen időszakban és kijelölt helyeken használhatók. A petárda bármikor és bármely helyen tilos, mert nagy zajt és tűzveszélyt okoz. Minden pirotechnikai eszközön szerepel a CE-jelölés és a használati utasítás.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/pcw/teszt-roborock-saros-20-neo-szivos-seged-392621.html",
-      "title": "TESZT: Roborock Saros 20 Neo – szívós segéd",
-      "published": "2026-12-31T17:43:00+01:00",
+      "url": "https://www.gsplus.hu/cw/sokba-kerulhetnek-az-elsietett-ai-elbocsatasok-figyelmeztet-a-gartner-392623.html",
+      "title": "Sokba kerülhetnek az elsietett AI elbocsátások, figyelmeztet a Gartner",
+      "published": "2026-12-31T21:52:20+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A Roborock Saros 20 Neo egy felső kategóriás robotporszívó, amely hasonlít az alapmodellre, de néhány részen kicsit módosítva. A doboz kicsomagolása egyszerű és a belső részek pontosan elválasztva vannak. A beüzemelés során az applikációba regisztrálás és beállítások végrehajtása szükséges, amelyek magyarul is elérhetőek. A robot 36 000 Pa szívóerőt és DuoDivide főkefét kínálja, valamint a FlexiArm Arc oldalkefét is használja. A navigáció hagyományos LiDAR és kamera szenzorokkal működik, ami lassabban és pontatlanabban működik, mint a StarSight 2.0 rendszer. A robot képes akadályokat felismerni, fotókat készíteni és a foltokat többször erősebben tisztítani.",
+      "summary": "A vállalatok csak 9 százaléka tervezte meg a munkaerő átalakítását stratégiai szinten. A döntéshozók gyakran előrejelzés nélkül hozzák meg az elbocsátásokat. A stratégiai tervezés hiányában a vállalatok kevesebb bevételt érnek el és kevesebb költségcsökkentést teljesítnek. A Gartner új keretrendszert javasolt, amely a munkaigény előrejelzését és az AI átveszéssel való összehangolást segíti. A rutinszerű munkaautomatizálása csökkenti a fiatal munkakeresők számát a kezdő szintű pozíciókban. A vállalatoknak előre kell gondoskodni a kezdő munkatársak mentorálásáról és szakmai fejlődésük támogatásáról.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/gs/itt-az-idei-utolso-ingyenes-epic-games-store-ajandek-amiben-kozosen-rabolhatunk-ki-bankokat-392639.html",
-      "title": "Itt az idei utolsó ingyenes Epic Games Store ajándék, amiben közösen rabolhatunk ki bankokat",
-      "published": "2026-12-31T17:00:00+01:00",
+      "url": "https://www.gsplus.hu/pcw/intel-arc-gpu-videokartya-druid-megjelenes-392585.html",
+      "title": "Úgy néz ki, hogy 2030 előtt már nem érkezik új Intel videókártya",
+      "published": "2026-12-31T21:24:00+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "Az Epic Games Store az idei utolsó ingyenes ajándékát a Payday 3-jának adta. A játék 2023-ban indított, de a felvételkor jelentős csalódás értékelte a játékosokat. A fejlesztők azóta csiszolgatják a játékot, átültették Unreal Engine 5-re, újraírták a kampánymód sztoriját és ingyenessé tették egy részét a fizetős tartalomnak. A Payday 03 egy kooperatív FPS, ahol három játékos együtt végezheti a rablásokat New York különböző helyszínein. A játékban a tervezés és taktika fontos, több megközelítés is elérhető. Az ajándék ingyenes marad 2027. január 1-ig, 17:00 óráig, majd a kínálat frissül.",
+      "summary": "Az Intel Alchemist és Battlemage videókártyái korábban szenvedtek gyermekbetegségektől, de később stabilizáltak. A Battlemage generáció nem kapott felsőkategóriás versenyzőt, és ez a helyzet jövőben sem változik. Az Intel egyre hátrébb helyezte az asztali videokártyákat a saját fontossági sorrendjén. A memóriaválság okozta áremelkedés hatására a piac érdeklődése az Intel új GPU-k bevezetésére irányul. Jaykihn szerint az Xe4 Druid kártyák még jó darabig nem kerülhetnek piacra, és az Xe4 alapú platformból sem lesznek asztali gaming kártyák. Ez azt jelenti, hogy az Intel két generációt ugrik át az Xe3P-től. A jelenlegi piaci helyzet miatt az Intel nem tud megfelelő áron kiadni termékeit. A környezet nem ideális az új Arc kártyák kiadásához, így a B580 marad az egyetlen beszerezhető alternatíva.",
       "older": false
     },
     {
-      "url": "https://www.gsplus.hu/masvilag/a-wytches-boszorkanyai-tenyleg-remisztok-de-az-emberek-meg-naluk-is-rosszabbak-392458.html",
-      "title": "A Wytches boszorkányai tényleg rémisztők, de az emberek még náluk is rosszabbak",
-      "published": "2026-12-31T16:10:00+01:00",
+      "url": "https://www.gsplus.hu/gs/mivel-jatszunk-eloszor-2027ben-392620.html",
+      "title": "Mivel játszunk először 2027-ben?",
+      "published": "2026-12-31T20:43:00+01:00",
       "datePrecision": "time",
       "publisher": "GS Plus",
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
-      "summary": "A Wytches című képregény Scott Snyder által készített, ahol boszorkányok helyett emberhússal táplálkozó, természetellenes lények jelennek meg. Ezek a lények az erdők mélyén és a fák belsejében rejtőznek, torz testükkel és idegenszerű mozgásukkal. A boszorkányok nem szokásos mesékből származó alakok, hanem ősi, természetfeletti lények, akik gyógyulást, hosszabb életet és más előnyöket kínálnak. Cserébe azonban emberáldozatokat követelnek, és az áldozatot nem mindig a kérő vállalja. Az emberek szándékosan másokat is felajánlhatnak, ami további áldozatokat hozhat létre. A történet legfontosabb gondolata az, hogy a legkegyetlenebbek között az emberi döntések lehetnek a valódi veszély. A család szereplői, különösen Charlie és Sailor, személyes problémáik és múltjuk miatt érzékenyek és feszültségekkel teli helyzetben vannak.",
+      "summary": "2027-es újévet a Rayman Legends Retold játékkal kezdenek búcsúzni. Hajdú Gábor a párommal társas játékokkal, különösen a Rayman Legends Retoldtal búcsúzik az évet. Vörös Lóránd a Warhammer 40.000: Dark Heresy játékával indítja el az új évet, amelyet régi játékkal is búcsúzott. Simonyi Gáspár a Balatro játékával foglalkozik, mivel a játékban számos elemet tartogat, de a játékot nem akarja teljesen befejezni. Ledneczki József a The Legend of Zelda: Ocarina of Time-t kezdi, de a Final Fantasy XIV-ben is kihúzza az omikujit az újévi események során. Laczkó Kristóf a Storyfold: Árnyrengeteg egyjátékos játékával tölti az újévet, mivel a játék a kalandok világát idézi fel. Papp Petra az Esoteric Ebb játékával kezdi az új évet, mivel a játékban érezhető a szeretet és a tisztelet az inspirációhoz. Tóth Martin az Aliens: Dark Descent játékával kezdi az új évet, amely szórakoztató és könnyen átgázolható.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/pcw/intel-kemkedes-ssd-driver-392622.html",
+      "title": "Kémked utánad és közben tönkreteszi az SSD-det az Intel drivere - szinte minden inteles PC érintett lehet",
+      "published": "2026-12-31T20:20:00+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Egy Intel alkalmazás folyamatosan újraírja az SSD-t, még akkor is, ha a felhasználó nem használja. A folyamat 24 óra alatt több mint 11 GB adatot eredményez, amelyet a felhasználó életének részei is tartalmaznak. Az alkalmazás pontosan feljegyzi a fájlok helyét és elérési útvonalait, amit az Intel hivatalos dokumentációja nem említi. A feljegyzések lehet, hogy csak lokálisan tárolódnak, de ezt még nem tisztázta az alkalmazó. A program egy teljesen új virtuális környezetben is képes volt egy kis fájlt 2,32 GB-nyi adat írására, ami jelentős terhelést okozhat. A legrosszabb esetben egy éven belül 4 TB adat kerül feleslegesen írásra, ami az SSD élettartamát jelentősen csökkentenek. Az Intel nem válaszolt az esetre, de a témában egyúttal felhasználói élmény és személyes adatok kéretlen tárolása is érintett.",
       "older": false
     },
     {
@@ -199,17 +166,6 @@
       "publisherHome": "https://www.gsplus.hu/",
       "source": "gsplus",
       "summary": "2027. januárban több nagy játék indul meg, beleértve az Until Dawn 2-et és a Titan Quest 2-et. A PlayStation az Until Dawn 2-vel, a Nintendo a Metroid Ravenoussal, az Xbox pedig a Forza Horizon 6-ot hozza a PS5-re. A január 7-én PC, PS5, XSX és Switch-en indul az Armatus, a BrokenLore: ASCEND és az Emberville (Early Access). Január 8-án PC-en indul az Ember and Blade (Early Access). A január 12-én PC-en jelenik meg a Maximum Thunderness. A január 13-án PC-en indul a Guild Wars: Afterlife, a Lucky Luke: The Lonesome Cowboy Collection pedig több platformon is elérhető. A január 14-én PC, Switch és Switch 2-en indul a Danganronpa 2x2. A január 15-én PC, PS5, Android és iOS-en jelenik meg az Ananta, a Stranger Than Heaven pedig a PC, PS5 és XSX-en érhető el. A TankRat is január 15-én indítja meg a PC és PS5-en. A játékok között szerepelnek új történetek, különböző stílusok és különböző játékmódok.",
-      "older": false
-    },
-    {
-      "url": "https://www.gsplus.hu/gs/steam-ingyen-jatek-deep-drift-signal-below-392616.html",
-      "title": "Egy igazi mélytengeri kalanddal vár mindenkit a Steam legújabb ingyenes játéka, de csak pár hetünk van behúzni!",
-      "published": "2026-12-30T18:05:02+01:00",
-      "datePrecision": "time",
-      "publisher": "GS Plus",
-      "publisherHome": "https://www.gsplus.hu/",
-      "source": "gsplus",
-      "summary": "A Steam legújabb ingyenes játéka a Deep Drift Signal Below. A játék a mélytengeri búvárkodásról szól. A játékmenetben mélyebbre merülünk, hogy értékesebb zsákmányt szerezzünk fel. A tengerfenék lakói folyamatosan megpróbálnak meggyőzni, hogy visszajöjjünk az eredeti helyre. A játék a SteamWorld Dig menetét hasonlítja. A játék január 15. után 3 dollárba fog kerülni. A behúzás a január 15. előtt történhet. A behúzáshoz elegendő a linkre való kattintás és a Könyvtárhoz adás gombra való kattintás.",
       "older": false
     },
     {
@@ -279,47 +235,47 @@
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/aaron-rodgers-neve-is-felmerult-a-giantsnel/",
-      "title": "Aaron Rodgers neve is felmerült a Giantsnél – Fűzővel kifelé!",
-      "published": "2026-12-31T08:30:00+01:00",
+      "url": "https://fuzovelkifele.com/2027/01/kivagta-a-falcons-a-problemas-tavalyi-elsokoroset/",
+      "title": "Kivágta a Falcons a problémás tavalyi elsőkörösét – Fűzővel kifelé!",
+      "published": "2027-01-01T02:00:48+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Aaron Rodgers neve felmerült a New York Giants irányítóhelyzetének megoldásaként. A klub már előzetes kapcsolatot is felvett vele, de a szerződés jelenleg nem tűnik valószínűnek. Rodgers egy házát még mindig New Jersey-ben tartja, 11 mérföldnyire a MetLife Stadiumtól. A Giants jelenleg Jameis Winstonra bíz, aki az egyetlen egészséges irányító az aktív keretben. John Harbaugh szerint több feltételnek kell teljesülnie ahhoz, hogy Rodgers csatlakozna a klubhoz. Rodgersnak jó kapcsolata van a Giants jelenlegi vezetőedzőjével, John Harbaugh-tal.",
+      "summary": "Az Atlanta Falcons kiválasztott pass rushera, James Pearce Jr., két alkalommal összetűzött csapattársával, Za’Darius Smith-szel, az edzőközpontban. A konfliktus a pályán és az öltözőben is folytatódott, Smith sérülést szenvedett az esetek során. A Falcons a pályán való viselkedésével kapcsolatban több szabályszegéssel is szembesültek Pearce-től. A klub a második körből fecserélve a következő évi első körös picket is eladta, hogy megszerezze a játékost. Pearce első idényében 10,5 sackkel és harmadik helyen végzett az év védőújonca szavazásán. A második szezonjában azonban súlyos családon belüli erőszak vádja alapján egyéves előzetes elterelési programra került.",
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/rekordbirsagot-kapott-george-pickens-mert-nem-all-szoba-a-sajtoval/",
-      "title": "Rekordbírságot kapott George Pickens, mert nem áll szóba a sajtóval – Fűzővel kifelé!",
-      "published": "2026-12-31T08:08:55+01:00",
+      "url": "https://fuzovelkifele.com/2027/01/randy-moss-calvin-johnsont-akarta-maga-melle-a-raidersnel/",
+      "title": "Randy Moss Calvin Johnsont akarta maga mellé a Raidersnél – Fűzővel kifelé!",
+      "published": "2027-01-01T01:58:47+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "George Pickens, a Dallas Cowboys elkapója, 100 ezer dollárra büntetett az NFL-től. Ez az összeg az NFL történetében a legmagasabb, amit ilyen vétségért adtak ki. Pickens november 22-én utolsó alkalommal nyilatkozott, a Tennessee Titans elleni mérkőzés után. A liga decemberben értesült a sorozatos szabálysértéseiről, és múlt héten hivatalos figyelmeztetést adott ki neki. Pickens a Jacksonville Jaguars elleni mérkőzés után is nem állt szóba az újságírókkal. A liga további büntetéseket is számíthat, ha Pickens továbbra sem nyilatkozik.",
+      "summary": "Randy Moss azt javasolta, hogy az Oakland Raiders 2007-es draftján Calvin Johnson helyét válassza ki. Moss ezt az ajánlást az Al Davisvel folytatott beszélgetésben tette meg. A Raiders végül JaMarcus Russellt választotta az első helyen. A későbbi választások során a Raiders elcserélték Mosst a New England Patriotsnak. Calvin Johnson a Detroit Lionsnál történelmi szezont futott. A Raiders Russell személyében a draft történetének egyik legnagyobb hibáját követte el. Moss az Ohio State elkapójáról, Jeremiah Smithről is beszélt, és szerinte őt kellene kiválasztani a 2027-es draft első helyén.",
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/jaxon-smith-njigba-es-garrett-wilson-a-het-jatekosai-kozt/",
-      "title": "Jaxon Smith-Njigba és Garrett Wilson a hét játékosai közt – Fűzővel kifelé!",
-      "published": "2026-12-31T08:08:48+01:00",
+      "url": "https://fuzovelkifele.com/2027/01/serulese-utan-uj-poszton-a-seahawks-felelmetes-duoja-ellen-kell-bizonyitania-ekwonunak/",
+      "title": "Sérülése után új poszton, a Seahawks félelmetes duója ellen kell bizonyítania Ekwonunak – Fűzővel kifelé!",
+      "published": "2027-01-01T01:55:14+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "A Seattle Seahawks elkapója, Jaxon Smith-Njigba, az NFL történetének első játékosa, aki egy szezonban tíz mérkőzésen is legalább 100 elkapott yardot és egy touchdownot érte el. Smith-Njigba 109 elkapással, 1734 yarddal és 16 elkapott touchdownnal vezeti a ligát. A Carolina Panthers cornerbackje, Mike Jackson, két interceptiont és három szerelést jegyzett a Pittsburgh Steelers elleni mérkőzésen. A Panthers csapata az 1990 óta csak negyedik esetében szerzett öt interceptiont, miközben az ellenfél kevesebb passzolt és futott yardot engedélyezett. A Washington Commanders puntere, Tress Way, hatodik alkalommal kapta meg a heti elismerést, háromszor pedig az ellenfél 10 yardos vonalán belülre juttatta a labdát. A New York Jets elkapója, Garrett Wilson, második alkalommal lett a hét legjobb AFC-támadója, hét elkapásból 126 yardot és egy touchdownt szerzett.",
+      "summary": "Ikem Ekwonu visszatér a pályára, de nem a hagyományos tackle posztján. A Seattle Seahawks ellen bal oldali guardként indul, mivel Damien Lewis sérülés után nem juthat pályára. Ekwonu eddig kizárólag tackle-ként játszott, guardként csak egyetemi időszakban. A váltás kihívást jelent, mivel kevés ideje van a bal oldali tackle és center számára. A vezetőedző szerint Ekwonu ereje és lábmunkája hasznos lehet a védelemben. A guard pozciója viszont más testalkatú játékosokkal és összetettebb kombinációkkal dolgozik. A Seahawks belső párosa, Leonard Williams és Byron Murphy, egy hosszú kihagyás után visszatérő játékos számára kemény feladatot jelent.",
       "older": false
     },
     {
-      "url": "https://fuzovelkifele.com/2026/12/elaludt-ezert-nem-jatszott-a-lions-elkapoja/",
-      "title": "Elaludt, ezért nem játszott a Lions elkapója – Fűzővel kifelé!",
-      "published": "2026-12-31T08:08:10+01:00",
+      "url": "https://fuzovelkifele.com/2027/01/daniel-jones-visszautasitotta-a-giants-ajanlatat-inkabb-a-falconsnal-marad/",
+      "title": "Daniel Jones visszautasította a Giants ajánlatát, inkább a Falconsnál marad – Fűzővel kifelé!",
+      "published": "2027-01-01T01:50:47+01:00",
       "datePrecision": "time",
       "publisher": "Fűzővel kifelé!",
       "publisherHome": "https://fuzovelkifele.com/",
       "source": "fk",
-      "summary": "Isaac TeSlaa elaludt az ébresztőórájára, ezért nem léphetett pályára a Detroit Lions elleni mérkőzésen. A játékos bevétele szerint korábban is voltak problémái az ébredéssel. A csapat szabályzatát megsértette, mivel lekéste a csapatértekezletet. Dan Campbell a találkozót követően ezt állította, hogy a játékos megsértette a csapat szabályzatát. TeSlaa bocsánatot kérte a csapattársaitól, és elmondta, hogy 15 ember volt az ébresztőórájával kapcsolatban. A játékosa 2025-ös draft harmadik körében került a csapatba, és az első mérkőzésén hagyta ki a pályát.",
+      "summary": "Daniel Jones visszautasította a New York Giants ajánlatát. A 29 éves játékos inkább az Atlanta Falconsnál marad. A Falconsnál kezdőként lép pályára, a hétvégi mérkőzésen is vezeti a támadósort. A Tampa Bay elleni mérkőzésen 20 sikeres passzát ért el, 196 yarddal és egy interceptionnel zárt. A Giantsnél Jones csak csere lett volna, nem kezdőpozíció. A Giants aktív keretében Jameis Winston a egyetlen egészséges quarterback. Jake Haener a gyakorlócsapatból kerülhet fel. Jones 2019-ben a draft hatodik választottjaként került New Yorkba, 2022-ben playoffgyőzelemig vezette a csapatot. 2023-ban aláírt négy évre szóló, 160 millió dolláros szerződést, majd 2024-ben távozott a klubtól. Az Indianapolis Coltsnál gyenge teljesítményt ért el, és idén kivágták.",
       "older": false
     }
   ],
@@ -338,18 +294,18 @@
       "name": "Index",
       "category": "Közélet",
       "home": "https://index.hu/",
-      "count": 4,
+      "count": 5,
       "status": "ok",
-      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
+      "detail": ""
     },
     {
       "id": "telex",
       "name": "Telex",
       "category": "Közélet",
       "home": "https://telex.hu/",
-      "count": 5,
-      "status": "ok",
-      "detail": ""
+      "count": 0,
+      "status": "error",
+      "detail": "Részleges eredmény: kevesebb mint 5 elérhető, ellenőrzött cikk."
     },
     {
       "id": "gsplus",
