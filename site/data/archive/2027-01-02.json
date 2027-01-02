@@ -1,0 +1,393 @@
+{
+  "generatedAt": "2027-01-02T06:00:17+01:00",
+  "windowHours": 24,
+  "backfillHours": 168,
+  "articles": [
+    {
+      "url": "https://formula.hu/f1/2027/01/01/mi-valtozik-2027-ben-az-f1-ben",
+      "title": "Mi változik 2027-ben az F1-ben?",
+      "published": "2027-01-01T18:09:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "2027-es F1-es szezonban a mezőny összetétele az előző évad után marad azonos, mind a 11 csapat ugyanazzal a pilótapárossal indul. Az Alpine csapat neve Gucci Racing Alpine F1 Team lesz, míg Kimi Antonelli továbbra is a #12-es rajtszámon indul. Lando Norris visszatér a #4-es számra, mivel a #1-es számot vissza kell adni. A versenynaptárban két új pálya, Bahrein és Melbourne, valamint Abu Dhabi és Monaco is bekerül a sprintekbe. A sprintek száma tízre nő, és a hétvégéi versenyek szombat esti időpontban kerülnek rendezni. A motoroknál az első lépcsőben 58-42-es arányt vezetnek be, ami csökkenti az elektromos komponensek arányát, és a belső égésű motorkapacitás 420 kW-ra nő.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2027/01/01/kik-kerestek-a-legjobban-a-2026-os-f1-es-szezonban",
+      "title": "Kik kerestek a legjobban a 2026-os F1-es szezonban?",
+      "published": "2027-01-01T12:17:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Max Verstappen 2026-os F1-es szezonban a legtöbbet keresett pilóta, 65 millió dolláros alapfizetéssel és 7,5 millió dolláros bónuszzal. Lewis Hamilton 70 millió dolláros alapfizetésével és 1,5 millió dolláros bónuszzal érte el a második helyet. Kimi Antonelli hatodik helyen állt, 5 millió dolláros alapfizetésével és 24 millió dolláros bónuszzal. Lando Norris 44,5 millió dolláros keresetével a 2025-ös világbajnokként érte el a harmadik helyet. Charles Leclerc 31,5 millió dolláros, George Russell pedig 29,5 millió dolláros keresetet ért el. Fernando Alonso, Oscar Piastri, Pierre Gasly és Lance Stroll is szerepel a top 10-ben. A top 10 összesen 344,5 millió dollárt ér el, ami az előző esztendőhöz képest ötszázalékos csökkenést jelent. A keresetek a csapataiktól származnak, nem tartalmaznak kereskedelmi vagy marketingszerződésekből származó bevételeket. A Forbes becslései alapján a top 10 legjobban kereső pilótájának 2026-ban a legtöbbet keresett versenyzője Verstappen.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2027/01/01/hogyan-fejlodott-aduo-nelkul-a-red-bull-ford-motor",
+      "title": "Hogyan fejlődött ADUO nélkül a Red Bull Ford-motor?",
+      "published": "2027-01-01T11:29:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "A Red Bull Ford Powertrains 2026-ban teljesen saját erőforrást épített fel. A hajtáslánc teljesítménye az FIA mérései szerint a legjobb volt a belső égésű motorok között. A csapat nem kapott extra fejlesztési lehetőséget az ADUO-rendszer nélkül. A hajtáslánc karakterisztikájának megismerése és a környezeti hatásokra való reakciója javult a szezon során. A fő cél a hőmérsékletre való jobb alkalmazkodás és az energiamenedzsment optimalizálása volt. A Red Bull a pályán való teljesítmény javulását a rendszerek kalibrációján és stratégiai tanulásán keresztül értékelte.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2027/01/01/antonelli-klassz-lenne-a-tobbszereplos-vb-harc",
+      "title": "Antonelli: Klassz lenne a többszereplős vb-harc",
+      "published": "2027-01-01T10:33:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "Kimi Antonelli szerint élvezné egy többszereplős világbajnoki harcot. A harcot nemcsak csapattársa ellen, hanem más istállóból való pilótákkal is, például Max Verstappen vagy McLaren pilótával. Ez a kihívás számára tanulási és szórakoztató értékkel bírna. A cikkből következően az ilyen versenyek valószínűsége 2027-re növekszik. A Mercedes csapata a sepangi fejlesztéssel nehézségeket tapasztalt, de a W17-es autóval mégis bőven szerepel a pakliban. Antonelli szerint a bajnokságért való harcok nagyon klasszak lennének, és megérzése szerint az autó gyors lesz, és újra harcban lehetnek.",
+      "older": false
+    },
+    {
+      "url": "https://formula.hu/f1/2027/01/01/boldog-uj-evet-kivan-a-formula-hu-2",
+      "title": "Boldog új évet kíván a Formula.hu!",
+      "published": "2027-01-01T00:01:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Formula.hu",
+      "publisherHome": "https://formula.hu/f1",
+      "source": "boxutca",
+      "summary": "2026 az autómotorsport történelmi esztendője volt. A Formula 1 új szabályrendszere több szempontból kritizált volt. Kimi Antonelli világbajnoki címét az esztendő egyik legfontosabb eseménye volt. A Red Bull az idény végén újra erősödött a versenyben. A Cadillac az autómotorsportban debütált, ami jelentős változást hozott. A Formula 1-en kívül is jelentős fejlődés történt, például Marc Marquez és Elfyn Evans esetében.",
+      "older": true
+    },
+    {
+      "url": "https://index.hu/sport/futball/2027/01/01/magyar-futball-jovoje-helm-andras-interju-utanpotlas-neveles-tao-mlsz-toth-alex-fiatalok/",
+      "title": "Sorsdöntő időszak előtt a magyar futball: ha ezt elszúrjuk, az a következő 15 évre is hatással lesz",
+      "published": "2027-01-01T19:31:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "A magyar futballban az egyéni játékosfejlesztés szerepe a kluboknál folyó munka kiegészítése. Helm András szakember több mint 22 éve működik az EgyéniKépzés programjában, amely több ezer szülő és több mint 150 fiatal sportolóval foglalkozik. A program létjogosultsága a válogatott és NB I-es játékosok tapasztalataiból következik. Tóth Alex esetében az egyéni fejlődés első jelzése a gyors tanulás volt, nem pedig a fizikai adottság. A taorendszer elsődleges célja az utánpótlás-nevelés volt, de a minőségi fejlődés nem következett be a mennyiségi növekedésből. A játékosok értéke nem az akadémiában, ahol a játékot végezték, hanem azokban a helyeken jelenik meg, ahol a fejlődés történt.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/belfold/2027/01/01/lajkok-ligaja-partelnokok-kozossegi-media-verseny-kovetok-magyar-peter-orban-viktor-facebook/",
+      "title": "Orbán Viktor meghúzta a váratlant, várjuk Magyar Péter reakcióját",
+      "published": "2027-01-01T15:33:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Decemberben az Országgyűlés több rendkívüli ülést is tartott, beleértve a 2027-es költségvetés főbb számairól való döntést. A parlamenti viták folytatódhattak, mivel Magyar Péter karácsonyi héten is összehívta a képviselőket. A két fő politikai szereplő közötti közösségi médiás erőfeszítések eltérő irányba haladtak. Magyar Péter több platformon is növelte a követőit, Orbán Viktor viszont több esetben visszaesett. A közösségi médiák alapján a két vezető közötti távolság tovább nőtt, miközben Toroczkai László is erős növekedést ért el.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/belfold/2027/01/01/matolcsy-gyorgy-magyar-nemzeti-bank-jegybanki-alapitvanyok-nyilatkozat/",
+      "title": "„Senki nem vitte el a pénzt” – így védekezik Matolcsy György az MNB-alapítványok ügyében",
+      "published": "2027-01-01T18:14:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Matolcsy György állítja, hogy az MNB alapítványok vagyonának nincs hiányozó része. Az ingatlanok és részvények továbbra is megvannak, a pénz nem tűnt el. A 270 milliárd forintos veszteség könyvelési leírás, nem valódi vagyonvesztés. A GTC-részvények értéke nem a napi tőzsdei árfolyam, hanem az épületek értékéből származik. A vállalat jelentős ingatlanvagyonnal rendelkezik, ezért a részvények valódi értéke magasabb. A GTC megvásárlása hónapokon át tartó tárgyalások után történt, a szerződés feltételei korábban kialakultak. Az alapítványi vagyon a saját cégekben és befektetési alapokban maradt, a magántőkealapok jogszabályban szabályozott formák. Matolcsy kéri, hogy az új vezetés eladási döntéseit szigorúan ellenőrizzék, mivel a valódi veszteség akkor következhet be, ha az alul értékesítik a vagyont.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/belfold/2027/01/01/gripen-vadaszgepek-ruszin-szendi-romulusz-nato-legter/",
+      "title": "Riasztották a magyar Gripeneket, több azonosítatlan objektumot észleltek a légtérben",
+      "published": "2027-01-01T13:04:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Magyarország riasztotta a vadászgépeit, mivel több azonosítatlan objektumot észleltek a légtérben. A riasztás reggel 9 óra 30 perckor történt, és a pilóták perc alatt elértek a célokat. A nyolc ballonon nem találtak érzékelőeszközt. A ballonok Szlovákia irányába sodródnak. A magyar Gripenek folyamatosan követik a mozgásukat. A légtérvédelem együttműködik a NATO, Szlovákia és a hazai polgári légiforgalmi irányítással. A honvédelmi miniszter hangsúlyozta, hogy minden esetben meg kell győződni arról, hogy az objektumok nem hordoznak veszélyes eszközt vagy anyagot. A ballonok kockázatot jelenthetnek a polgári repülőgépekre is, mivel a radarok nem mindig érzékelik őket. A légtérvédelemben nem lehet találgatásokra hagyatkozni, a vadászgépek riasztása a veszély érzékelésére szolgál. A miniszter köszönetet mondott a katonáknak, akik az új év első napján is dolgoznak a hazai biztonságért.",
+      "older": false
+    },
+    {
+      "url": "https://index.hu/belfold/2027/01/01/jaksity-kata-tudomanyos-es-technologiai-miniszterium-sajtofonok/",
+      "title": "Jaksity Kata elárulta, miért távozott Tanács Zoltán minisztériumából",
+      "published": "2027-01-01T16:10:00+01:00",
+      "datePrecision": "time",
+      "publisher": "Index",
+      "publisherHome": "https://index.hu/",
+      "source": "index",
+      "summary": "Jaksity Kata december elején elköszönt a Tudományos és Technológiai Minisztériumtól. A távozását egy közös megegyezés keretében tette meg, nem volt hivatalos okozója. A sajtófőnöki pozíciót Nemes Tamás veszi át, a jövőben nem lesz újra töltve. A minisztérium a közösségi média használatát erősíti, mivel kevesebb közpénzt akar fordítani kommunikációra. Jaksity Kata szerint a szakmai tapasztalata nem felel meg a közösségi média működésének igényeinek. A döntésében magánéleti szempontok is szerepet játszottak, főként a családi időtartamok miatt. A minisztériumban töltött időszakára jó érzésekkel tekint vissza, és örül, hogy hozzátehetett a változásokhoz.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/belfold/2027/01/01/igy-valtozik-meg-az-eletunk-2027-januar-1-jen-minimalber-nyugdij-adozas-vagyonado",
+      "title": "Így változik meg az életünk 2027. január 1-jén",
+      "published": "2027-01-01T06:59:08+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "2027. január 1-jétől nő a nettó minimálbér, 37 ezer forinttal több lesz a zsebében. A garantált bérminimum és a minimálbér bruttó összege is emelkedik, amelyek hatással vannak a gyermekgondozási díjakra is. A GYED maximális összege 485 800 forint lesz, a diplomásoknál is nő a járadék. A betegszabadságra kényszerülő dolgozók maximális táppénzének összege nő, akár napi 23 133 forintig is lehet. A személyi jövedelemadó csökken, így a minimálbérből élők több pénzt kapnak vissza, és a magasabb jövedelmi csoportoknál is csökken a fizetendő adó. A nyugdíjak 3 százalékos emelkedést kapnak, és az alacsonyabb nyugdíjaknál sávosan nő a járandóság, a legmagasabb érték pedig 146 ezer forint lesz.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/gazdasag/2027/01/01/szuperlotto-szerencsejatek-penznyeremeny",
+      "title": "Ezek voltak a milliárdos főnyereményű Szilveszteri Szuperlottó nyerőszámai",
+      "published": "2027-01-01T08:46:17+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "A Szilveszteri Szuperlottó sorsolásán kilencven szám közül kiválasztott öt nyerőszám: 10, 11, 24, 30 és 54. A főnyeremény nem érkezett telitalálatos szelvényen, így a játékszabályok szerint a legtöbb számot eltaláló résztvevők között osztják szét a nyereményt. Harminc négytalálatos szelvény tulajdonosa fejenként 40,3 millió forintot kap. Háromtalálatosok egyenként 70 ezer forintot érnek. Kéttalálatosok egyenként hétezer forintot kapnak. A nyereményt nem szállítja el egyetlen szelvény, hanem több szelvény tulajdonosának között osztják. A játékszabályok alapján a nyereményt a legtöbb számot eltaláló résztvevők között osztják szét.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/kulfold/2027/01/02/robbanasok-voltak-iran-tobb-varosaban",
+      "title": "Amerika és Izrael újra megtámadta Iránt",
+      "published": "2027-01-02T00:06:27+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Éjfél körül több iráni városban is robbanásokat hallani lehetett. Donald Trump bejelentette, hogy új légicsapásokat rendelt el az iráni ország ellen. Az izraeli hadsereg megerősítette, hogy részt vett a támadásban, és katonai célpontokat támadt egész Irán területén. A művelet célja az iráni nukleáris programjának visszavonása és a rezsim gyengítése volt. Az iráni vezetők között lehetett Modzstaba Hámenei is. Izrael lezárt a Ben-Gurion repülőteret és légiriadót indított az északi és középső területeken. Iránból egy órával a támadás után hivatalos reakció érkezett, amelyben az iráni vezetők a támadásokat gyújtott tüzetekként írták le.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/kulfold/2027/01/01/kuba-havanna-lebombazott-hajogyar-egyesult-allamok-beavatkozas-raul-castro",
+      "title": "A BBC nem találta a titkos drónprogram bizonyítékát a lebombázott havannai hajógyárban",
+      "published": "2027-01-01T22:30:52+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "A havannai hajógyár romjai a Donald Trump döntése alapján lettak bombázva, amelyet az Egyesült Államok hatalomként értelmezett. A BBC helyszíni bejárása során nem talált bizonyítékot a támadás megalapozására. A riportban egy robbanófej nélküli tengeri drón és egy légi drón is jelen volt, amelyet a kubai hatóságok védelmi eszközként emlegettek. Trump szerint a guantanamói és floridai támaszpontok is a célpontok között voltak, ezt az izraeli hírszerzés is alátámasztotta. A New York Times szerint Törökországot is szemelték ki, de nincs tudományos alapja annak, hogy a Castro család ezt fontolgatná. Raúl Castro első alkalommal tájékoztatott a gyárat ért támadás után, de csak általánosan hangsúlyozta az ország nehézségeit, semmilyen közvetlen hivatkozást nem tett az amerikai támadásra.",
+      "older": false
+    },
+    {
+      "url": "https://telex.hu/techtud/2027/01/01/ferrari-benzinmotor-kezi-valto-12cilindri-autoteszt",
+      "title": "Tizenkét hengeres szívó benzinmotor és kézi váltó a legérdekesebb Ferrariban, de van egy trükkje is",
+      "published": "2027-01-01T22:13:38+01:00",
+      "datePrecision": "time",
+      "publisher": "Telex",
+      "publisherHome": "https://telex.hu/",
+      "source": "telex",
+      "summary": "Egy tizenkét hengeres benzinmotoros Ferrari 12Cilindri Manualéban kézi váltóval működik. A váltókulissza hat előremeneti fokozatot és egy hátramenetet tartalmaz, a lábunk alá helyezett kuplungpedált segítségével működik. A váltó teljes egészében mechanikus rendszer, amely az érzékelőkkel együtt imitálja a váltási érzetet. A fokozatok határozott ki- és bekattanása, valamint a visszatérítő nyomaték érzékelhető a lábunkon. A motor erőteljes váltóképessége miatt a kuplungot túl hirtelen felengedni vagy leugrasztani lehetőséget adhat a motor lefulladására. A váltó és a kuplung használatának erőszükséglete a hajtáslánc méreteihez képest túl könnyednek, de az ösztöneink hamarosan átveszik az irányítást.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/plakatok-tiltottak-a-fotozast-a-rockstar-studiojaban-a-gta-6-fejlesztese-alatt-392660.html",
+      "title": "Plakátok tiltották a fotózást a Rockstar stúdiójában a GTA 6 fejlesztése alatt",
+      "published": "2027-01-01T22:03:12+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A GTA 6 fejlesztése alatt a Rockstar stúdiójában plakátok figyelmeztették a szereplőket a fotózás ellen. Mallory Wu beszélt a Crit-Rate podcaston arról, hogy a projekt kódnéven futott. Wu hat évig hallgatott a szerepéről, és csak válogatáshoz keresett szereplőket. A szereplők szövegeit Wu olvasta fel, amikor a játék nevét nem mondhatta ki. A stúdió egy hónappal a megjelenés előtt e-mailben is emlékeztette a szereplőket a titoktartásra. Wu nem tudta, ki volt az, aki megszegte a megállapodást. Bobby Moynihan alakítója egy másik esetről mesélte, hogy hat év alatt egyetlen szelfit készített a stúdióban. A kép november 19-i megjelenés estéjén került felülvizsgálásra, és öt perccel később a Rockstar kértette, hogy vegye le.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/pcw/ket-osztrak-tanulo-feltorte-elon-musk-starlinkjet-a-spacex-100-000-dollarral-jutalmazta-oket-392659.html",
+      "title": "Két osztrák tanuló feltörte Elon Musk Starlinkjét - A SpaceX 100 000 dollárral jutalmazta őket",
+      "published": "2027-01-01T21:30:57+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Két osztrák hallgató feltörte egy Starlink-terminál irányítását. A két tanuló a Bécsi Műszaki Egyetemen dolgozott egy közös oktatási projektben. A kutatás a műholdas kiberbiztonsági területen fókuszált. A hallgatók két használt terminált használtak a vizsgálatban. A hozzáférés a helyi hálózaton keresztül történt az operációs rendszeréhez. A sérülékenység 2026 márciusában bizalmasan került felülvizsgálattal.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/asmongold-game-jam-ai-mesterseges-intelligencia-concord-verseny-streamer-jutalom-392656.html",
+      "title": "100 ezer dollárt fizet Asmongold annak, aki 28 nap alatt jobb játékot készít, mint a Concord",
+      "published": "2027-01-01T21:04:16+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "Asmongold hirdetett egy versenyt, amelyben játékokat kell készíteni 28 napon belül. A játék minősége jobb kell legyen, mint a Concord. A verseny résztvevői bármilyen játékműfajt és engine-t használhatnak. A generatív AI használata nem kötelező, de az előző projektjeik használata engedélyezett. A verseny szabályzata tilos a régi alkotások nevezését. A verseny során 30 játékra szűkül a lista. Az első három helyezett 50, 25 és 15 ezer dollár jutalmat kap. Egy közönségkedvenc is kiválasztásra kerül, 10 ezer dollár és 5000 ajándék feliratkozás jutalmaz. A jutalmak február elsején kerülnek közvetítésre. A jutalmakat az Epic AI Game Jam hasonlóan értékelik.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/gs/xenoblade-chronicles-3-nintendo-switch-2-edition-teszt-392550.html",
+      "title": "TESZT: Xenoblade Chronicles 3 Nintendo Switch 2 Edition - Egy (majdnem) tökéletes zárszava egy parádés trilógiának",
+      "published": "2027-01-01T20:31:20+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Xenoblade Chronicles 3 Nintendo Switch 2 verziója teljes tartalmat kínál, amit az eredeti változatokban is megjelenített. A játékban 4K/60fps a célszint a TV módban, 1080p-re pedig a handheld verzióban. A képminőség stabil, nincsenek szélek vagy meghúzott vonalak, a játék természetességgel jelenik meg. A távoli elemek betöltése csak közelségben történik, így a távolban mozgó karakterek nem érnek el teljes felbontást. A játék tartalmi újdonságokkal bővül, beleértve az új karaktert Shimmerrel és a Heroes Vault játékmódot. A Heroes Vault egy Vampire Survivors klónja, ahol a játékosok szörnyekkel szemben harcolnak és csapatokat építenek fel. A játék élménye jelentősen nő, mivel a játékmódok és átvezetők bőségesebben szinkronozódnak.",
+      "older": false
+    },
+    {
+      "url": "https://www.gsplus.hu/masvilag/thrawn-haboruba-indul-az-ahsoka-masodik-evadanak-uj-elozeteseben-amelyben-meg-zombikat-is-lathatunk-392642.html",
+      "title": "Thrawn háborúba indul az Ahsoka második évadának új előzetesében, amelyben még zombikat is láthatunk",
+      "published": "2027-01-01T10:38:55+01:00",
+      "datePrecision": "time",
+      "publisher": "GS Plus",
+      "publisherHome": "https://www.gsplus.hu/",
+      "source": "gsplus",
+      "summary": "A Birodalmi csillagrombolók az Új Köztársaság hajóival csapnak össze az Ahsoka második évadának előzetesében. Thrawn főadmirális visszatért a Perideáról és készül a Birodalom helyreállítására. Ackbar admirális is felbukkan a köztársasági flotta oldalán. A két parancsnok összecsapása már a Star Wars Celebrationen is bemutatott. A háború kemény lesz, mivel Thrawn rohamosztagosai lelőhetők, de az Éjnővérek azonnal visszahozzák a halottakat. Ezra Bridger sikerrel hazajutott és Hera Syndulla oldalán szállhat szembe Thrawnnal.",
+      "older": false
+    },
+    {
+      "url": "https://vox.hu/kritikak/papirtigris-mocskos-olajat-a-csaladi-tuzre/",
+      "title": "Papírtigris - Mocskos olajat a családi tűzre - VOX.hu",
+      "published": "2027-01-01T14:36:28+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "A film egy lassú folyású családi dráma, amely egy izgalmas thriller képébe burkolt színvonalat mutat be. Két testvér, Gary és Irwin, egyre inkább különválik a szerepükben, amikor a család számára veszélyes helyzetekbe sodorják. Gary, egy exrendőr, kockázatot vállal, hogy egy orosz maffiával kapcsolatos üzletbe vegyen részt. Irwin mérnöki vizit során valami elrejtett dolgot lát, ami a családját súlyosan érinti. A film a hőseket egyre nagyobb paranoia és döntések köré építi, amelyek hatással vannak a családi életre. A befejezés nyitva hagyja a kérdéseket és érzékelhető hiányérzetet hagy maga után.",
+      "older": false
+    },
+    {
+      "url": "https://vox.hu/oxfordbol-erkezett-segitseg-a-verfarkashoz/",
+      "title": "Oxfordból érkezett segítség a Vérfarkashoz - VOX.hu",
+      "published": "2026-12-31T09:37:27+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Robert Eggers új horrorfilmjében a szereplők középangolul beszélnek. Ez a nyelv a középkorban használt, jelentősen eltér a mai angoltól. Két oxfordi nyelvész, Eleanor Baker és Daniel Wakelin, segített a szöveg kialakításában. A szakértők ellenőrizték a mondatokat, hogy megfeleljenek a szereplők társadalmi helyzetének. A szereplők szavainak választása figyelembe vette a különböző eredetű kifejezések használatát. A mondatokat Wakelin felmondta a feltételezett korabeli kiejtéssel. A rendező végül egy könnyebb, ma is érthető kiejtést hozott létre a nézők számára.",
+      "older": true
+    },
+    {
+      "url": "https://vox.hu/uj-szereplok-a-nema-vilagban-alakul-a-hang-nelkul-3/",
+      "title": "Új szereplők a néma világban – Alakul a Hang nélkül 3 - VOX.hu",
+      "published": "2026-12-30T17:30:00+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Új színészek csatlakoztak a Hang nélkül harmadik részének készítéséhez. John Krasinski ismét rendezőként veszi át a produkciót. Emily Blunt, Cillian Murphy, Millicent Simmonds és Noah Jupe visszatérnek a szereplők közé. Jack O’Connell, Jason Clarke és Katy O’Brian új szereplőként jelentek meg a sorozatban. O’Connell a Bűnösök és a csonttemplom filmjei miatt ismert a horror műfajban. A történet részletei eddig nem közölték az alkotók. A harmadik részben kérdeződik, hogy a földönkívüli lények gyenge pontjának használata mennyire jut el a történetben.",
+      "older": true
+    },
+    {
+      "url": "https://vox.hu/a-magazin-2027-januar/",
+      "title": "A magazin: 2027. január - VOX.hu",
+      "published": "2026-12-30T10:54:25+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Harry Potter és a bölcsek köve 2001-ben jelent meg. A cikk során felsorolja a 2026 legjobb filmjeit. A folyó, a méhész és a zsákmány témájú művek szerepelnek a listán. A Neurománc és a Vérfarkas Artificial című filmek is szerepelnek a kritikában. A cikk több interjút is idéz, például Nagy Ervin, Elizabeth Debicki és Peter Weller beszédeit. A 14. alkotmánymódosítás és a 3-test-probléma témájú művek is része a felsorolásnak. A Fallout Shelter: The Experiment és A cserbenhagyó című filmek is szerepelnek a kritikában. A kritikában szerepel a Lindsay Lohan botrányának ismertetése. A háborgó mélység és Werk Kaliforniai álom című művek is felsorolódnak. A cikk végén a Pókember – A Pókverzumon túl című művet is említi.",
+      "older": true
+    },
+    {
+      "url": "https://vox.hu/csuha-bori-az-alkonyat-ota-a-szinkronizalas-a-hivatasom/",
+      "title": "Csuha Bori: Az Alkonyat óta a szinkronizálás a hivatásom - VOX.hu",
+      "published": "2026-12-29T11:12:07+01:00",
+      "datePrecision": "time",
+      "publisher": "VOX",
+      "publisherHome": "https://vox.hu/",
+      "source": "vox",
+      "summary": "Csuha Bori szinkronizálását az Alkonyat filmek után kezdte, amikor a színházban is szerepelt. A szülői gyakorlatokból tanult, és az egyik szinkronrendező kipróbálta, hogy van-e neki tehetsége. A gimi után jelent meg a szakmában, és azóta a szinkronizálás a hivatása. Az Angry Birds 3-ban Silver hangját adta, amikor a hangjának rekedtsége miatt egy fiúsabb, koszosabb színre vált. A mérges madár hangja nagy koncentrációt igényel, és Bori sokszor újra megpróbálja a ritmust. A munkájában gyakran előfordul, hogy nem tudja előre, miről lesz szó, így a hangja felkészülése nehézséget okoz. Bori perfekcionista, és gyakran áll meg, hogy még egyszer szóljon. A munkáját azért érzi, hogy kiteljesedik, és felszabadul a gyereklelke.",
+      "older": true
+    },
+    {
+      "url": "https://fuzovelkifele.com/2027/01/legnagyobb-nfl-tevedesek-2026-ban/",
+      "title": "Legnagyobb NFL tévedések 2026-ban – Fűzővel kifelé!",
+      "published": "2027-01-01T10:00:17+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A Jacksonville Jaguars 2025-ös rájátszásának teljesítménye nem bizonyította a fenntarthatóságát. A védelmi teljesítményük tavaly komoly bírálatot kapott, EPA-ban 4. helyen, DVOA-ban 6. helyen. Az idényben azonban a védelem javulásra mutat, EPA-ban a legjobb, DVOA-ban a 3. helyen. A javulás a trade deadline-on érkezett erősítések köszönhető. A vezetőedző, Liam Coen, második évét kezdi, a támadó teljesítménye top10 közeli. Trevor Lawrence még mindig arcpirító megmozdulásokkal jár, de az új edzői stáb pozitív hatással volt. A 2027-es HC felhozatala nem vonja le a lelkesedést, de a védelem javulása az egyik legjobb jelzés.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2027/01/szuper-meccs-vegen-a-ravens-megint-nyert-helyzetbol-kapott-ki-a-bengalstol/",
+      "title": "Szuper meccs végén a Ravens megint nyert helyzetből kapott ki a Bengalstól – Fűzővel kifelé!",
+      "published": "2027-01-01T07:36:16+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A Ravens a meccs elején gyorsan hátrált, mert Derrick Henryt negyedik és inchesre megállították. A Bengals az első félidőben vezetést szereztek, majd a Ravens válaszolt egy olyan játékkal, amelyet Gage Larvadain végezett. A félidő után mindkét csapat duplázták a mezőnygólját, így 17-17-es állással szünetelt a mérkőzés. A második félidőben a Bengals nyitott egy mezőnygólal, a Ravens pedig válaszolt, majd a játék során több mezőnygól-távba is értek el. A hosszabbításban a Bengals egy kockázatos dobás után nyert, amikor Burrow a labdát Chase kezébe adta, és ebből született a vezetés. A mérkőzés végén a Bengals 37-30-ra nyert, míg a Ravens nem tudtak lezárni a játékot, mert a fumble és a hosszabbítás során késedelmesen kezelték a labdát.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2027/01/fk-first-craft-beer-fantasy-league-2026-rajatszas-2-fordulo/",
+      "title": "FK! FIRST Craft Beer Fantasy League 2026 – Rájátszás 2. forduló – Fűzővel kifelé!",
+      "published": "2027-01-02T03:46:49+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A Bajnokság tizenhatodik fordulója lezárult, az elődöntők is megtörténtek. The Autumn Wind a 3D ligában 221,18 ponttal lett a legnagyobb pontszerző. FoStahl Judit 3,30 ponttal maradt hátra, LincolnFF pedig 214,64 pontot ért el. A heti legjobb pontszerzők közül Lucky Team a legkevesebb pontot hagyta a padon, 3,80 ponttal. A 3F ligában a csapat 211,78 pontot szerzett, TDWIWTL pedig 4,24 pontot hagyott el. A legnagyobb győzelem The Autumn Windé volt, 87,60 ponttal, de a legnagyobb zakót BebaBalu88 nyerte, 86,64 ponttal. A két legnagyobb zakó között csak 0,96 pont volt a különbség.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2027/01/253059/",
+      "title": "Burrow-nak kétszer annyi 400+ yardos meccse van idén, mint az összes többi QB-nak együtt – Fűzővel kifelé!",
+      "published": "2027-01-02T02:10:16+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "Joe Burrow az 2026-os alapszakaszban négy alkalommal ért el 400 yard fölé passzolt távolságot. A Baltimore Ravens elleni meccsén 410 yardot passzolt, ezzel negyedszer érte el ezt a határt. A sikerrel együtt 59 kísérletből 36 sikeres passzát hozott, négy touchdownt-t szerzett, és egy interception nélkül. Ez az első 59 kísérletű meccs, amelyen egy irányító 0 interception-t dobott, azóta egyetlen ilyen eset volt Jared Goff 2024-es hétjében. A sikerrel Burrow kétszer annyiszor ért el 400+ yardot, mint az összes többi irányító együttvéve. A Bengals ezzel a teljesítménnyel bebiztosította a csoportgyőzelmet. A jövő héten lehet, hogy a csapat pihentetésre kerül, ha a Jaguars megveri a Commanderst.",
+      "older": false
+    },
+    {
+      "url": "https://fuzovelkifele.com/2027/01/hihetetlen-trioja-van-a-panthersnek/",
+      "title": "Hihetetlen triója van a Panthersnek – Fűzővel kifelé!",
+      "published": "2027-01-02T02:00:51+01:00",
+      "datePrecision": "time",
+      "publisher": "Fűzővel kifelé!",
+      "publisherHome": "https://fuzovelkifele.com/",
+      "source": "fk",
+      "summary": "A Carolina Panthers támadótriója – Bryce Young, Chuba Hubbard és Tetairoa McMillan – jelenleg közel áll ahhoz, hogy ötödikként érjen el egy olyan szezont, amelyben egy irányító, futó és elkapó teljesítménye 4000, 1500 és 1250 yardot ér el. Young már 4034 passzolt yardot ért el, McMillan 1261 elkapott yardot. Hubbardnak 22 futott yardja van még hátrán, amivel eléri az 1500-es határt. A szezon végére Young 4572, Hubbard 1675, McMillan 1429 yardot érhet el. A három tag együttes teljesítménye az NFL történetében még egyetlen csapatnak sem sikerült elérni. A szezon végére a Panthers a 4500 passzolt, 1500 futott és 1250 elkapott yardot érő mérföldkövet is elérhetik.",
+      "older": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "boxutca",
+      "name": "M4 Sport · Boxutca",
+      "category": "Forma–1",
+      "home": "https://m4sport.hu/boxutca/",
+      "count": 5,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "id": "index",
+      "name": "Index",
+      "category": "Közélet",
+      "home": "https://index.hu/",
+      "count": 5,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "id": "telex",
+      "name": "Telex",
+      "category": "Közélet",
+      "home": "https://telex.hu/",
+      "count": 5,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "id": "gsplus",
+      "name": "GS Plus",
+      "category": "Gaming és tech",
+      "home": "https://www.gsplus.hu/",
+      "count": 5,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "id": "vox",
+      "name": "VOX",
+      "category": "Film és sorozat",
+      "home": "https://vox.hu/",
+      "count": 5,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "id": "fk",
+      "name": "Fűzővel kifelé!",
+      "category": "NFL",
+      "home": "https://fuzovelkifele.com/",
+      "count": 5,
+      "status": "ok",
+      "detail": ""
+    }
+  ]
+}
